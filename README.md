@@ -13,6 +13,8 @@ Every page is a plain Markdown file in [`content/`](content/). Add or edit a fil
 ```bash
 npm install
 npm run dev        # preview at http://localhost:4321, reloads as you edit
+npm run build      # build the real site into dist/
+npm run check      # test the built site for broken links
 ```
 
 ## How the book is organised
@@ -81,7 +83,9 @@ When you add a concept to an idea that's a single file, it's moved into a folder
 
 ## Checks
 
-`npm run build` writes the site to `dist/` and checks the content:
+`npm run build` writes the site to `dist/`, and `npm run check` then tests every page of the built site for broken links. GitHub runs both before every deploy, so a broken build never goes live.
+
+The build checks the content:
 
 - **Errors** stop the build: a broken `---` header, two pages with the same name, a subject without `index.md` or `color`.
 - **Warnings** are reported, and the build still goes ahead: a thread or `[[link]]` to a page that doesn't exist yet, or a missing summary.
@@ -102,5 +106,6 @@ Site name, tagline, description and URL live in [`site.config.json`](site.config
 | `site/assets/` | Stylesheet, map and search scripts, favicon. |
 | `scripts/build.mjs` | Reads `content/`, checks it, writes `dist/`. |
 | `scripts/templates.mjs` | HTML for the home page, article pages and 404. |
-| `scripts/dev.mjs` | Local preview server with live reload. |
+| `scripts/check.mjs` | Tests the built site: links, images, anchors, map data. |
+| `scripts/dev.mjs` | Local preview server with live reload (builds into `.preview/`, separate from `dist/`). |
 | `scripts/new.mjs` | Page scaffolding. |

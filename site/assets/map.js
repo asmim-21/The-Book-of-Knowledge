@@ -133,7 +133,7 @@
 
     function select(id, opts = {}) {
       const n = id && N[id];
-      if (!n || n.kind == "core") { mark(null); intro(); try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} return; }
+      if (!n || n.kind == "core") { mark(null); intro(); peek(null); try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} return; }
       try { history.replaceState(null, "", "#" + id); } catch (e) {}
       if (n.kind == "hub") {
         const mine = ts.filter(t => t.sub == id), set = new Set([id, ...mine.map(t => t.id)]), cnt = {};
@@ -161,9 +161,24 @@
           ${inner.length ? `<h3>Within ${esc(subjName(n))} <small>${inner.length}</small></h3>${inner.map(l => row(other(l, id), l[2])).join("")}` : ""}`;
       }
       svg.querySelector(`.n[data-id="${id}"]`)?.classList.add("sel");
+      peek(n);
       panel.scrollTop = 0;
       if (opts.centre) centreOn(n);
     }
+
+    // small screens: the panel sits below the map, so show the chosen star in a bar on the map itself
+    const peekEl = $("peek"), fig = $("fig");
+    function peek(n) {
+      fig.classList.toggle("has-peek", !!n);
+      peekEl.hidden = !n;
+      if (!n) return;
+      const count = n.kind == "hub" ? `${ts.filter(t => t.sub == n.id).length} ideas` : `${linksOf(n.id).length} threads`;
+      peekEl.innerHTML = `<button type="button" class="peek-text" data-more aria-label="Show details for ${esc(n.name)}">${dotOf(n)}<span><b>${esc(n.name)}</b><small>${esc(kindName(n))} · ${count} <span aria-hidden="true">↓</span></small></span></button>
+        <a class="btn primary" href="${n.url}">Open</a>`;
+    }
+    peekEl.addEventListener("click", e => { if (e.target.closest("[data-more]")) panel.scrollIntoView({ behavior: "smooth", block: "start" }); });
+    peekEl.addEventListener("pointerdown", e => e.stopPropagation());
+    if (matchMedia("(pointer: coarse)").matches) $("hint").textContent = "Pinch to zoom · drag to move · tap a star";
 
     function intro() {
       const top = [...ts].sort((a, b) => b.deg - a.deg).slice(0, 6);
@@ -181,7 +196,7 @@
       panel.innerHTML = `<p class="kicker">A random thread</p><h2>${esc(a.name)} <i>&amp;</i> ${esc(b.name)}</h2>
         <p class="lead">${inl(l[2])}</p>${row(a, kindName(a) + " — " + a.desc)}${row(b, kindName(b) + " — " + b.desc)}
         <button type="button" class="btn block" id="rand2">Pull another thread</button>`;
-      panel.scrollTop = 0; v.x = (a.x + b.x) / 2 - v.w / 2; v.y = (a.y + b.y) / 2 - v.h / 2; setV();
+      peek(null); panel.scrollTop = 0; v.x = (a.x + b.x) / 2 - v.w / 2; v.y = (a.y + b.y) / 2 - v.h / 2; setV();
     }
     $("rand").onclick = randomThread;
     panel.addEventListener("click", e => {

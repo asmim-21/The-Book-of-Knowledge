@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
     "new": "node scripts/new.mjs"
   },
   "repository": {

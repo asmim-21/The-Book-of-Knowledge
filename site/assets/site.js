@@ -20,6 +20,12 @@
   /* search */
   const q = document.getElementById("q"), sug = document.getElementById("sug");
   if (!q || !sug) return;
+
+  // on small screens the search box folds into a button in the header
+  const head = document.querySelector(".site-head"), sbtn = document.getElementById("searchbtn");
+  const openSearch = on => { head.classList.toggle("searching", on); sbtn?.setAttribute("aria-expanded", String(on)); if (on) q.focus(); };
+  sbtn?.addEventListener("click", () => openSearch(!head.classList.contains("searching")));
+  q.addEventListener("blur", () => setTimeout(() => { if (!q.value.trim() && document.activeElement !== q) openSearch(false); }, 150));
   let items = null, shown = [], active = -1;
 
   const load = () => items ? Promise.resolve(items) : window.bookData().then(d => {
@@ -52,7 +58,7 @@
   };
 
   const go = (el, e) => {
-    if (window.mapSelect && el) { e?.preventDefault(); window.mapSelect(el.dataset.id); q.value = ""; close(); q.blur(); }
+    if (window.mapSelect && el) { e?.preventDefault(); window.mapSelect(el.dataset.id); q.value = ""; close(); q.blur(); openSearch(false); }
   };
 
   q.addEventListener("input", render);
@@ -62,11 +68,11 @@
     if (e.key === "ArrowDown" && opts.length) { e.preventDefault(); setActive((active + 1) % opts.length); }
     else if (e.key === "ArrowUp" && opts.length) { e.preventDefault(); setActive((active - 1 + opts.length) % opts.length); }
     else if (e.key === "Enter" && opts[active]) { e.preventDefault(); window.mapSelect ? go(opts[active], e) : (location.href = opts[active].href); }
-    else if (e.key === "Escape") { close(); q.blur(); }
+    else if (e.key === "Escape") { close(); q.value = ""; q.blur(); openSearch(false); }
   });
   sug.addEventListener("click", e => go(e.target.closest("[role=option]"), e));
   document.addEventListener("click", e => { if (!e.target.closest(".search")) close(); });
   document.addEventListener("keydown", e => {
-    if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) { e.preventDefault(); q.focus(); }
+    if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) { e.preventDefault(); openSearch(true); }
   });
 })();

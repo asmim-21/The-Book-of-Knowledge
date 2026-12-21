@@ -2,18 +2,21 @@
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
-import { build } from "./build.mjs";
+import { spawnSync } from "node:child_process";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const OUT = path.join(ROOT, "dist");
+const OUT = path.join(ROOT, ".preview"); // separate from dist/, so npm run build never clashes with a running preview
 const PORT = +process.env.PORT || 4321;
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".gif": "image/gif", ".webp": "image/webp", ".xml": "application/xml", ".txt": "text/plain" };
 const clients = new Set();
 let lastError = null;
 
 const rebuild = () => {
-  try { build({ dev: true }); lastError = null; }
-  catch (e) { lastError = e.message; console.error(e.message); }
+  // fresh process each time, so edits to the build scripts and templates are picked up too
+  const r = spawnSync(process.execPath, [path.join(ROOT, "scripts/build.mjs"), "--dev"], { encoding: "utf8" });
+  process.stdout.write(r.stdout);
+  if (r.status === 0) { lastError = null; process.stderr.write(r.stderr); }
+  else { lastError = r.stderr || "Build failed"; console.error(lastError); }
   for (const c of clients) c.write(`data: reload\n\n`);
 };
 rebuild();

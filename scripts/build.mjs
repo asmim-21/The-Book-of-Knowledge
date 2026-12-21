@@ -1,6 +1,6 @@
 // Builds the site from content/ into dist/.
-//   node scripts/build.mjs            build once
-//   import { build } from "./build.mjs"   (used by the dev server)
+//   node scripts/build.mjs          build the site into dist/
+//   node scripts/build.mjs --dev    build the live-reload preview into .preview/ (used by npm run dev)
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -11,7 +11,8 @@ import * as T from "./templates.mjs";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const CONTENT = path.join(ROOT, "content");
 const SITE = path.join(ROOT, "site");
-const OUT = path.join(ROOT, "dist");
+const DIST = path.join(ROOT, "dist");          // the real site (npm run build)
+const PREVIEW = path.join(ROOT, ".preview");  // the dev server's own copy, so the two never collide
 
 const ID_RE = /^[a-z0-9][a-z0-9-]*$/;
 const RESERVED = new Set(["assets", "map", "subjects", "main", "core", "data", "sitemap", "robots", "404"]);
@@ -109,7 +110,8 @@ function load() {
   }
   for (const e of entries) e.links = links.filter(l => l.a === e.id || l.b === e.id).map(l => ({ other: byId.get(l.a === e.id ? l.b : l.a), why: l.why }));
 
-  return { entries, byId, subjects, links, errors, warnings };
+  const byFile = new Map(entries.map(e => [e.file, e]));
+  return { entries, byId, byFile, subjects, links, errors, warnings };
 }
 
 // Pulls the "## Threads" section out of a page body.
@@ -140,19 +142,27 @@ function renderMarkdown(entry, root, book) {
     gfm: true,
     walkTokens(tok) {
       // images & links relative to the .md file keep working from the page's URL
-      if ((tok.type === "image" || tok.type === "link") && tok.href && !/^([a-z]+:|\/|#)/i.test(tok.href)) {
-        tok.href = root + path.posix.join(entry.dir, tok.href);
+      if ((tok.type === "image" || tok.type === "link") && tok.href) {
+        if (tok.href.startsWith("wiki:")) tok.href = root + tok.href.slice(5);
+        else if (!/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(tok.href)) {
+          const [p, hash] = tok.href.split("#");
+          const local = path.posix.join(entry.dir, p);
+          // a link to another .md file goes to that file's page
+          const page = p.endsWith(".md") && (book.byFile.get(`content/${local}`) || book.byFile.get(`content/${local.slice(0, -3)}/index.md`));
+          if (p.endsWith(".md") && !page) book.warnings.push(`${entry.file}: link to "${p}" doesn't match any page.`);
+          tok.href = root + (page ? page.url : local) + (hash ? "#" + hash : "");
+        }
       }
     },
   });
   const md = entry.body.replace(WIKI_RE, (all, id, label) => {
     const target = book.byId.get(id.trim());
     if (!target) { book.warnings.push(`${entry.file}: [[${id}]] doesn't match any page — shown as plain text.`); return label || id; }
-    return `[${(label || target.title).replace(/[[\]]/g, "")}](${root}${target.url})`;
+    return `[${(label || target.title).replace(/[[\]]/g, "")}](wiki:${target.url})`;
   });
   let html = marked.parse(md);
   const toc = [];
-  const used = new Set();
+  const used = new Set(["main", "q", "sug", "theme", "mapsvg"]); // ids already used by the page layout
   html = html.replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g, (all, lvl, inner) => {
     const level = Math.max(2, +lvl); // the page title is the only h1
     let id = slug(inner) || "section";
@@ -184,7 +194,8 @@ export function build({ dev = false, quiet = false } = {}) {
     throw err;
   }
 
-  fs.rmSync(OUT, { recursive: true, force: true });
+  const OUT = dev ? PREVIEW : DIST;
+  fs.rmSync(OUT, { recursive: true, force: true, maxRetries: 5, retryDelay: 50 });
   fs.mkdirSync(OUT, { recursive: true });
   copyDir(path.join(SITE, "assets"), path.join(OUT, "assets"));
   copyDir(CONTENT, OUT, n => !n.endsWith(".md")); // images etc. next to content
@@ -226,11 +237,11 @@ export function build({ dev = false, quiet = false } = {}) {
   if (!quiet) {
     for (const w of book.warnings) console.warn("  ! " + w);
     const n = k => book.entries.filter(e => e.kind === k).length;
-    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${book.links.length} threads${book.warnings.length ? `, ${book.warnings.length} warnings` : ""} (${Date.now() - t0} ms)`);
+    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${book.links.length} threads${book.warnings.length ? `, ${book.warnings.length} warning${book.warnings.length > 1 ? "s" : ""}` : ""} (${Date.now() - t0} ms)`);
   }
   return book;
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  try { build(); } catch (e) { console.error(e.message); process.exit(1); }
+  try { build({ dev: process.argv.includes("--dev") }); } catch (e) { console.error(e.message); process.exit(1); }
 }

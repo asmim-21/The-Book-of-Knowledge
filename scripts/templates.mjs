@@ -9,14 +9,14 @@ const words = s => (s.match(/\S+/g) || []).length;
 
 function layout(ctx, { title, description, root, url = "", body, accent, page = "entry", scripts = [] }) {
   const { config } = ctx;
-  const full = title ? `${plain(title)} — ${config.title}` : `${config.title} — ${config.tagline}`;
+  const full = config.title;
   const canonical = config.url.replace(/\/$/, "") + "/" + url;
   const desc = plain(description || config.description);
   return `<!DOCTYPE html>
 <html lang="en" data-root="${root}" data-page="${page}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(canonical)}">
@@ -42,7 +42,7 @@ ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="container head-row">
-    <a class="brand" href="${root}" aria-label="${esc(config.title)} — home">
+    <a class="brand" href="${root || "./"}" aria-label="${esc(config.title)} — home">
       <img src="${root}assets/favicon.svg" alt="" width="28" height="28">
       <span>The Book of <i>Knowledge</i></span>
     </a>
@@ -56,6 +56,9 @@ ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
       <kbd aria-hidden="true">/</kbd>
       <div class="sug" id="sug" role="listbox" hidden></div>
     </div>
+    <button class="icon-btn search-toggle" id="searchbtn" type="button" aria-label="Search" aria-expanded="false" aria-controls="q">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+    </button>
     <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme" title="Switch theme">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
     </button>
@@ -64,18 +67,7 @@ ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
 <main id="main">
 ${body}
 </main>
-<footer class="site-foot">
-  <div class="container foot-row">
-    <div>
-      <p class="foot-brand">The Book of <i>Knowledge</i></p>
-      <p>${esc(config.tagline)} A growing atlas, written chapter by chapter.</p>
-    </div>
-    <div class="foot-meta">
-      ${config.repo ? `<a href="${esc(config.repo)}">Source on GitHub</a>` : ""}
-      <span>Updated ${ctx.built.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</span>
-    </div>
-  </div>
-</footer>
+${config.author ? `<footer class="site-foot"><div class="container">Built by ${esc(config.author)}</div></footer>` : ""}
 </body>
 </html>
 `;
@@ -168,7 +160,8 @@ export function homePage(ctx) {
     <div class="loading" id="loading">Opening the book…</div>
     <noscript><div class="loading">The interactive map needs JavaScript — every page is listed below.</div></noscript>
     <button type="button" class="rand" id="rand">Pull a random thread</button>
-    <div class="hint">Scroll or pinch to zoom · drag to move</div>
+    <div class="hint" id="hint">Scroll or pinch to zoom · drag to move</div>
+    <div class="peek" id="peek" hidden></div>
     <div class="zoom">
       <button type="button" id="zi" aria-label="Zoom in">+</button>
       <button type="button" id="zo" aria-label="Zoom out">−</button>
@@ -188,7 +181,6 @@ export function homePage(ctx) {
     <p>${inl(s.summary)}</p>
     <ul class="tags">${s.ideas.map(i => `<li><a class="tag${i.body ? " full" : ""}" href="${i.url}">${esc(i.title)}${i.concepts.length ? ` <small>${i.concepts.length}</small>` : ""}</a></li>`).join("")}</ul>
   </article>`).join("")}</div>
-  <p class="legend"><span class="tag full">Bold</span> ideas have a full page; a number counts the inner concepts inside.</p>
 </section>`;
   return layout(ctx, { root: "", body, page: "home", scripts: ["map.js"] });
 }
