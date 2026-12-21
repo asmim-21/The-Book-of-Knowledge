@@ -1,0 +1,205 @@
+// HTML templates. Every page is plain HTML that works without JavaScript;
+// scripts only add search, the theme switch and the interactive map.
+
+export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+const plain = s => String(s ?? "").replace(/\*+/g, "");
+const dot = c => `<i class="dot" style="--c:${esc(c)}"></i>`;
+const words = s => (s.match(/\S+/g) || []).length;
+
+function layout(ctx, { title, description, root, url = "", body, accent, page = "entry", scripts = [] }) {
+  const { config } = ctx;
+  const full = title ? `${plain(title)} — ${config.title}` : `${config.title} — ${config.tagline}`;
+  const canonical = config.url.replace(/\/$/, "") + "/" + url;
+  const desc = plain(description || config.description);
+  return `<!DOCTYPE html>
+<html lang="en" data-root="${root}" data-page="${page}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(full)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${esc(canonical)}">
+<meta property="og:site_name" content="${esc(config.title)}">
+<meta property="og:title" content="${esc(plain(title) || config.title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:type" content="${page === "home" ? "website" : "article"}">
+<meta property="og:url" content="${esc(canonical)}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1114" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="${root}assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="${root}assets/site.js" defer></script>
+${scripts.map(s => `<script src="${root}assets/${s}" defer></script>`).join("\n")}
+${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
+</head>
+<body${accent ? ` style="--c:${esc(accent)}"` : ""}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="container head-row">
+    <a class="brand" href="${root}" aria-label="${esc(config.title)} — home">
+      <img src="${root}assets/favicon.svg" alt="" width="28" height="28">
+      <span>The Book of <i>Knowledge</i></span>
+    </a>
+    <nav class="head-nav" aria-label="Main">
+      <a href="${root}#map">Map</a>
+      <a href="${root}#subjects">Subjects</a>
+    </nav>
+    <div class="search" role="search">
+      <svg class="search-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      <input id="q" type="search" placeholder="Search ideas…" autocomplete="off" spellcheck="false" aria-label="Search the book" aria-controls="sug" aria-expanded="false" role="combobox">
+      <kbd aria-hidden="true">/</kbd>
+      <div class="sug" id="sug" role="listbox" hidden></div>
+    </div>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch light or dark theme" title="Switch theme">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+${body}
+</main>
+<footer class="site-foot">
+  <div class="container foot-row">
+    <div>
+      <p class="foot-brand">The Book of <i>Knowledge</i></p>
+      <p>${esc(config.tagline)} A growing atlas, written chapter by chapter.</p>
+    </div>
+    <div class="foot-meta">
+      ${config.repo ? `<a href="${esc(config.repo)}">Source on GitHub</a>` : ""}
+      <span>Updated ${ctx.built.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+`;
+}
+
+const card = (root, o, text, color) => `<a class="card" href="${root}${o.url}" style="--c:${esc(color)}">
+  <b>${dot(color)}${esc(o.title)}</b><span>${inl(text)}</span></a>`;
+
+export function entryPage(ctx, e, { root, html, toc }) {
+  const { book } = ctx;
+  const subj = book.byId.get(e.subject);
+  const parent = e.parent && book.byId.get(e.parent);
+  const colour = o => book.byId.get(o.subject).color;
+
+  const crumbs = [`<a href="${root}">Home</a>`];
+  if (e.kind !== "subject") crumbs.push(`<a href="${root}${subj.url}">${esc(subj.title)}</a>`);
+  if (parent) crumbs.push(`<a href="${root}${parent.url}">${esc(parent.title)}</a>`);
+  crumbs.push(`<span aria-current="page">${esc(e.title)}</span>`);
+
+  const kicker = e.kind === "subject" ? "Subject" : e.kind === "idea" ? subj.title : `${subj.title} · ${parent.title}`;
+  const mins = Math.max(1, Math.round(words(e.body) / 230));
+
+  let sections = "";
+  if (e.kind === "subject" && e.ideas.length)
+    sections += `<section class="block"><h2>The great ideas of ${esc(e.title)} <small>${e.ideas.length}</small></h2>
+    <div class="cards">${e.ideas.map(i => card(root, i, i.summary + (i.concepts.length ? ` **${i.concepts.length} inner ${i.concepts.length == 1 ? "page" : "pages"}.**` : ""), e.color)).join("")}</div></section>`;
+  if (e.kind === "idea" && e.concepts.length)
+    sections += `<section class="block"><h2>Inside this idea <small>${e.concepts.length}</small></h2>
+    <div class="cards">${e.concepts.map(c => card(root, c, c.summary, subj.color)).join("")}</div></section>`;
+  if (e.kind === "subject") {
+    // which subjects this one talks to most
+    const count = {};
+    for (const s of e.ideas.flatMap(i => [i, ...i.concepts]))
+      for (const l of s.links) if (l.other.subject !== e.id) count[l.other.subject] = (count[l.other.subject] || 0) + 1;
+    const top = Object.entries(count).sort((a, b) => b[1] - a[1]);
+    if (top.length) sections += `<section class="block"><h2>Most connected to</h2><div class="tags">${top.map(([s, n]) => {
+      const o = book.byId.get(s); return `<a class="tag" href="${root}${o.url}">${dot(o.color)}${esc(o.title)} <small>${n}</small></a>`;
+    }).join("")}</div></section>`;
+  } else {
+    const cross = e.links.filter(l => l.other.subject !== e.subject), inner = e.links.filter(l => l.other.subject === e.subject);
+    if (cross.length) sections += `<section class="block"><h2>Threads to other subjects <small>${cross.length}</small></h2>
+      <div class="cards">${cross.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
+    if (inner.length) sections += `<section class="block"><h2>Threads within ${esc(subj.title)} <small>${inner.length}</small></h2>
+      <div class="cards">${inner.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
+  }
+
+  const sib = e.kind === "subject" ? book.subjects : e.kind === "idea" ? subj.ideas : parent.concepts;
+  const i = sib.indexOf(e), pv = sib[i - 1], nx = sib[i + 1];
+  const pager = `<nav class="pager" aria-label="Previous and next">
+    ${pv ? `<a href="${root}${pv.url}" rel="prev"><small>Previous</small>← ${esc(pv.title)}</a>` : "<span></span>"}
+    ${nx ? `<a href="${root}${nx.url}" rel="next" class="next"><small>Next</small>${esc(nx.title)} →</a>` : "<span></span>"}</nav>`;
+
+  const body = `<div class="entry container">
+  <nav class="crumbs" aria-label="Breadcrumb">${crumbs.join('<span class="sep" aria-hidden="true">/</span>')}</nav>
+  <header class="entry-head">
+    <p class="kicker">${dot(subj.color)}${esc(kicker)}${e.body ? `<span class="meta">${mins} min read</span>` : ""}</p>
+    <h1>${esc(e.title)}</h1>
+    ${e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
+    <a class="btn ghost" href="${root}#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
+  </header>
+  <div class="entry-grid${toc.length >= 3 ? " has-toc" : ""}">
+    <article class="prose">${e.body ? html : `<div class="soon"><b>This page is still being written.</b> The summary above and the threads below are already in place.</div>`}</article>
+    ${toc.length >= 3 ? `<aside class="toc" aria-label="On this page"><p>On this page</p><ol>${toc.map(t => `<li><a href="#${t.id}">${t.text}</a></li>`).join("")}</ol></aside>` : ""}
+  </div>
+  ${sections}
+  ${pager}
+</div>`;
+  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj.color });
+}
+
+export function homePage(ctx) {
+  const { book, config } = ctx;
+  const ideas = book.entries.filter(e => e.kind === "idea").length;
+  const concepts = book.entries.filter(e => e.kind === "concept").length;
+  const cross = book.links.filter(l => book.byId.get(l.a).subject !== book.byId.get(l.b).subject).length;
+  const written = book.entries.filter(e => e.body).length;
+  const stat = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
+
+  const body = `<section class="hero container">
+  <div>
+    <h1>The Book of <i>Knowledge</i></h1>
+    <p class="lead">${esc(config.tagline)} Each coloured cluster is a subject, each star a great idea — and the arcs that cross the centre are the places where one field shaped, borrowed from or argued with another.</p>
+  </div>
+  <div class="stats">${stat(book.subjects.length, "subjects")}${stat(ideas, "great ideas")}${stat(concepts, "inner concepts")}${stat(cross, "threads across fields")}</div>
+</section>
+
+<section class="explore container" id="map" aria-label="Interactive map">
+  <div class="fig" id="fig">
+    <svg id="mapsvg" role="img" aria-label="Mind map of subjects, ideas and the links between them"></svg>
+    <div class="loading" id="loading">Opening the book…</div>
+    <noscript><div class="loading">The interactive map needs JavaScript — every page is listed below.</div></noscript>
+    <button type="button" class="rand" id="rand">Pull a random thread</button>
+    <div class="hint">Scroll or pinch to zoom · drag to move</div>
+    <div class="zoom">
+      <button type="button" id="zi" aria-label="Zoom in">+</button>
+      <button type="button" id="zo" aria-label="Zoom out">−</button>
+      <button type="button" id="zr" aria-label="Reset view"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10a6 6 0 1 0 2-4.5M4 3v3h3"/></svg></button>
+    </div>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</section>
+
+<section class="contents container" id="subjects">
+  <div class="section-head">
+    <h2>Index of subjects</h2>
+    <p>Every chapter of the book and the ideas filed inside it. ${written} pages written in full so far.</p>
+  </div>
+  <div class="subject-grid">${book.subjects.map(s => `<article class="subject" style="--c:${esc(s.color)}">
+    <h3><a href="${s.url}">${esc(s.title)}</a></h3>
+    <p>${inl(s.summary)}</p>
+    <ul class="tags">${s.ideas.map(i => `<li><a class="tag${i.body ? " full" : ""}" href="${i.url}">${esc(i.title)}${i.concepts.length ? ` <small>${i.concepts.length}</small>` : ""}</a></li>`).join("")}</ul>
+  </article>`).join("")}</div>
+  <p class="legend"><span class="tag full">Bold</span> ideas have a full page; a number counts the inner concepts inside.</p>
+</section>`;
+  return layout(ctx, { root: "", body, page: "home", scripts: ["map.js"] });
+}
+
+export function notFoundPage(ctx) {
+  const root = new URL(ctx.config.url.replace(/\/?$/, "/")).pathname;
+  const body = `<section class="container notfound">
+  <p class="kicker">404</p>
+  <h1>This page isn't in the book — yet.</h1>
+  <p class="lead">It may have moved, or it hasn't been written. Try searching above, or start from the map.</p>
+  <a class="btn" href="${root}">Back to the map</a>
+</section>`;
+  return layout({ ...ctx, dev: ctx.dev }, { title: "Page not found", root: ctx.dev ? "/" : root, body, page: "404" });
+}

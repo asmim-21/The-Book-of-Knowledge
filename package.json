@@ -1,0 +1,27 @@
+{
+  "name": "the-book-of-knowledge",
+  "version": "1.0.0",
+  "description": "An interactive atlas of human knowledge.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "new": "node scripts/new.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asmim-21/The-Book-of-Knowledge.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/asmim-21/The-Book-of-Knowledge/issues"
+  },
+  "homepage": "https://github.com/asmim-21/The-Book-of-Knowledge#readme",
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.11"
+  }
+}
