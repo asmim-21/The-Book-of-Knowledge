@@ -1,7 +1,7 @@
 ---
 title: Geography
 summary: The study of the Earth as the home of humanity — places, landscapes, climates, maps and the spatial patterns that link people and environment.
-color: "#2e8f7a"
+color: "#116b5b"
 order: 27
 ---
 

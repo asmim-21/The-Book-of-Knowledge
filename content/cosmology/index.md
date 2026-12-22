@@ -1,7 +1,7 @@
 ---
 title: Cosmology
 summary: "The universe as a whole: its origin, structure and fate."
-color: "#5052c8"
+color: "#3949ab"
 order: 14
 ---
 

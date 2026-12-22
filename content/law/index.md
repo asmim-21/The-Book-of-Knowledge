@@ -1,7 +1,7 @@
 ---
 title: "Law"
 summary: "The rules a society treats as binding, the institutions that make and enforce them, and the long argument about what makes a rule legitimate."
-color: "#4a5fb0"
+color: "#8b1e3f"
 order: 28
 ---
 

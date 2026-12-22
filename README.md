@@ -33,7 +33,7 @@ content/
 ```
 
 - **The file name is the page's name**, used for links and URLs: `stoicism.md` → `/philosophy/stoicism/` and `[[stoicism]]`. Use lowercase letters, numbers and dashes. Names must be unique across the whole book.
-- Subjects appear on the map in `order`. Ideas and concepts follow their own `order` if they have one, otherwise they're alphabetical.
+- Subjects are listed alphabetically by title; on the map they sit in `order`. Ideas and concepts follow their own `order` if they have one, otherwise they're alphabetical.
 
 ## Writing a page
 
@@ -106,7 +106,8 @@ Site name, tagline, description and URL live in [`site.config.json`](site.config
 | `content/` | All the knowledge, as Markdown. **This is the only folder you normally touch.** |
 | `site/assets/` | Stylesheet, map and search scripts, favicon. |
 | `scripts/build.mjs` | Reads `content/`, checks it, writes `dist/`. |
-| `scripts/templates.mjs` | HTML for the home page, article pages and 404. |
+| `scripts/templates.mjs` | HTML for the home page, the full-screen map (`/map/`), article pages and 404. |
+| `scripts/layout.mjs` | Works out where every star sits on the map, once per build, so the browser only has to draw it. |
 | `scripts/check.mjs` | Tests the built site: links, images, anchors, map data. |
 | `scripts/dev.mjs` | Local preview server with live reload (builds into `.preview/`, separate from `dist/`). |
 | `scripts/new.mjs` | Page scaffolding. |

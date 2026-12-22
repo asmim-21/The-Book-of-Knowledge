@@ -1,7 +1,7 @@
 ---
 title: Earth & Environment
 summary: The living planet as one system of rock, water, air, ice and life, and how humans have learned to read it and come to reshape it.
-color: "#4f8f3a"
+color: "#3e6b1f"
 order: 20
 ---
 

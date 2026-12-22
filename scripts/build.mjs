@@ -7,6 +7,7 @@ import { pathToFileURL } from "node:url";
 import matter from "gray-matter";
 import { Marked } from "marked";
 import * as T from "./templates.mjs";
+import { layout } from "./layout.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const CONTENT = path.join(ROOT, "content");
@@ -103,7 +104,7 @@ function load() {
     }
   }
 
-  const subjects = entries.filter(e => e.kind === "subject").sort(byOrder);
+  const subjects = entries.filter(e => e.kind === "subject").sort((a, b) => a.title.localeCompare(b.title));
   for (const s of subjects) {
     s.ideas = entries.filter(e => e.kind === "idea" && e.subject === s.id).sort(byOrder);
     for (const i of s.ideas) i.concepts = entries.filter(e => e.kind === "concept" && e.parent === i.id).sort(byOrder);
@@ -162,7 +163,7 @@ function renderMarkdown(entry, root, book) {
   });
   let html = marked.parse(md);
   const toc = [];
-  const used = new Set(["main", "q", "sug", "theme", "mapsvg"]); // ids already used by the page layout
+  const used = new Set(["main", "q", "sug", "theme", "mapcv"]); // ids already used by the page layout
   html = html.replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g, (all, lvl, inner) => {
     const level = Math.max(2, +lvl); // the page title is the only h1
     let id = slug(inner) || "section";
@@ -213,24 +214,27 @@ export function build({ dev = false, quiet = false } = {}) {
     write(e.url, T.entryPage(ctx, e, { root, html, toc }));
   }
   write("", T.homePage(ctx));
+  write("map/", T.mapPage(ctx));
   fs.writeFileSync(path.join(OUT, "404.html"), T.notFoundPage(ctx));
 
   // compact data for the map and search
+  const mapSubjects = [...book.subjects].sort(byOrder); // the map keeps each subject's `order`; lists are alphabetical
   const data = {
-    subjects: book.subjects.map(s => ({ id: s.id, name: s.title, color: s.color, summary: s.summary, url: s.url, written: !!s.body })),
+    subjects: mapSubjects.map(s => ({ id: s.id, name: s.title, color: s.color, summary: s.summary, url: s.url, written: !!s.body })),
     ideas: book.entries.filter(e => e.kind === "idea").map(e => ({ id: e.id, subject: e.subject, name: e.title, summary: e.summary, url: e.url, written: !!e.body })),
     concepts: book.entries.filter(e => e.kind === "concept").map(e => ({ id: e.id, parent: e.parent, subject: e.subject, name: e.title, summary: e.summary, url: e.url, written: !!e.body })),
     links: book.links.map(l => [l.a, l.b, l.why]),
   };
   // keep idea order as in the book
-  data.ideas.sort((a, b) => book.subjects.findIndex(s => s.id === a.subject) - book.subjects.findIndex(s => s.id === b.subject) || byOrder(book.byId.get(a.id), book.byId.get(b.id)));
+  data.ideas.sort((a, b) => mapSubjects.findIndex(s => s.id === a.subject) - mapSubjects.findIndex(s => s.id === b.subject) || byOrder(book.byId.get(a.id), book.byId.get(b.id)));
   data.concepts.sort((a, b) => data.ideas.findIndex(i => i.id === a.parent) - data.ideas.findIndex(i => i.id === b.parent) || byOrder(book.byId.get(a.id), book.byId.get(b.id)));
+  data.pos = layout(data); // star positions, worked out here so the browser only has to draw
   fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
 
   const base = config.url.replace(/\/$/, "");
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-    ["", ...book.entries.map(e => e.url)].map(u => `  <url><loc>${base}/${u}</loc></url>`).join("\n") + `\n</urlset>\n`);
+    ["", "map/", ...book.entries.map(e => e.url)].map(u => `  <url><loc>${base}/${u}</loc></url>`).join("\n") + `\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
   fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
 

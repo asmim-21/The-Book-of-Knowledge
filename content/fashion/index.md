@@ -1,7 +1,7 @@
 ---
 title: Fashion & Textiles
 summary: How people spin, weave, cut and wear cloth — and how dress becomes a language of status, identity, art and industry.
-color: "#c2417e"
+color: "#e879c6"
 order: 24
 ---
 

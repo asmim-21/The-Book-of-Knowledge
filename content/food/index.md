@@ -1,7 +1,7 @@
 ---
 title: "Food & Culinary Science"
 summary: How humans find, grow, cook, flavour, share and give meaning to what they eat — and what it does to bodies, societies and the planet.
-color: "#d07a1f"
+color: "#9bc12a"
 order: 26
 ---
 

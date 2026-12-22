@@ -8,6 +8,9 @@ const DIST = path.join(ROOT, "dist");
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, "site.config.json"), "utf8"));
 const BASE = new URL(config.url.replace(/\/?$/, "/")).pathname; // e.g. /The-Book-of-Knowledge/
 const problems = [];
+const MAPS = new Set(["index.html", path.join("map", "index.html")]); // pages where #name picks a star on the map
+const data = JSON.parse(fs.readFileSync(path.join(DIST, "data.json"), "utf8"));
+const stars = new Set([...data.subjects, ...data.ideas, ...data.concepts].map(x => x.id));
 
 if (!fs.existsSync(path.join(DIST, "index.html"))) {
   console.error("✗ dist/index.html is missing — run npm run build first.");
@@ -54,19 +57,18 @@ for (const page of pages) {
     if (/^(https?:|mailto:|data:)/i.test(href) || href === "/__dev.js") continue;
     if (/^[a-z][a-z0-9+.-]*:/i.test(href)) { problems.push(`${where}: unexpected link "${href}"`); continue; }
     if (href.startsWith("#")) {
-      // on the home page, #name selects a star on the map; elsewhere it must be a heading on the page
-      if (href.length > 1 && !seen.has(href.slice(1)) && !(where === "index.html")) problems.push(`${where}: "${href}" doesn't match anything on the page`);
+      // on a map page, #name selects a star; elsewhere it must be a heading on the page
+      if (href.length > 1 && !seen.has(href.slice(1)) && !MAPS.has(where)) problems.push(`${where}: "${href}" doesn't match anything on the page`);
       continue;
     }
     const file = target(page, href);
     if (!file || !fs.existsSync(file)) { problems.push(`${where}: broken ${attr} "${href}"`); continue; }
     const hash = href.split("#")[1];
-    if (hash && file.endsWith(".html") && relp(file) !== "index.html" && !idsOf(file).has(hash)) problems.push(`${where}: "${href}" — no #${hash} on that page`);
+    if (hash && file.endsWith(".html") && !idsOf(file).has(hash) && !(MAPS.has(relp(file)) && stars.has(hash))) problems.push(`${where}: "${href}" — no #${hash} on that page`);
   }
 }
 
 // the data behind the map and search
-const data = JSON.parse(fs.readFileSync(path.join(DIST, "data.json"), "utf8"));
 const all = [...data.subjects, ...data.ideas, ...data.concepts];
 const known = new Set(all.map(x => x.id));
 if (known.size !== all.length) problems.push("data.json: two entries share an id");
@@ -87,7 +89,7 @@ for (const [a, b] of data.links) {
 // every page is in the sitemap
 const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 const locs = (sitemap.match(/<loc>/g) || []).length;
-if (locs !== all.length + 1) problems.push(`sitemap.xml lists ${locs} pages, expected ${all.length + 1}`);
+if (locs !== all.length + 2) problems.push(`sitemap.xml lists ${locs} pages, expected ${all.length + 2}`); // + home and the map
 
 if (problems.length) {
   console.error(`✗ ${problems.length} problem${problems.length > 1 ? "s" : ""} in the built site:\n  ` + problems.slice(0, 50).join("\n  ") + (problems.length > 50 ? `\n  …and ${problems.length - 50} more` : ""));

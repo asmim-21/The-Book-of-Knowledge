@@ -1,7 +1,7 @@
 ---
 title: Esoteric & Divinatory Traditions
 summary: The world's hidden wisdom traditions and arts of divination — Hermeticism, astrology, Kabbalah, the I Ching, tantra, Ifá, tarot and the modern occult revival.
-color: "#7a3fa0"
+color: "#7a2a80"
 order: 23
 ---
 

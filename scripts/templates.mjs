@@ -47,7 +47,7 @@ ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
       <span>The Book of <i>Knowledge</i></span>
     </a>
     <nav class="head-nav" aria-label="Main">
-      <a href="${root}#map">Map</a>
+      <a href="${root}map/"${page === "map" ? ` aria-current="page"` : ""}>Map</a>
       <a href="${root}#subjects">Subjects</a>
     </nav>
     <div class="search" role="search">
@@ -126,7 +126,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
     <p class="kicker">${dot(subj.color)}${esc(kicker)}${e.body ? `<span class="meta">${mins} min read</span>` : ""}</p>
     <h1>${esc(e.title)}</h1>
     ${e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
-    <a class="btn ghost" href="${root}#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
+    <a class="btn ghost" href="${root}map/#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
   </header>
   <div class="entry-grid${toc.length >= 3 ? " has-toc" : ""}">
     <article class="prose">${e.body ? html : `<div class="soon"><b>This page is still being written.</b> The summary above and the threads below are already in place.</div>`}</article>
@@ -149,32 +149,17 @@ export function homePage(ctx) {
   const body = `<section class="hero container">
   <div>
     <h1>The Book of <i>Knowledge</i></h1>
-    <p class="lead">${esc(config.tagline)} Each coloured cluster is a subject, each star a great idea — and the arcs that cross the centre are the places where one field shaped, borrowed from or argued with another.</p>
+    <p class="lead">${esc(config.tagline)} Each coloured cluster is a subject and each star a great idea inside it. The arcs that cross the centre are the places where one field shaped, borrowed from or argued with another.</p>
   </div>
   <div class="stats">${stat(book.subjects.length, "subjects")}${stat(ideas, "great ideas")}${stat(concepts, "inner concepts")}${stat(cross, "threads across fields")}</div>
 </section>
 
-<section class="explore container" id="map" aria-label="Interactive map">
-  <div class="fig" id="fig">
-    <svg id="mapsvg" role="img" aria-label="Mind map of subjects, ideas and the links between them"></svg>
-    <div class="loading" id="loading">Opening the book…</div>
-    <noscript><div class="loading">The interactive map needs JavaScript — every page is listed below.</div></noscript>
-    <button type="button" class="rand" id="rand">Pull a random thread</button>
-    <div class="hint" id="hint">Scroll or pinch to zoom · drag to move</div>
-    <div class="peek" id="peek" hidden></div>
-    <div class="zoom">
-      <button type="button" id="zi" aria-label="Zoom in">+</button>
-      <button type="button" id="zo" aria-label="Zoom out">−</button>
-      <button type="button" id="zr" aria-label="Reset view"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10a6 6 0 1 0 2-4.5M4 3v3h3"/></svg></button>
-    </div>
-  </div>
-  <aside class="panel" id="panel" aria-live="polite"></aside>
-</section>
+${mapBlock({ full: false })}
 
 <section class="contents container" id="subjects">
   <div class="section-head">
     <h2>Index of subjects</h2>
-    <p>Every chapter of the book and the ideas filed inside it. ${written} pages written in full so far.</p>
+    <p>Every chapter of the book and the ideas filed inside it.</p>
   </div>
   <div class="subject-grid">${book.subjects.map(s => `<article class="subject" style="--c:${esc(s.color)}">
     <h3><a href="${s.url}">${esc(s.title)}</a></h3>
@@ -183,6 +168,48 @@ export function homePage(ctx) {
   </article>`).join("")}</div>
 </section>`;
   return layout(ctx, { root: "", body, page: "home", scripts: ["map.js"] });
+}
+
+// The interactive map: a preview on the home page, and the whole window at /map/.
+const ICON = {
+  expand: `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-6 6M3 17l6-6"/></svg>`,
+  shrink: `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 9h-5V4M4 11h5v5M11 9l6-6M9 11l-6 6"/></svg>`,
+  side: `<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M12 4v12"/></svg>`,
+  reset: `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10a6 6 0 1 0 2-4.5M4 3v3h3"/></svg>`,
+};
+function mapBlock({ full }) {
+  return `<section class="explore${full ? " full" : " container"}" id="map" aria-label="Interactive map">
+  <div class="fig" id="fig">
+    <canvas id="mapcv" tabindex="0" role="img" aria-label="Star map of every subject, idea and concept, and the threads between them. Use the arrow keys to move and plus or minus to zoom." aria-describedby="hint"></canvas>
+    <div class="loading" id="loading">Opening the book…</div>
+    <noscript><div class="loading">The interactive map needs JavaScript — every page is listed ${full ? `on the <a href="../#subjects">index of subjects</a>` : "below"}.</div></noscript>
+    <div class="tools">
+      <button type="button" class="pill" id="rand">Pull a random thread</button>
+    </div>
+    <div class="tools right">
+      ${full
+        ? `<button type="button" class="round" id="sidebtn" aria-label="Show or hide the details panel" aria-controls="side" aria-expanded="true" title="Details panel">${ICON.side}</button>
+      <a class="round" id="expand" href="../" aria-label="Leave the full-screen map" title="Leave full screen">${ICON.shrink}</a>`
+        : `<a class="round" id="expand" href="map/" aria-label="Open the map full screen" title="Full screen">${ICON.expand}</a>`}
+    </div>
+    <div class="hint" id="hint">Scroll or pinch to zoom · drag to move · double-click to dive in</div>
+    <div class="nudge" id="nudge" hidden></div>
+    <div class="peek" id="peek" hidden></div>
+    <div class="zoom">
+      <button type="button" id="zi" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" id="zo" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" id="zr" aria-label="Show the whole map" title="Show the whole map">${ICON.reset}</button>
+    </div>
+  </div>
+  <div class="side" id="side">
+    <button type="button" class="sheet-x" id="sheetx" aria-label="Close details">×</button>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+</section>`;
+}
+
+export function mapPage(ctx) {
+  return layout(ctx, { title: "The map", description: "Every subject, idea and concept in the book, and the threads between them, on one zoomable map.", root: "../", url: "map/", body: `<h1 class="sr-only">The map of the book</h1>\n${mapBlock({ full: true })}`, page: "map", scripts: ["map.js"] });
 }
 
 export function notFoundPage(ctx) {

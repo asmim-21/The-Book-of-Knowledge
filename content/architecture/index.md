@@ -1,7 +1,7 @@
 ---
 title: "Architecture & Design"
 summary: The art and science of shaping space — how people have built shelter, temples, cities and objects that are useful, sound and beautiful.
-color: "#9c6b3f"
+color: "#8a7f72"
 order: 18
 ---
 

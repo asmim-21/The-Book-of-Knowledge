@@ -1,7 +1,7 @@
 ---
 title: Film & Media
 summary: How moving images and mass media are made, how they create meaning, and how they shape the way whole societies see themselves.
-color: "#3a3f8f"
+color: "#4a4e69"
 order: 25
 ---
 

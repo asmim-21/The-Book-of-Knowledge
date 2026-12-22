@@ -1,7 +1,7 @@
 ---
 title: Engineering
 summary: The art of turning scientific knowledge, materials and energy into structures, machines and systems that work reliably for people.
-color: "#5b6b7a"
+color: "#3f5560"
 order: 22
 ---
 

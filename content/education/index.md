@@ -1,7 +1,7 @@
 ---
 title: Education & Learning
 summary: How people come to know, and how societies pass on knowledge, skill and character from one generation to the next.
-color: "#c7632f"
+color: "#00b8d9"
 order: 21
 ---
 
