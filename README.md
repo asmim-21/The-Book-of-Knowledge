@@ -14,6 +14,7 @@ Every page is a plain Markdown file in [`content/`](content/). Add or edit a fil
 npm install
 npm run dev        # preview at http://localhost:4321, reloads as you edit
 npm run build      # build the real site into dist/
+npm run preview    # build, then serve dist/ at http://localhost:4322 exactly as it will go live
 npm run check      # test the built site for broken links
 ```
 
