@@ -12,7 +12,7 @@ The question "why are some nations rich?" is as old as Adam Smith's *An Inquiry 
 
 ### Lewis and the dual economy
 
-In "Economic Development with Unlimited Supplies of Labour" (1954), Lewis divided a poor economy into a large, traditional **subsistence sector** with surplus labour and a small, modern **capitalist sector**. Industry could draw workers from the countryside at a near-constant wage, reinvesting its profits and growing until the surplus ran out — the **Lewis turning point** (see [[dev-lewis]]). Lewis shared the 1979 Nobel with Theodore Schultz, the first Black laureate in any non-peace category.
+In "Economic Development with Unlimited Supplies of Labour" (1954), Lewis divided a poor economy into a large, traditional **subsistence sector** with surplus labour and a small, modern **capitalist sector**. Industry could draw workers from the countryside at a near-constant wage, reinvesting its profits and growing until the surplus ran out — the **Lewis turning point** (see [[lewis-dual-sector-model]]). Lewis shared the 1979 Nobel with Theodore Schultz, the first Black laureate in any non-peace category.
 
 ### Rostow's stages
 
@@ -20,7 +20,7 @@ In "Economic Development with Unlimited Supplies of Labour" (1954), Lewis divide
 
 ### Structuralism, Prebisch–Singer and ISI
 
-That objection was the starting point of Latin American **structuralism**. Raúl Prebisch, an Argentine economist at the UN Economic Commission for Latin America (ECLA, founded in Santiago in 1948), and Hans Singer, a German-born British economist at the UN, argued independently in 1950 that the prices of primary commodities tend to fall relative to manufactures over the long run. Countries exporting coffee, copper or beef to buy machinery were running up a down escalator. The policy answer was **import-substituting industrialisation (ISI)**: tariffs, quotas, overvalued exchange rates and state enterprises to build domestic industry (see [[dev-dependency]]). Brazil, Argentina, Mexico, India and much of post-independence Africa adopted versions of it, with real early growth but mounting inefficiency and debt.
+That objection was the starting point of Latin American **structuralism**. Raúl Prebisch, an Argentine economist at the UN Economic Commission for Latin America (ECLA, founded in Santiago in 1948), and Hans Singer, a German-born British economist at the UN, argued independently in 1950 that the prices of primary commodities tend to fall relative to manufactures over the long run. Countries exporting coffee, copper or beef to buy machinery were running up a down escalator. The policy answer was **import-substituting industrialisation (ISI)**: tariffs, quotas, overvalued exchange rates and state enterprises to build domestic industry (see [[prebisch-singer]]). Brazil, Argentina, Mexico, India and much of post-independence Africa adopted versions of it, with real early growth but mounting inefficiency and debt.
 
 ### Dependency and world-systems
 
@@ -30,7 +30,7 @@ More radical writers concluded that underdevelopment was not a starting point bu
 
 The 1982 Mexican default opened the Latin American debt crisis and its "lost decade". In 1989 the British economist **John Williamson** summarised ten policy reforms on which Washington institutions — the IMF, World Bank and US Treasury — broadly agreed, and called it the **Washington Consensus**: fiscal discipline, reordering public spending, tax reform, market interest rates, competitive exchange rates, trade liberalisation, openness to foreign direct investment, privatisation, deregulation and secure property rights. In practice it was applied through IMF and World Bank **structural adjustment programmes** across Latin America and sub-Saharan Africa, and as "shock therapy" in the former Soviet bloc.
 
-The results disappointed. Growth in Latin America and Africa in the 1980s and 1990s was weak, and the Asian financial crisis of 1997 seemed to many a crisis of premature capital-account liberalisation. **Joseph Stiglitz**, World Bank chief economist from 1997 to 2000, attacked the IMF's one-size-fits-all approach in *Globalization and Its Discontents* (2002). **Dani Rodrik** argued for "one economics, many recipes"; **Ha-Joon Chang**, in *Kicking Away the Ladder* (2002), noted that Britain and the US had industrialised behind tariff walls before preaching free trade. The most striking counter-example was **East Asia**, where Japan, South Korea, Taiwan, Singapore and then China grew fast through very active states (see [[dev-eastasia]]).
+The results disappointed. Growth in Latin America and Africa in the 1980s and 1990s was weak, and the Asian financial crisis of 1997 seemed to many a crisis of premature capital-account liberalisation. **Joseph Stiglitz**, World Bank chief economist from 1997 to 2000, attacked the IMF's one-size-fits-all approach in *Globalization and Its Discontents* (2002). **Dani Rodrik** argued for "one economics, many recipes"; **Ha-Joon Chang**, in *Kicking Away the Ladder* (2002), noted that Britain and the US had industrialised behind tariff walls before preaching free trade. The most striking counter-example was **East Asia**, where Japan, South Korea, Taiwan, Singapore and then China grew fast through very active states (see [[east-asian-miracle]]).
 
 ## Institutions
 
@@ -38,13 +38,13 @@ From the late 1990s a new consensus held that **institutions** — the rules of 
 
 ## Human development
 
-**Amartya Sen** shifted the goal itself: development is the expansion of people's real freedoms or **capabilities**, not merely income (see [[dev-capabilities]]). His Pakistani friend **Mahbub ul Haq** turned this into the UN Development Programme's first *Human Development Report* in 1990, with the **Human Development Index (HDI)** combining life expectancy, education and income. Kerala in India became a famous case of high human development at low income; Botswana, with stable institutions and well-managed diamond revenues, of rare sustained growth in Africa.
+**Amartya Sen** shifted the goal itself: development is the expansion of people's real freedoms or **capabilities**, not merely income (see [[sen-capability-approach]]). His Pakistani friend **Mahbub ul Haq** turned this into the UN Development Programme's first *Human Development Report* in 1990, with the **Human Development Index (HDI)** combining life expectancy, education and income. Kerala in India became a famous case of high human development at low income; Botswana, with stable institutions and well-managed diamond revenues, of rare sustained growth in Africa.
 
 ## Aid and microfinance
 
 The aid debate of the 2000s had three poles. **Jeffrey Sachs**, in *The End of Poverty* (2005), argued that the poorest countries were stuck in a **poverty trap** and needed a big, co-ordinated push of aid, tested in his Millennium Villages. **William Easterly**, in *The White Man's Burden* (2006), mocked top-down "planners" and praised bottom-up "searchers" who respond to local feedback. The Zambian economist **Dambisa Moyo**, in *Dead Aid* (2009), argued that aid to African governments fuelled corruption and dependency and should be phased out in favour of bond markets, trade and investment.
 
-**Microfinance** promised a market-based route. In 1976 the Chittagong University economist **Muhammad Yunus** lent small sums to women in the village of Jobra in Bangladesh; this grew into the **Grameen Bank**, formally established in 1983, which used group lending in place of collateral. Yunus and Grameen shared the 2006 Nobel Peace Prize, and in 2024 Yunus became head of Bangladesh's interim government. Yet a set of six randomised evaluations published together in 2015 found microcredit's average effects on household income modest — useful for some entrepreneurs, not a transformation. That style of evidence, the **randomised controlled trial**, now dominates the field (see [[dev-rct]]).
+**Microfinance** promised a market-based route. In 1976 the Chittagong University economist **Muhammad Yunus** lent small sums to women in the village of Jobra in Bangladesh; this grew into the **Grameen Bank**, formally established in 1983, which used group lending in place of collateral. Yunus and Grameen shared the 2006 Nobel Peace Prize, and in 2024 Yunus became head of Bangladesh's interim government. Yet a set of six randomised evaluations published together in 2015 found microcredit's average effects on household income modest — useful for some entrepreneurs, not a transformation. That style of evidence, the **randomised controlled trial**, now dominates the field (see [[randomised-trials-in-development]]).
 
 ## African perspectives
 
@@ -71,7 +71,7 @@ Global extreme poverty fell dramatically after 1990, above all because of growth
 - [[invisiblehand]] — Smith's *Wealth of Nations* posed the question development economics tries to answer.
 - [[marxism]] — Dependency and world-systems theory adapted Marxist ideas of exploitation to relations between nations.
 - [[creativedestruction]] — Solow and Romer's growth theory frames the debate over whether poor countries can catch up.
-- [[econ-behav-present]] — Present bias and scarcity help explain why poor households under-invest even in high-return opportunities.
+- [[present-bias]] — Present bias and scarcity help explain why poor households under-invest even in high-return opportunities.
 - [[industrial]] — Britain's Industrial Revolution was the template, and the warning, for every later development strategy.
 - [[postcolonial]] — Postcolonial critique questions the Western assumptions built into models of "development".
 - [[history]] — Decolonisation and the Cold War created development economics as a field.

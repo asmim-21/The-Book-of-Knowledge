@@ -79,4 +79,4 @@ The book influenced the **ontological turn**: Philippe Descola's *Beyond Nature 
 - [[deconstruction]] — Post-structuralists like Derrida built their critiques directly on Lévi-Strauss.
 - [[psychoanalysis]] — Lacan's "the unconscious is structured like a language" adapted Lévi-Strauss's structuralism.
 - [[jung]] — Both Lévi-Strauss and Jung sought universal structures of the mind beneath myths.
-- [[hegel-dialectic]] — Myth as mediating between opposed terms echoes dialectical thinking about contradiction.
+- [[dialectic]] — Myth as mediating between opposed terms echoes dialectical thinking about contradiction.

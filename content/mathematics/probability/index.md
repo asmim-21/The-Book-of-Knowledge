@@ -18,18 +18,18 @@ People have gambled with dice and knucklebones for thousands of years, yet a mat
 
 ### The founding moment
 
-Probability as a discipline is usually dated to 1654, when **Blaise Pascal** and **Pierre de Fermat** exchanged letters on the **problem of points**: how to divide the stakes fairly when a game is interrupted ([[math-prob-pascalfermat]]). **Christiaan Huygens** turned their ideas into the first printed textbook, *De ratiociniis in ludo aleae* (1657). In 1662 **John Graunt** analysed London's weekly *Bills of Mortality* — the birth of demography and statistics — and in 1693 **Edmond Halley** built a life table from records in Breslau, the basis of pricing life annuities.
+Probability as a discipline is usually dated to 1654, when **Blaise Pascal** and **Pierre de Fermat** exchanged letters on the **problem of points**: how to divide the stakes fairly when a game is interrupted ([[pascal]]). **Christiaan Huygens** turned their ideas into the first printed textbook, *De ratiociniis in ludo aleae* (1657). In 1662 **John Graunt** analysed London's weekly *Bills of Mortality* — the birth of demography and statistics — and in 1693 **Edmond Halley** built a life table from records in Breslau, the basis of pricing life annuities.
 
 ### The classical age
 
-- **Jakob Bernoulli**'s *Ars Conjectandi* (published 1713) proved the first **law of large numbers** ([[math-prob-lln]]).
+- **Jakob Bernoulli**'s *Ars Conjectandi* (published 1713) proved the first **law of large numbers** ([[law-of-large-numbers]]).
 - **Abraham de Moivre**'s *The Doctrine of Chances* (1718) and his 1733 discovery of the bell-shaped curve.
-- **Thomas Bayes**'s essay, published posthumously by **Richard Price** in 1763, on reasoning backwards from evidence to causes ([[math-prob-bayes]]).
+- **Thomas Bayes**'s essay, published posthumously by **Richard Price** in 1763, on reasoning backwards from evidence to causes ([[bayes-theorem]]).
 - **Pierre-Simon Laplace**'s *Théorie analytique des probabilités* (1812) gathered everything into a grand system; **Carl Friedrich Gauss** and **Adrien-Marie Legendre** developed the **method of least squares** (published 1805–09) for fitting data with errors.
 
 ### Modern statistics and rigorous probability
 
-In the nineteenth century **Adolphe Quetelet** applied the bell curve to human traits and coined the "average man" (*l'homme moyen*); **Francis Galton** introduced **regression** and **correlation**; and **Karl Pearson** created the chi-squared test (1900). **William Sealy Gosset**, a brewer at Guinness writing as "Student", devised the t-test for small samples (1908). **Ronald Fisher** founded modern experimental design and significance testing in the 1920s–30s, while **Jerzy Neyman** and **Egon Pearson** developed hypothesis testing with error rates ([[math-prob-significance]]). In 1933 **Andrey Kolmogorov** gave probability its axioms ([[math-prob-kolmogorov]]).
+In the nineteenth century **Adolphe Quetelet** applied the bell curve to human traits and coined the "average man" (*l'homme moyen*); **Francis Galton** introduced **regression** and **correlation**; and **Karl Pearson** created the chi-squared test (1900). **William Sealy Gosset**, a brewer at Guinness writing as "Student", devised the t-test for small samples (1908). **Ronald Fisher** founded modern experimental design and significance testing in the 1920s–30s, while **Jerzy Neyman** and **Egon Pearson** developed hypothesis testing with error rates ([[significance-testing]]). In 1933 **Andrey Kolmogorov** gave probability its axioms ([[kolmogorov-axioms]]).
 
 ## The core idea
 

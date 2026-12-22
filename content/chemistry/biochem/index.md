@@ -13,10 +13,10 @@ The roots lie in nineteenth-century **physiological chemistry**. **Justus von Li
 The twentieth century brought a series of landmarks:
 
 - **1894** — **Emil Fischer** proposed the **lock-and-key** model of enzyme specificity.
-- **1913** — **Leonor Michaelis** and **Maud Menten** published the mathematics of enzyme rates (see [[bio-enzymes]]).
+- **1913** — **Leonor Michaelis** and **Maud Menten** published the mathematics of enzyme rates (see [[enzymes]]).
 - **1926** — **James Sumner** crystallised the enzyme urease and showed it was a protein.
-- **1930s** — the pathways of **glycolysis** were worked out by Gustav Embden, Otto Meyerhof, Jakub Parnas and others; **Hans Krebs** described the **citric acid cycle** in 1937 (see [[bio-metabolism]]).
-- **1951–53** — **Linus Pauling** described the alpha helix; **Frederick Sanger** sequenced insulin; **Rosalind Franklin**, **James Watson** and **Francis Crick** revealed the double helix of DNA (see [[bio-dna]] and [[bio-proteins]]).
+- **1930s** — the pathways of **glycolysis** were worked out by Gustav Embden, Otto Meyerhof, Jakub Parnas and others; **Hans Krebs** described the **citric acid cycle** in 1937 (see [[metabolism]]).
+- **1951–53** — **Linus Pauling** described the alpha helix; **Frederick Sanger** sequenced insulin; **Rosalind Franklin**, **James Watson** and **Francis Crick** revealed the double helix of DNA (see [[chemistry-of-dna]] and [[protein-folding]]).
 - **1958–60** — **John Kendrew** and **Max Perutz** solved the first protein structures, myoglobin and haemoglobin, by X-ray crystallography.
 - **1961** — **Peter Mitchell** proposed **chemiosmosis**, explaining how cells make ATP.
 - **1970s onwards** — recombinant DNA, DNA sequencing (Sanger again, 1977) and the polymerase chain reaction (Kary Mullis, 1983).
@@ -36,11 +36,11 @@ Biochemistry rests on a handful of big ideas:
 
 ### Metabolism
 
-The sum of all chemical reactions in a cell is **metabolism**. It divides into **catabolism** — breaking down molecules to release energy — and **anabolism** — building complex molecules using that energy. Pathways are chains of enzyme-catalysed steps. The central route of glucose breakdown runs through glycolysis, the citric acid cycle and the **electron transport chain** in mitochondria, a sequence of [[ab-redox|redox reactions]] that ends with oxygen accepting electrons to form water.
+The sum of all chemical reactions in a cell is **metabolism**. It divides into **catabolism** — breaking down molecules to release energy — and **anabolism** — building complex molecules using that energy. Pathways are chains of enzyme-catalysed steps. The central route of glucose breakdown runs through glycolysis, the citric acid cycle and the **electron transport chain** in mitochondria, a sequence of [[redox|redox reactions]] that ends with oxygen accepting electrons to form water.
 
 ### Membranes and gradients
 
-Cells are bounded by a **lipid bilayer**, a double layer of phospholipids whose water-loving heads face outward and water-fearing tails hide inside — a structure that assembles spontaneously because of [[chem-bond-intermolecular|intermolecular forces]]. The 1972 **fluid mosaic model** of S. J. Singer and Garth Nicolson pictures proteins floating in this oily sea. Membranes let cells build up gradients of ions, which they use to drive ATP synthesis, nerve impulses and transport.
+Cells are bounded by a **lipid bilayer**, a double layer of phospholipids whose water-loving heads face outward and water-fearing tails hide inside — a structure that assembles spontaneously because of [[hydrogen-bonds|intermolecular forces]]. The 1972 **fluid mosaic model** of S. J. Singer and Garth Nicolson pictures proteins floating in this oily sea. Membranes let cells build up gradients of ions, which they use to drive ATP synthesis, nerve impulses and transport.
 
 ### Methods
 
@@ -75,4 +75,4 @@ Biochemistry explains how drugs work (most bind to enzymes or receptors), why vi
 - [[evolution]] — The shared biochemistry of all life — the same code, the same ATP — is powerful evidence of common descent.
 - [[neuroscience]] — Nerve signals depend on the biochemistry of ion channels, membranes and neurotransmitters.
 - [[vaccination]] — Modern vaccines, including mRNA vaccines, are products of nucleic-acid and protein biochemistry.
-- [[org-wohler]] — Wöhler's urea first suggested that the chemistry of life is ordinary chemistry, the founding premise of biochemistry.
+- [[wohler-urea]] — Wöhler's urea first suggested that the chemistry of life is ordinary chemistry, the founding premise of biochemistry.

@@ -10,7 +10,7 @@ order: 9
 
 **Ada Lovelace**'s 1843 table for computing Bernoulli numbers on Babbage's Analytical Engine is usually counted as the first published program. The first programmers of electronic computers in the 1940s worked directly in **machine code** — raw numbers — or by physically rewiring machines like ENIAC. Kathleen Booth, working with Andrew Booth in Britain, wrote one of the first **assembly languages** (c. 1947), replacing numeric codes with mnemonics.
 
-The great leap was the **high-level language**, which lets programmers write in something closer to mathematics or English and leaves translation to a program called a **compiler** (see [[prog-compilers]]). **Grace Hopper** built the A-0 system (1952) and led work on FLOW-MATIC, which shaped **COBOL** (1959), designed for business data processing. **John Backus**'s team at IBM delivered **FORTRAN** (1957) for scientific computing, proving that compiled code could be nearly as fast as hand-written machine code. **John McCarthy**'s **Lisp** (1958) brought recursion, garbage collection and code-as-data; an international committee produced **ALGOL 60**, whose block structure and formal grammar (described in **Backus–Naur form**) influenced nearly every later language.
+The great leap was the **high-level language**, which lets programmers write in something closer to mathematics or English and leaves translation to a program called a **compiler** (see [[compilers]]). **Grace Hopper** built the A-0 system (1952) and led work on FLOW-MATIC, which shaped **COBOL** (1959), designed for business data processing. **John Backus**'s team at IBM delivered **FORTRAN** (1957) for scientific computing, proving that compiled code could be nearly as fast as hand-written machine code. **John McCarthy**'s **Lisp** (1958) brought recursion, garbage collection and code-as-data; an international committee produced **ALGOL 60**, whose block structure and formal grammar (described in **Backus–Naur form**) influenced nearly every later language.
 
 The 1960s and 70s brought **Simula** (Ole-Johan Dahl and Kristen Nygaard, Norway, 1967), the first **object-oriented** language; **BASIC** (John Kemeny and Thomas Kurtz, Dartmouth, 1964), designed to let students program; **Pascal** (Niklaus Wirth, Switzerland, 1970); **C** (Dennis Ritchie, Bell Labs, 1972), written to build the **Unix** operating system with Ken Thompson; **Smalltalk** (Alan Kay's group at Xerox PARC, 1970s); and **Prolog** (Alain Colmerauer, Marseille, 1972). Later decades brought **C++** (Bjarne Stroustrup, 1985), **Python** (Guido van Rossum, the Netherlands, first released 1991), **Java** and **JavaScript** (both 1995), **Ruby** (Yukihiro Matsumoto, Japan, 1995), **Lua** (PUC-Rio, Brazil, 1993), and more recently **Rust** and **Go**, which aim at safety and simplicity.
 
@@ -21,12 +21,12 @@ The central idea of programming is **abstraction**: hiding complex detail behind
 ## How it works
 
 - **Syntax and semantics** — every language has a grammar (what counts as a well-formed program) and a meaning (what the program does). Language grammars are often designed using the **Chomsky hierarchy** of formal languages.
-- **Paradigms** — families of style: **imperative**, **object-oriented**, **functional**, **logic** and others (see [[prog-paradigms]]).
+- **Paradigms** — families of style: **imperative**, **object-oriented**, **functional**, **logic** and others (see [[programming-paradigms]]).
 - **Types** — labels that tell the compiler what kind of value each thing is, catching errors before the program runs. **Static** typing (C, Java, Rust) checks before running; **dynamic** typing (Python, JavaScript) checks while running.
 - **Memory management** — programs must allocate and free memory. Lisp introduced **garbage collection**; Rust's **ownership** system enforces memory safety at compile time.
 - **Compilation and interpretation** — code is translated into machine instructions in advance (compiled) or executed by another program as it goes (interpreted), or a mix (just-in-time compilation).
 - **Version control and collaboration** — tools such as **Git** (Linus Torvalds, 2005) record every change, letting thousands of people work on one codebase; platforms such as GitHub host hundreds of millions of repositories.
-- **Testing and debugging** — finding and fixing errors (see [[prog-bugs]]).
+- **Testing and debugging** — finding and fixing errors (see [[software-reliability]]).
 
 ## Software engineering
 
@@ -34,7 +34,7 @@ At a NATO conference in Garmisch, Germany, in 1968, participants spoke of a "**s
 
 ## Openness and culture
 
-Programming has a strong culture of sharing, from early user groups swapping code for IBM machines to the **free software** movement founded by **Richard Stallman** (GNU, 1983) and the **open-source** movement that produced Linux, Python and most of the internet's infrastructure (see [[prog-opensource]]). Programming culture has also been criticised for its lack of diversity: although many early programmers were women, the profession became heavily male from the 1960s onwards, a shift traced by historians such as Nathan Ensmenger.
+Programming has a strong culture of sharing, from early user groups swapping code for IBM machines to the **free software** movement founded by **Richard Stallman** (GNU, 1983) and the **open-source** movement that produced Linux, Python and most of the internet's infrastructure (see [[open-source-software]]). Programming culture has also been criticised for its lack of diversity: although many early programmers were women, the profession became heavily male from the 1960s onwards, a shift traced by historians such as Nathan Ensmenger.
 
 Most programming languages use English keywords, a barrier for many learners. Experiments challenge this: the artist-programmer **Ramsey Nasser**'s **قلب** (*Qalb*, 2012) is a Lisp-like language written entirely in Arabic script, and there are languages with keywords in Chinese, Hindi, Tamil and other languages, while education projects such as **Scratch** (MIT, 2007) use visual blocks translated into dozens of languages.
 

@@ -53,7 +53,7 @@ The nineteenth century supplied the great frameworks. **Matthias Schleiden** and
 
 ### Molecules and genomes
 
-In the 1930s and 1940s the **modern synthesis** joined Darwin to Mendel. In 1953 **Rosalind Franklin's** X-ray images, together with model-building by **James Watson** and **Francis Crick**, revealed the double helix ([[bio-dna]]). The genetic code was cracked in the 1960s, genes were being cut and recombined in the 1970s, and the human genome was largely read by 2003. In 2012 **Jennifer Doudna** and **Emmanuelle Charpentier** showed how a bacterial defence system, CRISPR, could be programmed to cut chosen DNA. Meanwhile **Lynn Margulis**, **Carl Woese** and others redrew the deep history of life by reading it in microbes.
+In the 1930s and 1940s the **modern synthesis** joined Darwin to Mendel. In 1953 **Rosalind Franklin's** X-ray images, together with model-building by **James Watson** and **Francis Crick**, revealed the double helix ([[chemistry-of-dna]]). The genetic code was cracked in the 1960s, genes were being cut and recombined in the 1970s, and the human genome was largely read by 2003. In 2012 **Jennifer Doudna** and **Emmanuelle Charpentier** showed how a bacterial defence system, CRISPR, could be programmed to cut chosen DNA. Meanwhile **Lynn Margulis**, **Carl Woese** and others redrew the deep history of life by reading it in microbes.
 
 ## How biologists work
 
@@ -70,7 +70,7 @@ Biology has few exact laws of the kind found in physics. Its generalisations usu
 
 ## Debates and responsibilities
 
-Biological ideas have been misused. Francis Galton coined **eugenics** in 1883, and in the twentieth century governments used it to justify forced sterilisation, immigration bars and, in Nazi Germany, mass murder. Claims about biological race have been undone largely by biology itself ([[humanevo-race]]). Questions that remain open include how far human embryos may be edited, how animals should be treated in research and farming ([[utilitarian-singer]]), who owns genetic resources taken from Indigenous lands, and how to respond to the present loss of species ([[anthropocene-extinctions]]).
+Biological ideas have been misused. Francis Galton coined **eugenics** in 1883, and in the twentieth century governments used it to justify forced sterilisation, immigration bars and, in Nazi Germany, mass murder. Claims about biological race have been undone largely by biology itself ([[race-as-social-construct]]). Questions that remain open include how far human embryos may be edited, how animals should be treated in research and farming ([[peter-singer]]), who owns genetic resources taken from Indigenous lands, and how to respond to the present loss of species ([[big-five-mass-extinctions]]).
 
 There are deep scientific questions too. How did life begin? How does brain activity give rise to experience? How many species are there? Estimates of that last figure range from several million to far more once microbes are counted, while only around two million have been named.
 
@@ -81,6 +81,6 @@ Biology underlies medicine, agriculture and conservation. It also changes how pe
 ## Threads
 
 - [[medicine]] — Modern medicine rests on biology: cells, microbes, genes and physiology explain health and disease.
-- [[aristotle-causes]] — Aristotle's biology explained organs by their purposes; modern biology keeps the language of function but grounds it in evolution.
-- [[philsci-methods]] — Biology's historical explanations and exception-ridden generalisations test philosophies of science built on physics.
+- [[four-causes]] — Aristotle's biology explained organs by their purposes; modern biology keeps the language of function but grounds it in evolution.
+- [[lakatos]] — Biology's historical explanations and exception-ridden generalisations test philosophies of science built on physics.
 - [[psychology]] — Mind and behaviour are studied from both sides: psychology from experience and action, biology from brains, genes and evolution.

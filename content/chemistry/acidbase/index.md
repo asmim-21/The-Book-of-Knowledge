@@ -8,12 +8,12 @@ Ask a chemist to sort the millions of known reactions into a few big families an
 
 ## Who and when
 
-Acids and alkalis were among the first chemical categories people recognised. The word **acid** comes from the Latin *acidus*, sour, and **alkali** from the Arabic *al-qily*, the ashes of saltwort plants, which were leached to make lye for soap and glass. Medieval Islamic and European alchemists distilled **mineral acids** — nitric acid (*aqua fortis*), sulfuric acid (oil of vitriol) and *aqua regia*, a mixture of nitric and hydrochloric acids able to dissolve gold. (See [[alchemy]] and [[chem-alch-jabir]].)
+Acids and alkalis were among the first chemical categories people recognised. The word **acid** comes from the Latin *acidus*, sour, and **alkali** from the Arabic *al-qily*, the ashes of saltwort plants, which were leached to make lye for soap and glass. Medieval Islamic and European alchemists distilled **mineral acids** — nitric acid (*aqua fortis*), sulfuric acid (oil of vitriol) and *aqua regia*, a mixture of nitric and hydrochloric acids able to dissolve gold. (See [[alchemy]] and [[jabir]].)
 
 The modern story has several turning points:
 
 - **Robert Boyle**, in 1664, described acids and alkalis by how they change the colour of plant extracts such as syrup of violets — the first systematic **indicator** tests.
-- **Antoine Lavoisier**, in the 1770s–80s, decided that oxygen was the principle of acidity and named it accordingly (*oxygène*, "acid-maker"). He was wrong about acids but right that combustion and rusting are combination with oxygen, the root of the word **oxidation**. (See [[chem-atom-lavoisier]].)
+- **Antoine Lavoisier**, in the 1770s–80s, decided that oxygen was the principle of acidity and named it accordingly (*oxygène*, "acid-maker"). He was wrong about acids but right that combustion and rusting are combination with oxygen, the root of the word **oxidation**. (See [[lavoisier]].)
 - **Humphry Davy**, around 1810, showed that hydrochloric acid contains no oxygen, pointing towards hydrogen as the common factor.
 - **Alessandro Volta** built the first battery in 1800, and **Michael Faraday** worked out the quantitative laws of electrolysis in 1834, tying chemical change to electric current.
 - **Svante Arrhenius**, in his 1884 doctoral thesis at Uppsala, proposed that salts, acids and bases split into charged **ions** in water, defining an acid as something that releases H⁺ and a base as something that releases OH⁻.
@@ -35,7 +35,7 @@ The parallel is exact enough that chemists talk of the proton and the electron a
 
 ### Measuring acidity
 
-Because the concentrations of hydrogen ions in ordinary solutions span many powers of ten, Sørensen defined **pH** as the negative logarithm of the hydrogen-ion concentration. Pure water at 25 °C has a pH of 7; lower is acidic, higher is basic. Each step of one unit is a tenfold change, so lemon juice at about pH 2 holds around 100,000 times more hydrogen ions than neutral water. (See [[ab-ph]].)
+Because the concentrations of hydrogen ions in ordinary solutions span many powers of ten, Sørensen defined **pH** as the negative logarithm of the hydrogen-ion concentration. Pure water at 25 °C has a pH of 7; lower is acidic, higher is basic. Each step of one unit is a tenfold change, so lemon juice at about pH 2 holds around 100,000 times more hydrogen ions than neutral water. (See [[ph-scale]].)
 
 ### Neutralisation and titration
 
@@ -51,13 +51,13 @@ To keep track of electrons chemists assign each atom an **oxidation state** (or 
 
 ### Electrochemistry
 
-If the two halves of a redox reaction are separated and connected by a wire, the electrons flow through the wire as an electric current. That is a **galvanic** (or voltaic) **cell**, the principle of every battery. Run the other way, by pushing current through a solution or molten salt, the cell drives a reaction that would not happen by itself — **electrolysis**, used to make aluminium, chlorine, sodium hydroxide and, increasingly, "green" hydrogen. The **standard electrode potentials** of half-reactions, tabulated in volts, tell chemists which way electrons will flow. (See [[ab-electrochem]].)
+If the two halves of a redox reaction are separated and connected by a wire, the electrons flow through the wire as an electric current. That is a **galvanic** (or voltaic) **cell**, the principle of every battery. Run the other way, by pushing current through a solution or molten salt, the cell drives a reaction that would not happen by itself — **electrolysis**, used to make aluminium, chlorine, sodium hydroxide and, increasingly, "green" hydrogen. The **standard electrode potentials** of half-reactions, tabulated in volts, tell chemists which way electrons will flow. (See [[electrochemistry]].)
 
 ## Key examples
 
 - **Stomach acid**: the stomach lining secretes hydrochloric acid, giving gastric juice a pH of roughly 1.5–3.5, which helps digest proteins and kill microbes. Antacids are simple bases.
 - **Ocean acidification**: carbon dioxide dissolving in seawater forms carbonic acid, lowering ocean pH and making it harder for corals and shellfish to build calcium carbonate skeletons.
-- **Combustion and respiration**: burning wood and "burning" glucose in our cells are both oxidations, with oxygen as the final electron acceptor. In the mitochondria the electron transport chain releases this energy in small steps. (See [[bio-metabolism]] for the biochemical side.)
+- **Combustion and respiration**: burning wood and "burning" glucose in our cells are both oxidations, with oxygen as the final electron acceptor. In the mitochondria the electron transport chain releases this energy in small steps. (See [[metabolism]] for the biochemical side.)
 - **Corrosion**: rust is the slow oxidation of iron in the presence of water and oxygen. Galvanising (coating with zinc) works because zinc is oxidised first, sacrificing itself.
 - **Photography and bleach**: classic silver-halide photography and household bleach are redox chemistry.
 
@@ -77,7 +77,7 @@ If the two halves of a redox reaction are separated and connected by a wire, the
 
 ## Criticisms and debates
 
-There is no single "correct" definition of an acid; there are definitions of different breadth suited to different jobs. Arrhenius's theory works only in water. Brønsted–Lowry covers non-aqueous solvents but only proton transfer. Lewis's definition covers almost everything, including metal ions binding to molecules, and some chemists object that it stretches the word "acid" so far that it loses its edge. In 1963 **Ralph Pearson** added a further refinement, the theory of **hard and soft acids and bases** (HSAB), to explain which partners prefer one another. (See [[ab-theories]].)
+There is no single "correct" definition of an acid; there are definitions of different breadth suited to different jobs. Arrhenius's theory works only in water. Brønsted–Lowry covers non-aqueous solvents but only proton transfer. Lewis's definition covers almost everything, including metal ions binding to molecules, and some chemists object that it stretches the word "acid" so far that it loses its edge. In 1963 **Ralph Pearson** added a further refinement, the theory of **hard and soft acids and bases** (HSAB), to explain which partners prefer one another. (See [[theories-of-acids]].)
 
 Oxidation states are also a convention rather than a physical charge: they assume bonds are fully ionic, which they rarely are. Chemists keep them because they balance equations reliably, while acknowledging that they describe bookkeeping, not reality. There is also a long-running teaching debate about whether pH should be taught as concentration or, more correctly, as **activity**, which matters in concentrated solutions.
 
@@ -88,7 +88,7 @@ Acid–base and redox chemistry sit at the centre of several of the biggest ques
 ## Threads
 
 - [[equilibrium]] — Acid strength, buffers and pH are all equilibrium constants in disguise.
-- [[chem-alch-jabir]] — Medieval alchemists first distilled the strong mineral acids that acid–base chemistry later explained.
+- [[jabir]] — Medieval alchemists first distilled the strong mineral acids that acid–base chemistry later explained.
 - [[em]] — Volta's battery gave physicists their first steady electric current, without which electromagnetism could not have been studied.
 - [[industrial]] — Sulfuric acid, alkali and chlorine were the bulk chemicals of the Industrial Revolution, and their output became a measure of a nation's industry.
 - [[medicine]] — Blood pH, stomach acid and drug absorption make acid–base balance a daily concern of clinical medicine.

@@ -74,7 +74,7 @@ Underneath sits a theory of risk. Markowitz showed that investors care about the
 
 **Short-termism.** Quarterly reporting and the focus on earnings per share are blamed for discouraging long-term investment; defenders reply that transparency disciplines managers. The debate links finance to questions of corporate purpose.
 
-**Religious and ethical traditions.** Islamic finance forbids *riba* (interest) and builds instruments on profit-sharing instead (see [[merchants-islamic]]); medieval Christian usury doctrine shaped how Italian bankers disguised interest as currency exchange.
+**Religious and ethical traditions.** Islamic finance forbids *riba* (interest) and builds instruments on profit-sharing instead (see [[islamic-commerce]]); medieval Christian usury doctrine shaped how Italian bankers disguised interest as currency exchange.
 
 ## Legacy and why it matters now
 
@@ -87,5 +87,5 @@ Accounting is expanding beyond money. The International Sustainability Standards
 - [[probability]] — Portfolio theory and option pricing treat investment as a problem of probability distributions and variance.
 - [[keynes]] — Keynes's "animal spirits" and beauty-contest view of the stock market challenge the idea of rational, efficient prices.
 - [[behavioralecon]] — Behavioural finance applies cognitive biases to explain bubbles, crashes and market anomalies.
-- [[gift-debt]] — Graeber's history of credit and debt is the deep background to every ledger of what is owed.
+- [[graeber-debt]] — Graeber's history of credit and debt is the deep background to every ledger of what is owed.
 - [[management]] — Classical management relied on cost and return-on-investment accounts, such as DuPont's formula, to control large organisations.

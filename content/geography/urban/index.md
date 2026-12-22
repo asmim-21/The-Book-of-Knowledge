@@ -14,7 +14,7 @@ Many civilisations theorised the city. China's *Kaogongji* (part of the *Rites o
 
 The **Industrial Revolution** created a new kind of city: Manchester, the "shock city" of the 1840s, whose slums Friedrich Engels described in *The Condition of the Working Class in England* (1845). Reformers responded with sanitation, parks and planning — **Ebenezer Howard**'s *Garden Cities of To-morrow* (1898/1902), **Haussmann**'s boulevards in Paris, and later the modernist towers of **Le Corbusier**.
 
-Urban geography as an academic field took shape in the 20th century, above all through the **Chicago School** of sociology in the 1920s ([[urban-chicago]]), then through the quantitative revolution's models of city systems, the radical geography of the 1970s, and the study of **global cities** ([[urban-globalcities]]), **gentrification** ([[urban-gentrification]]) and the vast **informal settlements** of the Global South ([[urban-informal]]).
+Urban geography as an academic field took shape in the 20th century, above all through the **Chicago School** of sociology in the 1920s ([[chicago-school]]), then through the quantitative revolution's models of city systems, the radical geography of the 1970s, and the study of **global cities** ([[global-cities]]), **gentrification** ([[gentrification]]) and the vast **informal settlements** of the Global South ([[informal-settlements]]).
 
 ## The core ideas
 
@@ -65,6 +65,6 @@ Cities are where most of the world's economic output is produced and most energy
 - [[radical]] — Harvey, Lefebvre and Smith made the city the central laboratory of radical geography.
 - [[place]] — Lynch's mental maps and Jacobs' sidewalks link urban geography with humanistic ideas of place.
 - [[industrial]] — The Industrial Revolution produced the first modern mass cities and their slums.
-- [[archaeology-neolithic]] — The farming revolution created the surplus on which the first cities depended.
+- [[neolithic-revolution]] — The farming revolution created the surplus on which the first cities depended.
 - [[marxism]] — Engels' study of Manchester began the Marxist analysis of the capitalist city.
 - [[germtheory]] — Urban sanitation and planning were transformed by understanding how disease spreads.

@@ -20,15 +20,15 @@ The movement soon met its own limits. In 1973 the planners **Horst Rittel** and 
 
 ### Systematic design in Germany and Japan
 
-German engineering schools developed the most thorough step-by-step method. **Gerhard Pahl** and **Wolfgang Beitz**'s *Konstruktionslehre* (1977; English *Engineering Design*, 1984) divided design into **task clarification**, **conceptual design**, **embodiment design** and **detail design**, and the professional body VDI codified a similar process in its guideline **VDI 2221**. Japan contributed **Quality Function Deployment** (developed by **Yoji Akao** from the late 1960s, with the "house of quality" matrix associated with Mitsubishi's Kobe shipyard), which ties every engineering decision back to what customers want, and **Genichi Taguchi**'s **robust design**, which makes products insensitive to variation in manufacture and use. In the Soviet Union, **Genrich Altshuller** built **TRIZ**, a theory of inventive problem-solving drawn from patents (see [[design-triz]]).
+German engineering schools developed the most thorough step-by-step method. **Gerhard Pahl** and **Wolfgang Beitz**'s *Konstruktionslehre* (1977; English *Engineering Design*, 1984) divided design into **task clarification**, **conceptual design**, **embodiment design** and **detail design**, and the professional body VDI codified a similar process in its guideline **VDI 2221**. Japan contributed **Quality Function Deployment** (developed by **Yoji Akao** from the late 1960s, with the "house of quality" matrix associated with Mitsubishi's Kobe shipyard), which ties every engineering decision back to what customers want, and **Genichi Taguchi**'s **robust design**, which makes products insensitive to variation in manufacture and use. In the Soviet Union, **Genrich Altshuller** built **TRIZ**, a theory of inventive problem-solving drawn from patents (see [[triz]]).
 
 ### Systems engineering
 
-**Systems engineering** emerged in the 1940s and 1950s at Bell Telephone Laboratories, in military projects such as the Atlas intercontinental ballistic missile (managed by the Ramo-Wooldridge Corporation from 1954), and above all in the **Apollo** programme. Its tools — requirements documents, interface control, configuration management, design reviews, verification matrices — were written into standards such as the US military's **MIL-STD-499** (1969), and the **International Council on Systems Engineering** (INCOSE) was founded in 1990. The **V-model** (see [[design-systems]]) is its best-known picture.
+**Systems engineering** emerged in the 1940s and 1950s at Bell Telephone Laboratories, in military projects such as the Atlas intercontinental ballistic missile (managed by the Ramo-Wooldridge Corporation from 1954), and above all in the **Apollo** programme. Its tools — requirements documents, interface control, configuration management, design reviews, verification matrices — were written into standards such as the US military's **MIL-STD-499** (1969), and the **International Council on Systems Engineering** (INCOSE) was founded in 1990. The **V-model** (see [[systems-engineering]]) is its best-known picture.
 
 ## The core idea
 
-Engineering design is the art of reaching a **good enough** solution to an **underdetermined** problem under **constraints**. Underdetermined, because many different designs could meet the same need; constraints, because every design is limited by physics, cost, time, safety, law, materials and the skills of those who will make and use it. There is rarely a single best answer, only **trade-offs** (see [[design-tradeoffs]]).
+Engineering design is the art of reaching a **good enough** solution to an **underdetermined** problem under **constraints**. Underdetermined, because many different designs could meet the same need; constraints, because every design is limited by physics, cost, time, safety, law, materials and the skills of those who will make and use it. There is rarely a single best answer, only **trade-offs** (see [[trade-offs]]).
 
 The philosopher-engineer **Billy Vaughn Koen** defined the engineering method as using **heuristics** — rules of thumb that are fallible but useful — to cause the best change in a poorly understood situation within the available resources. Factors of safety, "keep it simple", standard safety margins, and "test as you fly" are all heuristics. Engineers act before the science is complete, and design is how they do it responsibly.
 
@@ -72,7 +72,7 @@ Everything engineered that works well — a medical device that nurses can use a
 
 ## Threads
 
-- [[aristotle-causes]] — Design is the art of the final cause: every engineered object begins with a purpose that shapes its material, form and making.
+- [[four-causes]] — Design is the art of the final cause: every engineered object begins with a purpose that shapes its material, form and making.
 - [[behavioralecon]] — Herbert Simon's bounded rationality and satisficing came from the same thinking as his science of design.
 - [[naturaltheology]] — Paley's watchmaker argument read design in nature; engineers and biologists still argue about what "design" without a designer means.
 - [[control]] — Control design is a model case of engineering trade-offs: speed against stability, performance against robustness.

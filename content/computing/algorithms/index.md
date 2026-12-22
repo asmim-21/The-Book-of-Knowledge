@@ -42,14 +42,14 @@ Algorithms work on **data structures** — ways of organising information so tha
 
 ## Measuring efficiency
 
-The central tool of the field is **asymptotic analysis**: instead of timing a program on one computer, we ask how the number of steps grows as the input size *n* grows, and express it in **Big O notation** (see [[comp-algo-complexity]]). Searching an unsorted list takes O(*n*) steps; **binary search** on a sorted list takes only O(log *n*), so a million items need about twenty comparisons. Good comparison-based sorting takes O(*n* log *n*), and it has been proved that no comparison sort can do better in the worst case. Some problems appear to need **exponential** time, and whether they truly do is the great **P versus NP** question (see [[comp-algo-pnp]]).
+The central tool of the field is **asymptotic analysis**: instead of timing a program on one computer, we ask how the number of steps grows as the input size *n* grows, and express it in **Big O notation** (see [[big-o]]). Searching an unsorted list takes O(*n*) steps; **binary search** on a sorted list takes only O(log *n*), so a million items need about twenty comparisons. Good comparison-based sorting takes O(*n* log *n*), and it has been proved that no comparison sort can do better in the worst case. Some problems appear to need **exponential** time, and whether they truly do is the great **P versus NP** question (see [[p-vs-np]]).
 
 ## Key examples
 
 - **Euclid's algorithm** — still used inside modern cryptography to compute modular inverses.
 - **Binary search** — the "guess the number, higher or lower" strategy.
-- **Sorting** — merge sort (described by John von Neumann in 1945), quicksort (Hoare, 1959–61) and the hybrid **Timsort** used in Python and Java (see [[comp-algo-sorting]]).
-- **Shortest paths** — Dijkstra's algorithm (conceived in 1956, published 1959), the basis of route-finding (see [[comp-algo-graphs]]).
+- **Sorting** — merge sort (described by John von Neumann in 1945), quicksort (Hoare, 1959–61) and the hybrid **Timsort** used in Python and Java (see [[sorting]]).
+- **Shortest paths** — Dijkstra's algorithm (conceived in 1956, published 1959), the basis of route-finding (see [[graphs]]).
 - **PageRank** — Larry Page and Sergey Brin's 1998 method of ranking web pages by the links pointing to them.
 - **The simplex method** — George Dantzig's 1947 algorithm for linear programming, which schedules airlines and refineries.
 - **Public-key cryptography** — RSA (1977) relies on the gulf between the easy algorithm for multiplying primes and the apparently hard problem of factoring their product.
@@ -82,4 +82,4 @@ Algorithms are the reason computers became useful faster than hardware alone wou
 - [[zero]] — Efficient arithmetic algorithms depended on the Indian place-value system with zero, carried west through al-Khwarizmi.
 - [[programming]] — A program is one concrete implementation of an algorithm in a particular language.
 - [[economics]] — Linear programming and optimisation algorithms grew up alongside operations research and economic planning.
-- [[comp-ai-symbolic]] — Early AI treated intelligence as heuristic search through a tree of possibilities, an algorithmic idea.
+- [[symbolic-ai]] — Early AI treated intelligence as heuristic search through a tree of possibilities, an algorithmic idea.

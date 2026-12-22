@@ -16,7 +16,7 @@ Joseph Campbell (1904–1987) studied medieval literature at Columbia and then i
 
 Campbell's formula, paraphrased, is this: a hero ventures out from the everyday world into a region of supernatural wonder; there, fabulous forces are met and a decisive victory is won; and the hero comes back from this mysterious adventure with the power to bestow benefits on their fellows.
 
-The journey has three great movements — **Departure** (or Separation), **Initiation** and **Return** — which Campbell explicitly modelled on the **rites of passage** described by the Belgian folklorist **Arnold van Gennep** in 1909: separation from the old status, a liminal period of transformation, and reincorporation in a new status. Within these movements he identified seventeen stages ([[lang-myth-stages]]), from the **Call to Adventure** and **Refusal of the Call** to the **Atonement with the Father**, the **Ultimate Boon** and the hero becoming **Master of the Two Worlds**. Not every myth contains every stage, and the order can vary; Campbell's claim was that the underlying pattern is everywhere.
+The journey has three great movements — **Departure** (or Separation), **Initiation** and **Return** — which Campbell explicitly modelled on the **rites of passage** described by the Belgian folklorist **Arnold van Gennep** in 1909: separation from the old status, a liminal period of transformation, and reincorporation in a new status. Within these movements he identified seventeen stages ([[monomyth-stages]]), from the **Call to Adventure** and **Refusal of the Call** to the **Atonement with the Father**, the **Ultimate Boon** and the hero becoming **Master of the Two Worlds**. Not every myth contains every stage, and the order can vary; Campbell's claim was that the underlying pattern is everywhere.
 
 ## How it works: psychology and myth
 
@@ -31,11 +31,11 @@ His popular message, especially in *The Power of Myth*, was an injunction to **f
 - **The Buddha** — Prince Siddhartha leaves his palace (departure), undergoes austerities and is tempted by Māra under the Bodhi tree (initiation), achieves enlightenment and returns to teach (return with the boon).
 - **Gilgamesh** — the king of Uruk crosses the waters of death to seek immortality from Utnapishtim, loses the plant of rejuvenation to a snake, and returns to Uruk to accept mortality.
 - **Theseus** — enters the labyrinth, slays the Minotaur with Ariadne's thread, and returns to Athens.
-- **Star Wars** (1977) — Luke Skywalker receives a call (Leia's message), refuses, meets a mentor (Obi-Wan), crosses into the wider galaxy, survives the trash-compactor "belly of the whale", destroys the Death Star and returns transformed. George Lucas acknowledged Campbell's influence ([[lang-myth-hollywood]]).
+- **Star Wars** (1977) — Luke Skywalker receives a call (Leia's message), refuses, meets a mentor (Obi-Wan), crosses into the wider galaxy, survives the trash-compactor "belly of the whale", destroys the Death Star and returns transformed. George Lucas acknowledged Campbell's influence ([[writers-journey]]).
 
 ## Precursors and rivals
 
-Campbell was not the first to seek a universal hero pattern. **Johann Georg von Hahn** listed recurring features of Aryan hero tales in 1876. The psychoanalyst **Otto Rank**'s *The Myth of the Birth of the Hero* (1909) traced the pattern of the exposed royal infant in the lives of Moses, Oedipus, Romulus and Sargon. **Lord Raglan**'s *The Hero* (1936) set out a 22-point scale for heroes of tradition — royal birth, an attempt on the child's life, a victory over a king or monster, marriage to a princess, a mysterious death — on which Oedipus scored very highly. **Vladimir Propp**'s *Morphology of the Folktale* (1928) took a more rigorous, formal approach to a defined corpus of Russian fairy tales ([[lang-myth-propp]]). And **Aristotle**'s *Poetics* had long before analysed plot into reversal and recognition.
+Campbell was not the first to seek a universal hero pattern. **Johann Georg von Hahn** listed recurring features of Aryan hero tales in 1876. The psychoanalyst **Otto Rank**'s *The Myth of the Birth of the Hero* (1909) traced the pattern of the exposed royal infant in the lives of Moses, Oedipus, Romulus and Sargon. **Lord Raglan**'s *The Hero* (1936) set out a 22-point scale for heroes of tradition — royal birth, an attempt on the child's life, a victory over a king or monster, marriage to a princess, a mysterious death — on which Oedipus scored very highly. **Vladimir Propp**'s *Morphology of the Folktale* (1928) took a more rigorous, formal approach to a defined corpus of Russian fairy tales ([[propp]]). And **Aristotle**'s *Poetics* had long before analysed plot into reversal and recognition.
 
 ## Key terms
 
@@ -52,7 +52,7 @@ Campbell was not the first to seek a universal hero pattern. **Johann Georg von 
 
 ## Criticisms and debates
 
-Academic folklorists and scholars of religion have been sharply critical ([[lang-myth-critics]]). The folklorist **Alan Dundes** and the religious-studies scholar **Robert Segal** argued that Campbell selected the examples that fit and ignored those that do not, that he flattened culturally specific meanings into a single psychological message, and that his method made the theory unfalsifiable — any story can be made to fit if stages may be skipped or rearranged. Comparative mythologists such as **Wendy Doniger** have stressed the differences between myths as much as the similarities.
+Academic folklorists and scholars of religion have been sharply critical ([[beyond-the-monomyth]]). The folklorist **Alan Dundes** and the religious-studies scholar **Robert Segal** argued that Campbell selected the examples that fit and ignored those that do not, that he flattened culturally specific meanings into a single psychological message, and that his method made the theory unfalsifiable — any story can be made to fit if stages may be skipped or rearranged. Comparative mythologists such as **Wendy Doniger** have stressed the differences between myths as much as the similarities.
 
 Feminist critics noted that Campbell's hero is overwhelmingly male, with women cast as goddesses, temptresses or prizes; **Maureen Murdock**'s *The Heroine's Journey* (1990) proposed an alternative pattern. Others point out that many storytelling traditions — the East Asian four-part **kishōtenketsu**, ensemble epics, Aboriginal Australian narratives tied to Country — do not centre on a lone conquering individual at all.
 
@@ -64,10 +64,10 @@ Whatever its scholarly fortunes, the hero's journey has become something like an
 
 ## Threads
 
-- [[ritual-passage]] — Campbell modelled departure, initiation and return directly on van Gennep's rites of passage.
-- [[ritual-liminality]] — The hero's time in the "special world" is a liminal state, betwixt and between.
+- [[rites-of-passage]] — Campbell modelled departure, initiation and return directly on van Gennep's rites of passage.
+- [[turner-liminality]] — The hero's time in the "special world" is a liminal state, betwixt and between.
 - [[buddhism]] — The Buddha's renunciation, temptation, enlightenment and return to teach is one of Campbell's model journeys.
 - [[vedanta]] — Campbell's belief that all gods are masks of one reality drew on the Upanishads.
 - [[humanistic]] — "Follow your bliss" echoes humanistic psychology's ideal of self-actualisation.
 - [[mimesis]] — Campbell's myths are less imitations of life than symbolic maps of inner experience.
-- [[writing-orality]] — Most of the myths Campbell compared were first composed and passed on orally.
+- [[orality]] — Most of the myths Campbell compared were first composed and passed on orally.

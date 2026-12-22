@@ -8,15 +8,15 @@ order: 2
 
 ## Who and when
 
-The theory first appears in the ***Nāṭyaśāstra*** ("Treatise on Drama"), traditionally attributed to the sage **Bharata Muni**. Its date is uncertain: scholars place its composition anywhere from roughly 200 BCE to 200 CE, and it was probably compiled over time. It is an encyclopaedic manual of some 36 or 37 chapters covering theatre architecture, acting, gesture, costume, music, metre and the emotions — and it presents itself as a "fifth Veda" given by Brahmā so that all classes of people could learn from drama (see [[art-rasa-natyashastra]]).
+The theory first appears in the ***Nāṭyaśāstra*** ("Treatise on Drama"), traditionally attributed to the sage **Bharata Muni**. Its date is uncertain: scholars place its composition anywhere from roughly 200 BCE to 200 CE, and it was probably compiled over time. It is an encyclopaedic manual of some 36 or 37 chapters covering theatre architecture, acting, gesture, costume, music, metre and the emotions — and it presents itself as a "fifth Veda" given by Brahmā so that all classes of people could learn from drama (see [[natyashastra]]).
 
-The theory was transformed a thousand years later in **Kashmir**. **Ānandavardhana**'s *Dhvanyāloka* (9th century) argued that poetry's soul is **dhvani**, *suggestion*, and that what poetry chiefly suggests is rasa. The philosopher and Śaiva theologian **Abhinavagupta** (c. 950–1016) wrote the decisive commentaries — the *Abhinavabhāratī* on the *Nāṭyaśāstra* and the *Locana* on the *Dhvanyāloka* — and made rasa a theory of consciousness itself (see [[art-rasa-abhinavagupta]]).
+The theory was transformed a thousand years later in **Kashmir**. **Ānandavardhana**'s *Dhvanyāloka* (9th century) argued that poetry's soul is **dhvani**, *suggestion*, and that what poetry chiefly suggests is rasa. The philosopher and Śaiva theologian **Abhinavagupta** (c. 950–1016) wrote the decisive commentaries — the *Abhinavabhāratī* on the *Nāṭyaśāstra* and the *Locana* on the *Dhvanyāloka* — and made rasa a theory of consciousness itself (see [[abhinavagupta]]).
 
 ## The core idea
 
 Bharata states the theory in one compact formula, the **rasa-sūtra**: rasa arises from the *combination* of determinants, consequents and transitory states. He explains it with a culinary analogy. Just as a skilled cook combines rice, spices, herbs and salt into a single flavour that is more than any one ingredient, the playwright and actors combine many elements into one taste that the spectator enjoys.
 
-The ingredients are the **bhāvas**, "states" or "emotions" (see [[art-rasa-bhava]]):
+The ingredients are the **bhāvas**, "states" or "emotions" (see [[rasa-sutra]]):
 
 - **Vibhāva** (determinants) — the causes and settings: the characters, the moonlit garden, the absent lover.
 - **Anubhāva** (consequents) — the visible signs of emotion: glances, gestures, tears, a trembling voice.
@@ -27,7 +27,7 @@ When these are skilfully combined, the stable emotion is transformed into rasa. 
 
 ## The eight — later nine — rasas
 
-Bharata lists eight rasas, each paired with a stable emotion; later writers added a ninth, **śānta** (peace), giving the famous **navarasa** (see [[art-rasa-navarasa]]):
+Bharata lists eight rasas, each paired with a stable emotion; later writers added a ninth, **śānta** (peace), giving the famous **navarasa** (see [[navarasa]]):
 
 - **Śṛṅgāra** — the erotic or romantic, from love (*rati*).
 - **Hāsya** — the comic, from laughter (*hāsa*).
@@ -101,4 +101,4 @@ Rasa spread beyond theatre into poetry, Rajput and Pahari miniature painting, an
 - [[sacred]] — The Natyashastra presents drama as a sacred gift of the gods, and performances began with rituals for the stage.
 - [[sublime]] — Both rasa and the sublime explain how frightening or overwhelming feelings become pleasurable in art.
 - [[arttherapy]] — Rasa's idea that art transforms raw emotion into something savoured underlies the belief that art can heal.
-- [[art-impressionism-japonisme]] — Like Indian rasa, Japanese aesthetics prized evoking mood over describing the world exactly.
+- [[japonisme]] — Like Indian rasa, Japanese aesthetics prized evoking mood over describing the world exactly.

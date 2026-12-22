@@ -87,5 +87,5 @@ Marketing thinking now runs through organisations that would not call themselves
 - [[fieldwork]] — Corporate ethnography borrows participant observation to see how people really use products, beyond what they say in surveys.
 - [[marxism]] — Marx's idea of commodity fetishism underpins many critiques of branding and consumer culture.
 - [[supplydemand]] — Pricing decisions in the marketing mix rest on demand curves and price elasticity.
-- [[management-drucker]] — Drucker's claim that the purpose of a business is to create a customer is the founding statement of the marketing concept.
+- [[drucker]] — Drucker's claim that the purpose of a business is to create a customer is the founding statement of the marketing concept.
 - [[strategy]] — Porter's differentiation strategy and marketing's positioning are two vocabularies for the same question of how to stand apart from rivals.

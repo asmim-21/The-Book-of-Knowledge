@@ -10,16 +10,16 @@ Few ideas in geography have had such direct influence on events, or such a troub
 
 ## Who and when
 
-The term *geopolitik* was coined by the Swedish political scientist **Rudolf Kjellén** around 1899, building on the German geographer **Friedrich Ratzel**, whose *Politische Geographie* (1897) treated the state as a living organism that needs space to grow (see [[geopolitics-lebensraum]]). But the core intuitions are much older. In ancient India, the *Arthashastra* traditionally attributed to **Kautilya** (Chanakya, adviser to Chandragupta Maurya, 4th century BCE, though the text reached its final form later) set out the **mandala** theory: a king sits at the centre of a circle of states in which his immediate neighbour is his natural enemy and the neighbour's neighbour his natural ally. In China, **Sunzi**'s *Art of War* devotes whole chapters to terrain, distinguishing kinds of ground and the tactics each demands. Thucydides explained the Peloponnesian War partly through the contrast between land-based Sparta and sea-based Athens.
+The term *geopolitik* was coined by the Swedish political scientist **Rudolf Kjellén** around 1899, building on the German geographer **Friedrich Ratzel**, whose *Politische Geographie* (1897) treated the state as a living organism that needs space to grow (see [[lebensraum]]). But the core intuitions are much older. In ancient India, the *Arthashastra* traditionally attributed to **Kautilya** (Chanakya, adviser to Chandragupta Maurya, 4th century BCE, though the text reached its final form later) set out the **mandala** theory: a king sits at the centre of a circle of states in which his immediate neighbour is his natural enemy and the neighbour's neighbour his natural ally. In China, **Sunzi**'s *Art of War* devotes whole chapters to terrain, distinguishing kinds of ground and the tactics each demands. Thucydides explained the Peloponnesian War partly through the contrast between land-based Sparta and sea-based Athens.
 
 Modern geopolitics crystallised between about 1890 and 1945, in an age of European imperial rivalry when the whole planet had, for the first time, been mapped and claimed:
 
-- **Alfred Thayer Mahan** (US), *The Influence of Sea Power upon History, 1660–1783* (1890) — command of the sea is the foundation of world power ([[geopolitics-seapower]]).
-- **Halford Mackinder** (Britain), "The Geographical Pivot of History" (1904) — the great land mass of Eurasia, unreachable by sea power, is the pivot of world politics ([[geopolitics-heartland]]).
+- **Alfred Thayer Mahan** (US), *The Influence of Sea Power upon History, 1660–1783* (1890) — command of the sea is the foundation of world power ([[sea-power]]).
+- **Halford Mackinder** (Britain), "The Geographical Pivot of History" (1904) — the great land mass of Eurasia, unreachable by sea power, is the pivot of world politics ([[mackinder-heartland]]).
 - **Karl Haushofer** (Germany), editor of the *Zeitschrift für Geopolitik* from 1924, who turned Ratzel's ideas into a programme for German expansion.
 - **Nicholas Spykman** (US), *America's Strategy in World Politics* (1942) — the real key is the **Rimland**, the coastal crescent of Eurasia.
 
-After 1945, "geopolitics" became a dirty word in the West because of its Nazi associations, though its logic lived on in Cold War strategy. It returned to respectability in the 1970s through **Henry Kissinger**, who used it as shorthand for hard-headed balance-of-power thinking, and in the 1990s a new school of **critical geopolitics** ([[geopolitics-critical]]) set out to dismantle the whole tradition.
+After 1945, "geopolitics" became a dirty word in the West because of its Nazi associations, though its logic lived on in Cold War strategy. It returned to respectability in the 1970s through **Henry Kissinger**, who used it as shorthand for hard-headed balance-of-power thinking, and in the 1990s a new school of **critical geopolitics** ([[critical-geopolitics]]) set out to dismantle the whole tradition.
 
 ## The core idea
 
@@ -75,6 +75,6 @@ The 2020s have brought geography back to the centre of world affairs: Russia's i
 - [[determinism]] — Ratzel's organic state and the belief that geography is destiny tie geopolitics to environmental determinism.
 - [[cartography]] — Geopoliticians relied on persuasive world maps; Haushofer's school pioneered maps as propaganda.
 - [[exploration]] — Mackinder's "closed system" argument began from the end of the age of exploration.
-- [[postcolonial-orientalism]] — Said's "imaginative geographies" inspired critical geopolitics' study of how the West maps its others.
+- [[said-orientalism]] — Said's "imaginative geographies" inspired critical geopolitics' study of how the West maps its others.
 - [[conflict]] — Geopolitics treats international life as a struggle between groups over territory and resources.
 - [[gametheory]] — Cold War nuclear strategy combined geopolitical maps with game-theoretic models of deterrence.

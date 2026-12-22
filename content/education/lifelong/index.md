@@ -31,18 +31,18 @@ The educational-technology story is best understood through one benchmark. In 19
 
 Each technology has been pitched as an answer:
 
-- **Teaching machines**: **Sidney Pressey**'s testing machines of the 1920s and **B. F. Skinner**'s teaching machines of the 1950s broke content into small steps with instant feedback (see [[learning-behaviourist]]).
+- **Teaching machines**: **Sidney Pressey**'s testing machines of the 1920s and **B. F. Skinner**'s teaching machines of the 1950s broke content into small steps with instant feedback (see [[teaching-machines]]).
 - **Broadcast**: radio and television carried lectures to people who could not attend — in Australia, the **School of the Air** began at Alice Springs in 1951 using the radio network of the Royal Flying Doctor Service to teach children on remote stations.
-- **Computers**: **PLATO** supported thousands of terminals by the 1970s and pioneered online forums and messaging; intelligent tutoring systems modelled what each student knew (see [[lifelong-aitutor]]).
-- **The internet**: open courseware (MIT from 2002), video lessons, and MOOCs promised elite teaching for free (see [[lifelong-mooc]]).
+- **Computers**: **PLATO** supported thousands of terminals by the 1970s and pioneered online forums and messaging; intelligent tutoring systems modelled what each student knew (see [[ai-tutors]]).
+- **The internet**: open courseware (MIT from 2002), video lessons, and MOOCs promised elite teaching for free (see [[moocs]]).
 - **Generative AI**: chat-based tutors can, for the first time, hold an open-ended conversation about almost any subject.
 
 ## Key arguments and examples
 
-- **The Open University** showed that adults with no prior qualifications could earn rigorous degrees part-time at a distance, combining printed course units, broadcasts, local tutors and summer schools (see [[lifelong-openuni]]).
+- **The Open University** showed that adults with no prior qualifications could earn rigorous degrees part-time at a distance, combining printed course units, broadcasts, local tutors and summer schools (see [[correspondence-study]]).
 - **MOOCs** reached millions but mostly helped those who were already well educated; completion rates were in the low single digits, and the business model shifted to paid certificates and online degrees.
 - **Khan Academy**, begun when **Salman Khan** tutored a cousin remotely and posted videos on YouTube, popularised short lessons, mastery-based practice and the **flipped classroom**, in which pupils watch instruction at home and practise with the teacher in class (a model associated with the teachers **Jonathan Bergmann** and **Aaron Sams**).
-- **Andragogy** argued that adults learn differently from children — more self-directed, more problem-centred, drawing on experience — and should be taught accordingly (see [[lifelong-andragogy]]).
+- **Andragogy** argued that adults learn differently from children — more self-directed, more problem-centred, drawing on experience — and should be taught accordingly (see [[andragogy]]).
 
 ## Key terms
 
@@ -74,5 +74,5 @@ Longer lives, changing work and artificial intelligence make lifelong learning l
 - [[industrial]] — Mechanics' institutes and night schools arose to meet the demands of industrial workers for scientific and technical knowledge.
 - [[neuroscience]] — Evidence of adult neuroplasticity underpins the claim that learning can continue throughout life.
 - [[democracy]] — Grundtvig's folk high schools and the WEA saw adult education as preparation for democratic citizenship.
-- [[progressive-dewey]] — Dewey's view of education as growth through experience, never finished, is the philosophical root of lifelong learning.
-- [[schooling-global]] — UNESCO's global education agenda extends from universal schooling to "lifelong learning opportunities for all".
+- [[dewey]] — Dewey's view of education as growth through experience, never finished, is the philosophical root of lifelong learning.
+- [[education-for-all]] — UNESCO's global education agenda extends from universal schooling to "lifelong learning opportunities for all".

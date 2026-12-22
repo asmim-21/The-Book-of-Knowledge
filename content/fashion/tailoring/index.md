@@ -12,9 +12,9 @@ Historians usually date the birth of fitted, tailored clothing to the **14th cen
 
 Tailoring knowledge was long passed on by apprenticeship, but printed manuals appeared in the Renaissance. The Spanish tailor **Juan de Alcega** published *Libro de geometría, práctica y traça* (Madrid, 1580), a book of diagrams showing how to lay out pattern pieces economically on a bolt of cloth. Its title is revealing: tailoring was understood as applied **geometry**.
 
-The ancestor of the modern three-piece suit is traditionally dated to **October 1666**, when **Charles II** of England announced that he and his court would adopt a long **vest** (a forerunner of the waistcoat) worn under a coat — a sober, English alternative to extravagant French court fashion (see [[tailoring-suit]]). In the 18th century, English country dress — the riding coat, or **frock coat**, of plain wool — was taken up across Europe in a wave of **Anglomania**, admired by French reformers as the dress of a free, practical gentry.
+The ancestor of the modern three-piece suit is traditionally dated to **October 1666**, when **Charles II** of England announced that he and his court would adopt a long **vest** (a forerunner of the waistcoat) worn under a coat — a sober, English alternative to extravagant French court fashion (see [[origins-of-the-suit]]). In the 18th century, English country dress — the riding coat, or **frock coat**, of plain wool — was taken up across Europe in a wave of **Anglomania**, admired by French reformers as the dress of a free, practical gentry.
 
-The decisive turn came in the **Regency** (c. 1795–1820), when **George "Beau" Brummell** made a cleanly cut dark coat, spotless white linen and carefully tied cravat the height of elegance (see [[tailoring-brummell]]). London tailors, working in heavy **wool broadcloth** that could be moulded with steam and the iron, became the best in the world. The district around **Savile Row** in Mayfair became the centre of the trade in the 19th century; Henry Poole & Co. opened onto the Row in the 1840s, and later firms such as Gieves & Hawkes and Huntsman made the street a byword for **bespoke** work (see [[tailoring-bespoke]]).
+The decisive turn came in the **Regency** (c. 1795–1820), when **George "Beau" Brummell** made a cleanly cut dark coat, spotless white linen and carefully tied cravat the height of elegance (see [[beau-brummell]]). London tailors, working in heavy **wool broadcloth** that could be moulded with steam and the iron, became the best in the world. The district around **Savile Row** in Mayfair became the centre of the trade in the 19th century; Henry Poole & Co. opened onto the Row in the 1840s, and later firms such as Gieves & Hawkes and Huntsman made the street a byword for **bespoke** work (see [[bespoke]]).
 
 ## The core idea
 
@@ -22,7 +22,7 @@ Tailoring rests on three linked ideas.
 
 - **The garment is built, not wrapped.** A tailored coat is engineered: a hidden internal structure of canvas, padding and tape gives it shape independent of the body beneath.
 - **The body can be idealised.** Good tailoring does not simply copy the wearer's figure; it corrects it — squaring sloping shoulders, lengthening the torso, disguising a stoop. The tailor sculpts a more upright, balanced, often more conventionally "masculine" silhouette.
-- **Restraint signals status.** From the late 18th century the prestige of men's dress shifted from colour, lace and jewels to cut, fit and the quality of the cloth. Distinction moved inward, readable only to the trained eye — a process the psychoanalyst J. C. Flügel called the **Great Masculine Renunciation** (see [[tailoring-renunciation]]).
+- **Restraint signals status.** From the late 18th century the prestige of men's dress shifted from colour, lace and jewels to cut, fit and the quality of the cloth. Distinction moved inward, readable only to the trained eye — a process the psychoanalyst J. C. Flügel called the **Great Masculine Renunciation** (see [[great-masculine-renunciation]]).
 
 ## How it works
 
@@ -43,7 +43,7 @@ Cheaper modern jackets replace the floating canvas with a **fused** interlining 
 
 ## Tailoring beyond Europe
 
-The suit spread with empire, trade and modernisation. In **Meiji Japan**, an 1872 decree made Western-style dress the formal attire of court officials, and the *sebiro* (a word often linked to "Savile Row") became the office worker's uniform. In China, the **Zhongshan suit**, associated with **Sun Yat-sen**, adapted Western tailoring to a high-collared, four-pocketed form; in the West it became known as the "Mao suit" (compare [[global-qipao]]). In India, the **bandhgala** and the **Nehru jacket** merged tailored construction with the long, high-necked *achkan* and *sherwani*. In the Congo, the **sapeurs** of *La Sape* turned the immaculate suit into an art of flamboyant self-presentation. Each case shows tailoring both imposed by and turned against Western cultural power.
+The suit spread with empire, trade and modernisation. In **Meiji Japan**, an 1872 decree made Western-style dress the formal attire of court officials, and the *sebiro* (a word often linked to "Savile Row") became the office worker's uniform. In China, the **Zhongshan suit**, associated with **Sun Yat-sen**, adapted Western tailoring to a high-collared, four-pocketed form; in the West it became known as the "Mao suit" (compare [[hanfu]]). In India, the **bandhgala** and the **Nehru jacket** merged tailored construction with the long, high-necked *achkan* and *sherwani*. In the Congo, the **sapeurs** of *La Sape* turned the immaculate suit into an art of flamboyant self-presentation. Each case shows tailoring both imposed by and turned against Western cultural power.
 
 ## Key terms
 
@@ -59,7 +59,7 @@ The suit spread with empire, trade and modernisation. In **Meiji Japan**, an 187
 
 ## Criticisms and debates
 
-The suit has been read as the uniform of **conformity**: the "grey flannel" corporate man of the 1950s, or the bureaucrat who disappears into an institution. Feminist historians note that the suit's association with reason and authority helped to define public life as masculine, while women's clothes were coded as decorative. Postcolonial critics point out that the suit was often required of colonised elites as a badge of "civilisation", displacing local dress (compare [[dress-sumptuary]]).
+The suit has been read as the uniform of **conformity**: the "grey flannel" corporate man of the 1950s, or the bureaucrat who disappears into an institution. Feminist historians note that the suit's association with reason and authority helped to define public life as masculine, while women's clothes were coded as decorative. Postcolonial critics point out that the suit was often required of colonised elites as a badge of "civilisation", displacing local dress (compare [[sumptuary-laws]]).
 
 Historians also debate how sudden the shift to sober menswear really was. David Kuchta's *The Three-Piece Suit and Modern Masculinity* (2002) traces it to the 1660s aristocracy rather than the rising middle class; Christopher Breward's *The Hidden Consumer* (1999) shows that Victorian men remained eager consumers of fashion.
 
@@ -69,9 +69,9 @@ Since the 1990s, **business casual**, "dress-down Fridays", technology-industry 
 
 ## Threads
 
-- [[dress-sumptuary]] — The suit inherits the old sumptuary principle that dress should announce rank, but replaces legal rules with codes of restraint.
-- [[dress-trickle]] — Simmel's trickle-down theory explains how the gentleman's suit was imitated down the social scale until clerks and labourers wore it on Sundays.
-- [[global-qipao]] — The Zhongshan suit and the qipao are twin products of China's early 20th-century encounter with Western tailoring.
+- [[sumptuary-laws]] — The suit inherits the old sumptuary principle that dress should announce rank, but replaces legal rules with codes of restraint.
+- [[trickle-down]] — Simmel's trickle-down theory explains how the gentleman's suit was imitated down the social scale until clerks and labourers wore it on Sundays.
+- [[hanfu]] — The Zhongshan suit and the qipao are twin products of China's early 20th-century encounter with Western tailoring.
 - [[symbolic]] — Goffman's "presentation of self" describes exactly what the suit does: it stages competence and trustworthiness in public life.
 - [[weber]] — The sober dark suit fits Weber's Protestant ethic of discipline, thrift and self-control.
 - [[enlightenment]] — 18th-century Anglomania admired the plain English coat as the dress of liberty and reason.

@@ -26,5 +26,5 @@ Coal, nuclear and solar-thermal plants all use steam turbines, as does the secon
 
 - [[em]] — Turbines spin the generators that make electricity by Faraday's electromagnetic induction.
 - [[newton]] — Reaction blades are pushed by the steam they accelerate, an everyday case of Newton's third law.
-- [[steam-carnot]] — Turbines' high efficiency comes from using ever hotter, higher-pressure steam, as Carnot's limit demands.
+- [[carnot-limit]] — Turbines' high efficiency comes from using ever hotter, higher-pressure steam, as Carnot's limit demands.
 - [[materials]] — Turbine blades, especially in gas turbines, are triumphs of materials engineering at extreme temperatures.

@@ -8,19 +8,19 @@ order: 8
 
 ## Who and when
 
-- **Sushruta**, the ancient Indian surgeon whose *Sushruta Samhita* described hundreds of instruments and operations, including reconstruction of the nose (see [[med-surgery-sushruta]]).
+- **Sushruta**, the ancient Indian surgeon whose *Sushruta Samhita* described hundreds of instruments and operations, including reconstruction of the nose (see [[sushruta]]).
 - **Al-Zahrawi** (Albucasis, c. 936–1013) of Córdoba in al-Andalus wrote the *Kitab al-Tasrif*, whose final volume on surgery illustrated around 200 instruments and was translated into Latin and used in Europe for centuries.
 - **Ambroise Paré** (c. 1510–1590), a French barber-surgeon in the army, abandoned the practice of pouring boiling oil into gunshot wounds after a battle in 1537 when his oil ran out and the untreated soldiers fared better; he reintroduced **ligatures** to tie off blood vessels in amputations.
 - **John Hunter** (1728–1793) in London made surgery an experimental science, and his collection became the Hunterian Museum.
-- **Hanaoka Seishū** in Japan performed surgery under general anaesthesia in 1804; **William Morton** demonstrated ether anaesthesia in Boston on **16 October 1846** (see [[med-surgery-anaesthesia]]).
-- **Joseph Lister** introduced antiseptic surgery with carbolic acid in Glasgow from 1865 (see [[med-surgery-antisepsis]]).
+- **Hanaoka Seishū** in Japan performed surgery under general anaesthesia in 1804; **William Morton** demonstrated ether anaesthesia in Boston on **16 October 1846** (see [[discovery-of-anaesthesia]]).
+- **Joseph Lister** introduced antiseptic surgery with carbolic acid in Glasgow from 1865 (see [[lister]]).
 - **Theodor Billroth** in Vienna performed the first successful removal of part of the stomach for cancer in 1881; **William Halsted** at Johns Hopkins created the modern surgical residency and the radical mastectomy.
 - **Karl Landsteiner** discovered the **ABO blood groups** in 1901, making safe transfusion possible.
-- **Joseph Murray** performed the first successful kidney transplant in 1954 and **Christiaan Barnard** the first human heart transplant in 1967 (see [[med-surgery-transplant]]).
+- **Joseph Murray** performed the first successful kidney transplant in 1954 and **Christiaan Barnard** the first human heart transplant in 1967 (see [[organ-transplantation]]).
 
 ## The core idea
 
-Modern surgery rests on the conviction that disease is often **localised** — a tumour, a blocked artery, a burst appendix — and can be cured by removing, repairing or replacing the affected part. This "**localist**" view was made possible by pathological anatomy (see [[med-anatomy-pathology]]) and made practical by three conditions:
+Modern surgery rests on the conviction that disease is often **localised** — a tumour, a blocked artery, a burst appendix — and can be cured by removing, repairing or replacing the affected part. This "**localist**" view was made possible by pathological anatomy (see [[pathological-anatomy]]) and made practical by three conditions:
 
 1. **No pain** — general and local anaesthesia allow slow, careful, long operations, and abdominal, chest and brain surgery.
 2. **No infection** — antisepsis kills microbes in the wound; asepsis keeps them out in the first place.

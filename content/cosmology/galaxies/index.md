@@ -23,7 +23,7 @@ A century ago, many astronomers believed the Milky Way was the whole universe. T
 
 ## The core idea
 
-A **galaxy** is a gravitationally bound system of stars, gas, dust and, above all, dark matter. Galaxies range from dwarfs with a few million stars to giant ellipticals with trillions. Most large galaxies appear to host a [[cosmo-bh-supermassive|supermassive black hole]] at their centre.
+A **galaxy** is a gravitationally bound system of stars, gas, dust and, above all, dark matter. Galaxies range from dwarfs with a few million stars to giant ellipticals with trillions. Most large galaxies appear to host a [[supermassive-black-holes|supermassive black hole]] at their centre.
 
 Galaxies cluster. Our Milky Way belongs to the **Local Group**, a few dozen galaxies dominated by the Milky Way and Andromeda. The Local Group lies on the outskirts of the Virgo Cluster, part of a larger structure that a 2014 study by Brent Tully and colleagues named **Laniakea**, from the Hawaiian for "immense heaven". On the largest scales, galaxies trace a web of **filaments** and **walls**, with dense **clusters** at the intersections, surrounding **voids** tens to hundreds of millions of light-years across that contain very few galaxies.
 
@@ -35,7 +35,7 @@ Mapping galaxies requires a **cosmic distance ladder**. Nearby stars are measure
 
 ### How structure grows
 
-The cosmic web grew from tiny density differences in the early universe, visible today as temperature ripples in the [[cosmo-bigbang-cmb|cosmic microwave background]]. Slightly denser regions pulled in more matter by gravity. In the 1970s Yakov Zel'dovich showed that collapsing regions first flatten into sheets ("pancakes"), then filaments, then dense knots, which is the basic geometry of the web.
+The cosmic web grew from tiny density differences in the early universe, visible today as temperature ripples in the [[cosmic-microwave-background|cosmic microwave background]]. Slightly denser regions pulled in more matter by gravity. In the 1970s Yakov Zel'dovich showed that collapsing regions first flatten into sheets ("pancakes"), then filaments, then dense knots, which is the basic geometry of the web.
 
 Because ordinary matter was locked up with radiation until the universe was about 380,000 years old, it was **dark matter** that began clumping first, building the scaffolding into which gas later fell. Gas cooled within dark matter **haloes**, formed stars, and became galaxies. Large computer models such as the **Millennium Simulation** (2005) reproduce the observed web strikingly well when they assume cold dark matter.
 
@@ -67,7 +67,7 @@ Galaxies grow by accreting gas along filaments and by **merging**. When two spir
 
 ## Criticisms and debates
 
-The standard model of galaxy formation, built on [[cosmo-dm-lcdm|ΛCDM]], is very successful on large scales but faces questions on small ones. The "missing satellites" problem asked why fewer dwarf galaxies orbit the Milky Way than simulations predicted; the "cusp–core" problem asked why dwarf galaxies' centres seem less dense than expected. Many astronomers think better modelling of gas and supernova feedback largely resolves these, but some argue they point to different dark matter or modified gravity.
+The standard model of galaxy formation, built on [[lambda-cdm|ΛCDM]], is very successful on large scales but faces questions on small ones. The "missing satellites" problem asked why fewer dwarf galaxies orbit the Milky Way than simulations predicted; the "cusp–core" problem asked why dwarf galaxies' centres seem less dense than expected. Many astronomers think better modelling of gas and supernova feedback largely resolves these, but some argue they point to different dark matter or modified gravity.
 
 JWST has added a fresh debate. It has found surprisingly bright, apparently massive galaxies at very high redshift, including JADES-GS-z14-0, seen less than 300 million years after the Big Bang, and puzzling compact "little red dots". Whether these strain ΛCDM or simply mean early star formation was more efficient than assumed is actively argued.
 
@@ -85,4 +85,4 @@ The discovery that the Milky Way is one galaxy among many was as dramatic a shif
 - [[sublime]] — Images of deep fields and the cosmic web evoke the feeling of the sublime that philosophers described.
 - [[computing]] — Cosmological simulations of the web are among the largest calculations ever run.
 - [[chaos]] — Galaxy formation from tiny initial fluctuations shows how simple laws produce complex structure.
-- [[cosmo-dm-rotation]] — Galaxy rotation curves gave the first strong case for dark matter.
+- [[missing-mass]] — Galaxy rotation curves gave the first strong case for dark matter.

@@ -11,9 +11,9 @@ order: 9
 The story runs roughly in four waves.
 
 - **The chemistry of combustion (1770s–1850s).** **Antoine Lavoisier** and **Pierre-Simon Laplace** showed in the 1780s, using an ice calorimeter and a guinea pig, that animal respiration is a slow form of combustion: the body "burns" food with oxygen and releases heat. In the 1840s **Justus von Liebig** in Giessen classified foods into nitrogen-containing "plastic" substances (proteins) that build tissue and carbon-rich "respiratory" substances (fats and carbohydrates) that supply heat — a scheme that was too simple but set the agenda.
-- **Energy accounting (1880s–1900s).** In the United States **Wilbur O. Atwater** measured the energy content of foods and, with colleagues at Wesleyan University, built a human **respiration calorimeter** — a sealed room in which a volunteer lived for days while every input and output was measured. His figures of roughly 4 kilocalories per gram for protein and carbohydrate and 9 for fat are still used on food labels (see [[nutrition-calorie]]).
-- **The vitamin era (1890s–1940s).** Experiments on beriberi, scurvy, rickets and pellagra revealed that tiny amounts of organic compounds are essential to life. **Christiaan Eijkman**, **Frederick Gowland Hopkins**, **Casimir Funk**, **Elmer McCollum**, **Joseph Goldberger** and **Albert Szent-Györgyi** turned deficiency diseases from mysteries into chemistry (see [[nutrition-vitamins]]).
-- **Chronic disease and public guidelines (1950s–today).** As deficiency diseases receded in rich countries, attention shifted to heart disease, obesity, diabetes and cancer — the "diseases of affluence". This era produced population studies such as **Ancel Keys**'s **Seven Countries Study**, the first national dietary guidelines, the fat-versus-sugar controversy ([[nutrition-fatsugar]]), and most recently the debate about **ultra-processed food** ([[nutrition-upf]]).
+- **Energy accounting (1880s–1900s).** In the United States **Wilbur O. Atwater** measured the energy content of foods and, with colleagues at Wesleyan University, built a human **respiration calorimeter** — a sealed room in which a volunteer lived for days while every input and output was measured. His figures of roughly 4 kilocalories per gram for protein and carbohydrate and 9 for fat are still used on food labels (see [[calorie]]).
+- **The vitamin era (1890s–1940s).** Experiments on beriberi, scurvy, rickets and pellagra revealed that tiny amounts of organic compounds are essential to life. **Christiaan Eijkman**, **Frederick Gowland Hopkins**, **Casimir Funk**, **Elmer McCollum**, **Joseph Goldberger** and **Albert Szent-Györgyi** turned deficiency diseases from mysteries into chemistry (see [[discovery-of-vitamins]]).
+- **Chronic disease and public guidelines (1950s–today).** As deficiency diseases receded in rich countries, attention shifted to heart disease, obesity, diabetes and cancer — the "diseases of affluence". This era produced population studies such as **Ancel Keys**'s **Seven Countries Study**, the first national dietary guidelines, the fat-versus-sugar controversy ([[fat-vs-sugar]]), and most recently the debate about **ultra-processed food** ([[ultra-processed-food]]).
 
 ## The core idea
 
@@ -53,7 +53,7 @@ Nutrition uses an unusually wide toolkit, which is part of why its conclusions a
 
 ## Criticisms and debates
 
-Nutrition science has a reputation for flip-flopping — eggs good, eggs bad, eggs fine — and critics argue that much of this comes from over-reliance on weak observational data reported as if it were causal. The statistician **John Ioannidis** and others have attacked the field's methods, and the influence of food-industry funding on research is well documented (see [[nutrition-fatsugar]]).
+Nutrition science has a reputation for flip-flopping — eggs good, eggs bad, eggs fine — and critics argue that much of this comes from over-reliance on weak observational data reported as if it were causal. The statistician **John Ioannidis** and others have attacked the field's methods, and the influence of food-industry funding on research is well documented (see [[fat-vs-sugar]]).
 
 A deeper critique targets **nutritionism** itself. Scrinis, and the journalist **Michael Pollan** in *In Defense of Food* (2008), argued that focusing on single nutrients — fat, cholesterol, carbohydrates, antioxidants — lets manufacturers re-engineer processed products to hit nutrient targets while the overall diet worsens. This critique fed directly into the **NOVA** classification and the turn to judging foods by their degree of processing and whole **dietary patterns** — such as the Mediterranean diet or traditional Japanese diets — rather than nutrients alone.
 
@@ -70,5 +70,5 @@ The vitamin discoveries are among public health's great successes: scurvy, berib
 - [[germtheory]] — The germ theory's success led researchers to hunt for microbes behind beriberi and pellagra, delaying recognition that they were deficiencies.
 - [[epigenetics]] — Studies of famine-exposed births, such as the Dutch Hunger Winter, link early nutrition to lifelong health through epigenetic marks.
 - [[behavioralecon]] — Nudges, defaults and labelling schemes try to change eating habits that information alone does not shift.
-- [[asia-rasas]] — Ayurveda classified foods by taste and effect long before chemistry classified them by nutrient.
+- [[six-tastes-of-ayurveda]] — Ayurveda classified foods by taste and effect long before chemistry classified them by nutrient.
 - [[systems]] — What people can eat depends on how food is produced, priced and distributed, not just on nutritional knowledge.

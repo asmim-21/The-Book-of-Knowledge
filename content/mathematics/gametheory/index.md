@@ -12,7 +12,7 @@ Strategic thinking is ancient. The Indian treatise *Arthaśāstra*, traditionall
 
 Formal precursors appeared in Europe: **Antoine Augustin Cournot** analysed competing producers in 1838 with what is now recognised as an equilibrium; **Ernst Zermelo** proved in 1913 that in chess either one side can force a win or both can force a draw; and **Émile Borel** wrote on mixed strategies in the early 1920s.
 
-The field proper was founded by the Hungarian-American polymath **John von Neumann**, whose 1928 paper *Zur Theorie der Gesellschaftsspiele* ("On the theory of parlour games") proved the **minimax theorem** ([[math-game-minimax]]). With the economist **Oskar Morgenstern** he wrote *Theory of Games and Economic Behavior* (Princeton, 1944), which presented games as the true foundation of economics. In 1950 the Princeton graduate student **John Forbes Nash Jr.** generalised the theory to any number of players with his **Nash equilibrium** ([[math-game-nash]]), and in the same year researchers at the **RAND Corporation** devised the experiment that became the **prisoner's dilemma** ([[math-game-prisoners]]).
+The field proper was founded by the Hungarian-American polymath **John von Neumann**, whose 1928 paper *Zur Theorie der Gesellschaftsspiele* ("On the theory of parlour games") proved the **minimax theorem** ([[minimax]]). With the economist **Oskar Morgenstern** he wrote *Theory of Games and Economic Behavior* (Princeton, 1944), which presented games as the true foundation of economics. In 1950 the Princeton graduate student **John Forbes Nash Jr.** generalised the theory to any number of players with his **Nash equilibrium** ([[nash-equilibrium]]), and in the same year researchers at the **RAND Corporation** devised the experiment that became the **prisoner's dilemma** ([[prisoners-dilemma]]).
 
 ## The core idea
 
@@ -40,8 +40,8 @@ Games come in several forms:
 
 - **Nuclear deterrence.** At RAND and elsewhere, strategists such as **Thomas Schelling** in *The Strategy of Conflict* (1960) used games to analyse credible threats, commitment and brinkmanship. Schelling's **focal points** explain how people coordinate without communicating — meeting "at noon under the clock" at a big station.
 - **Evolution.** **John Maynard Smith** and **George Price** (1973) introduced the **evolutionarily stable strategy**, applying game theory to animal conflict in the **hawk–dove game**. Here no rationality is needed: natural selection does the choosing.
-- **Cooperation.** **Robert Axelrod**'s computer tournaments around 1980 showed the simple **tit-for-tat** rule thriving in repeated prisoner's dilemmas ([[math-game-axelrod]]).
-- **Designing markets.** **Mechanism design** reverses the question: choose the rules so that self-interested players produce a desired outcome. It underlies modern auctions and the matching of students to schools and doctors to hospitals ([[math-game-mechanism]]).
+- **Cooperation.** **Robert Axelrod**'s computer tournaments around 1980 showed the simple **tit-for-tat** rule thriving in repeated prisoner's dilemmas ([[axelrod-tournaments]]).
+- **Designing markets.** **Mechanism design** reverses the question: choose the rules so that self-interested players produce a desired outcome. It underlies modern auctions and the matching of students to schools and doctors to hospitals ([[mechanism-design]]).
 - **Poker and AI.** Programs such as Carnegie Mellon's **Libratus** (2017) beat leading professionals at heads-up no-limit Texas hold'em by computing approximate equilibrium strategies.
 
 ## Key terms

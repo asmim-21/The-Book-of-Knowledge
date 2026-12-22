@@ -30,11 +30,11 @@ The modern, scientific version of the idea speaks less of Gaia and more of **cou
 
 The **CLAW hypothesis** (1987), named after its authors Robert **C**harlson, James **L**ovelock, Meinrat **A**ndreae and Stephen **W**arren, proposed one specific mechanism: marine plankton release **dimethyl sulphide**, which forms sulphate particles in the air that seed clouds; more cloud reflects sunlight and cools the sea. It became a classic test case. Later research found the link weaker and more complicated than the original proposal, which is itself a good example of how Gaian ideas have been tested and refined.
 
-To answer critics, Lovelock and **Andrew Watson** built **Daisyworld** (1983), a simple computer model showing that regulation can emerge without any foresight or planning — see [[gaia-daisyworld]].
+To answer critics, Lovelock and **Andrew Watson** built **Daisyworld** (1983), a simple computer model showing that regulation can emerge without any foresight or planning — see [[daisyworld]].
 
 ## Key arguments and examples
 
-- **The atmosphere as a biological product.** Oxygen in the air is almost entirely the result of photosynthesis, and its rise during the **Great Oxidation Event** about 2.4 billion years ago transformed the planet — see [[gaia-oxygen]].
+- **The atmosphere as a biological product.** Oxygen in the air is almost entirely the result of photosynthesis, and its rise during the **Great Oxidation Event** about 2.4 billion years ago transformed the planet — see [[great-oxidation-event]].
 - **Life and rock.** Limestone, chalk, coal, oil and banded iron formations are all at least partly biological. The white cliffs of Dover are made of the skeletons of coccolithophores, single-celled algae.
 - **Life and climate.** Ice-core records from Antarctica show carbon dioxide and methane rising and falling in step with glacial cycles over hundreds of thousands of years, with the biosphere amplifying the orbital nudges described by Milankovitch.
 
@@ -55,7 +55,7 @@ Lovelock replied that regulation need not be designed or selected for; it can fa
 
 ## Legacy and why it matters now
 
-Whatever the fate of the strong hypothesis, the Gaian way of thinking won. In 1986 a NASA committee chaired by **Francis Bretherton** drew the famous "Bretherton diagram", a wiring chart of the physical climate system and biogeochemical cycles linked by human activity. The **International Geosphere-Biosphere Programme** (1987–2015) organised global research around the Earth as a system, and the **Amsterdam Declaration** of 2001 stated that the Earth behaves as a single, self-regulating system with physical, chemical, biological and human components. From that framework came the concepts of the [[anthropocene|Anthropocene]], tipping points and [[anthropocene-boundaries|planetary boundaries]].
+Whatever the fate of the strong hypothesis, the Gaian way of thinking won. In 1986 a NASA committee chaired by **Francis Bretherton** drew the famous "Bretherton diagram", a wiring chart of the physical climate system and biogeochemical cycles linked by human activity. The **International Geosphere-Biosphere Programme** (1987–2015) organised global research around the Earth as a system, and the **Amsterdam Declaration** of 2001 stated that the Earth behaves as a single, self-regulating system with physical, chemical, biological and human components. From that framework came the concepts of the [[anthropocene|Anthropocene]], tipping points and [[planetary-boundaries|planetary boundaries]].
 
 Gaia also became a cultural symbol. Environmentalists, artists and spiritual writers took up the image of a living Earth, sometimes far beyond what Lovelock intended; he himself was ambivalent, and later in life argued for nuclear power and, in *The Revenge of Gaia* (2006), warned that the planet would shrug off human civilisation if pushed too far. The French sociologist **Bruno Latour**, in *Facing Gaia* (2015 in French), reread Lovelock as describing an Earth that is neither a passive backdrop nor a benevolent mother, but an unpredictable actor that humans must learn to live with. In planetary science, Lovelock's original insight is alive and well: telescopes such as JWST are now looking for **biosignature gases** in the atmospheres of exoplanets — precisely the method he proposed for Mars sixty years ago.
 

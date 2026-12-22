@@ -34,16 +34,16 @@ Structural engineering rests on a few principles:
 
 - **Equilibrium** — every part of a structure at rest must have its forces and moments balanced, a direct application of Newton's laws. This is the realm of **statics**.
 - **Compatibility** — the parts must deform together without gaps or overlaps.
-- **Constitutive behaviour** — each material has a characteristic relation between **stress** (force per area) and **strain** (relative deformation), described by properties such as Young's modulus and yield strength ([[structures-hooke]]).
+- **Constitutive behaviour** — each material has a characteristic relation between **stress** (force per area) and **strain** (relative deformation), described by properties such as Young's modulus and yield strength ([[stress-and-strain]]).
 - **Load paths** — loads must travel continuously from where they act to the foundations. Good structural design makes the path short, direct and redundant.
 
-Structural members carry load in a handful of ways: **tension** (cables, ties), **compression** (columns, arches), **bending** (beams, slabs; [[structures-beam]]), **shear** and **torsion**. The most efficient structures turn bending into pure tension or compression: the suspension cable and the arch are mirror images, and the triangulated **truss** breaks a large span into members that are only pulled or pushed ([[structures-truss]]).
+Structural members carry load in a handful of ways: **tension** (cables, ties), **compression** (columns, arches), **bending** (beams, slabs; [[beams-and-bending]]), **shear** and **torsion**. The most efficient structures turn bending into pure tension or compression: the suspension cable and the arch are mirror images, and the triangulated **truss** breaks a large span into members that are only pulled or pushed ([[trusses]]).
 
 ## How it works in practice
 
 An engineer first defines the **loads**: **dead loads** (the structure's own weight), **live or imposed loads** (people, vehicles, furniture), and **environmental loads** (wind, snow, earthquake, temperature). Codes of practice — in Australia the AS/NZS 1170 series, in Europe the Eurocodes — set how large these are assumed to be and how they combine. The engineer then chooses a **structural system**, analyses it to find internal forces, sizes members, and checks them.
 
-Modern design typically uses **limit state design**: the structure must not reach an **ultimate limit state** (collapse, rupture, buckling — [[structures-buckling]]) under factored-up loads, nor a **serviceability limit state** (excessive deflection, cracking or vibration — [[structures-resonance]]) under ordinary use. Older **working stress design** kept calculated stresses below a fraction of material strength. Both build in a **factor of safety** to cover uncertainty in loads, materials, workmanship and theory itself.
+Modern design typically uses **limit state design**: the structure must not reach an **ultimate limit state** (collapse, rupture, buckling — [[buckling]]) under factored-up loads, nor a **serviceability limit state** (excessive deflection, cracking or vibration — [[resonance]]) under ordinary use. Older **working stress design** kept calculated stresses below a fraction of material strength. Both build in a **factor of safety** to cover uncertainty in loads, materials, workmanship and theory itself.
 
 ## Key terms
 
@@ -77,4 +77,4 @@ The strength of materials is one of the foundations of all engineering: the same
 - [[calculus]] — Beam deflection and buckling are differential equations, and Euler and the Bernoullis developed calculus partly through them.
 - [[industrial]] — Iron and steel bridges, railway viaducts and factory frames were the structures of the Industrial Revolution.
 - [[ancient-engineering]] — Arches, vaults and domes built by rule of thumb became the test cases for the first structural theories.
-- [[ancient-roman]] — The Pantheon's unreinforced dome still challenges engineers to explain how masonry and concrete carry load in compression alone.
+- [[roman-concrete]] — The Pantheon's unreinforced dome still challenges engineers to explain how masonry and concrete carry load in compression alone.

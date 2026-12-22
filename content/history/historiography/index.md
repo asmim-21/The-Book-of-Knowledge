@@ -77,6 +77,6 @@ Historiography teaches that the past is not a fixed story but a continuing argum
 - [[hegel]] — Hegel's philosophy of history made the meaning of history itself a central philosophical question.
 - [[marxism]] — Historical materialism became one of the most influential frameworks for writing history.
 - [[deconstruction]] — Postmodern and deconstructive theory inspired the "linguistic turn" and debates over historical truth.
-- [[fieldwork-writingculture]] — Historians and anthropologists faced the same crisis of representation about how texts construct their subjects.
-- [[postcolonial-subaltern]] — Subaltern Studies is both a school of history and a pillar of postcolonial theory.
+- [[reflexivity]] — Historians and anthropologists faced the same crisis of representation about how texts construct their subjects.
+- [[can-the-subaltern-speak]] — Subaltern Studies is both a school of history and a pillar of postcolonial theory.
 - [[chaos]] — Cliodynamics and counterfactual history grapple with the sensitivity of history to small causes.

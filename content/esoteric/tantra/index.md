@@ -65,5 +65,5 @@ Tantra shaped Hindu temple architecture and worship, Tibetan art and its thangka
 - [[vedanta]] — Tantra's non-dual Śaivism and Advaita Vedānta offer rival accounts of a single consciousness underlying the world.
 - [[rasa]] — Abhinavagupta, the great tantric philosopher, also wrote the classic account of aesthetic rapture, rasa.
 - [[jung]] — Jung's 1932 seminar interpreted kuṇḍalinī yoga as a symbolic map of individuation.
-- [[postcolonial-orientalism]] — Western images of "Tantra" as exotic sexuality are a case study in Orientalist fantasy.
-- [[occult-theosophy]] — Theosophy and Woodroffe carried tantric chakra teachings into Western esotericism.
+- [[said-orientalism]] — Western images of "Tantra" as exotic sexuality are a case study in Orientalist fantasy.
+- [[theosophy]] — Theosophy and Woodroffe carried tantric chakra teachings into Western esotericism.

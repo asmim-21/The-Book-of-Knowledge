@@ -86,6 +86,6 @@ Lean ideas have spread far beyond factories: to hospitals (Virginia Mason in Sea
 - [[marxism]] — Marx and later Braverman analysed the factory as a site where capital controls and deskills labour.
 - [[cybernetics]] — Kanban, andon cords and control charts are feedback loops that keep a production system self-correcting.
 - [[weber]] — Weber's account of rationalisation and the "iron cage" anticipates the efficiency-driven discipline of the assembly line.
-- [[management-taylor]] — Taylor's time studies supplied the method of breaking jobs into timed elements on which the assembly line was built.
+- [[taylorism]] — Taylor's time studies supplied the method of breaking jobs into timed elements on which the assembly line was built.
 - [[marketing]] — Sloan's General Motors beat Ford by joining mass production to segmentation and annual model changes.
-- [[orgbehaviour-learning]] — Toyota is often cited as a model learning organisation whose real advantage is a habit of continuous problem-solving.
+- [[learning-organisation]] — Toyota is often cited as a model learning organisation whose real advantage is a habit of continuous problem-solving.

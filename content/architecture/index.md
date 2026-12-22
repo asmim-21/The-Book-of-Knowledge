@@ -36,7 +36,7 @@ Architecture studies **space** — not only walls and roofs, but the volumes, ro
 
 ## A short history
 
-The earliest permanent architecture is older than farming. At **Göbekli Tepe** in south-east Turkey, monumental carved pillars were raised around 9500 BCE (see [[archaeology-gobekli]]). The first cities followed in Mesopotamia, Egypt, the Indus Valley and China, bringing ziggurats, pyramids and planned street grids like those of **Mohenjo-daro**.
+The earliest permanent architecture is older than farming. At **Göbekli Tepe** in south-east Turkey, monumental carved pillars were raised around 9500 BCE (see [[gobekli-tepe]]). The first cities followed in Mesopotamia, Egypt, the Indus Valley and China, bringing ziggurats, pyramids and planned street grids like those of **Mohenjo-daro**.
 
 In the Mediterranean, the Greeks refined the stone temple into the **classical orders**, and the Romans added the arch, concrete and the dome, culminating in the **Pantheon** (completed c. 125 CE) ([[classical-architecture]]). In South and Southeast Asia, Hindu, Buddhist and Jain builders developed the **stupa** and the temple as a model of the cosmos, guided by the *Vastu Shastra* and reaching a climax at **Angkor Wat** in the twelfth century ([[temple]]). In China, a sophisticated timber-frame tradition, codified in Li Jie's *Yingzao Fashi* of 1103, spread to Korea and Japan ([[eastasia]]).
 

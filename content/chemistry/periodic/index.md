@@ -10,7 +10,7 @@ The **periodic table** arranges the chemical elements in order of **atomic numbe
 
 ### Before Mendeleev
 
-Once **Cannizzaro** had supplied reliable atomic weights at the Karlsruhe Congress of 1860 ([[chem-atom-avogadro]]), several chemists noticed patterns:
+Once **Cannizzaro** had supplied reliable atomic weights at the Karlsruhe Congress of 1860 ([[avogadro]]), several chemists noticed patterns:
 
 - **Johann Wolfgang Döbereiner** (1829) grouped elements in **triads** — such as lithium, sodium and potassium, or chlorine, bromine and iodine — in which the middle element's atomic weight is roughly the average of the other two.
 - **Alexandre-Émile Béguyer de Chancourtois** (1862) wound the elements in order of weight around a cylinder, his "telluric screw", so that similar elements lined up vertically. His paper was published without its diagram and ignored.
@@ -25,7 +25,7 @@ Once **Cannizzaro** had supplied reliable atomic weights at the Karlsruhe Congre
 - **reversed** the order of atomic weights where chemistry required it, putting tellurium before iodine;
 - **corrected** atomic weights he believed had been mismeasured, such as those of uranium and beryllium.
 
-His predictions of **eka-aluminium**, **eka-boron** and **eka-silicon** were fulfilled by the discoveries of **gallium** (1875), **scandium** (1879) and **germanium** (1886), with densities and atomic weights remarkably close to his forecasts ([[chem-periodic-mendeleev]]). After that, the table was accepted. Meyer and Mendeleev jointly received the Royal Society's Davy Medal in 1882; Newlands received it, belatedly, in 1887. Element 101, **mendelevium**, was named in his honour in 1955.
+His predictions of **eka-aluminium**, **eka-boron** and **eka-silicon** were fulfilled by the discoveries of **gallium** (1875), **scandium** (1879) and **germanium** (1886), with densities and atomic weights remarkably close to his forecasts ([[mendeleev-predictions]]). After that, the table was accepted. Meyer and Mendeleev jointly received the Royal Society's Davy Medal in 1882; Newlands received it, belatedly, in 1887. Element 101, **mendelevium**, was named in his honour in 1955.
 
 ### The noble gases
 
@@ -33,7 +33,7 @@ The table faced a surprise in the 1890s when **Lord Rayleigh** and **William Ram
 
 ### From weight to number
 
-The anomalies, like tellurium and iodine, were resolved in 1913–14 when **Henry Moseley** showed through X-ray spectra that each element has a whole-number **atomic number** equal to the charge on its nucleus ([[chem-periodic-moseley]]). Ordering by atomic number removed the inversions and showed exactly which elements were still missing.
+The anomalies, like tellurium and iodine, were resolved in 1913–14 when **Henry Moseley** showed through X-ray spectra that each element has a whole-number **atomic number** equal to the charge on its nucleus ([[moseley]]). Ordering by atomic number removed the inversions and showed exactly which elements were still missing.
 
 ### The quantum explanation
 
@@ -41,11 +41,11 @@ The reason for periodicity came from quantum mechanics. Electrons fill **orbital
 
 ### The 20th century and beyond
 
-**Glenn Seaborg** reorganised the bottom of the table in the 1940s with the **actinide** series, and physicists began manufacturing new elements in reactors and accelerators. In 2016 IUPAC named elements 113, 115, 117 and 118 — **nihonium, moscovium, tennessine and oganesson** — completing the seventh row ([[chem-periodic-superheavy]]). 2019, the table's 150th anniversary, was declared the International Year of the Periodic Table by the United Nations.
+**Glenn Seaborg** reorganised the bottom of the table in the 1940s with the **actinide** series, and physicists began manufacturing new elements in reactors and accelerators. In 2016 IUPAC named elements 113, 115, 117 and 118 — **nihonium, moscovium, tennessine and oganesson** — completing the seventh row ([[superheavy-elements]]). 2019, the table's 150th anniversary, was declared the International Year of the Periodic Table by the United Nations.
 
 ## The core idea
 
-The periodic table is both a **classification** and a **theory**. As classification, it groups elements into families: the reactive **alkali metals** (group 1), the **alkaline earth metals** (group 2), the **transition metals** (groups 3–12), the **halogens** (group 17), the inert **noble gases** (group 18), and the **lanthanides** and **actinides** usually printed below. As theory, it predicts. If you know where an element sits, you can estimate its size, reactivity, typical charge as an ion, the formulas of its compounds and whether it will be a metal, non-metal or **metalloid** ([[chem-periodic-trends]]).
+The periodic table is both a **classification** and a **theory**. As classification, it groups elements into families: the reactive **alkali metals** (group 1), the **alkaline earth metals** (group 2), the **transition metals** (groups 3–12), the **halogens** (group 17), the inert **noble gases** (group 18), and the **lanthanides** and **actinides** usually printed below. As theory, it predicts. If you know where an element sits, you can estimate its size, reactivity, typical charge as an ion, the formulas of its compounds and whether it will be a metal, non-metal or **metalloid** ([[periodic-trends]]).
 
 ## How it works
 
@@ -84,4 +84,4 @@ The periodic table organises the whole of chemistry teaching and guides practica
 - [[stdmodel]] — Gell-Mann's "eightfold way" organised particles into patterns with gaps, and predicted the omega-minus much as Mendeleev predicted gallium.
 - [[evolution]] — Like Linnaeus's taxonomy before Darwin, the periodic table was a natural classification that waited decades for its causal explanation.
 - [[cosmology]] — The table is a record of cosmic history: light elements from the Big Bang, heavier ones forged in stars and stellar explosions.
-- [[chem-atom-isotopes]] — Isotopes share a single place in the table, which is what their name means.
+- [[isotopes]] — Isotopes share a single place in the table, which is what their name means.

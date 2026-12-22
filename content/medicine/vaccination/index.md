@@ -75,4 +75,4 @@ The WHO's **Expanded Programme on Immunization**, launched in 1974, aims to give
 - [[gametheory]] — Individual vaccination decisions can be modelled as a game in which free-riding on others' immunity is individually tempting but collectively harmful.
 - [[liberalism]] — Vaccine mandates raise the classic liberal question of when the state may limit individual liberty to prevent harm to others.
 - [[evolution]] — Pathogens evolve to escape immunity, which is why influenza and COVID-19 vaccines must be updated.
-- [[med-ph-epitransition]] — Vaccination was one of the forces behind the fall of infectious disease in the epidemiological transition.
+- [[epidemiological-transition]] — Vaccination was one of the forces behind the fall of infectious disease in the epidemiological transition.

@@ -13,16 +13,16 @@ Calculus did not appear from nowhere. Its roots run back more than two thousand 
 - **Ancient Greece.** **Eudoxus of Cnidus** (4th century BCE) devised the **method of exhaustion**: trap a curved area between ever finer inscribed and circumscribed polygons until no gap remains. **Archimedes of Syracuse** (c. 287–212 BCE) used it to find the area of a parabolic segment and the volume of a sphere, and in his treatise *The Method*, rediscovered in a palimpsest in 1906, he reveals that he first found results by imagining shapes sliced into infinitely thin strips.
 - **China.** **Liu Hui**, commenting on *The Nine Chapters on the Mathematical Art* in 263 CE, doubled the sides of a polygon inscribed in a circle again and again to approximate π, and **Zu Chongzhi** (5th century) reached the remarkably good fraction 355/113.
 - **The Islamic world.** **Ibn al-Haytham** (c. 965–1040) in Cairo worked out formulas for sums of fourth powers and used them to find the volume of a solid formed by spinning a parabola — an integration in all but name.
-- **India.** The **Kerala school** of astronomer-mathematicians, beginning with **Madhava of Sangamagrama** (c. 1340–1425), found infinite series for π, sine and cosine some 250 years before Europe (see [[math-calculus-kerala]]).
+- **India.** The **Kerala school** of astronomer-mathematicians, beginning with **Madhava of Sangamagrama** (c. 1340–1425), found infinite series for π, sine and cosine some 250 years before Europe (see [[kerala-school]]).
 - **Early modern Europe.** **Bonaventura Cavalieri** treated areas as sums of "indivisibles" (1635); **Pierre de Fermat** found tangents and maxima with his method of *adequality*; **John Wallis** published *Arithmetica Infinitorum* (1656); and **Isaac Barrow**, Newton's teacher at Cambridge, gave a geometric form of the link between tangents and areas.
 
-The decisive step came in two places at once. Newton worked out his **method of fluxions** in 1665–66, the "miracle years" when Cambridge was closed by plague, but published little of it for decades. Leibniz developed his version in Paris around 1675 and published it first, in the journal *Acta Eruditorum* in 1684 (differentiation) and 1686 (integration). The result was one of the bitterest priority disputes in history ([[math-calculus-priority]]).
+The decisive step came in two places at once. Newton worked out his **method of fluxions** in 1665–66, the "miracle years" when Cambridge was closed by plague, but published little of it for decades. Leibniz developed his version in Paris around 1675 and published it first, in the journal *Acta Eruditorum* in 1684 (differentiation) and 1686 (integration). The result was one of the bitterest priority disputes in history ([[calculus-priority-dispute]]).
 
 ## The core idea
 
 Imagine driving a car. Your **position** changes over time. Your **velocity** is the rate at which position changes; your **acceleration** is the rate at which velocity changes. Average speed over an hour is easy: distance divided by time. But what is your speed at *exactly* 2:15 pm? Over a zero-length interval you travel zero distance in zero time, and 0/0 means nothing.
 
-Calculus solves this by taking shorter and shorter intervals and asking what value the average speed *approaches*. That approached value is the **derivative**. Going the other way, if you know your speed at every instant, you can recover the total distance by adding up the contributions of countless tiny slices of time — the **integral**. The **fundamental theorem of calculus** ([[math-calculus-ftc]]) says that differentiation and integration undo each other, which turns hard area problems into easier problems of reversing derivatives.
+Calculus solves this by taking shorter and shorter intervals and asking what value the average speed *approaches*. That approached value is the **derivative**. Going the other way, if you know your speed at every instant, you can recover the total distance by adding up the contributions of countless tiny slices of time — the **integral**. The **fundamental theorem of calculus** ([[fundamental-theorem-of-calculus]]) says that differentiation and integration undo each other, which turns hard area problems into easier problems of reversing derivatives.
 
 ## How it works
 
@@ -40,7 +40,7 @@ Calculus goes hand in hand with expressing functions as endless sums. **Brook Ta
 
 ### Differential equations
 
-The deepest use of calculus is the **differential equation**: a law stated as a relation between a quantity and its rates of change. Newton's second law, force equals mass times acceleration, is one. So are Maxwell's equations of electromagnetism and the equations for heat, waves and fluid flow ([[math-calculus-diffeq]]).
+The deepest use of calculus is the **differential equation**: a law stated as a relation between a quantity and its rates of change. Newton's second law, force equals mass times acceleration, is one. So are Maxwell's equations of electromagnetism and the equations for heat, waves and fluid flow ([[differential-equations]]).
 
 ## Key arguments and examples
 
@@ -65,7 +65,7 @@ The deepest use of calculus is the **differential equation**: a law stated as a 
 
 ### The infinitesimal problem
 
-Early calculus worked spectacularly but rested on shaky ground. Infinitesimals were treated as non-zero when dividing by them, then as zero when discarding them. In *The Analyst* (1734), the philosopher-bishop **George Berkeley** mocked this inconsistency, arguing that mathematicians who accepted such mysteries had no right to scoff at religious ones. It took until the nineteenth century, through **Augustin-Louis Cauchy** and **Karl Weierstrass**, for calculus to be rebuilt on the rigorous idea of the limit ([[math-calculus-limits]]). Further foundational work by **Bernhard Riemann** (a precise definition of the integral, 1854) and **Henri Lebesgue** (a more powerful integral, 1902) followed.
+Early calculus worked spectacularly but rested on shaky ground. Infinitesimals were treated as non-zero when dividing by them, then as zero when discarding them. In *The Analyst* (1734), the philosopher-bishop **George Berkeley** mocked this inconsistency, arguing that mathematicians who accepted such mysteries had no right to scoff at religious ones. It took until the nineteenth century, through **Augustin-Louis Cauchy** and **Karl Weierstrass**, for calculus to be rebuilt on the rigorous idea of the limit ([[limits]]). Further foundational work by **Bernhard Riemann** (a precise definition of the integral, 1854) and **Henri Lebesgue** (a more powerful integral, 1902) followed.
 
 ### Who really invented it?
 

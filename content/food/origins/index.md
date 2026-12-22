@@ -25,11 +25,11 @@ Food is not simply fuel taken from the environment. Humans **transform** food �
 
 ### Fire and the cooking hypothesis
 
-Wrangham's argument begins with anatomy. Compared with other apes, humans have small teeth, weak jaws, small stomachs and short colons, yet enormous, energy-hungry brains. Cooking **gelatinises starch**, **denatures proteins** and kills pathogens, so a cooked meal yields more usable energy for less chewing and digestion. Wrangham proposes that our ancestors were cooking by about 1.8 million years ago, when *Homo erectus* appears with a modern-looking body. The trouble is the evidence: securely dated hearths are much later. The oldest widely accepted traces of controlled fire include burnt bone and plant ash at **Wonderwerk Cave** in South Africa, around a million years old, and burnt seeds, wood and flint at **Gesher Benot Ya'aqov** in Israel, about 780,000 years old. Regular hearth use becomes common only in the last 400,000 years or so. See [[origins-fire]].
+Wrangham's argument begins with anatomy. Compared with other apes, humans have small teeth, weak jaws, small stomachs and short colons, yet enormous, energy-hungry brains. Cooking **gelatinises starch**, **denatures proteins** and kills pathogens, so a cooked meal yields more usable energy for less chewing and digestion. Wrangham proposes that our ancestors were cooking by about 1.8 million years ago, when *Homo erectus* appears with a modern-looking body. The trouble is the evidence: securely dated hearths are much later. The oldest widely accepted traces of controlled fire include burnt bone and plant ash at **Wonderwerk Cave** in South Africa, around a million years old, and burnt seeds, wood and flint at **Gesher Benot Ya'aqov** in Israel, about 780,000 years old. Regular hearth use becomes common only in the last 400,000 years or so. See [[fire]].
 
 ### Palaeolithic foraging
 
-For more than 95 per cent of the human story, people lived by **hunting, gathering and fishing**. Palaeolithic diets were not one diet but many: Arctic peoples lived largely on animal fat and protein, while tropical foragers relied on tubers, nuts, fruit, honey and small game. Archaeologists reconstruct these diets from butchery marks on bone, from **stable isotopes** in skeletons, from microscopic starch grains and **phytoliths** trapped in **dental calculus**, and from preserved plant remains such as the 23,000-year-old wild cereals and grinding stone at **Ohalo II** on the Sea of Galilee. See [[origins-foraging]].
+For more than 95 per cent of the human story, people lived by **hunting, gathering and fishing**. Palaeolithic diets were not one diet but many: Arctic peoples lived largely on animal fat and protein, while tropical foragers relied on tubers, nuts, fruit, honey and small game. Archaeologists reconstruct these diets from butchery marks on bone, from **stable isotopes** in skeletons, from microscopic starch grains and **phytoliths** trapped in **dental calculus**, and from preserved plant remains such as the 23,000-year-old wild cereals and grinding stone at **Ohalo II** on the Sea of Galilee. See [[palaeolithic-foraging-diets]].
 
 ### Domestication
 
@@ -37,9 +37,9 @@ For more than 95 per cent of the human story, people lived by **hunting, gatheri
 
 Farming arose independently in several **centres**:
 
-- **The Fertile Crescent** (from the Levant to the Zagros), from about 11,500 years ago — wheat, barley, lentils, peas, sheep, goats, cattle and pigs. See [[origins-founder]].
-- **China** — rice in the Yangtze valley and foxtail and broomcorn millet in the north, from about 10,000 years ago. See [[origins-rice]].
-- **Mesoamerica** — maize, beans and squash, with maize descending from the wild grass **teosinte**. See [[origins-maize]].
+- **The Fertile Crescent** (from the Levant to the Zagros), from about 11,500 years ago — wheat, barley, lentils, peas, sheep, goats, cattle and pigs. See [[founder-crops-fertile-crescent]].
+- **China** — rice in the Yangtze valley and foxtail and broomcorn millet in the north, from about 10,000 years ago. See [[rice-and-millet]].
+- **Mesoamerica** — maize, beans and squash, with maize descending from the wild grass **teosinte**. See [[maize]].
 - **The Andes** — potatoes, quinoa, llamas and guinea pigs.
 - **New Guinea** — taro and bananas, with ditch systems at **Kuk Swamp** dating back roughly 7,000–10,000 years.
 - **Sub-Saharan Africa** — sorghum, pearl millet, African rice and yams.
@@ -48,7 +48,7 @@ Farming arose independently in several **centres**:
 ## Key examples
 
 - **The dog** was the first domesticate, tamed from wolves by foragers well before farming — perhaps more than 15,000 years ago, though the date and place are debated.
-- **Göbekli Tepe** in south-east Turkey, a monumental site of carved stone pillars from about 9500 BCE, was built by people who were still largely foragers, which suggests that ritual gatherings and feasting may have encouraged cereal cultivation rather than the other way round. See [[archaeology-gobekli]].
+- **Göbekli Tepe** in south-east Turkey, a monumental site of carved stone pillars from about 9500 BCE, was built by people who were still largely foragers, which suggests that ritual gatherings and feasting may have encouraged cereal cultivation rather than the other way round. See [[gobekli-tepe]].
 - **Lactase persistence** — the ability to digest milk sugar into adulthood — spread through European, East African and some Middle Eastern populations after cattle herding began, one of the clearest cases of **gene–culture co-evolution**.
 - **Australia** offers a counterpoint: Aboriginal peoples harvested, ground and baked native grains such as *Panicum* millet, managed landscapes with fire and built eel traps at **Budj Bim** in Victoria, showing that the line between "foraging" and "farming" is a spectrum, not a switch.
 
@@ -70,7 +70,7 @@ Farming arose independently in several **centres**:
 
 **Was farming a good idea?** Skeletal studies, gathered in Mark Nathan Cohen and George Armelagos's *Paleopathology at the Origins of Agriculture* (1984), show that early farmers were often shorter than foragers and suffered more tooth decay, anaemia and infectious disease. Jared Diamond called agriculture "the worst mistake in the history of the human race" in a 1987 essay, and James C. Scott's *Against the Grain* (2017) argued that grain was the perfect crop for early states to tax. Others stress that farming supported far larger populations and laid the foundations of civilisation.
 
-**Revolution or slow drift?** Archaeobotany now shows that domestication took thousands of years, with long periods of cultivating wild plants before domesticated forms appeared. Many researchers now prefer "transition" to "revolution", and David Graeber and David Wengrow's *The Dawn of Everything* (2021) argued that people moved in and out of farming far more freely than the old story suggests. See [[archaeology-dawn]].
+**Revolution or slow drift?** Archaeobotany now shows that domestication took thousands of years, with long periods of cultivating wild plants before domesticated forms appeared. Many researchers now prefer "transition" to "revolution", and David Graeber and David Wengrow's *The Dawn of Everything* (2021) argued that people moved in and out of farming far more freely than the old story suggests. See [[dawn-of-everything-debate]].
 
 **The "Paleo diet".** Popular diets that claim to restore what our ancestors ate simplify a hugely varied past; ancestral peoples ate grains, and the meat, fruit and vegetables of today are themselves products of domestication.
 
@@ -80,7 +80,7 @@ Almost every calorie eaten today comes from plants and animals domesticated in t
 
 ## Threads
 
-- [[archaeology-neolithic]] — The Neolithic transition is the archaeological story of the first farming villages.
+- [[neolithic-revolution]] — The Neolithic transition is the archaeological story of the first farming villages.
 - [[humanevo]] — Fire, cooking and diet sit at the centre of debates about how the human body and brain evolved.
 - [[evolution]] — Domestication is evolution by human selection, which Darwin used as his opening analogy in *On the Origin of Species*.
 - [[genetics]] — Single genes for non-shattering seeds, branching and lactase persistence reveal how domestication worked.

@@ -10,16 +10,16 @@ A **large language model (LLM)** is a neural network, usually with billions or t
 
 Language models are older than they look. In 1913 the Russian mathematician **Andrey Markov** counted sequences of vowels and consonants in Pushkin's *Eugene Onegin*, founding the study of **Markov chains**. Claude Shannon (1948, 1951) generated pseudo-English by sampling letters and words according to their statistics and measured the entropy of English by having people guess the next letter. For decades, **n-gram** models — which predict a word from the previous one, two or three — powered speech recognition and machine translation, championed at IBM by **Frederick Jelinek** in the 1970s–90s.
 
-The neural era began with **Yoshua Bengio** and colleagues' **neural probabilistic language model** (2003), which learned a vector for each word. **Tomáš Mikolov**'s **word2vec** (Google, 2013) made such **word embeddings** famous (see [[comp-llm-embeddings]]). **Recurrent neural networks** and LSTMs, and the **sequence-to-sequence** models with **attention** of 2014–15 (Dzmitry Bahdanau, Kyunghyun Cho and Bengio), improved translation.
+The neural era began with **Yoshua Bengio** and colleagues' **neural probabilistic language model** (2003), which learned a vector for each word. **Tomáš Mikolov**'s **word2vec** (Google, 2013) made such **word embeddings** famous (see [[tokens]]). **Recurrent neural networks** and LSTMs, and the **sequence-to-sequence** models with **attention** of 2014–15 (Dzmitry Bahdanau, Kyunghyun Cho and Bengio), improved translation.
 
-The decisive step was the **transformer**, introduced by eight Google researchers led by **Ashish Vaswani** in the 2017 paper "Attention Is All You Need" (see [[comp-llm-transformer]]). OpenAI's **GPT** ("generative pre-trained transformer", 2018), Google's **BERT** (2018), **GPT-2** (2019), whose staged release was justified by fears of misuse, and **GPT-3** (2020), with 175 billion parameters, showed that scaling up produced startling abilities, including **in-context learning**: performing new tasks from a few examples in the prompt. **InstructGPT** (2022) and ChatGPT added fine-tuning from human feedback to make models follow instructions. Since then many organisations — OpenAI, Anthropic, Google DeepMind, Meta, Mistral in France, and Chinese labs such as DeepSeek, Alibaba (Qwen) and Moonshot — have released models, some with openly available weights.
+The decisive step was the **transformer**, introduced by eight Google researchers led by **Ashish Vaswani** in the 2017 paper "Attention Is All You Need" (see [[transformer]]). OpenAI's **GPT** ("generative pre-trained transformer", 2018), Google's **BERT** (2018), **GPT-2** (2019), whose staged release was justified by fears of misuse, and **GPT-3** (2020), with 175 billion parameters, showed that scaling up produced startling abilities, including **in-context learning**: performing new tasks from a few examples in the prompt. **InstructGPT** (2022) and ChatGPT added fine-tuning from human feedback to make models follow instructions. Since then many organisations — OpenAI, Anthropic, Google DeepMind, Meta, Mistral in France, and Chinese labs such as DeepSeek, Alibaba (Qwen) and Moonshot — have released models, some with openly available weights.
 
 ## The core idea
 
 Training happens in stages:
 
 - **Pre-training** — the model reads trillions of tokens of text (web pages, books, code, scientific papers) and is trained by **self-supervised learning** to predict each next token. Nobody labels the data; the text itself supplies the answers. To predict well, the model must implicitly learn grammar, facts, styles of argument and something about the world the text describes.
-- **Fine-tuning** — the pre-trained model is trained further on curated examples of helpful dialogue (**supervised fine-tuning**) and then shaped by **reinforcement learning from human feedback (RLHF)** or related methods (see [[comp-llm-alignment]]).
+- **Fine-tuning** — the pre-trained model is trained further on curated examples of helpful dialogue (**supervised fine-tuning**) and then shaped by **reinforcement learning from human feedback (RLHF)** or related methods (see [[rlhf-and-alignment]]).
 - **Inference** — given a **prompt**, the model produces a probability distribution over the next token, **samples** one, appends it and repeats. A **temperature** setting controls how adventurous the sampling is.
 
 The model has a **context window** — the amount of text it can attend to at once — which grew from about 2,000 tokens in GPT-3 to hundreds of thousands or more in later models.
@@ -30,7 +30,7 @@ Text is split into **tokens** by algorithms such as **byte-pair encoding**. Each
 
 ## Key developments and examples
 
-- **Scaling laws** — performance improves predictably with more parameters, data and compute (see [[comp-llm-scaling]]).
+- **Scaling laws** — performance improves predictably with more parameters, data and compute (see [[scaling-laws]]).
 - **Emergent abilities** — some skills appear to arise suddenly at certain scales, though a 2023 paper by Rylan Schaeffer and colleagues argued this partly reflects how abilities are measured.
 - **Chain-of-thought** — prompting models to reason step by step (Jason Wei and colleagues, 2022) improves performance on maths and logic. **Reasoning models**, from OpenAI's o1 (2024) and DeepSeek's R1 (January 2025) onwards, are trained with reinforcement learning to produce long chains of reasoning before answering.
 - **Multimodality** — models now take in and produce images, audio and video as well as text.
@@ -70,6 +70,6 @@ LLMs have changed how people write, code, search and learn, and how scientists, 
 - [[aiethics]] — LLMs inherit the biases of their data, making fairness and prompting for bias mitigation urgent.
 - [[chomsky]] — Language models learning grammar from data alone challenge Chomsky's poverty-of-the-stimulus argument for innate grammar.
 - [[deconstruction]] — Derrida's claim that meaning is endlessly deferred along chains of signs is often invoked to describe text generated from text.
-- [[comp-ai-turingtest]] — Chatbots built on LLMs have reignited debate over whether passing for human shows understanding.
+- [[turing-test]] — Chatbots built on LLMs have reignited debate over whether passing for human shows understanding.
 - [[cognitive]] — Cognitive scientists now test language models with psychology experiments and use them as models of human language processing.
-- [[prog-opensource]] — The release of open-weight models revived the open-source debate over sharing powerful software.
+- [[open-source-software]] — The release of open-weight models revived the open-source debate over sharing powerful software.

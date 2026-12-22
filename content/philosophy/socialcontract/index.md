@@ -16,9 +16,9 @@ Versions of the idea are ancient. In Plato's *Republic* (Book II), Glaucon prese
 
 The theory took its classic form in the seventeenth and eighteenth centuries:
 
-- **Thomas Hobbes** (1588–1679), writing during and after the English Civil War, argued in *Leviathan* (1651) that without government humans would live in a **state of nature** that is a war of all against all, and would rationally agree to an absolute sovereign to escape it (see [[socialcontract-stateofnature]]).
-- **John Locke** (1632–1704), in the *Two Treatises of Government* (published 1689), argued that people have natural rights to life, liberty and property, form government by **consent** to protect them, and may resist a government that violates them (see [[socialcontract-consent]]).
-- **Jean-Jacques Rousseau** (1712–1778), in the *Discourse on Inequality* (1755) and *The Social Contract* (1762), argued that civilisation had corrupted natural human freedom and that legitimate society requires each person to submit to the **general will**, which they share in making (see [[socialcontract-generalwill]]).
+- **Thomas Hobbes** (1588–1679), writing during and after the English Civil War, argued in *Leviathan* (1651) that without government humans would live in a **state of nature** that is a war of all against all, and would rationally agree to an absolute sovereign to escape it (see [[hobbes-state-of-nature]]).
+- **John Locke** (1632–1704), in the *Two Treatises of Government* (published 1689), argued that people have natural rights to life, liberty and property, form government by **consent** to protect them, and may resist a government that violates them (see [[locke-on-consent]]).
+- **Jean-Jacques Rousseau** (1712–1778), in the *Discourse on Inequality* (1755) and *The Social Contract* (1762), argued that civilisation had corrupted natural human freedom and that legitimate society requires each person to submit to the **general will**, which they share in making (see [[rousseau-general-will]]).
 - **Immanuel Kant** (1724–1804) reinterpreted the contract as an **idea of reason**: not a historical event but a test — a law is just if a whole people *could* have agreed to it.
 
 ## The core idea
@@ -61,9 +61,9 @@ Modern philosophers distinguish:
 
 - **It never happened**. **David Hume**'s essay "Of the Original Contract" (1748) argued that governments almost always began in conquest or usurpation and that leaving one's country is rarely a real option — like a man carried aboard a ship asleep who "consents" to stay because he can only leave by jumping into the sea.
 - **Hypothetical contracts aren't contracts**. Ronald Dworkin quipped that a hypothetical contract is not merely a pale form of an actual one, but no contract at all; defenders reply the contract is a device for testing fairness.
-- **Who is left out?** **Carole Pateman**'s *The Sexual Contract* (1988) and **Charles W. Mills**'s *The Racial Contract* (1997) argued that the classic contract silently excluded women, enslaved people and colonised peoples (see [[socialcontract-critiques]]).
+- **Who is left out?** **Carole Pateman**'s *The Sexual Contract* (1988) and **Charles W. Mills**'s *The Racial Contract* (1997) argued that the classic contract silently excluded women, enslaved people and colonised peoples (see [[sexual-and-racial-contracts]]).
 - **Communitarians** such as Michael Sandel and Alasdair MacIntyre argue that the theory assumes "unencumbered selves" who exist before their communities.
-- **Anthropology and history**. David Graeber and David Wengrow's *The Dawn of Everything* (2021) challenged both Hobbes's and Rousseau's origin stories, pointing to the varied, experimental political lives of early societies (see [[archaeology-dawn]]).
+- **Anthropology and history**. David Graeber and David Wengrow's *The Dawn of Everything* (2021) challenged both Hobbes's and Rousseau's origin stories, pointing to the varied, experimental political lives of early societies (see [[dawn-of-everything-debate]]).
 
 ## Contracts, treaties and Indigenous nations
 
@@ -81,5 +81,5 @@ The social contract is built into constitutions, bills of rights and the languag
 - [[liberalism]] — Locke's contract of free, rights-bearing individuals and limited government is a founding text of liberalism.
 - [[enlightenment]] — Social contract theory was the Enlightenment's answer to the divine right of kings.
 - [[gametheory]] — Hobbes's state of nature is a many-player prisoner's dilemma that a sovereign solves by changing the payoffs.
-- [[evolutionism-neo]] — Neo-evolutionist accounts of how bands and chiefdoms became states replace contract myths with archaeological evidence.
+- [[neo-evolutionism]] — Neo-evolutionist accounts of how bands and chiefdoms became states replace contract myths with archaeological evidence.
 - [[commons]] — The tragedy of the commons is a small state of nature, solved by enforced rules or, as Ostrom showed, negotiated agreements.

@@ -16,7 +16,7 @@ The serious phase begins with **Augustus Welby Northmore Pugin** (1812–1852), 
 
 ## Ruskin
 
-**John Ruskin**'s *The Seven Lamps of Architecture* (1849) and *The Stones of Venice* (1851–1853) praised the freedom and imperfection of medieval craftsmen, contrasting it with the dehumanising division of labour in factories. This idea fed directly into William Morris and the **Arts and Crafts** movement (see [[modernism-arts-crafts]]).
+**John Ruskin**'s *The Seven Lamps of Architecture* (1849) and *The Stones of Venice* (1851–1853) praised the freedom and imperfection of medieval craftsmen, contrasting it with the dehumanising division of labour in factories. This idea fed directly into William Morris and the **Arts and Crafts** movement (see [[arts-and-crafts]]).
 
 ## A global style
 

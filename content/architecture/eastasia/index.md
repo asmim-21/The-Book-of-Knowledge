@@ -10,10 +10,10 @@ While the Mediterranean world built its monuments in stone, the great architectu
 
 - **Early China.** Archaeology shows rammed-earth (*hangtu*) platforms and timber halls from the Shang and Zhou periods. The *Kaogong ji* ("Record of Trades"), a text included in the *Rites of Zhou* (*Zhouli*), describes an ideal royal capital as a square with three gates on each side, nine north–south and nine east–west avenues, an ancestral temple on one side and altars of soil and grain on the other.
 - **Han to Tang (206 BCE – 907 CE).** Han tomb models in clay show multi-storey towers with bracketed eaves. The Tang capital **Chang'an** (modern Xi'an) was laid out on an immense grid with walled wards, and its plan was copied at **Heijo-kyo** (Nara, 710) and **Heian-kyo** (Kyoto, 794) in Japan. The oldest surviving Chinese timber buildings are Tang: the main hall of **Nanchan Temple** (782) and the East Hall of **Foguang Temple** (857) on Mount Wutai.
-- **Song and Liao (10th–13th centuries).** The government manual *Yingzao fashi* (1103), compiled by **Li Jie**, standardised construction around a modular unit (see [[eastasia-yingzao]]). The Liao-dynasty **Sakyamuni Pagoda** at Fogong Temple, Yingxian (1056), about 67 metres tall, is the tallest surviving pre-modern timber tower in the world.
+- **Song and Liao (10th–13th centuries).** The government manual *Yingzao fashi* (1103), compiled by **Li Jie**, standardised construction around a modular unit (see [[yingzao-fashi]]). The Liao-dynasty **Sakyamuni Pagoda** at Fogong Temple, Yingxian (1056), about 67 metres tall, is the tallest surviving pre-modern timber tower in the world.
 - **Ming and Qing (1368–1912).** The **Forbidden City** in Beijing (built 1406–1420 under the Yongle Emperor) is the supreme example of the courtyard palace on a north–south axis. The **Temple of Heaven** (15th century, rebuilt in the 19th) translates cosmology into circles and squares: round for heaven, square for earth.
 - **Korea.** The Korean **hanok** house combines timber frames, tile or thatch roofs and *ondol* underfloor heating; royal palaces such as **Gyeongbokgung** in Seoul follow Chinese axial planning adapted to mountainous sites.
-- **Japan.** Buddhism arrived from Korea and China in the 6th century, bringing continental temple building. **Horyu-ji** near Nara contains some of the world's oldest surviving wooden buildings (late 7th century). **Todai-ji**'s Great Buddha Hall (rebuilt 1709) is among the largest timber buildings ever made. Alongside imported forms, Japan kept indigenous **Shinto** shrine types such as those at **Ise** (see [[eastasia-ise]]) and developed refined domestic styles — the **shoin** reception room, the rustic **sukiya** style, and the tea house perfected by the tea master **Sen no Rikyu** (1522–1591), whose two-mat *Taian* room survives. The **Katsura Imperial Villa** in Kyoto (17th century) became famous worldwide after the German architect **Bruno Taut** praised it in the 1930s.
+- **Japan.** Buddhism arrived from Korea and China in the 6th century, bringing continental temple building. **Horyu-ji** near Nara contains some of the world's oldest surviving wooden buildings (late 7th century). **Todai-ji**'s Great Buddha Hall (rebuilt 1709) is among the largest timber buildings ever made. Alongside imported forms, Japan kept indigenous **Shinto** shrine types such as those at **Ise** (see [[ise-jingu]]) and developed refined domestic styles — the **shoin** reception room, the rustic **sukiya** style, and the tea house perfected by the tea master **Sen no Rikyu** (1522–1591), whose two-mat *Taian* room survives. The **Katsura Imperial Villa** in Kyoto (17th century) became famous worldwide after the German architect **Bruno Taut** praised it in the 1930s.
 
 ## The core idea
 
@@ -25,11 +25,11 @@ Three principles organise the tradition.
 
 ## How it works
 
-The technical heart of the system is the **dougong** bracket set: interlocking wooden blocks (*dou*) and arms (*gong*) stacked on top of columns that carry the eaves far out beyond the walls, spreading load and protecting timber walls from rain (see [[eastasia-dougong]]). Joints are made with **mortise-and-tenon** connections, often without nails or glue, so frames can flex in earthquakes and can be dismantled for repair. Columns sometimes lean slightly inwards and rise slightly towards the corners — refinements recorded in the Song manual — giving stability and a lively profile.
+The technical heart of the system is the **dougong** bracket set: interlocking wooden blocks (*dou*) and arms (*gong*) stacked on top of columns that carry the eaves far out beyond the walls, spreading load and protecting timber walls from rain (see [[dougong-bracket-sets]]). Joints are made with **mortise-and-tenon** connections, often without nails or glue, so frames can flex in earthquakes and can be dismantled for repair. Columns sometimes lean slightly inwards and rise slightly towards the corners — refinements recorded in the Song manual — giving stability and a lively profile.
 
 Design was **modular**. In the *Yingzao fashi*, every dimension derives from the cross-section of a standard bracket arm, the *cai*, issued in eight grades according to the building's rank. Japanese carpenters used the *kiwari* system of proportional rules and, in houses, the **tatami** mat (roughly 1.8 by 0.9 metres) as a module for rooms. Carpentry knowledge passed down through guilds and family lineages; Japanese master carpenters (*miyadaiku*) still train for years in temple joinery.
 
-Siting was considered as carefully as building. **Fengshui** (*kanyu*) guided the choice and orientation of capitals, tombs, temples and houses, favouring sites with protective hills behind and water in front (see [[eastasia-fengshui]]).
+Siting was considered as carefully as building. **Fengshui** (*kanyu*) guided the choice and orientation of capitals, tombs, temples and houses, favouring sites with protective hills behind and water in front (see [[fengshui-architecture]]).
 
 ## Key examples
 
@@ -68,7 +68,7 @@ East Asian timber building deeply influenced modern architecture. Frank Lloyd Wr
 
 - [[taoism]] — Fengshui, the balance of yin and yang and harmony with landscape shape East Asian siting and garden design.
 - [[buddhism]] — Buddhism brought the pagoda and the monastic hall to China, Korea and Japan.
-- [[temple-stupa]] — The East Asian pagoda descends from the Indian stupa, with the umbrella-mast grown into a multi-storey tower.
-- [[classical-vitruvius]] — Vitruvius and Li Jie both wrote state-sponsored manuals that fixed proportion through a modular unit.
+- [[stupa]] — The East Asian pagoda descends from the Indian stupa, with the umbrella-mast grown into a multi-storey tower.
+- [[vitruvius]] — Vitruvius and Li Jie both wrote state-sponsored manuals that fixed proportion through a modular unit.
 - [[ecology]] — Timber construction, repair and shrine forests tie this architecture closely to the management of living ecosystems.
-- [[postcolonial-orientalism]] — Western admiration of Japanese and Chinese building often reflected Orientalist projection as much as understanding.
+- [[said-orientalism]] — Western admiration of Japanese and Chinese building often reflected Orientalist projection as much as understanding.

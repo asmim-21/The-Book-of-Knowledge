@@ -60,6 +60,6 @@ Islamic occult sciences shaped the art of the Islamic world — talismanic shirt
 - [[islamicgolden]] — The occult sciences flourished within the translation movement and scholarly culture of the Islamic Golden Age.
 - [[mysticism]] — Sufi masters such as al-Būnī treated the science of letters as part of the mystical path to God.
 - [[hermeticism]] — Islamic authors made Hermes a prophet and preserved Hermetic texts, including the Emerald Tablet.
-- [[african-geomancy]] — Sand-cutting geomancy travelled from the Arabic world into West Africa and Madagascar.
+- [[sand-geomancy]] — Sand-cutting geomancy travelled from the Arabic world into West Africa and Madagascar.
 - [[mathematics]] — Islamic letter-masters developed sophisticated constructions of magic squares.
 - [[kabbalah]] — Islamic letter science and Jewish Kabbalah developed in neighbouring worlds and share many techniques.

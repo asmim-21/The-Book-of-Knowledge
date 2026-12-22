@@ -71,5 +71,5 @@ Chinese legal history is essential to understanding modern East Asia: the emphas
 - [[axial]] — Legalism and Confucianism arose in China's Axial Age alongside the Hundred Schools of Thought.
 - [[realism]] — Han Fei's view of rulers, ministers and self-interest anticipates Machiavelli and Hobbes.
 - [[behaviorism]] — Legalism's reliance on fixed rewards and punishments to shape conduct parallels behaviourist conditioning.
-- [[aristotle-virtue]] — Confucian government by virtue and ritual can be compared with Aristotle's view that law should habituate citizens to virtue.
+- [[eudaimonia]] — Confucian government by virtue and ritual can be compared with Aristotle's view that law should habituate citizens to virtue.
 - [[roman]] — The Tang Code and Justinian's compilation each founded a regional legal family that lasted over a thousand years.

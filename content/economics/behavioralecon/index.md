@@ -22,7 +22,7 @@ In 1953 the French economist **Maurice Allais** (later a Nobel laureate, 1988) p
 
 ### Simon and bounded rationality
 
-**Herbert Simon** (1916–2001), a Carnegie Mellon polymath who also helped found [[ai|artificial intelligence]], argued from 1955 that real decision-makers, short of information, time and computing power, practise **bounded rationality** and **satisfice** — settle for the first option that is good enough — rather than optimise (see [[econ-behav-bounded]]). He won the Nobel in 1978.
+**Herbert Simon** (1916–2001), a Carnegie Mellon polymath who also helped found [[ai|artificial intelligence]], argued from 1955 that real decision-makers, short of information, time and computing power, practise **bounded rationality** and **satisfice** — settle for the first option that is good enough — rather than optimise (see [[bounded-rationality]]). He won the Nobel in 1978.
 
 ## Kahneman and Tversky
 
@@ -32,7 +32,7 @@ Kahneman and Tversky began working together at the Hebrew University of Jerusale
 - **Availability** — judging frequency by how easily examples come to mind, so vivid plane crashes feel commoner than they are.
 - **Anchoring and adjustment** — starting from an initial number, even a random one, and adjusting too little.
 
-Their 1979 *Econometrica* paper, "Prospect Theory: An Analysis of Decision under Risk", became one of the most cited papers in economics. It replaced expected utility with a descriptive theory in which people judge outcomes as **gains and losses relative to a reference point**, are **loss averse**, and **overweight small probabilities** (see [[econ-behav-prospect]]). They also showed **framing effects**: in the "Asian disease" problem (1981), the same programme described as saving 200 out of 600 lives or as letting 400 die produces opposite majority choices. Kahneman later popularised the distinction between fast, intuitive **System 1** and slow, deliberate **System 2** in *Thinking, Fast and Slow* (2011). He died in 2024.
+Their 1979 *Econometrica* paper, "Prospect Theory: An Analysis of Decision under Risk", became one of the most cited papers in economics. It replaced expected utility with a descriptive theory in which people judge outcomes as **gains and losses relative to a reference point**, are **loss averse**, and **overweight small probabilities** (see [[prospect-theory]]). They also showed **framing effects**: in the "Asian disease" problem (1981), the same programme described as saving 200 out of 600 lives or as letting 400 die produces opposite majority choices. Kahneman later popularised the distinction between fast, intuitive **System 1** and slow, deliberate **System 2** in *Thinking, Fast and Slow* (2011). He died in 2024.
 
 ## Thaler and the anomalies
 
@@ -46,7 +46,7 @@ The **ultimatum game** (Werner Güth and colleagues, 1982) cuts the other way. A
 
 ## From theory to policy
 
-In *Nudge* (2008), Thaler and the legal scholar **Cass Sunstein** argued for **libertarian paternalism**: designing **choice architecture** so that people are steered towards better choices while remaining free to choose otherwise (see [[econ-behav-nudge]]). Their headline example was **automatic enrolment** in pensions, which exploits inertia and the power of **defaults**. Present bias — our tendency to overvalue the now — explains why such defaults matter so much (see [[econ-behav-present]]).
+In *Nudge* (2008), Thaler and the legal scholar **Cass Sunstein** argued for **libertarian paternalism**: designing **choice architecture** so that people are steered towards better choices while remaining free to choose otherwise (see [[nudges]]). Their headline example was **automatic enrolment** in pensions, which exploits inertia and the power of **defaults**. Present bias — our tendency to overvalue the now — explains why such defaults matter so much (see [[present-bias]]).
 
 Governments listened. In 2010 the UK Cabinet Office created the **Behavioural Insights Team**, led by the psychologist David Halpern, quickly nicknamed the "Nudge Unit"; early wins included rewording tax-reminder letters to say that most people in your area had already paid. It was spun out as a company in 2014. The United States formalised its own team by executive order in 2015, and similar units appeared in Australia, Singapore, India and the World Bank.
 
@@ -77,7 +77,7 @@ Behavioural economics has changed what economists consider legitimate evidence a
 
 - [[supplydemand]] — Behavioural economics defines itself against the rational, maximising agent of neoclassical theory.
 - [[invisiblehand]] — Adam Smith's *Theory of Moral Sentiments* anticipated loss aversion, self-command and fairness long before the field existed.
-- [[econ-sd-marginal]] — Bernoulli's diminishing marginal utility, the basis of expected utility, is the baseline prospect theory modifies.
+- [[marginal-utility]] — Bernoulli's diminishing marginal utility, the basis of expected utility, is the baseline prospect theory modifies.
 - [[psychology]] — The field imported experimental psychology's methods and findings into economics.
 - [[cognitive]] — Heuristics, System 1 and System 2, and limited attention are cognitive-science ideas applied to money.
 - [[probability]] — Kahneman and Tversky showed people systematically misjudge probabilities and overweight rare events.

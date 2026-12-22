@@ -29,10 +29,10 @@ content/
     stoicism.md               ← an idea inside the subject
     plato/                    ← an idea that has concepts inside it…
       index.md                ←   …the idea's own page
-      plato-cave.md           ←   a concept inside the idea
+      allegory-of-the-cave.md ←   a concept inside the idea
 ```
 
-- **The file name is the page's name**, used for links and URLs: `stoicism.md` → `/philosophy/stoicism/` and `[[stoicism]]`. Use lowercase letters, numbers and dashes. Names must be unique across the whole book.
+- **The file name is the page's name**, used for links and URLs: `stoicism.md` → `/philosophy/stoicism/` and `[[stoicism]]`. Use lowercase letters, numbers and dashes. Names must be unique across the whole book. Name a page after what it is, from its title, not its parent: `electrochemistry.md`, not `ab-electrochem.md`. Only when two pages would share a name, add a word that tells them apart (`galileo-telescope`, `galileo-affair`).
 - Subjects are listed alphabetically by title; on the map they sit in `order`. Ideas and concepts follow their own `order` if they have one, otherwise they're alphabetical.
 
 ## Writing a page

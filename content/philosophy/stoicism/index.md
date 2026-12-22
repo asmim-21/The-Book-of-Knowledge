@@ -29,13 +29,13 @@ The texts most people read today come from the Roman imperial era:
 
 The Stoics divided philosophy into three parts — **logic**, **physics** and **ethics** — and compared them to an egg (shell, white, yolk), an orchard (wall, trees, fruit) or a living creature (bones, flesh, soul). All three serve one goal: to live in agreement with nature.
 
-- **Physics**: the universe is a single living, rational whole, pervaded by **logos** (reason) and **pneuma** (a fiery breath). God is not outside nature but is nature's rational order. Everything happens by **fate**, a chain of causes (see [[stoicism-logos]]).
+- **Physics**: the universe is a single living, rational whole, pervaded by **logos** (reason) and **pneuma** (a fiery breath). God is not outside nature but is nature's rational order. Everything happens by **fate**, a chain of causes (see [[logos]]).
 - **Logic**: the Stoics developed an early **propositional logic**, with inference rules such as "if the first, then the second; the first; therefore the second", and a theory of knowledge based on **kataleptic impressions** — impressions so clear that they compel assent.
 - **Ethics**: only virtue is good, only vice is bad. Everything else — health, wealth, reputation, even life itself — is **indifferent** to happiness, though some indifferents are naturally "preferred" (health) and others "dispreferred" (sickness).
 
 ## How it works in practice
 
-The Stoic sage is someone whose judgments are entirely correct, and who is therefore free from destructive **passions** — fear, distress, craving and excessive pleasure — which the Stoics analysed as mistaken judgments about what is good or bad (see [[stoicism-passions]]). Since our judgments are the one thing fully in our power, Epictetus opened the *Enchiridion* with the **dichotomy of control**: some things are up to us, others are not (see [[stoicism-control]]). Peace comes from investing our sense of good only in what is up to us — our choices, intentions and character.
+The Stoic sage is someone whose judgments are entirely correct, and who is therefore free from destructive **passions** — fear, distress, craving and excessive pleasure — which the Stoics analysed as mistaken judgments about what is good or bad (see [[passions]]). Since our judgments are the one thing fully in our power, Epictetus opened the *Enchiridion* with the **dichotomy of control**: some things are up to us, others are not (see [[dichotomy-of-control]]). Peace comes from investing our sense of good only in what is up to us — our choices, intentions and character.
 
 The four **cardinal virtues** are:
 
@@ -52,7 +52,7 @@ For the Stoics these virtues are a single unified state: to have one truly is to
 - **The archer**. Cicero reports the Stoic image of an archer who does everything in her power to shoot well; whether the arrow hits depends partly on the wind. Her goal is to shoot well, not to hit.
 - **The dog tied to a cart**. An image attributed to Zeno and Chrysippus: a dog tied to a moving cart can trot along willingly or be dragged; either way it goes where the cart goes. Wisdom is to follow fate willingly.
 - **Oikeiōsis and cosmopolitanism**. Humans naturally care for themselves, then family, then wider circles. The Stoic **Hierocles** pictured concentric circles and urged us to draw the outer circles inward, treating all humans as kin and the world as one city, a **cosmopolis**. This fed directly into the idea of a universal [[naturallaw]].
-- **Spiritual exercises**. Practices such as imagining misfortunes in advance, reviewing one's day each evening, and the "view from above" train judgment (see [[stoicism-exercises]]).
+- **Spiritual exercises**. Practices such as imagining misfortunes in advance, reviewing one's day each evening, and the "view from above" train judgment (see [[stoic-spiritual-exercises]]).
 
 ## Key terms
 

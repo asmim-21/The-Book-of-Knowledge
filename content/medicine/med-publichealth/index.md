@@ -77,4 +77,4 @@ Public health decides more lives than any hospital. Its current frontiers includ
 - [[conflict]] — Virchow's and Marmot's emphasis on poverty and power as causes of disease echoes conflict theories of society.
 - [[probability]] — Epidemiology turns patterns of chance across populations into evidence about causes.
 - [[humanrights]] — The WHO constitution and later human-rights treaties recognise the highest attainable standard of health as a right.
-- [[postcolonial-indigenous]] — Indigenous health gaps reflect the lasting effects of colonisation, and Indigenous-led health services are central to closing them.
+- [[decolonising-methodologies]] — Indigenous health gaps reflect the lasting effects of colonisation, and Indigenous-led health services are central to closing them.

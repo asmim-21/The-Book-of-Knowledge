@@ -27,6 +27,6 @@ Design a water pump for a village well. Clarification reveals constraints: no el
 
 ## Threads
 
-- [[massprod-interchangeable]] — Detail design specifies tolerances so parts made in different places will fit, the legacy of interchangeable manufacture.
+- [[interchangeable-parts]] — Detail design specifies tolerances so parts made in different places will fit, the legacy of interchangeable manufacture.
 - [[cognitive]] — Studies of how designers sketch, recall analogies and fixate on early ideas draw on cognitive psychology.
 - [[philsci]] — Design's cycle of conjecture and test resembles the hypothetico-deductive method of science, aimed at artefacts instead of theories.

@@ -29,7 +29,7 @@ Humanistic geography borrowed its methods from philosophy, the humanities and an
 - **Existentialism** — the question of **authenticity**: do we relate to places in a genuine, committed way, or through clichés and conventions? See [[existentialism]].
 - **Hermeneutics and literary analysis** — reading novels, poems, paintings, diaries and travel writing as evidence of how places are felt. Thomas Hardy's Wessex, Joyce's Dublin and Wordsworth's Lake District became geographical sources.
 - **Ethnography and interviews** — long, qualitative conversations with residents, borrowing the participant observation of anthropology (see [[fieldwork]]).
-- **Mental mapping** — asking people to sketch or rank places, showing how perception differs from the map (see [[place-mentalmaps]]).
+- **Mental mapping** — asking people to sketch or rank places, showing how perception differs from the map (see [[mental-maps]]).
 
 ## Key arguments and examples
 
@@ -37,11 +37,11 @@ Humanistic geography borrowed its methods from philosophy, the humanities and an
 
 **Sacred places** show place-making at its most intense. Mecca, Jerusalem, Varanasi, Uluru and Mount Kailash are not simply locations but centres around which entire cosmologies are organised. The historian of religion **Mircea Eliade** described how a hierophany — a manifestation of the sacred — breaks the homogeneity of space and founds a world. Humanistic geographers adopted this idea (see [[sacred]]).
 
-**Indigenous geographies** offer some of the richest understandings of place. For Aboriginal and Torres Strait Islander peoples, **Country** is not scenery or property but a living, relational whole of land, sea, sky, kin, law and ancestral beings, mapped through **songlines** (see [[place-country]]).
+**Indigenous geographies** offer some of the richest understandings of place. For Aboriginal and Torres Strait Islander peoples, **Country** is not scenery or property but a living, relational whole of land, sea, sky, kin, law and ancestral beings, mapped through **songlines** (see [[country-and-songlines]]).
 
-**Placelessness** is the threat. Relph argued that mass production, mass media and the tourist industry were producing landscapes of sameness — motorway service stations, identical suburbs, airports — that discourage deep attachment (see [[place-placelessness]]).
+**Placelessness** is the threat. Relph argued that mass production, mass media and the tourist industry were producing landscapes of sameness — motorway service stations, identical suburbs, airports — that discourage deep attachment (see [[placelessness]]).
 
-**Topophilia** and its opposite, **topophobia**, name the positive and negative emotional bonds between people and places (see [[place-topophilia]]). Tuan's *Landscapes of Fear* (1979) explored how forests, cities, darkness and disease have frightened people across history.
+**Topophilia** and its opposite, **topophobia**, name the positive and negative emotional bonds between people and places (see [[topophilia]]). Tuan's *Landscapes of Fear* (1979) explored how forests, cities, darkness and disease have frightened people across history.
 
 **Time geography** contributed the image of each life as a path through a space-time "prism", constrained by **capability constraints** (we must sleep and eat), **coupling constraints** (we must meet others at particular times and places) and **authority constraints** (rules about who may be where). Feminist geographers later used Hägerstrand's diagrams to show how childcare and transport shaped women's daily possibilities.
 
@@ -63,7 +63,7 @@ Humanistic geography borrowed its methods from philosophy, the humanities and an
 - **Too subjective.** Spatial scientists objected that humanistic geography offered impressions rather than testable knowledge, and that its insights could not be generalised.
 - **Blind to power.** Marxist and radical geographers (see [[radical]]) argued that the focus on individual experience ignored how capital, the state, race and class produce places in the first place — the slum dweller's "sense of place" is shaped by landlords and planners.
 - **Universalising and masculinist.** In *Feminism and Geography* (1993), **Gillian Rose** argued that humanistic geography's idealised "home" assumed a male subject for whom home was a refuge, ignoring domestic labour and domestic violence. Its "we" was often white, Western and middle class.
-- **Essentialism and exclusion.** A strong sense of place can become defensive and exclusionary — rooted in claims about who truly belongs. **Doreen Massey** answered with a "progressive" or "global" sense of place, open to flows and connections (see [[radical-powergeometry]]).
+- **Essentialism and exclusion.** A strong sense of place can become defensive and exclusionary — rooted in claims about who truly belongs. **Doreen Massey** answered with a "progressive" or "global" sense of place, open to flows and connections (see [[power-geometry]]).
 
 Defenders reply that taking experience seriously is itself a political act, because planners and economists routinely ignore what places mean to the people who live in them.
 
@@ -79,4 +79,4 @@ Humanistic geography changed the discipline permanently. The "cultural turn" of 
 - [[existentialism]] — The humanistic ideal of authentic belonging to place comes straight from existentialist thought.
 - [[humanistic]] — Humanistic geography and humanistic psychology share a 1960s–70s revolt against behaviourist, mechanistic pictures of the person.
 - [[sacred]] — Eliade's account of sacred space shaped how geographers understood pilgrimage sites and holy places.
-- [[postcolonial-indigenous]] — Indigenous understandings of land as kin and law have deepened and challenged Western ideas of place.
+- [[decolonising-methodologies]] — Indigenous understandings of land as kin and law have deepened and challenged Western ideas of place.

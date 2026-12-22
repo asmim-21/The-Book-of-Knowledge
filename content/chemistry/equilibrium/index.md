@@ -23,9 +23,9 @@ The story runs through the nineteenth century and across Europe and America.
 
 Most reactions are **reversible**. Reactants turn into products, but products also turn back into reactants. At first the forward reaction dominates; as products build up, the reverse reaction speeds up; eventually the two rates are equal. Nothing visible changes any more, but at the molecular level reactions are still happening furiously in both directions. This is **dynamic equilibrium**.
 
-The position of that balance can be summarised by a single number, the **equilibrium constant**, *K*. For a reaction aA + bB ⇌ cC + dD, *K* is the ratio of product concentrations to reactant concentrations, each raised to the power of its coefficient in the balanced equation. A huge *K* (say 10⁴⁰) means the reaction effectively goes to completion; a tiny *K* means barely any product forms. See [[eq-massaction]].
+The position of that balance can be summarised by a single number, the **equilibrium constant**, *K*. For a reaction aA + bB ⇌ cC + dD, *K* is the ratio of product concentrations to reactant concentrations, each raised to the power of its coefficient in the balanced equation. A huge *K* (say 10⁴⁰) means the reaction effectively goes to completion; a tiny *K* means barely any product forms. See [[law-of-mass-action]].
 
-Thermodynamics explains what sets *K*. Every reaction has a change in **Gibbs free energy**, ΔG, which combines two tendencies: the drive to release energy (lower **enthalpy**, H) and the drive to spread energy and matter out (higher **entropy**, S). Gibbs's relation **ΔG = ΔH − TΔS** says that a reaction is spontaneous if ΔG is negative. And the standard free-energy change fixes the equilibrium constant through **ΔG° = −RT ln K**. Energy and entropy, in other words, decide where the balance lies. See [[eq-gibbs]].
+Thermodynamics explains what sets *K*. Every reaction has a change in **Gibbs free energy**, ΔG, which combines two tendencies: the drive to release energy (lower **enthalpy**, H) and the drive to spread energy and matter out (higher **entropy**, S). Gibbs's relation **ΔG = ΔH − TΔS** says that a reaction is spontaneous if ΔG is negative. And the standard free-energy change fixes the equilibrium constant through **ΔG° = −RT ln K**. Energy and entropy, in other words, decide where the balance lies. See [[gibbs-free-energy]].
 
 ## How it works
 
@@ -41,7 +41,7 @@ Diamond turning into graphite has a negative ΔG at room temperature, so thermod
 
 ### Shifting the balance
 
-Because *K* is fixed at a given temperature, chemists can push an equilibrium by changing conditions. **Le Chatelier's principle** gives the rule of thumb: a system at equilibrium responds to a disturbance in the way that partly undoes it. Add more reactant and more product forms; remove product and the reaction keeps running; raise the pressure on a gas reaction and it shifts towards the side with fewer gas molecules. Temperature is special: it changes *K* itself, favouring the heat-absorbing (**endothermic**) direction when warmed. See [[eq-lechatelier]].
+Because *K* is fixed at a given temperature, chemists can push an equilibrium by changing conditions. **Le Chatelier's principle** gives the rule of thumb: a system at equilibrium responds to a disturbance in the way that partly undoes it. Add more reactant and more product forms; remove product and the reaction keeps running; raise the pressure on a gas reaction and it shifts towards the side with fewer gas molecules. Temperature is special: it changes *K* itself, favouring the heat-absorbing (**endothermic**) direction when warmed. See [[le-chatelier-principle]].
 
 ### Phases and the phase rule
 
@@ -49,10 +49,10 @@ Gibbs extended equilibrium thinking beyond single reactions to whole systems of 
 
 ## Key arguments and examples
 
-- **The Haber–Bosch process.** Nitrogen and hydrogen form ammonia (N₂ + 3H₂ ⇌ 2NH₃). The reaction releases heat, so low temperature favours ammonia — but at low temperature it is too slow. High pressure favours ammonia because four gas molecules become two. The industrial compromise (roughly 400–500 °C, hundreds of atmospheres, an iron catalyst, recycling of unreacted gas) is textbook equilibrium reasoning. See [[eq-haber]].
+- **The Haber–Bosch process.** Nitrogen and hydrogen form ammonia (N₂ + 3H₂ ⇌ 2NH₃). The reaction releases heat, so low temperature favours ammonia — but at low temperature it is too slow. High pressure favours ammonia because four gas molecules become two. The industrial compromise (roughly 400–500 °C, hundreds of atmospheres, an iron catalyst, recycling of unreacted gas) is textbook equilibrium reasoning. See [[haber-bosch-process]].
 - **Blood and buffers.** Human blood is held near pH 7.4 by the carbonic acid–bicarbonate equilibrium. Breathe faster and you remove carbon dioxide, shifting the equilibrium and raising the pH — the physiology of hyperventilation is Le Chatelier in action.
 - **Ocean acidification.** As the oceans absorb extra carbon dioxide, the equilibria linking dissolved CO₂, carbonic acid, bicarbonate and carbonate shift, lowering pH and reducing the carbonate that corals and shellfish need to build their skeletons.
-- **Batteries.** The voltage of a cell is directly tied to ΔG by ΔG = −nFE; a flat battery is one whose chemistry has reached equilibrium (see [[ab-electrochem]]).
+- **Batteries.** The voltage of a cell is directly tied to ΔG by ΔG = −nFE; a flat battery is one whose chemistry has reached equilibrium (see [[electrochemistry]]).
 - **Life itself** runs far from equilibrium. Cells couple energetically "uphill" reactions to "downhill" ones, chiefly the breakdown of ATP, so that the overall ΔG is negative. A living thing at full equilibrium is dead.
 
 ## Key terms

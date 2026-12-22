@@ -18,7 +18,7 @@ Structuralists had treated a language as an inventory of units. Chomsky asked a 
 
 His famous example, *Colorless green ideas sleep furiously*, is nonsense yet clearly grammatical, while *Furiously sleep ideas green colorless* is not. Grammaticality is therefore independent of meaning and of statistical familiarity: speakers know structure, not just probable word sequences.
 
-Next came the argument that children could not learn such a grammar from experience alone. The input is limited, noisy and lacks negative evidence (children are rarely told which sentences are impossible), yet every child converges on the same intricate system in a few years. This **poverty of the stimulus** argument ([[lang-chomsky-poverty]]) implies that much of the grammar is innate. UG is not a particular language, but the initial state of the language faculty — what Chomsky sometimes called a **language acquisition device** (LAD).
+Next came the argument that children could not learn such a grammar from experience alone. The input is limited, noisy and lacks negative evidence (children are rarely told which sentences are impossible), yet every child converges on the same intricate system in a few years. This **poverty of the stimulus** argument ([[poverty-of-the-stimulus]]) implies that much of the grammar is innate. UG is not a particular language, but the initial state of the language faculty — what Chomsky sometimes called a **language acquisition device** (LAD).
 
 ## How it works
 
@@ -42,16 +42,16 @@ If the language faculty is biological, it must have evolved. Chomsky has suggest
 - **Generative grammar** — an explicit system of rules or operations that generates the sentences of a language.
 - **Competence** — a speaker's tacit knowledge of their language.
 - **Performance** — actual language use, affected by memory limits and distractions.
-- **Deep structure / surface structure** — the underlying and the spoken forms of a sentence in 1960s transformational grammar ([[lang-chomsky-deepstructure]]).
+- **Deep structure / surface structure** — the underlying and the spoken forms of a sentence in 1960s transformational grammar ([[deep-structure]]).
 - **Transformation** — a rule mapping one structure onto another, such as forming a question.
 - **I-language / E-language** — language as an internal mental system versus language as external collections of utterances.
 - **Recursion** — embedding a structure within one of the same type.
 - **Merge** — the basic combinatory operation of the Minimalist Program.
-- **Chomsky hierarchy** — a ranking of formal grammars by power ([[lang-chomsky-hierarchy]]).
+- **Chomsky hierarchy** — a ranking of formal grammars by power ([[chomsky-hierarchy]]).
 
 ## Criticisms and debates
 
-UG has been attacked on empirical, methodological and theoretical grounds ([[lang-chomsky-critics]]). **Usage-based** theorists such as Michael Tomasello argue that children build grammar gradually from concrete patterns using general cognitive skills — pattern-finding and reading others' intentions. **Daniel Everett** claimed in 2005 that **Pirahã**, an Amazonian language, lacks recursive embedding, which would contradict the claim that recursion is universal; his analysis is disputed by other linguists. Nicholas Evans and Stephen Levinson (2009) argued that languages vary so radically that almost no proposed universal survives scrutiny. Critics also note that the theory has changed so often that its predictions are hard to pin down, and that acceptability judgements by linguists themselves are a fragile data source.
+UG has been attacked on empirical, methodological and theoretical grounds ([[case-against-universal-grammar]]). **Usage-based** theorists such as Michael Tomasello argue that children build grammar gradually from concrete patterns using general cognitive skills — pattern-finding and reading others' intentions. **Daniel Everett** claimed in 2005 that **Pirahã**, an Amazonian language, lacks recursive embedding, which would contradict the claim that recursion is universal; his analysis is disputed by other linguists. Nicholas Evans and Stephen Levinson (2009) argued that languages vary so radically that almost no proposed universal survives scrutiny. Critics also note that the theory has changed so often that its predictions are hard to pin down, and that acceptability judgements by linguists themselves are a fragile data source.
 
 Supporters reply that the variation lies on the surface, that critics misunderstand UG as a claim about shared surface features, and that no learning model has yet shown how children acquire the subtle constraints all speakers share.
 
@@ -66,7 +66,7 @@ The rise of **large language models** has reopened the debate. Models trained on
 - [[behaviorism]] — Chomsky argued children learn language too fast for conditioning alone.
 - [[turing]] — The Chomsky hierarchy of grammars is used to design programming languages.
 - [[rationalism]] — Chomsky claimed Descartes as an ancestor: the mind brings innate structure to experience.
-- [[empiricism-tabularasa]] — Universal grammar is a direct challenge to the idea that the mind starts as a blank slate.
+- [[tabula-rasa]] — Universal grammar is a direct challenge to the idea that the mind starts as a blank slate.
 - [[llm]] — Language models learning grammar from data alone have reopened the innateness debate.
 - [[evolution]] — How a uniquely human language faculty could have evolved remains a major open question.
 - [[saussure]] — Chomsky replaced Saussure's social inventory of signs with a generative grammar in each mind.

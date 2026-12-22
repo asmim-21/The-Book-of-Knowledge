@@ -33,13 +33,13 @@ Preservation more broadly rests on one principle: **microbes need water, food, a
 
 Several microbial pathways underpin the world's ferments:
 
-- **Alcoholic fermentation** — yeasts, mainly *Saccharomyces cerevisiae*, convert sugars into ethanol and carbon dioxide. This raises bread and makes beer, wine, cider and mead; see [[fermentation-yeast]].
-- **Lactic acid fermentation** — lactic acid bacteria convert sugars into lactic acid, souring and preserving vegetables, milk, meat and doughs; see [[fermentation-lactic]].
-- **Mould fermentation** — filamentous fungi such as *Aspergillus oryzae* (koji) or *Rhizopus* (tempeh) secrete enzymes that digest starch and protein; see [[fermentation-koji]].
+- **Alcoholic fermentation** — yeasts, mainly *Saccharomyces cerevisiae*, convert sugars into ethanol and carbon dioxide. This raises bread and makes beer, wine, cider and mead; see [[yeast]].
+- **Lactic acid fermentation** — lactic acid bacteria convert sugars into lactic acid, souring and preserving vegetables, milk, meat and doughs; see [[lactic-acid-fermentation]].
+- **Mould fermentation** — filamentous fungi such as *Aspergillus oryzae* (koji) or *Rhizopus* (tempeh) secrete enzymes that digest starch and protein; see [[koji]].
 - **Acetic fermentation** — *Acetobacter* bacteria oxidise alcohol into acetic acid, making vinegar and contributing to kombucha.
 - **Alkaline fermentation** — bacteria such as *Bacillus subtilis* break down protein-rich seeds, releasing ammonia: Japanese **nattō**, West African **dawadawa** (from locust beans) and Himalayan **kinema**.
 
-Non-microbial preservation uses physics and chemistry; see [[fermentation-preservation]]:
+Non-microbial preservation uses physics and chemistry; see [[salting]]:
 
 - **Water activity** (a<sub>w</sub>) — drying, salting and sugaring bind or remove water so microbes cannot use it.
 - **Acidity** — below about pH 4.6 the deadly *Clostridium botulinum* cannot grow, which is why pickles and acidified foods are safer to store.
@@ -86,6 +86,6 @@ Fermentation is one of humanity's oldest **biotechnologies**, and modern biotech
 - [[germtheory]] — Pasteur's work on fermentation and spoilage helped found the germ theory of disease.
 - [[chemistry]] — Buchner's cell-free fermentation launched biochemistry and the study of enzymes.
 - [[ecology]] — A ferment is a miniature ecosystem in which microbial species compete, cooperate and succeed one another.
-- [[archaeology-neolithic]] — Brewing and baking grew up alongside the first farming villages, and some argue beer helped drive cereal cultivation.
+- [[neolithic-revolution]] — Brewing and baking grew up alongside the first farming villages, and some argue beer helped drive cereal cultivation.
 - [[industrial]] — Canning, refrigeration and the cold chain were products of industrialisation that fed its growing cities.
 - [[systems]] — Preservation and the cold chain determine how much food is lost between farm and plate.

@@ -10,13 +10,13 @@ order: 5
 
 - **François Pierre de La Varenne** (1615–1678) published *Le Cuisinier françois* (1651), often treated as the founding text of French cuisine. It moved away from the heavily spiced, sweet-and-sour medieval style towards dishes that tasted of their main ingredient, and gave recipes for the **roux**, the **bouquet garni** and reduced stocks.
 - In the eighteenth century, cooks such as **François Massialot** and **Menon** spread the "new cuisine" (*nouvelle cuisine* — the phrase was used then too) of the aristocratic household.
-- Around **1766**, the Parisian entrepreneur **Mathurin Roze de Chantoiseau** opened one of the first establishments selling restorative broths, or *restaurants*, at individual tables, with a menu and set prices (see [[gastronomy-restaurant]]). By the 1780s **Antoine Beauvilliers** ran a celebrated luxury dining room in Paris.
+- Around **1766**, the Parisian entrepreneur **Mathurin Roze de Chantoiseau** opened one of the first establishments selling restorative broths, or *restaurants*, at individual tables, with a menu and set prices (see [[birth-of-the-restaurant]]). By the 1780s **Antoine Beauvilliers** ran a celebrated luxury dining room in Paris.
 - After the **French Revolution** (1789), more restaurants opened in Paris, some run by cooks who had worked in noble households, and the restaurant became an emblem of bourgeois city life.
 - **Alexandre-Balthazar-Laurent Grimod de La Reynière** published the *Almanach des gourmands* (1803–1812), effectively inventing restaurant criticism; **Jean Anthelme Brillat-Savarin** published *Physiologie du goût* (*The Physiology of Taste*) in 1825, the classic philosophical essay on eating.
-- **Marie-Antoine (Antonin) Carême** (1784–1833) codified *grande cuisine* — monumental, architectural, built on classified sauces — and **Auguste Escoffier** (1846–1935) simplified and systematised it for the modern hotel restaurant in *Le Guide culinaire* (1903) (see [[gastronomy-escoffier]]).
+- **Marie-Antoine (Antonin) Carême** (1784–1833) codified *grande cuisine* — monumental, architectural, built on classified sauces — and **Auguste Escoffier** (1846–1935) simplified and systematised it for the modern hotel restaurant in *Le Guide culinaire* (1903) (see [[careme]]).
 - The tyre company **Michelin** launched its guide in 1900 for motorists; stars for restaurants followed in the 1920s and the three-star scale in the early 1930s.
 - In 1973 the critics **Henri Gault** and **Christian Millau** proclaimed a modern **nouvelle cuisine**, championing chefs such as **Paul Bocuse**, the **Troisgros** brothers, **Michel Guérard** and **Alain Chapel**.
-- From the 1980s, physicist **Nicholas Kurti** and chemist **Hervé This** founded **molecular gastronomy**; in the 1990s and 2000s **Ferran Adrià** of *elBulli* in Catalonia made experimental, science-led cooking the most influential style in the world (see [[gastronomy-molecular]]).
+- From the 1980s, physicist **Nicholas Kurti** and chemist **Hervé This** founded **molecular gastronomy**; in the 1990s and 2000s **Ferran Adrià** of *elBulli* in Catalonia made experimental, science-led cooking the most influential style in the world (see [[molecular-gastronomy]]).
 
 ## The core idea
 
@@ -48,7 +48,7 @@ A third idea, arriving with the restaurant, is the **public meal as a commercial
 - **Brigade de cuisine** — the hierarchical division of labour in a professional kitchen.
 - **Mise en place** — advance preparation of all ingredients and tools.
 - **Fond** — a stock, the "foundation" of sauces.
-- **Mother sauces** — the basic sauces from which others are derived (see [[gastronomy-sauces]]).
+- **Mother sauces** — the basic sauces from which others are derived (see [[mother-sauces]]).
 - **Nouvelle cuisine** — the 1970s movement for lighter sauces, shorter cooking, fresh produce and plated presentation.
 - **Terroir** — the idea that a place's soil, climate and tradition give its food and wine a distinct character.
 - **Gastronome / gourmet / gourmand** — a connoisseur of food; *gourmand* can still suggest a hearty eater.
@@ -74,4 +74,4 @@ Since the 1990s the centre of gravity has spread: Spain's experimental cooking, 
 - [[weber]] — Codified recipes, standard stations and printed guides are a textbook case of Weber's rationalisation of everyday life.
 - [[symbolic]] — Menus, table manners and courses are a shared symbolic language through which diners perform status and belonging.
 - [[sublime]] — Debates over whether a fleeting dish can be art echo older arguments about beauty, taste and aesthetic experience.
-- [[taste-gastrophysics]] — Plating, menu design and dining-room theatre in fine dining are now studied experimentally by gastrophysicists.
+- [[gastrophysics]] — Plating, menu design and dining-room theatre in fine dining are now studied experimentally by gastrophysicists.

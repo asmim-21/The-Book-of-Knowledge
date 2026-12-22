@@ -8,7 +8,7 @@ order: 7
 
 **Impressionism** was a loose movement of painters working in and around Paris from the late 1860s to the mid-1880s. Its core members were **Claude Monet** (1840–1926), **Pierre-Auguste Renoir** (1841–1919), **Camille Pissarro** (1830–1903), **Alfred Sisley** (1839–1899), **Berthe Morisot** (1841–1895), **Edgar Degas** (1834–1917) and, more briefly, **Paul Cézanne**, with **Gustave Caillebotte** as painter, collector and backer and the American **Mary Cassatt** joining in 1879. **Frédéric Bazille**, an early member of the group, was killed in the Franco-Prussian War in 1870. Many of them met in the 1860s at the studio of Charles Gleyre or at the **Café Guerbois** in the Batignolles district, where **Édouard Manet** (1832–1883) held court. Manet never exhibited with them, but his flattened forms and modern subjects made him their elder statesman.
 
-The group's public moment came on **15 April 1874**, when about thirty artists, calling themselves the *Société anonyme des artistes peintres, sculpteurs, graveurs*, opened an exhibition in the former studio of the photographer **Nadar** at 35 boulevard des Capucines. Among the works was Monet's *Impression, soleil levant* (*Impression, Sunrise*, 1872), a hazy view of the port of Le Havre. The critic **Louis Leroy** mocked it in the satirical paper *Le Charivari*, and the name "Impressionists" stuck. Eight group exhibitions followed between 1874 and 1886; Pissarro was the only artist to show in all of them (see [[art-impressionism-salon]]).
+The group's public moment came on **15 April 1874**, when about thirty artists, calling themselves the *Société anonyme des artistes peintres, sculpteurs, graveurs*, opened an exhibition in the former studio of the photographer **Nadar** at 35 boulevard des Capucines. Among the works was Monet's *Impression, soleil levant* (*Impression, Sunrise*, 1872), a hazy view of the port of Le Havre. The critic **Louis Leroy** mocked it in the satirical paper *Le Charivari*, and the name "Impressionists" stuck. Eight group exhibitions followed between 1874 and 1886; Pissarro was the only artist to show in all of them (see [[salon]]).
 
 ## The core idea
 
@@ -18,12 +18,12 @@ This was a quiet revolution against the **academic** tradition taught at the **�
 
 ## How it works
 
-- **Plein-air painting.** Painting outdoors, directly from the motif, made possible by portable easels and the collapsible metal **paint tube** (see [[art-impressionism-pleinair]]).
+- **Plein-air painting.** Painting outdoors, directly from the motif, made possible by portable easels and the collapsible metal **paint tube** (see [[plein-air]]).
 - **Broken colour.** Instead of blending colours on the palette, painters laid side-by-side dabs of pure pigment that mix in the viewer's eye, keeping the surface vibrant.
 - **Coloured shadows.** Shadows were painted blue or violet rather than brown or black, because a shadow on a sunny day really is lit by the blue sky. Many Impressionists banished black from their palettes.
 - **Light ground.** Painting on white or pale-tinted canvas, rather than a dark brown ground, gave pictures their luminosity.
 - **Speed and the moment.** Wet-on-wet painting (*alla prima*) captured a passing effect before it changed.
-- **Unusual viewpoints and cropping.** Degas and Caillebotte borrowed abrupt cropping, high viewpoints and empty centres from Japanese prints and photography (see [[art-impressionism-japonisme]]).
+- **Unusual viewpoints and cropping.** Degas and Caillebotte borrowed abrupt cropping, high viewpoints and empty centres from Japanese prints and photography (see [[japonisme]]).
 - **Series.** In the 1890s Monet painted the same motif under different conditions — the *Grainstacks* (1890–91), *Poplars* (1891), *Rouen Cathedral* (1892–94) — turning time itself into the subject.
 
 ## Key examples
@@ -56,7 +56,7 @@ Impressionism was a product of the **modern city**. Baron Haussmann's rebuilding
 
 ## Criticisms and debates
 
-At first critics attacked Impressionist pictures as unfinished sketches, careless and ugly; Leroy joked that wallpaper in its early state was more finished than Monet's harbour. Later, from the opposite side, younger painters argued that Impressionism was **too superficial** — all eye and no mind. Cézanne wanted to restore solidity and structure; Seurat wanted a scientific system; Gauguin and the Symbolists wanted imagination and meaning (see [[art-impressionism-post]]).
+At first critics attacked Impressionist pictures as unfinished sketches, careless and ugly; Leroy joked that wallpaper in its early state was more finished than Monet's harbour. Later, from the opposite side, younger painters argued that Impressionism was **too superficial** — all eye and no mind. Cézanne wanted to restore solidity and structure; Seurat wanted a scientific system; Gauguin and the Symbolists wanted imagination and meaning (see [[post-impressionism]]).
 
 Modern art historians have widened the debate. **T. J. Clark**'s *The Painting of Modern Life* (1984) argued that Impressionism is really about **class, leisure and the commodified city** — its sunny suburbs were the playgrounds of a new bourgeoisie, and its "innocent" eye hides social tension. Feminist historians such as **Griselda Pollock** ("Modernity and the Spaces of Femininity", 1988) pointed out that Morisot and Cassatt painted mainly domestic interiors and gardens because the cafés, backstage areas and brothels of male modernity were closed to respectable women. There is also debate about how "spontaneous" the pictures really were: many were reworked in the studio, and the look of spontaneity was itself a carefully built effect.
 

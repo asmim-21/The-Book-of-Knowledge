@@ -8,7 +8,7 @@ order: 6
 
 ## Before Cantor: a dangerous idea
 
-The Greeks were wary of the infinite. **Zeno of Elea** (5th century BCE) used it to argue that motion is impossible: to cross a room you must first cross half of it, then half the remainder, and so on without end (see [[atomism-parmenides]]). **Aristotle**, in *Physics* Book III, defused such puzzles by distinguishing the **potential infinite** — a process that can always continue, like counting — from the **actual infinite**, a completed infinite totality, which he held does not exist. That verdict dominated European and Islamic thought for centuries; **al-Kindī** used it to argue that the world must have a beginning. A few dissented: the ninth-century Baghdad mathematician **Thābit ibn Qurra** is often credited with suggesting that one infinity could be larger than another.
+The Greeks were wary of the infinite. **Zeno of Elea** (5th century BCE) used it to argue that motion is impossible: to cross a room you must first cross half of it, then half the remainder, and so on without end (see [[parmenides]]). **Aristotle**, in *Physics* Book III, defused such puzzles by distinguishing the **potential infinite** — a process that can always continue, like counting — from the **actual infinite**, a completed infinite totality, which he held does not exist. That verdict dominated European and Islamic thought for centuries; **al-Kindī** used it to argue that the world must have a beginning. A few dissented: the ninth-century Baghdad mathematician **Thābit ibn Qurra** is often credited with suggesting that one infinity could be larger than another.
 
 India took a bolder line. Jain cosmological texts such as the *Anuyogadvāra Sūtra* (its date is uncertain, perhaps the early centuries CE) classify numbers as **saṃkhyāta** (countable), **asaṃkhyāta** (innumerable) and **ananta** (infinite), and subdivide the infinite into several kinds — a remarkable anticipation of the idea that infinities differ, though not in Cantor's precise sense. A famous Upaniṣadic invocation says that when fullness is taken from fullness, fullness remains, an image often compared with the arithmetic of infinity.
 
@@ -16,17 +16,17 @@ In early modern Europe, **Galileo** noticed in *Two New Sciences* (1638) that th
 
 ## Who and when: Cantor
 
-**Georg Cantor** (1845–1918), born in St Petersburg and working for his whole career at the University of Halle, came to set theory through a technical problem about trigonometric series. In 1874 he published a short paper proving that the **algebraic numbers** (solutions of polynomial equations with whole-number coefficients) can be listed, but the **real numbers** cannot. As a by-product this showed that **transcendental numbers**, such as π, must exist in overwhelming abundance. In 1878 he proved that a line and a square contain the same number of points, a result that so surprised him that he wrote to Dedekind that he saw it but did not believe it. In 1891 he gave the elegant **diagonal argument** (see [[math-infinity-diagonal]]), and in his *Beiträge* (1895–1897) he set out his theory of transfinite numbers.
+**Georg Cantor** (1845–1918), born in St Petersburg and working for his whole career at the University of Halle, came to set theory through a technical problem about trigonometric series. In 1874 he published a short paper proving that the **algebraic numbers** (solutions of polynomial equations with whole-number coefficients) can be listed, but the **real numbers** cannot. As a by-product this showed that **transcendental numbers**, such as π, must exist in overwhelming abundance. In 1878 he proved that a line and a square contain the same number of points, a result that so surprised him that he wrote to Dedekind that he saw it but did not believe it. In 1891 he gave the elegant **diagonal argument** (see [[cantor-diagonal-argument]]), and in his *Beiträge* (1895–1897) he set out his theory of transfinite numbers.
 
 ## The core idea
 
 Cantor's key move was to define size by **one-to-one correspondence** (a **bijection**). Two sets have the same **cardinality** if their members can be paired off exactly, with none left over — the way you could tell that a theatre is full without counting, by seeing that every seat has exactly one person.
 
-- A set that can be matched with the natural numbers 1, 2, 3… is **countably infinite**; its size is **ℵ₀** ("aleph-null"). The even numbers, the integers and, surprisingly, all the fractions are countable. The infinite hotel thought experiment in [[math-infinity-hilbert]] dramatises this.
+- A set that can be matched with the natural numbers 1, 2, 3… is **countably infinite**; its size is **ℵ₀** ("aleph-null"). The even numbers, the integers and, surprisingly, all the fractions are countable. The infinite hotel thought experiment in [[hilbert-hotel]] dramatises this.
 - The **real numbers** are **uncountable**: any list misses some. Their cardinality is called the **continuum**, *c*, and equals 2^ℵ₀.
 - **Cantor's theorem** says that for *any* set, the set of all its subsets (its **power set**) is strictly bigger. So there is no largest infinity: ℵ₀ < 2^ℵ₀ < 2^(2^ℵ₀) < …
 
-Cantor also built **ordinal numbers**, which measure the length of well-ordered sequences: after 0, 1, 2… comes **ω**, then ω + 1, ω + 2, …, ω·2, ω², and on through dizzying heights. The **alephs** ℵ₀, ℵ₁, ℵ₂… list the infinite cardinals in order. Whether the continuum equals ℵ₁ — Cantor's **continuum hypothesis** — he could never prove; it turned out to be independent of the standard axioms ([[math-infinity-continuum]]).
+Cantor also built **ordinal numbers**, which measure the length of well-ordered sequences: after 0, 1, 2… comes **ω**, then ω + 1, ω + 2, …, ω·2, ω², and on through dizzying heights. The **alephs** ℵ₀, ℵ₁, ℵ₂… list the infinite cardinals in order. Whether the continuum equals ℵ₁ — Cantor's **continuum hypothesis** — he could never prove; it turned out to be independent of the standard axioms ([[continuum-hypothesis]]).
 
 ## Reception: paradise or disease?
 
@@ -36,7 +36,7 @@ Others embraced the theory. **David Hilbert**, defending it in his 1925 lecture 
 
 ## The paradoxes and the axioms
 
-The paradise had snakes. **Cesare Burali-Forti** (1897) found that the collection of all ordinals leads to contradiction; Cantor himself saw that "the set of all sets" cannot have a cardinality; and **Russell's paradox** (1901–1902) showed that unrestricted set formation is inconsistent ([[math-logic-russell]]). The response was **axiomatic set theory**: **Ernst Zermelo**'s axioms of 1908, strengthened by **Abraham Fraenkel** and **Thoralf Skolem** in 1922, became **ZFC** — Zermelo–Fraenkel set theory with the Axiom of Choice ([[math-infinity-zfc]]). Within ZFC, numbers, functions, spaces and nearly every other mathematical object can be defined as sets.
+The paradise had snakes. **Cesare Burali-Forti** (1897) found that the collection of all ordinals leads to contradiction; Cantor himself saw that "the set of all sets" cannot have a cardinality; and **Russell's paradox** (1901–1902) showed that unrestricted set formation is inconsistent ([[russell-paradox]]). The response was **axiomatic set theory**: **Ernst Zermelo**'s axioms of 1908, strengthened by **Abraham Fraenkel** and **Thoralf Skolem** in 1922, became **ZFC** — Zermelo–Fraenkel set theory with the Axiom of Choice ([[zfc]]). Within ZFC, numbers, functions, spaces and nearly every other mathematical object can be defined as sets.
 
 ## Key terms
 
@@ -63,8 +63,8 @@ Set theory supplies the vocabulary of modern mathematics: functions, relations, 
 ## Threads
 
 - [[godel]] — Paradoxes in set theory spurred the search for secure foundations that Gödel showed could never be complete.
-- [[math-chaos-fractals]] — The Cantor set, built by endlessly removing middle thirds, is one of the first fractals.
+- [[fractals]] — The Cantor set, built by endlessly removing middle thirds, is one of the first fractals.
 - [[sublime]] — Romantic art treated the infinite as overwhelming awe; Cantor made it something one could calculate with.
 - [[monotheism]] — Cantor identified the Absolute infinite with God and corresponded with theologians about his transfinite numbers.
 - [[multiverse]] — Multiverse theories in cosmology face the problem of comparing and counting infinitely many universes.
-- [[atomism-void]] — The atomists posited infinite atoms in an infinite void; Aristotle's denial of actual infinity was partly a reply.
+- [[atoms-and-void]] — The atomists posited infinite atoms in an infinite void; Aristotle's denial of actual infinity was partly a reply.

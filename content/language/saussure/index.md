@@ -22,9 +22,9 @@ In that system, every element is defined negatively. The English word *sheep* me
 
 Saussure set up a series of distinctions that became the toolkit of structuralism:
 
-- **Langue and parole** — the shared, social system versus individual acts of speaking. Linguistics studies *langue* ([[lang-saussure-langue]]).
-- **Signifier and signified** — the linguistic sign joins a sound-image to a concept, and the bond between them is **arbitrary** ([[lang-saussure-sign]]).
-- **Synchrony and diachrony** — the state of a language at one time versus its change through time ([[lang-saussure-synchrony]]).
+- **Langue and parole** — the shared, social system versus individual acts of speaking. Linguistics studies *langue* ([[langue-and-parole]]).
+- **Signifier and signified** — the linguistic sign joins a sound-image to a concept, and the bond between them is **arbitrary** ([[arbitrary-sign]]).
+- **Synchrony and diachrony** — the state of a language at one time versus its change through time ([[synchrony-and-diachrony]]).
 - **Syntagmatic and paradigmatic relations** — the relations between units in sequence (*the* + *cat* + *sat*) and between units that could replace one another in a slot (*cat*/*dog*/*man*). Every utterance is a chain of choices made from sets of alternatives.
 
 Saussure also proposed a broader science, **semiology**, which would study all sign systems — rituals, etiquette, military signals — with linguistics as its model. The American philosopher **Charles Sanders Peirce** had independently developed a theory of signs (**semiotics**) with a three-way classification into icons, indices and symbols; the two traditions later merged.
@@ -37,7 +37,7 @@ Saussure also proposed a broader science, **semiology**, which would study all s
 
 ## The spread of structuralism
 
-From the 1920s the **Prague Linguistic Circle** — Nikolai Trubetzkoy and **Roman Jakobson** above all — applied Saussure's ideas to sound systems, founding modern **phonology** ([[lang-saussure-phoneme]]). In Copenhagen, Louis Hjelmslev developed an abstract "glossematics". In America, Leonard Bloomfield's *Language* (1933) built a parallel, more behaviourist structuralism.
+From the 1920s the **Prague Linguistic Circle** — Nikolai Trubetzkoy and **Roman Jakobson** above all — applied Saussure's ideas to sound systems, founding modern **phonology** ([[phoneme]]). In Copenhagen, Louis Hjelmslev developed an abstract "glossematics". In America, Leonard Bloomfield's *Language* (1933) built a parallel, more behaviourist structuralism.
 
 Jakobson, exiled in New York during the Second World War, met **Claude Lévi-Strauss**, who used phonological models to analyse kinship and myth. In 1950s and 1960s Paris, structuralism became a movement: **Roland Barthes** read fashion, wrestling and advertising as sign systems in *Mythologies* (1957); **Jacques Lacan** claimed the unconscious is structured like a language; **Algirdas Greimas** and **Tzvetan Todorov** built a structural science of narrative.
 

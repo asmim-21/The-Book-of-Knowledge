@@ -20,7 +20,7 @@ Rossellini's ***Rome, Open City*** (*Roma città aperta*, 1945), begun as the Ge
 
 ### De Sica and Zavattini
 
-The partnership of the actor-director **Vittorio De Sica** and the screenwriter-theorist **Cesare Zavattini** produced the movement's most beloved films: ***Shoeshine*** (*Sciuscià*, 1946) about street boys in prison, ***Bicycle Thieves*** (*Ladri di biciclette*, 1948) ([[neorealism-bicycle]]) and ***Umberto D.*** (1952), about a pensioner and his dog facing eviction. Zavattini argued that cinema should abandon invented stories and "shadow" (*pedinamento*) real people through ordinary days, finding drama in the everyday.
+The partnership of the actor-director **Vittorio De Sica** and the screenwriter-theorist **Cesare Zavattini** produced the movement's most beloved films: ***Shoeshine*** (*Sciuscià*, 1946) about street boys in prison, ***Bicycle Thieves*** (*Ladri di biciclette*, 1948) ([[bicycle-thieves]]) and ***Umberto D.*** (1952), about a pensioner and his dog facing eviction. Zavattini argued that cinema should abandon invented stories and "shadow" (*pedinamento*) real people through ordinary days, finding drama in the everyday.
 
 ### Visconti and the south
 
@@ -44,7 +44,7 @@ None of these was absolute. Neorealist films used scripts, music, melodrama and 
 
 ## Bazin and the theory of realism
 
-The most influential defender of Neorealism was **André Bazin** (1918–1958), co-founder in 1951 of the French journal *Cahiers du cinéma*. In essays later collected in *What Is Cinema?* (*Qu'est-ce que le cinéma?*, 1958–62), he argued that photography and film differ from painting because the image is produced **mechanically** from the world itself — it carries a trace of the real ([[neorealism-bazin]]). He therefore favoured techniques that respect the continuity of space and time — the **long take** and **deep focus** — over editing that chops reality into pieces and imposes meaning, as in Soviet montage ([[montage]]). Neorealism, for Bazin, was the clearest proof that cinema could be an art of revelation rather than manipulation. In Germany and the US, **Siegfried Kracauer**'s *Theory of Film: The Redemption of Physical Reality* (1960) made a related case that film's calling is to record the flux of everyday material life.
+The most influential defender of Neorealism was **André Bazin** (1918–1958), co-founder in 1951 of the French journal *Cahiers du cinéma*. In essays later collected in *What Is Cinema?* (*Qu'est-ce que le cinéma?*, 1958–62), he argued that photography and film differ from painting because the image is produced **mechanically** from the world itself — it carries a trace of the real ([[bazin]]). He therefore favoured techniques that respect the continuity of space and time — the **long take** and **deep focus** — over editing that chops reality into pieces and imposes meaning, as in Soviet montage ([[montage]]). Neorealism, for Bazin, was the clearest proof that cinema could be an art of revelation rather than manipulation. In Germany and the US, **Siegfried Kracauer**'s *Theory of Film: The Redemption of Physical Reality* (1960) made a related case that film's calling is to record the flux of everyday material life.
 
 ## Key terms
 
@@ -66,7 +66,7 @@ The most influential defender of Neorealism was **André Bazin** (1918–1958), 
 
 ## Legacy and why it matters now
 
-Neorealism is arguably the most widely imitated movement in film history. In Italy it shaped **Fellini** (*La strada*, 1954), **Michelangelo Antonioni** and **Pier Paolo Pasolini** (*Accattone*, 1961). In India, **Satyajit Ray** decided to become a filmmaker after seeing *Bicycle Thieves* in London ([[neorealism-ray]]). Brazil's **Cinema Novo** began with Nelson Pereira dos Santos's *Rio, 40 Graus* (1955). Iranian directors such as **Abbas Kiarostami**, the British social realism of **Ken Loach**, the Belgian **Dardenne brothers**, and American independents such as **Kelly Reichardt**, **Sean Baker** and **Chloé Zhao** (*Nomadland*, 2020), with its non-professional cast, all inherit its methods. The French New Wave took up Bazin's ideas through his protégés at *Cahiers* ([[newwave]]). And in an era of digital effects and influencer images, Neorealism's question — what do we owe to the reality in front of the camera? — has lost none of its force.
+Neorealism is arguably the most widely imitated movement in film history. In Italy it shaped **Fellini** (*La strada*, 1954), **Michelangelo Antonioni** and **Pier Paolo Pasolini** (*Accattone*, 1961). In India, **Satyajit Ray** decided to become a filmmaker after seeing *Bicycle Thieves* in London ([[satyajit-ray]]). Brazil's **Cinema Novo** began with Nelson Pereira dos Santos's *Rio, 40 Graus* (1955). Iranian directors such as **Abbas Kiarostami**, the British social realism of **Ken Loach**, the Belgian **Dardenne brothers**, and American independents such as **Kelly Reichardt**, **Sean Baker** and **Chloé Zhao** (*Nomadland*, 2020), with its non-professional cast, all inherit its methods. The French New Wave took up Bazin's ideas through his protégés at *Cahiers* ([[newwave]]). And in an era of digital effects and influencer images, Neorealism's question — what do we owe to the reality in front of the camera? — has lost none of its force.
 
 ## Threads
 
@@ -76,4 +76,4 @@ Neorealism is arguably the most widely imitated movement in film history. In Ita
 - [[conflict]] — Neorealist stories dramatise the struggle of workers and the unemployed against an indifferent social order.
 - [[hollywood]] — Neorealism defined itself against Hollywood's studio sets, stars and tidy endings, even as Hollywood dominated Italian screens.
 - [[montage]] — Bazin championed neorealist long takes as the opposite of Soviet montage's manipulation through editing.
-- [[silent-lumiere]] — Neorealism returned to the Lumières' founding impulse of simply filming everyday life in real places.
+- [[lumieres]] — Neorealism returned to the Lumières' founding impulse of simply filming everyday life in real places.

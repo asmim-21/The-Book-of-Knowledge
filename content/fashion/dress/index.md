@@ -80,5 +80,5 @@ These theories shape how brands, trend forecasters and historians think: forecas
 - [[saussure]] — Fashion semiotics treats garments as signs, using Saussure's signifier and signified.
 - [[society]] — Dress is one of the most visible ways social structure, gender and belonging are displayed.
 - [[psychoanalysis]] — Flügel's *The Psychology of Clothes* read dress through the conflict of modesty and display.
-- [[textiles-dye]] — Costly dyes such as Tyrian purple made colour itself a marker of rank.
+- [[dyes-murex-mauveine]] — Costly dyes such as Tyrian purple made colour itself a marker of rank.
 - [[sacred]] — Religious and ritual dress marks off sacred time, office and belonging.

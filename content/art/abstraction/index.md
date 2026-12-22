@@ -10,12 +10,12 @@ order: 8
 
 The pioneers worked almost simultaneously and partly independently:
 
-- **Hilma af Klint** (1862–1944), in Stockholm, painted large abstract canvases from **1906** as part of her *Paintings for the Temple*, but kept them private (see [[art-abstraction-afklint]]).
-- **Wassily Kandinsky** (1866–1944), a Russian in Munich, published *Concerning the Spiritual in Art* in 1911 and painted his *Improvisations* and *Compositions* (see [[art-abstraction-kandinsky]]).
+- **Hilma af Klint** (1862–1944), in Stockholm, painted large abstract canvases from **1906** as part of her *Paintings for the Temple*, but kept them private (see [[hilma-af-klint]]).
+- **Wassily Kandinsky** (1866–1944), a Russian in Munich, published *Concerning the Spiritual in Art* in 1911 and painted his *Improvisations* and *Compositions* (see [[kandinsky]]).
 - **František Kupka** (1871–1957), a Czech in Paris, showed abstract discs of colour at the 1912 Salon d'Automne; **Robert and Sonia Delaunay** developed "Orphism" from colour circles.
-- **Kazimir Malevich** (1879–1935) unveiled **Suprematism** and the *Black Square* in Petrograd in 1915; **Piet Mondrian** (1872–1944) reduced painting to a grid of black lines and primary colours with **De Stijl** from 1917 (see [[art-abstraction-geometric]]).
+- **Kazimir Malevich** (1879–1935) unveiled **Suprematism** and the *Black Square* in Petrograd in 1915; **Piet Mondrian** (1872–1944) reduced painting to a grid of black lines and primary colours with **De Stijl** from 1917 (see [[suprematism]]).
 
-A second great wave came after 1945 with **Abstract Expressionism** in New York (see [[art-abstraction-abex]]), followed by colour-field painting, Minimalism and Op Art. And from 1971 the painters of **Papunya** in Central Australia created an art that Western audiences read as abstract but that encodes ancestral knowledge (see [[art-abstraction-papunya]]).
+A second great wave came after 1945 with **Abstract Expressionism** in New York (see [[abstract-expressionism]]), followed by colour-field painting, Minimalism and Op Art. And from 1971 the painters of **Papunya** in Central Australia created an art that Western audiences read as abstract but that encodes ancestral knowledge (see [[papunya-tula]]).
 
 ## The core idea
 

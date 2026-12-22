@@ -12,23 +12,23 @@ order: 2
 
 The oldest surviving map of the world is the **Babylonian *Imago Mundi***, a clay tablet from around the sixth century BCE now in the British Museum. It shows Babylon on the Euphrates within a circular ocean, with mythical regions beyond — a world map that is as much cosmology as geography. Rock carvings and plans of fields, towns and temples are older still.
 
-Greek cartography became mathematical. Anaximander drew a world map, Eratosthenes added parallels and meridians, and **Ptolemy**'s *Geographia* (c. 150 CE) gave coordinates and instructions for projections ([[cartography-ptolemy]]). In China, **Pei Xiu**'s six principles (third century CE) established scaled, gridded mapping, and the stone *Yu Ji Tu* of 1136 shows it in practice. The Korean ***Kangnido*** of 1402 is one of the oldest surviving East Asian world maps, depicting Africa and Europe as well as Asia.
+Greek cartography became mathematical. Anaximander drew a world map, Eratosthenes added parallels and meridians, and **Ptolemy**'s *Geographia* (c. 150 CE) gave coordinates and instructions for projections ([[graticule]]). In China, **Pei Xiu**'s six principles (third century CE) established scaled, gridded mapping, and the stone *Yu Ji Tu* of 1136 shows it in practice. The Korean ***Kangnido*** of 1402 is one of the oldest surviving East Asian world maps, depicting Africa and Europe as well as Asia.
 
 In medieval Europe the dominant form was the ***mappa mundi***, a symbolic world map usually oriented with east at the top and Jerusalem at the centre. The simplest are **T-O maps**: a circle (the O of the ocean) divided by a T of waters into Asia, Europe and Africa. The **Hereford Mappa Mundi** (c. 1300) is a richly illustrated example combining biblical history, classical legend and geography. Meanwhile Mediterranean sailors developed **portolan charts** from the late thirteenth century — practical coastal charts criss-crossed by **rhumb lines** of compass bearings, astonishingly accurate for their time.
 
-Islamic cartographers inherited Ptolemy and developed the stylised atlases of the **Balkhi school** and, in Sicily, **al-Idrīsī**'s great world map of 1154, oriented with south at the top ([[cartography-idrisi]]).
+Islamic cartographers inherited Ptolemy and developed the stylised atlases of the **Balkhi school** and, in Sicily, **al-Idrīsī**'s great world map of 1154, oriented with south at the top ([[al-idrisi]]).
 
 Many Indigenous peoples made maps in forms Europeans did not at first recognise: Marshallese stick charts of ocean swells, carved wooden coastal maps from East Greenland that could be read by touch, and Aboriginal Australian paintings and song cycles that record Country.
 
 ### The scientific map
 
-The Renaissance recovery of Ptolemy and the European voyages produced an explosion of mapping. **Martin Waldseemüller**'s world map of 1507 was the first to use the name "America". **Gerardus Mercator** published his navigational projection in 1569 ([[cartography-projections]]), and **Abraham Ortelius**'s *Theatrum Orbis Terrarum* (1570) is usually called the first modern atlas.
+The Renaissance recovery of Ptolemy and the European voyages produced an explosion of mapping. **Martin Waldseemüller**'s world map of 1507 was the first to use the name "America". **Gerardus Mercator** published his navigational projection in 1569 ([[map-projections]]), and **Abraham Ortelius**'s *Theatrum Orbis Terrarum* (1570) is usually called the first modern atlas.
 
 From the seventeenth century, states commissioned systematic surveys based on **triangulation** — measuring a precise baseline and then a chain of angles across the country. Four generations of the Cassini family mapped France; the British **Ordnance Survey** began in 1791; and the **Great Trigonometrical Survey of India**, begun in 1802 under William Lambton and continued by George Everest, measured the subcontinent and, through the calculations of the Bengali mathematician **Radhanath Sikdar**, identified Peak XV as the highest mountain in the world. The longitude problem at sea was solved in the eighteenth century by John Harrison's marine chronometers, and in 1884 an international conference fixed the **prime meridian** at Greenwich.
 
 ### The digital map
 
-In the twentieth century aerial photography, then satellites, transformed mapping. **Geographic information systems** (GIS), pioneered by Roger Tomlinson in Canada in the 1960s, turned maps into layered databases that could be analysed by computer ([[cartography-gis]]). The US Global Positioning System became fully operational in 1995; web maps followed, and today most people carry a constantly updated map in their pocket.
+In the twentieth century aerial photography, then satellites, transformed mapping. **Geographic information systems** (GIS), pioneered by Roger Tomlinson in Canada in the 1960s, turned maps into layered databases that could be analysed by computer ([[gis]]). The US Global Positioning System became fully operational in 1995; web maps followed, and today most people carry a constantly updated map in their pocket.
 
 ## The core idea
 

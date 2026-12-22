@@ -14,11 +14,11 @@ People have long imagined that particles of matter cling together. The ancient a
 - **Edward Frankland** (England, 1852) introduced **valence** — the idea that each element has a fixed "combining power". Hydrogen has a valence of one, oxygen two, carbon four.
 - **August Kekulé** (Germany) and **Archibald Scott Couper** (Scotland) independently showed in 1858 that carbon is **tetravalent** and can link to other carbons in chains. Couper drew the first lines between atom symbols, the ancestor of every structural formula.
 - **J. J. Thomson's** discovery of the electron (1897) gave the "glue" a physical identity.
-- **Gilbert N. Lewis** (Berkeley, 1916) proposed that a **covalent bond** is a **shared pair of electrons** and that atoms tend to reach a stable set of eight outer electrons, the **octet** ([[chem-bond-lewis]]). **Irving Langmuir** popularised and extended the scheme from 1919. In the same year, 1916, **Walther Kossel** in Germany described **ionic bonding** as the transfer of electrons ([[chem-bond-ionic]]).
-- **Walter Heitler and Fritz London** (1927) gave the first quantum-mechanical treatment of the hydrogen molecule, showing why a shared pair lowers the energy ([[chem-bond-orbitals]]).
+- **Gilbert N. Lewis** (Berkeley, 1916) proposed that a **covalent bond** is a **shared pair of electrons** and that atoms tend to reach a stable set of eight outer electrons, the **octet** ([[lewis-structures]]). **Irving Langmuir** popularised and extended the scheme from 1919. In the same year, 1916, **Walther Kossel** in Germany described **ionic bonding** as the transfer of electrons ([[ionic-and-metallic-bonding]]).
+- **Walter Heitler and Fritz London** (1927) gave the first quantum-mechanical treatment of the hydrogen molecule, showing why a shared pair lowers the energy ([[valence-bond]]).
 - **Linus Pauling** turned this into a working chemist's toolkit: **hybridisation**, **resonance** and the **electronegativity** scale, set out in *The Nature of the Chemical Bond* (1939). He won the 1954 Nobel Prize in Chemistry for this work.
 - **Robert Mulliken** and **Friedrich Hund** developed the rival **molecular orbital** theory from the late 1920s; Mulliken received the Nobel Prize in 1966.
-- **Nevil Sidgwick and Herbert Powell** (1940) and **Ronald Gillespie and Ronald Nyholm** (1957) built **VSEPR** theory to predict molecular shapes ([[chem-bond-vsepr]]).
+- **Nevil Sidgwick and Herbert Powell** (1940) and **Ronald Gillespie and Ronald Nyholm** (1957) built **VSEPR** theory to predict molecular shapes ([[vsepr]]).
 
 ## The core idea
 
@@ -41,7 +41,7 @@ These are not sealed boxes but points on a continuum; most real bonds have some 
 
 In a covalent bond two nuclei both attract a shared pair of electrons that sits between them. Atoms can share one pair (a **single bond**), two (**double**) or three (**triple**). More shared pairs mean a shorter, stronger bond: the C–C single bond is about 154 picometres long, the C=C double about 134 pm and the C≡C triple about 120 pm. Quantum theory describes two kinds of overlap: head-on **sigma (σ) bonds** and side-on **pi (π) bonds**. A double bond is one σ plus one π, which is why it does not twist freely — the basis of *cis–trans* isomerism.
 
-When a molecule cannot be described by one Lewis structure, chemists invoke **resonance**: the real molecule is a blend of several drawings. Benzene's six equal C–C bonds are the classic case ([[org-benzene]]). In molecular orbital language, those electrons are **delocalised** over the whole ring.
+When a molecule cannot be described by one Lewis structure, chemists invoke **resonance**: the real molecule is a blend of several drawings. Benzene's six equal C–C bonds are the classic case ([[structural-theory]]). In molecular orbital language, those electrons are **delocalised** over the whole ring.
 
 ### Ionic bonds
 
@@ -57,7 +57,7 @@ In a **dative** or **coordinate** bond, both shared electrons come from one atom
 
 ### Intermolecular forces
 
-Weaker forces act *between* molecules: **hydrogen bonds**, **dipole–dipole** attractions and **London dispersion forces** ([[chem-bond-intermolecular]]). They set boiling points, make water a liquid at room temperature, fold proteins and zip together the two strands of DNA.
+Weaker forces act *between* molecules: **hydrogen bonds**, **dipole–dipole** attractions and **London dispersion forces** ([[hydrogen-bonds]]). They set boiling points, make water a liquid at room temperature, fold proteins and zip together the two strands of DNA.
 
 ## Key arguments and examples
 
@@ -87,7 +87,7 @@ There was also a long rivalry between **valence bond** and **molecular orbital**
 
 ## Legacy and why it matters now
 
-Bonding theory underpins nearly every practical chemistry. Drug designers model hydrogen bonds between medicines and their target proteins; materials scientists design polymers ([[org-polymers]]), batteries and solar cells by tuning bond types; **computational chemistry**, especially **density functional theory** (Walter Kohn, Nobel 1998), now calculates bond energies on supercomputers, and machine-learning models predict molecular properties. Understanding why atoms stick is, in a real sense, understanding why the material world holds together.
+Bonding theory underpins nearly every practical chemistry. Drug designers model hydrogen bonds between medicines and their target proteins; materials scientists design polymers ([[polymer-chemistry]]), batteries and solar cells by tuning bond types; **computational chemistry**, especially **density functional theory** (Walter Kohn, Nobel 1998), now calculates bond energies on supercomputers, and machine-learning models predict molecular properties. Understanding why atoms stick is, in a real sense, understanding why the material world holds together.
 
 ## Threads
 

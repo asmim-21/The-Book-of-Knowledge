@@ -68,5 +68,5 @@ Hundreds of millions of people live with religious law shaping their marriages, 
 - [[dharma]] — Hindu law is the juridical face of dharma, the order that holds the cosmos and society together.
 - [[islamicgolden]] — Islamic jurisprudence flourished in the same centres of learning as the Golden Age's science and philosophy.
 - [[sacred]] — Religious law marks off pure and impure, permitted and forbidden, drawing the line between the sacred and the profane.
-- [[ritual-purity]] — Dietary and purity laws in halakha and fiqh are classic material for anthropological theories of purity.
-- [[customary-pluralism]] — Religious courts within secular states are a central case of legal pluralism.
+- [[purity-and-danger]] — Dietary and purity laws in halakha and fiqh are classic material for anthropological theories of purity.
+- [[legal-pluralism]] — Religious courts within secular states are a central case of legal pluralism.

@@ -96,4 +96,4 @@ Entrepreneurship policy is now a standard part of government: start-up visas, in
 - [[evolution]] — Nelson and Winter modelled the economy as an evolutionary process of variation and selection among firms' routines.
 - [[industrial]] — The Industrial Revolution's partnerships, like Boulton and Watt, are the classic case of invention turned into innovation.
 - [[strategy]] — New entrants succeed by finding positions and resources that incumbents' strategies neglect.
-- [[corporation-limited]] — Limited liability caps an investor's loss, making it possible to fund risky new ventures at scale.
+- [[limited-liability]] — Limited liability caps an investor's loss, making it possible to fund risky new ventures at scale.

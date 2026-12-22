@@ -16,9 +16,9 @@ The events of **May 1968**, when student revolts and a general strike shook Fran
 
 ## The core idea
 
-Saussure had shown that signs mean by **difference**. Derrida drew the radical consequence. If the meaning of a word depends on its relations to all the other words it is not, then no word contains its meaning fully; meaning is always spread out across the system and deferred to other signs, which in turn defer to others. Derrida coined the term **différance** — spelled with an *a*, a difference audible only in writing — to name this combined differing and deferring ([[lang-decon-differance]]).
+Saussure had shown that signs mean by **difference**. Derrida drew the radical consequence. If the meaning of a word depends on its relations to all the other words it is not, then no word contains its meaning fully; meaning is always spread out across the system and deferred to other signs, which in turn defer to others. Derrida coined the term **différance** — spelled with an *a*, a difference audible only in writing — to name this combined differing and deferring ([[differance]]).
 
-Western philosophy, he argued, has always longed for a final ground of meaning that would stop this play: God, reason, the self, presence, truth. He called this longing **logocentrism** ([[lang-decon-logocentrism]]). Its symptoms are binary oppositions in which one term is privileged — speech over writing, presence over absence, nature over culture, masculine over feminine. To **deconstruct** a text is to show how it depends on the term it suppresses, so that the hierarchy undoes itself from within. Deconstruction is not destruction, and Derrida insisted it was not a method one applies, but something that happens within texts when read closely.
+Western philosophy, he argued, has always longed for a final ground of meaning that would stop this play: God, reason, the self, presence, truth. He called this longing **logocentrism** ([[logocentrism]]). Its symptoms are binary oppositions in which one term is privileged — speech over writing, presence over absence, nature over culture, masculine over feminine. To **deconstruct** a text is to show how it depends on the term it suppresses, so that the hierarchy undoes itself from within. Deconstruction is not destruction, and Derrida insisted it was not a method one applies, but something that happens within texts when read closely.
 
 ## How it works: a deconstructive reading
 
@@ -28,9 +28,9 @@ Derrida's most quoted phrase, from *Of Grammatology*, is *il n'y a pas de hors-t
 
 ## The wider movement
 
-- **Foucault** traced how **discourses** — organised ways of speaking in medicine, psychiatry, law and the human sciences — define what counts as true and produce categories such as "the madman", "the delinquent" and "the homosexual". Knowledge and power are inseparable: **power/knowledge** ([[lang-decon-discourse]]).
-- **Barthes** proclaimed the **death of the author**: a text's unity lies not in its origin but in its destination, the reader ([[lang-decon-author]]).
-- **Lyotard** defined the **postmodern** as incredulity toward **metanarratives** — the grand stories, like Enlightenment progress or Marxist revolution, that legitimised modern knowledge ([[lang-decon-metanarratives]]).
+- **Foucault** traced how **discourses** — organised ways of speaking in medicine, psychiatry, law and the human sciences — define what counts as true and produce categories such as "the madman", "the delinquent" and "the homosexual". Knowledge and power are inseparable: **power/knowledge** ([[discourse]]).
+- **Barthes** proclaimed the **death of the author**: a text's unity lies not in its origin but in its destination, the reader ([[death-of-the-author]]).
+- **Lyotard** defined the **postmodern** as incredulity toward **metanarratives** — the grand stories, like Enlightenment progress or Marxist revolution, that legitimised modern knowledge ([[metanarratives]]).
 - **Baudrillard** argued that in media-saturated societies, **simulacra** — copies without originals — replace reality, producing the **hyperreal**.
 - **Kristeva** developed **intertextuality**: every text is a mosaic of quotations from other texts.
 
@@ -64,7 +64,7 @@ Deconstruction's moment as a fashionable method passed in the 1990s, but its eff
 
 - [[philsci]] — Postmodern critics questioned science's claim to neutral truth, sparking the 1990s 'science wars'.
 - [[phenom]] — Derrida's early work was a critique of Husserl's phenomenology and its ideal of presence.
-- [[hegel-dialectic]] — Unlike Hegel's dialectic, deconstruction refuses any final synthesis that resolves contradictions.
+- [[dialectic]] — Unlike Hegel's dialectic, deconstruction refuses any final synthesis that resolves contradictions.
 - [[marxism]] — Jameson read postmodernism as the culture of late capitalism; Lyotard rejected Marxism as a metanarrative.
 - [[conflict]] — Foucault's power/knowledge gave conflict theorists a way to see power in categories and expertise.
-- [[pragmatics-speechacts]] — The Searle–Derrida debate was fought over Austin's theory of performatives.
+- [[speech-act-theory]] — The Searle–Derrida debate was fought over Austin's theory of performatives.

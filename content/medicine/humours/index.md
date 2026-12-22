@@ -81,4 +81,4 @@ Humoral theory lives on in language: we call people **sanguine**, **phlegmatic**
 - [[aristotle]] — Galen fused humoral medicine with Aristotle's four causes, elements and qualities.
 - [[psychology]] — The four temperaments were an early theory of personality, later echoed in Eysenck's dimensions.
 - [[alchemy]] — Paracelsus attacked humoral medicine and replaced it with an alchemical, chemical model of the body.
-- [[med-ebm-rct]] — Pierre Louis's numerical study of bloodletting was an early comparative test that helped end humoral therapy.
+- [[randomised-controlled-trial]] — Pierre Louis's numerical study of bloodletting was an early comparative test that helped end humoral therapy.

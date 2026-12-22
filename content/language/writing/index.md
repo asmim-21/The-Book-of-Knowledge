@@ -10,13 +10,13 @@ Speech is perhaps a hundred thousand years old or more; writing is barely five t
 
 Most scholars recognise at least three independent inventions of full writing:
 
-- **Mesopotamia**, where **proto-cuneiform** tablets appear at Uruk around 3300 BCE, used first for accounting, and develop into the cuneiform script of Sumerian and Akkadian ([[writing-cuneiform]]);
-- **China**, where the earliest securely attested writing is the **oracle-bone inscriptions** of the late Shang dynasty at Anyang, around 1250 BCE ([[writing-hanzi]]);
+- **Mesopotamia**, where **proto-cuneiform** tablets appear at Uruk around 3300 BCE, used first for accounting, and develop into the cuneiform script of Sumerian and Akkadian ([[cuneiform]]);
+- **China**, where the earliest securely attested writing is the **oracle-bone inscriptions** of the late Shang dynasty at Anyang, around 1250 BCE ([[chinese-characters]]);
 - **Mesoamerica**, where Zapotec and Olmec-region inscriptions date from the first millennium BCE and the **Maya** script flourished in the first millennium CE.
 
 **Egyptian hieroglyphs** appear around 3250–3100 BCE, almost as early as cuneiform; whether they were inspired by Mesopotamian contact or invented independently is debated. The **Indus script** of the Harappan civilisation (c. 2600–1900 BCE) and the **Rongorongo** of Rapa Nui remain undeciphered, and it is disputed whether the Indus signs encode language at all.
 
-The **alphabet** was invented once, by Semitic-speaking workers in or around Egypt in the early second millennium BCE, and nearly all alphabets today — Latin, Greek, Cyrillic, Hebrew, Arabic and probably the Brahmic scripts of South and South-East Asia — descend from it ([[writing-alphabet]]). Later inventions include the Korean **Hangul** (1443) ([[writing-hangul]]), the Cherokee **syllabary** created by **Sequoyah** (completed 1821) and the N'Ko alphabet for Manding languages devised by **Solomana Kanté** in 1949. Sequoyah's case is remarkable: unable to read any language himself, he grasped from watching settlers that marks on paper could carry speech, and built a script of 85 or so syllable signs that spread so quickly that within a few years many Cherokee could read their own newspaper, the *Cherokee Phoenix* (from 1828). In Liberia, Momolu Duwalu Bukele created the **Vai syllabary** in the 1830s, and in Canada the missionary James Evans's **Cree syllabics** (1840) were taken up and spread by Cree communities themselves.
+The **alphabet** was invented once, by Semitic-speaking workers in or around Egypt in the early second millennium BCE, and nearly all alphabets today — Latin, Greek, Cyrillic, Hebrew, Arabic and probably the Brahmic scripts of South and South-East Asia — descend from it ([[alphabet]]). Later inventions include the Korean **Hangul** (1443) ([[hangul]]), the Cherokee **syllabary** created by **Sequoyah** (completed 1821) and the N'Ko alphabet for Manding languages devised by **Solomana Kanté** in 1949. Sequoyah's case is remarkable: unable to read any language himself, he grasped from watching settlers that marks on paper could carry speech, and built a script of 85 or so syllable signs that spread so quickly that within a few years many Cherokee could read their own newspaper, the *Cherokee Phoenix* (from 1828). In Liberia, Momolu Duwalu Bukele created the **Vai syllabary** in the 1830s, and in Canada the missionary James Evans's **Cree syllabics** (1840) were taken up and spread by Cree communities themselves.
 
 ## The core idea: how scripts encode language
 
@@ -53,7 +53,7 @@ Scripts are also constantly borrowed and adapted. Cuneiform served Sumerian, Akk
 - **Abjad, abugida, syllabary, alphabet, featural script** — the main types of phonographic systems.
 - **Orthographic depth** — how directly spelling reflects pronunciation; Finnish is "shallow", English and French "deep".
 - **Literacy** — the ability to read and write, and the social practices around it.
-- **Orality** — the habits of thought and expression of cultures without writing ([[writing-orality]]).
+- **Orality** — the habits of thought and expression of cultures without writing ([[orality]]).
 
 ## Criticisms and debates
 
@@ -65,7 +65,7 @@ Writing made possible bureaucracy, law codes, scripture, history, science and li
 
 ## Threads
 
-- [[archaeology-neolithic]] — Writing grew out of the accounting needs of the farming and urban societies the Neolithic created.
+- [[neolithic-revolution]] — Writing grew out of the accounting needs of the farming and urban societies the Neolithic created.
 - [[renaissance]] — The printing press spread humanist learning and the Reformation across Europe.
 - [[infotheory]] — Shannon measured the redundancy of written English, treating text as a source of information.
 - [[sacred]] — Scripture, from the Torah to the Qurʾān, made writing itself an object of reverence.

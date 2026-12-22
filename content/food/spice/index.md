@@ -40,12 +40,12 @@ Ships carried not only cargo but seeds, livestock, weeds, pests and pathogens. C
 
 ## Key examples
 
-- **Pepper**, the "king of spices", the single largest spice in volume for most of the trade's history. See [[spice-pepper]].
-- **Nutmeg and mace**, once grown only on the tiny Banda Islands. See [[spice-nutmeg]].
+- **Pepper**, the "king of spices", the single largest spice in volume for most of the trade's history. See [[black-pepper]].
+- **Nutmeg and mace**, once grown only on the tiny Banda Islands. See [[nutmeg]].
 - **Cloves**, the dried flower buds of a tree native to the northern Moluccas (Ternate, Tidore and neighbours).
 - **Cinnamon**, from Sri Lanka (*Cinnamomum verum*), and **cassia** from southern China and South-East Asia.
-- **Sugar**, from New Guinea domestication to Indian crystallisation to Caribbean slavery. See [[spice-sugar]].
-- **The Columbian Exchange**, including the potato, tomato, chilli, cassava and cacao. See [[spice-columbian]].
+- **Sugar**, from New Guinea domestication to Indian crystallisation to Caribbean slavery. See [[sugar-and-slavery]].
+- **The Columbian Exchange**, including the potato, tomato, chilli, cassava and cacao. See [[columbian-exchange-food]].
 - **Coffee and tea**, later global commodities that followed similar patterns of plantation and colonial production in Java, Ceylon, Brazil and Assam.
 
 ## Key terms

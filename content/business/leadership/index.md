@@ -8,7 +8,7 @@ order: 3
 
 ## Who and when
 
-Long before business schools, leadership was a topic of political philosophy and advice literature. Plato's *Republic* argued that only those trained in philosophy should rule (see [[plato-kings]]); Xenophon's *Cyropaedia* (4th century BCE) idealised the Persian king Cyrus as a model ruler; Confucius taught that a ruler governs by moral example; Kautilya's *Arthashastra* in India and Niccolò Machiavelli's *The Prince* (written 1513, published 1532) offered hard-headed manuals on gaining and keeping power. The fourteenth-century North African historian **Ibn Khaldun**, in the *Muqaddimah* (1377), explained the rise and fall of dynasties through ***asabiyya*** — group solidarity — which a leader channels but cannot create alone.
+Long before business schools, leadership was a topic of political philosophy and advice literature. Plato's *Republic* argued that only those trained in philosophy should rule (see [[philosopher-kings]]); Xenophon's *Cyropaedia* (4th century BCE) idealised the Persian king Cyrus as a model ruler; Confucius taught that a ruler governs by moral example; Kautilya's *Arthashastra* in India and Niccolò Machiavelli's *The Prince* (written 1513, published 1532) offered hard-headed manuals on gaining and keeping power. The fourteenth-century North African historian **Ibn Khaldun**, in the *Muqaddimah* (1377), explained the rise and fall of dynasties through ***asabiyya*** — group solidarity — which a leader channels but cannot create alone.
 
 The modern study of leadership began in the nineteenth century with **Thomas Carlyle**'s lectures *On Heroes, Hero-Worship, and the Heroic in History* (1841), which declared history to be the biography of great men. Psychologists in the early twentieth century tried to turn this into science by searching for measurable **traits** that distinguish leaders. After **Ralph Stogdill**'s influential 1948 review found no consistent set, attention shifted to **behaviours** (the Ohio State and Michigan studies of the late 1940s and 1950s), then to **contingency theories** in the 1960s and 1970s (Fred Fiedler, Paul Hersey and Ken Blanchard, Robert House), and then to **transformational** and **charismatic** leadership from Burns's *Leadership* (1978) and **Bernard Bass** (1985) onwards. Since the 1990s the field has fragmented into authentic, ethical, servant, shared, distributed and adaptive approaches.
 
@@ -63,11 +63,11 @@ Leadership has become a vast industry of courses, coaches, 360-degree feedback t
 
 ## Threads
 
-- [[plato-kings]] — Plato's philosopher-king is the oldest argument that rule should go to those with the right character and training, the ancestor of trait theory.
+- [[philosopher-kings]] — Plato's philosopher-king is the oldest argument that rule should go to those with the right character and training, the ancestor of trait theory.
 - [[realism]] — Machiavelli's *The Prince* gave leadership its hard-headed, power-focused tradition, the counterpoint to servant and transformational ideals.
 - [[biases]] — The romance of leadership and implicit leader prototypes are attribution errors and stereotypes applied to people at the top.
-- [[evolutionism-neo]] — Anthropology's bands, tribes and chiefdoms show leadership shifting from personal influence to institutional office as societies scale up.
+- [[neo-evolutionism]] — Anthropology's bands, tribes and chiefdoms show leadership shifting from personal influence to institutional office as societies scale up.
 - [[democracy]] — Lewin's democratic style and modern participative leadership echo political arguments about consent and shared decision-making.
 - [[stoicism]] — Marcus Aurelius's *Meditations* remains a model of self-command and duty for leaders, and is widely read by executives today.
-- [[orgbehaviour-motivation]] — McGregor's Theory X and Theory Y describe the assumptions about people that lie behind directive and participative leadership.
-- [[orgbehaviour-hofstede]] — The GLOBE study extended Hofstede's cultural dimensions to show which leader qualities different cultures value.
+- [[theories-of-work-motivation]] — McGregor's Theory X and Theory Y describe the assumptions about people that lie behind directive and participative leadership.
+- [[hofstede-cultural-dimensions]] — The GLOBE study extended Hofstede's cultural dimensions to show which leader qualities different cultures value.

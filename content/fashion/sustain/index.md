@@ -30,18 +30,18 @@ The central problem is **volume**. Better materials and factories help, but if p
 
 Analysts use **life cycle assessment (LCA)** to trace a product from "cradle to grave":
 
-- **Fibre** — cotton needs land, water and often pesticides; polyester and nylon come from oil and gas (see [[sustain-synthetic]]); wool, leather and silk raise questions of land use and animal welfare; man-made cellulosics such as viscose depend on how wood pulp is sourced and processed.
+- **Fibre** — cotton needs land, water and often pesticides; polyester and nylon come from oil and gas (see [[synthetic-fibres]]); wool, leather and silk raise questions of land use and animal welfare; man-made cellulosics such as viscose depend on how wood pulp is sourced and processed.
 - **Wet processing** — dyeing, bleaching and finishing use large amounts of water, energy and chemicals; untreated effluent has polluted rivers near textile clusters in South and East Asia.
 - **Cut, make and trim** — the labour-intensive stage, mostly in countries such as Bangladesh, Vietnam, Cambodia, India, China and Turkey.
 - **Use** — washing and tumble-drying consume energy and release microfibres.
 - **End of life** — clothes are reused, downcycled into rags and insulation, burned or landfilled; huge volumes of second-hand clothing are exported, for example to Kantamanto market in Accra, Ghana, or dumped in Chile's Atacama Desert.
 
-Most of a brand's footprint lies in **Scope 3** emissions — those in its suppliers' factories and farms, not its own offices — which is why supply-chain transparency matters so much. See [[sustain-footprint]].
+Most of a brand's footprint lies in **Scope 3** emissions — those in its suppliers' factories and farms, not its own offices — which is why supply-chain transparency matters so much. See [[fashion-environmental-footprint]].
 
 ## Key responses
 
-- **Slow fashion** — buying less, choosing quality, mending, and valuing craft and local making. See [[sustain-slow]].
-- **Circular design** — designing for durability, repair, disassembly and recycling; resale, rental and take-back schemes. See [[sustain-circular]].
+- **Slow fashion** — buying less, choosing quality, mending, and valuing craft and local making. See [[slow-fashion]].
+- **Circular design** — designing for durability, repair, disassembly and recycling; resale, rental and take-back schemes. See [[circular-design]].
 - **Better materials** — organic and regenerative cotton, recycled polyester, lyocell (Tencel) made in a closed solvent loop, and experimental biomaterials such as mycelium (mushroom-root) leathers and Piñatex from pineapple-leaf fibre.
 - **Transparency and certification** — the Global Organic Textile Standard (GOTS), OEKO-TEX, Fairtrade, bluesign, and indexes such as Fashion Revolution's annual Fashion Transparency Index.
 - **Regulation** — extended producer responsibility, bans on destroying unsold stock (France, 2020 law; the EU from 2026 for large firms), due-diligence laws on human rights in supply chains, and proposed penalties on ultra-fast fashion.
@@ -77,9 +77,9 @@ Sustainability has become the central question facing the industry, reshaping de
 
 ## Threads
 
-- [[industry-fast]] — Sustainability campaigns are largely a response to the volumes created by fast fashion.
-- [[industry-sweatshop]] — Rana Plaza turned labour rights into a core part of sustainable fashion.
-- [[global-sari]] — Gandhi's khadi is an early model of ethical, local, slow clothing.
+- [[fast-fashion]] — Sustainability campaigns are largely a response to the volumes created by fast fashion.
+- [[sweatshops]] — Rana Plaza turned labour rights into a core part of sustainable fashion.
+- [[sari-and-khadi]] — Gandhi's khadi is an early model of ethical, local, slow clothing.
 - [[ecology]] — Fashion's impacts on water, soil and wildlife are ecological problems of systems and feedback.
 - [[commons]] — Rivers polluted by dye-works and an atmosphere loaded with emissions are classic overused commons.
 - [[humanrights]] — Garment workers' safety, pay and freedom to organise are human-rights questions.

@@ -20,18 +20,18 @@ Lucretius's poem was rediscovered in 1417, and in the 17th century **Pierre Gass
 
 ### The chemical revolution and Dalton
 
-The missing link was **quantitative chemistry**. **Antoine Lavoisier** (1780s) made the balance the central instrument of the laboratory, established the conservation of mass and redefined an **element** as a substance that cannot be decomposed further ([[chem-atom-lavoisier]]). **Joseph Proust** then showed that compounds contain their elements in fixed proportions by mass. **John Dalton**, a Quaker teacher in Manchester, put these facts together. In *A New System of Chemical Philosophy* (1808) he proposed that:
+The missing link was **quantitative chemistry**. **Antoine Lavoisier** (1780s) made the balance the central instrument of the laboratory, established the conservation of mass and redefined an **element** as a substance that cannot be decomposed further ([[lavoisier]]). **Joseph Proust** then showed that compounds contain their elements in fixed proportions by mass. **John Dalton**, a Quaker teacher in Manchester, put these facts together. In *A New System of Chemical Philosophy* (1808) he proposed that:
 
 - each element consists of identical atoms with a characteristic **weight**;
 - atoms of different elements differ in weight;
 - atoms are neither created nor destroyed in chemical reactions, only rearranged;
 - compounds form when atoms join in simple whole-number ratios.
 
-This explained the **law of definite proportions** and predicted the **law of multiple proportions**, which Dalton and others confirmed ([[chem-atom-dalton]]). Dalton drew up the first table of **relative atomic weights**, taking hydrogen as 1.
+This explained the **law of definite proportions** and predicted the **law of multiple proportions**, which Dalton and others confirmed ([[dalton]]). Dalton drew up the first table of **relative atomic weights**, taking hydrogen as 1.
 
 ### Confusion and its resolution
 
-Dalton's scheme had a crippling ambiguity: to get atomic weights from combining masses you need to know the formula of a compound, and to know the formula you need the atomic weights. Dalton assumed water was HO, giving oxygen a weight of about 7 or 8 instead of 16. **Joseph Louis Gay-Lussac** found that gases combine in simple ratios by *volume*, and in 1811 **Amedeo Avogadro** explained this by proposing that equal volumes of gases contain equal numbers of molecules, and that some elements (like hydrogen and oxygen) exist as two-atom molecules. The idea was largely ignored until **Stanislao Cannizzaro** championed it at the **Karlsruhe Congress** of 1860, producing a consistent set of atomic weights ([[chem-atom-avogadro]]). Within a decade those weights allowed **Dmitri Mendeleev** to construct the [[periodic]] table.
+Dalton's scheme had a crippling ambiguity: to get atomic weights from combining masses you need to know the formula of a compound, and to know the formula you need the atomic weights. Dalton assumed water was HO, giving oxygen a weight of about 7 or 8 instead of 16. **Joseph Louis Gay-Lussac** found that gases combine in simple ratios by *volume*, and in 1811 **Amedeo Avogadro** explained this by proposing that equal volumes of gases contain equal numbers of molecules, and that some elements (like hydrogen and oxygen) exist as two-atom molecules. The idea was largely ignored until **Stanislao Cannizzaro** championed it at the **Karlsruhe Congress** of 1860, producing a consistent set of atomic weights ([[avogadro]]). Within a decade those weights allowed **Dmitri Mendeleev** to construct the [[periodic]] table.
 
 Meanwhile **Jöns Jacob Berzelius** (Sweden) introduced the letter symbols still in use — H, O, C, Na from *natrium* — and determined atomic weights with great precision.
 
@@ -41,7 +41,7 @@ Throughout the 19th century many chemists treated atoms as a useful bookkeeping 
 
 ### Inside the atom
 
-Ironically, the moment atoms were proved real they were shown not to be indivisible. **J. J. Thomson** discovered the **electron** in 1897; **Ernest Rutherford** found the tiny, dense **nucleus** in 1911; **Niels Bohr** applied quantum ideas to electron orbits in 1913; and **James Chadwick** found the **neutron** in 1932 ([[chem-atom-structure]]). Atoms of the same element can have different masses — **isotopes** — as **Frederick Soddy** and **Francis Aston** showed ([[chem-atom-isotopes]]). Chemistry, though, is governed almost entirely by the electrons, which is why Dalton's picture of fixed, characteristic atoms remains valid for chemical purposes.
+Ironically, the moment atoms were proved real they were shown not to be indivisible. **J. J. Thomson** discovered the **electron** in 1897; **Ernest Rutherford** found the tiny, dense **nucleus** in 1911; **Niels Bohr** applied quantum ideas to electron orbits in 1913; and **James Chadwick** found the **neutron** in 1932 ([[bohr-atom]]). Atoms of the same element can have different masses — **isotopes** — as **Frederick Soddy** and **Francis Aston** showed ([[isotopes]]). Chemistry, though, is governed almost entirely by the electrons, which is why Dalton's picture of fixed, characteristic atoms remains valid for chemical purposes.
 
 ## The core idea
 
@@ -80,7 +80,7 @@ Atomic theory underpins every branch of chemistry, from drug design to battery e
 ## Threads
 
 - [[periodic]] — Atomic weights let Mendeleev order the elements.
-- [[atomism-lucretius]] — The rediscovery of Lucretius's poem in 1417 fed directly into Gassendi's and Boyle's corpuscular chemistry.
+- [[lucretius-de-rerum-natura]] — The rediscovery of Lucretius's poem in 1417 fed directly into Gassendi's and Boyle's corpuscular chemistry.
 - [[scirev]] — Boyle's corpuscular philosophy and Newton's particles were part of the Scientific Revolution's mechanical picture of nature.
 - [[thermo]] — The kinetic theory of gases turned heat and pressure into molecular motion and helped convince physicists that atoms are real.
 - [[philsci]] — The long fight over whether atoms exist is a textbook case in the debate over realism about unobservable entities.

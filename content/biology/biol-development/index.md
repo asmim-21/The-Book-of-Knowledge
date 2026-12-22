@@ -15,8 +15,8 @@ In the seventeenth and eighteenth centuries many naturalists believed the opposi
 - **1827** — **Karl Ernst von Baer** identified the mammalian egg, and soon afterwards observed that embryos of different vertebrates resemble each other most at early stages.
 - **1866** — **Ernst Haeckel** claimed that an embryo replays its evolutionary history. The claim was influential and is wrong as stated, and he exaggerated likenesses in some of his drawings.
 - **1890s** — **Hans Driesch** separated the cells of early sea urchin embryos and got small but complete larvae from each. Cells must therefore sense their position in a whole.
-- **1924** — **Hans Spemann** and **Hilde Mangold** discovered the organiser ([[biol-dev-organiser]]).
-- **1978–1984** — genetics transformed the field with the study of fruit-fly mutants ([[biol-dev-hox]]).
+- **1924** — **Hans Spemann** and **Hilde Mangold** discovered the organiser ([[spemann-mangold-organiser]]).
+- **1978–1984** — genetics transformed the field with the study of fruit-fly mutants ([[hox-genes]]).
 
 ## The core idea
 
@@ -90,8 +90,8 @@ Development also illuminates evolution. New bodies seldom need new genes; they c
 
 ## Threads
 
-- [[aristotle-hylomorphism]] — Aristotle's theory of form and matter grew from watching how an embryo takes shape.
+- [[hylomorphism]] — Aristotle's theory of form and matter grew from watching how an embryo takes shape.
 - [[humanrights]] — Rules on embryo research weigh possible benefits against the moral status of early human life.
 - [[feminism]] — Reproductive technology has reopened feminist debates over bodies, choice and motherhood.
-- [[contemporary-parametric]] — Parametric designers borrow from morphogenesis, letting rules generate form.
+- [[parametric-design]] — Parametric designers borrow from morphogenesis, letting rules generate form.
 - [[piaget]] — Piaget trained as a biologist and modelled the growth of the mind on the development of the embryo.

@@ -84,8 +84,8 @@ Culturally, the multiverse has become a staple of fiction and film, often far fr
 - [[physics]] — Multiverse proposals arise from mainstream physical theories rather than from speculation alone.
 - [[probability]] — The measure problem shows how hard it is to assign probabilities when every outcome occurs infinitely often.
 - [[infinity]] — Infinite space and eternal inflation raise Cantor-style puzzles about counting infinitely many observers.
-- [[rationalism-leibniz]] — Leibniz's possible worlds, of which God chose the best, anticipate the philosophical multiverse of Lewis.
+- [[leibniz-monads]] — Leibniz's possible worlds, of which God chose the best, anticipate the philosophical multiverse of Lewis.
 - [[atomism]] — The Greek atomists inferred countless worlds from infinitely many atoms in an infinite void.
 - [[blackholes]] — Smolin's cosmological natural selection imagines black holes giving birth to new universes.
 - [[darkmatter]] — Weinberg's multiverse argument about the cosmological constant anticipated the discovery of dark energy.
-- [[medieval-oresme]] — Medieval debates after 1277 on whether God could make other worlds were early multiverse arguments.
+- [[buridan]] — Medieval debates after 1277 on whether God could make other worlds were early multiverse arguments.

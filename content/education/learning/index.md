@@ -8,12 +8,12 @@ Every way of teaching rests on a theory of learning, stated or not. When a teach
 
 ## Who and when
 
-- **Edward Thorndike** (1874–1949), at Columbia's Teachers College, studied cats escaping from puzzle boxes (published 1898) and formulated the **law of effect**. His *Educational Psychology* (1903; expanded 1913–14) founded the field. See [[learning-behaviourist]].
+- **Edward Thorndike** (1874–1949), at Columbia's Teachers College, studied cats escaping from puzzle boxes (published 1898) and formulated the **law of effect**. His *Educational Psychology* (1903; expanded 1913–14) founded the field. See [[teaching-machines]].
 - **B. F. Skinner** (1904–1990) developed **operant conditioning** and, in the 1950s, **teaching machines** and **programmed instruction**.
-- **Jean Piaget** (1896–1980), in Geneva, built a theory of how children construct knowledge through stages — the basis of **constructivism**. See [[learning-constructivism]].
-- **Lev Vygotsky** (1896–1934), in Moscow, argued that thinking develops through social interaction and cultural tools, introducing the **zone of proximal development**. See [[learning-zpd]].
+- **Jean Piaget** (1896–1980), in Geneva, built a theory of how children construct knowledge through stages — the basis of **constructivism**. See [[constructivism]].
+- **Lev Vygotsky** (1896–1934), in Moscow, argued that thinking develops through social interaction and cultural tools, introducing the **zone of proximal development**. See [[zone-of-proximal-development]].
 - **Jerome Bruner** (1915–2016), at Harvard, chaired the 1959 Woods Hole conference whose report, *The Process of Education* (1960), proposed the **spiral curriculum**, and later championed Vygotsky in the West.
-- **Benjamin Bloom** (1913–1999), at Chicago, led the committee that produced the **taxonomy of educational objectives** (1956) and developed **mastery learning**. See [[learning-bloom]].
+- **Benjamin Bloom** (1913–1999), at Chicago, led the committee that produced the **taxonomy of educational objectives** (1956) and developed **mastery learning**. See [[bloom-taxonomy]].
 - **Seymour Papert** (1928–2016), who had worked with Piaget, created the **Logo** programming language for children with colleagues at Bolt, Beranek and Newman and MIT from 1967 and set out **constructionism** in *Mindstorms* (1980).
 
 ## The core idea: four pictures of the learner

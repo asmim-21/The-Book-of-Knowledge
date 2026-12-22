@@ -10,21 +10,21 @@ The **mind–body problem** asks how the mental and the physical are related. Yo
 
 ### Ancient roots across cultures
 
-Plato argued that the soul is distinct from the body and survives death (see [[plato-soul]]), while Aristotle treated the soul as the *form* of a living body, inseparable from it (see [[aristotle-hylomorphism]]). In India, classical **Sāṃkhya** philosophy (systematised in the *Sāṃkhyakārikā* in the early centuries CE) set out a strict dualism between **puruṣa**, pure witnessing consciousness, and **prakṛti**, active matter — which, strikingly, includes the intellect and ego. The materialist **Cārvāka** school replied that consciousness emerges from the combination of physical elements, as intoxicating power arises from fermenting ingredients. **Buddhism** rejected a permanent self altogether, analysing a person into five changing aggregates (*skandhas*), and the later **Yogācāra** school of Asaṅga and Vasubandhu held that experience is "mind only". In Chinese thought the term **xin** means "heart-mind", treating feeling and thinking as one, without the sharp Western split. In the Islamic world, **Ibn Sīnā** (Avicenna, d. 1037) proposed the **Floating Man**: a person created in mid-air, with no sensation of the body, would still know that he exists — so, he argued, the self is not the body.
+Plato argued that the soul is distinct from the body and survives death (see [[tripartite-soul]]), while Aristotle treated the soul as the *form* of a living body, inseparable from it (see [[hylomorphism]]). In India, classical **Sāṃkhya** philosophy (systematised in the *Sāṃkhyakārikā* in the early centuries CE) set out a strict dualism between **puruṣa**, pure witnessing consciousness, and **prakṛti**, active matter — which, strikingly, includes the intellect and ego. The materialist **Cārvāka** school replied that consciousness emerges from the combination of physical elements, as intoxicating power arises from fermenting ingredients. **Buddhism** rejected a permanent self altogether, analysing a person into five changing aggregates (*skandhas*), and the later **Yogācāra** school of Asaṅga and Vasubandhu held that experience is "mind only". In Chinese thought the term **xin** means "heart-mind", treating feeling and thinking as one, without the sharp Western split. In the Islamic world, **Ibn Sīnā** (Avicenna, d. 1037) proposed the **Floating Man**: a person created in mid-air, with no sensation of the body, would still know that he exists — so, he argued, the self is not the body.
 
 ### The modern problem
 
-The problem in its modern form comes from **René Descartes**. In the *Meditations* (1641) he argued that mind is a thinking, unextended substance and body an extended, unthinking one (see [[rationalism-dualism]]). Princess **Elisabeth of Bohemia** pressed him in letters of 1643: how can an unextended mind push a body? This **interaction problem** has haunted dualism ever since. Descartes's successors proposed alternatives: **occasionalism** (Malebranche: God causes the correlation), **parallelism** and **pre-established harmony** (Leibniz), and Spinoza's **dual-aspect** view, in which mind and body are two attributes of one substance (see [[rationalism-spinoza]]). Leibniz also offered the **mill argument** (*Monadology*, 1714): if you could walk inside a thinking machine as into a mill, you would see only parts pushing parts, never a perception.
+The problem in its modern form comes from **René Descartes**. In the *Meditations* (1641) he argued that mind is a thinking, unextended substance and body an extended, unthinking one (see [[cartesian-dualism]]). Princess **Elisabeth of Bohemia** pressed him in letters of 1643: how can an unextended mind push a body? This **interaction problem** has haunted dualism ever since. Descartes's successors proposed alternatives: **occasionalism** (Malebranche: God causes the correlation), **parallelism** and **pre-established harmony** (Leibniz), and Spinoza's **dual-aspect** view, in which mind and body are two attributes of one substance (see [[spinoza-god-or-nature]]). Leibniz also offered the **mill argument** (*Monadology*, 1714): if you could walk inside a thinking machine as into a mill, you would see only parts pushing parts, never a perception.
 
 ## The main positions
 
 - **Substance dualism** — mind and body are two different kinds of substance (Descartes).
 - **Property dualism** — there is one kind of substance, but it has both physical and irreducibly mental properties.
 - **Epiphenomenalism** — mental states are caused by brain states but cause nothing themselves (T. H. Huxley, 1874).
-- **Idealism** — reality is fundamentally mental (Berkeley; see [[empiricism-berkeley]]; and Advaita Vedānta, see [[vedanta]]).
-- **Physicalism / materialism** — everything is physical; mental states are brain states or functions (see [[mindbody-physicalism]]).
+- **Idealism** — reality is fundamentally mental (Berkeley; see [[berkeley-idealism]]; and Advaita Vedānta, see [[vedanta]]).
+- **Physicalism / materialism** — everything is physical; mental states are brain states or functions (see [[identity-theory]]).
 - **Eliminative materialism** — folk-psychological categories like "belief" and "desire" may be false theories, to be replaced by neuroscience (Paul and Patricia Churchland).
-- **Neutral monism and panpsychism** — mind and matter are two aspects of something more basic, or consciousness is a fundamental feature of matter (see [[mindbody-panpsychism]]).
+- **Neutral monism and panpsychism** — mind and matter are two aspects of something more basic, or consciousness is a fundamental feature of matter (see [[panpsychism]]).
 
 ## Twentieth-century turns
 
@@ -32,7 +32,7 @@ The problem in its modern form comes from **René Descartes**. In the *Meditatio
 
 ## The hard problem and qualia
 
-From the 1970s, a series of thought experiments argued that physical and functional accounts leave something out: **qualia**, the subjective "what it is like" of experience. **Thomas Nagel** asked "What Is It Like to Be a Bat?" (1974); **Frank Jackson** imagined Mary, a colour scientist raised in a black-and-white room (1982); **Ned Block** imagined the whole population of China simulating a brain (1978); and **John Searle**'s **Chinese Room** (1980) argued that running a program is not understanding (see [[mindbody-qualia]]). In 1994–95 the Australian philosopher **David Chalmers** named the **hard problem of consciousness**: explaining why any physical processing is accompanied by experience at all (see [[mindbody-hardproblem]]).
+From the 1970s, a series of thought experiments argued that physical and functional accounts leave something out: **qualia**, the subjective "what it is like" of experience. **Thomas Nagel** asked "What Is It Like to Be a Bat?" (1974); **Frank Jackson** imagined Mary, a colour scientist raised in a black-and-white room (1982); **Ned Block** imagined the whole population of China simulating a brain (1978); and **John Searle**'s **Chinese Room** (1980) argued that running a program is not understanding (see [[qualia]]). In 1994–95 the Australian philosopher **David Chalmers** named the **hard problem of consciousness**: explaining why any physical processing is accompanied by experience at all (see [[hard-problem-of-consciousness]]).
 
 ## Key arguments and examples
 
@@ -45,7 +45,7 @@ From the 1970s, a series of thought experiments argued that physical and functio
 
 - **Qualia** — the subjective, felt qualities of experience, like the redness of red.
 - **Phenomenal consciousness** — experience itself; contrasted with **access consciousness**, information available for reasoning and report (Block).
-- **Intentionality** — the "aboutness" of mental states (see [[phenom-intentionality]]).
+- **Intentionality** — the "aboutness" of mental states (see [[intentionality]]).
 - **Supervenience** — mental properties supervene on physical ones if no mental difference is possible without a physical difference.
 - **Neural correlates of consciousness (NCC)** — the minimal brain activity sufficient for a specific experience (Francis Crick and Christof Koch, 1990).
 - **Emergence** — the idea that new properties arise from complex organisation that are not present in the parts.

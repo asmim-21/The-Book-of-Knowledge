@@ -43,9 +43,9 @@ For decades black holes were inferred, not seen. The first strong candidate was 
 
 Three lines of evidence have since made black holes routine science:
 
-- **Stellar orbits.** From the 1990s, teams led by **Reinhard Genzel** and **Andrea Ghez** tracked stars whirling around the radio source **Sagittarius A*** at the Milky Way's centre, revealing an invisible mass of about four million Suns packed into a tiny volume (see [[cosmo-bh-supermassive]]). They shared the 2020 Nobel Prize in Physics with Penrose.
-- **Gravitational waves.** On 14 September 2015 the **LIGO** detectors recorded ripples in spacetime from two black holes, of about 36 and 29 solar masses, spiralling together over a billion light-years away (see [[cosmo-bh-gravwaves]]).
-- **Images.** In 2019 the **Event Horizon Telescope** released the first image of a black hole's shadow, in the galaxy M87, followed in 2022 by Sagittarius A* (see [[cosmo-bh-eht]]).
+- **Stellar orbits.** From the 1990s, teams led by **Reinhard Genzel** and **Andrea Ghez** tracked stars whirling around the radio source **Sagittarius A*** at the Milky Way's centre, revealing an invisible mass of about four million Suns packed into a tiny volume (see [[supermassive-black-holes]]). They shared the 2020 Nobel Prize in Physics with Penrose.
+- **Gravitational waves.** On 14 September 2015 the **LIGO** detectors recorded ripples in spacetime from two black holes, of about 36 and 29 solar masses, spiralling together over a billion light-years away (see [[gravitational-waves]]).
+- **Images.** In 2019 the **Event Horizon Telescope** released the first image of a black hole's shadow, in the galaxy M87, followed in 2022 by Sagittarius A* (see [[event-horizon-telescope]]).
 
 ## Key terms
 
@@ -63,7 +63,7 @@ Three lines of evidence have since made black holes routine science:
 
 Nobody now seriously doubts that black holes exist, but much about them remains contested. Most physicists regard the **singularity** as a sign that general relativity is incomplete rather than a literal point of infinite density; a theory of quantum gravity, such as string theory or loop quantum gravity, is expected to replace it, though no one yet knows how.
 
-The **information paradox** (see [[cosmo-bh-hawking]]) is the sharpest live debate. Quantum mechanics says information is never lost; Hawking's calculation suggested evaporation destroys it. Proposed resolutions include holographic ideas from string theory, the controversial **firewall** proposal of 2012, and recent "island" calculations, none yet tested experimentally.
+The **information paradox** (see [[hawking-radiation]]) is the sharpest live debate. Quantum mechanics says information is never lost; Hawking's calculation suggested evaporation destroys it. Proposed resolutions include holographic ideas from string theory, the controversial **firewall** proposal of 2012, and recent "island" calculations, none yet tested experimentally.
 
 There are smaller disputes too: how the earliest supermassive black holes grew so quickly (sharpened by James Webb Space Telescope observations of massive black holes in very young galaxies); whether exotic horizonless alternatives such as gravastars or boson stars could mimic black holes (observations so far fit ordinary black holes well); and whether primordial black holes make up any meaningful share of dark matter. There is also a historical debate about credit, including how far Eddington's opposition delayed acceptance of Chandrasekhar's work.
 

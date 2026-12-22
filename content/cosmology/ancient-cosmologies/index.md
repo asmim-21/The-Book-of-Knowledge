@@ -62,7 +62,7 @@ Studying ancient cosmologies raises several real arguments. One is about **trans
 
 Another concerns **over-reading the evidence**. Alignments at ancient sites can be found by chance if one tests enough directions, so archaeoastronomers now use statistical tests and look for supporting cultural evidence. The so-called 2012 Maya "apocalypse" is a cautionary tale: the end of the 13th *bak'tun* on 21 December 2012 marked the completion of a cycle in Maya reckoning, not a predicted end of the world, and Maya scholars said so at the time.
 
-A third debate is about **who speaks**. Earlier European accounts often described Indigenous sky knowledge as "myth" or "folklore" and rarely credited the knowledge holders. Current research in Australia, for instance, is increasingly co-authored with Elders and governed by cultural protocols about what may be shared publicly, a shift linked to wider movements for [[postcolonial-indigenous|Indigenous self-determination]].
+A third debate is about **who speaks**. Earlier European accounts often described Indigenous sky knowledge as "myth" or "folklore" and rarely credited the knowledge holders. Current research in Australia, for instance, is increasingly co-authored with Elders and governed by cultural protocols about what may be shared publicly, a shift linked to wider movements for [[decolonising-methodologies|Indigenous self-determination]].
 
 Finally, there is the question of **framing**. Calling these systems "proto-science" can imply they were simply early steps towards Western astronomy. Many historians now prefer to treat each tradition on its own terms, asking what questions it set out to answer.
 
@@ -78,7 +78,7 @@ These traditions also matter as models of how knowledge can be held in community
 - [[myth]] — Sky stories show how myth can carry precise practical knowledge as well as meaning.
 - [[zero]] — Both Indian and Maya astronomers needed a symbol for zero to make their calendrical and astronomical calculations work.
 - [[mathematics]] — Babylonian base-60 arithmetic and Indian sine tables were developed largely to serve astronomy.
-- [[postcolonial-indigenous]] — Recognising Aboriginal and other Indigenous astronomies is part of reclaiming Indigenous knowledge systems.
+- [[decolonising-methodologies]] — Recognising Aboriginal and other Indigenous astronomies is part of reclaiming Indigenous knowledge systems.
 - [[axial]] — The Indian and Chinese cosmologies were reworked during the Axial Age, when new philosophies of order and time emerged across Eurasia.
 - [[medieval]] — Medieval Islamic and European astronomers inherited and reworked Babylonian, Greek and Indian methods.
 - [[heliocentrism]] — Greek models built on Babylonian data eventually became the Ptolemaic system that Copernicus overturned.

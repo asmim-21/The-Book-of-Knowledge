@@ -16,7 +16,7 @@ order: 1
 
 ## The core idea
 
-Smith's starting point was that the **wealth of a nation** is not its stock of gold, as the mercantilists believed (see [[early-mercantilism]]), but the **annual produce of its land and labour** — the goods and services its people can consume. That produce grows mainly through the **division of labour**, which is limited by the extent of the market. So anything that widens markets — free trade, good roads, secure property — makes nations richer.
+Smith's starting point was that the **wealth of a nation** is not its stock of gold, as the mercantilists believed (see [[mercantilism]]), but the **annual produce of its land and labour** — the goods and services its people can consume. That produce grows mainly through the **division of labour**, which is limited by the extent of the market. So anything that widens markets — free trade, good roads, secure property — makes nations richer.
 
 In a market, people trade not out of benevolence but out of self-interest. Smith's best-known illustration: we get our dinner not from the kindness of the butcher, brewer and baker but from their regard for their own interest. Yet competition channels that self-interest into serving others. A merchant who charges too much loses customers; capital flows to where goods are most wanted. The result is a **spontaneous order** no one designed.
 
@@ -46,10 +46,10 @@ The classics favoured **laissez-faire**, but none were pure anarchists. Smith ga
 
 ## Key arguments in brief
 
-- **Division of labour** — specialisation multiplies productivity (see [[econ-classical-division]]).
-- **Comparative advantage** — trade benefits both sides even if one is better at everything (see [[econ-classical-comparative]]).
-- **Population principle** — population tends to outrun food, holding wages near subsistence (see [[econ-classical-malthus]]).
-- **Say's law** — general overproduction is impossible because supply generates the income to buy it (see [[econ-classical-sayslaw]]).
+- **Division of labour** — specialisation multiplies productivity (see [[division-of-labour]]).
+- **Comparative advantage** — trade benefits both sides even if one is better at everything (see [[comparative-advantage]]).
+- **Population principle** — population tends to outrun food, holding wages near subsistence (see [[malthus-principle-of-population]]).
+- **Say's law** — general overproduction is impossible because supply generates the income to buy it (see [[say-law]]).
 
 ## Key terms
 
@@ -80,4 +80,4 @@ Classical economics created the basic vocabulary of the discipline: markets, com
 - [[empiricism]] — Smith's friend David Hume shaped his method, and Hume's own economic essays fed classical thought.
 - [[industrial]] — Classical economics was the theory of an economy being transformed by the Industrial Revolution.
 - [[utilitarian]] — J. S. Mill was both the last great classical economist and utilitarianism's leading defender.
-- [[early-mercantilism]] — The *Wealth of Nations* was written largely as an attack on mercantilism and borrowed from the physiocrats.
+- [[mercantilism]] — The *Wealth of Nations* was written largely as an attack on mercantilism and borrowed from the physiocrats.

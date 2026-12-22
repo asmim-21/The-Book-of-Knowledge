@@ -10,7 +10,7 @@ order: 2
 
 ### Continental drift
 
-People noticed the jigsaw fit of South America and Africa as soon as decent maps existed; the Flemish cartographer **Abraham Ortelius** speculated in 1596 that the Americas had been torn away from Europe and Africa. The serious theory came from **Alfred Wegener** (1880–1930), a German meteorologist and polar explorer. In a 1912 lecture and in *Die Entstehung der Kontinente und Ozeane* (*The Origin of Continents and Oceans*, 1915), he argued that all continents were once joined in a supercontinent he later called **Pangaea** ("all lands"), which broke apart from the Mesozoic onwards. He drew together evidence from fossils, rock types, mountain belts and ancient climates (see [[plates-wegener]]).
+People noticed the jigsaw fit of South America and Africa as soon as decent maps existed; the Flemish cartographer **Abraham Ortelius** speculated in 1596 that the Americas had been torn away from Europe and Africa. The serious theory came from **Alfred Wegener** (1880–1930), a German meteorologist and polar explorer. In a 1912 lecture and in *Die Entstehung der Kontinente und Ozeane* (*The Origin of Continents and Oceans*, 1915), he argued that all continents were once joined in a supercontinent he later called **Pangaea** ("all lands"), which broke apart from the Mesozoic onwards. He drew together evidence from fossils, rock types, mountain belts and ancient climates (see [[wegener]]).
 
 Wegener's idea was widely rejected, especially in Britain and the United States. The main objection, pressed by the geophysicist **Harold Jeffreys** in *The Earth* (1924), was that solid continents could not plough through solid ocean floor, and Wegener's proposed driving forces — tidal drag and a "flight from the poles" — were far too weak. At a 1926 conference of the American Association of Petroleum Geologists in New York, most speakers attacked it. Wegener died on the Greenland ice sheet in 1930.
 
@@ -23,7 +23,7 @@ The breakthrough came from the sea, much of it through surveys funded by navies 
 - **Echo sounding** revealed the **mid-ocean ridges**, a 65,000-kilometre undersea mountain chain. **Marie Tharp** and **Bruce Heezen** at Columbia University's Lamont observatory mapped the Atlantic floor in the 1950s; in 1952–53 Tharp spotted a rift valley running down the crest of the Mid-Atlantic Ridge, which Heezen at first dismissed as "girl talk" before accepting it.
 - **Palaeomagnetism** — the record of Earth's magnetic field frozen into rocks — showed by the 1950s that the continents had moved relative to the poles, and moved differently from each other (**Keith Runcorn**, **Edward Irving**).
 - **Harry Hess**, a Princeton geologist and wartime US Navy captain, proposed **seafloor spreading** in a 1962 paper he called an essay in "geopoetry": new crust rises at the ridges and spreads outward, and old crust sinks in the deep ocean **trenches**. **Robert Dietz** proposed similar ideas in 1961.
-- In 1963 **Fred Vine** and **Drummond Matthews** at Cambridge, and independently **Lawrence Morley** in Canada, explained the striped **magnetic anomalies** on either side of ridges as a tape recording of seafloor spreading and magnetic reversals (see [[plates-seafloor]]).
+- In 1963 **Fred Vine** and **Drummond Matthews** at Cambridge, and independently **Lawrence Morley** in Canada, explained the striped **magnetic anomalies** on either side of ridges as a tape recording of seafloor spreading and magnetic reversals (see [[seafloor-spreading]]).
 
 ### Plates
 
@@ -31,9 +31,9 @@ The Canadian **J. Tuzo Wilson** in 1965 identified **transform faults** and desc
 
 ## How it works
 
-The lithosphere — crust plus the uppermost rigid mantle, about 100 kilometres thick — rests on the **asthenosphere**, mantle rock that is solid but hot enough to flow slowly, like warm wax. Plates are of two kinds of crust: thin, dense **oceanic crust** made of basalt, and thick, buoyant **continental crust** of granitic rock. Because continental crust floats high (see [[interior-isostasy]]), it rarely sinks, which is why continents preserve rocks four billion years old while the oldest sea floor is young.
+The lithosphere — crust plus the uppermost rigid mantle, about 100 kilometres thick — rests on the **asthenosphere**, mantle rock that is solid but hot enough to flow slowly, like warm wax. Plates are of two kinds of crust: thin, dense **oceanic crust** made of basalt, and thick, buoyant **continental crust** of granitic rock. Because continental crust floats high (see [[isostasy]]), it rarely sinks, which is why continents preserve rocks four billion years old while the oldest sea floor is young.
 
-Plates meet at three kinds of boundary (see [[plates-boundaries]]):
+Plates meet at three kinds of boundary (see [[plate-boundaries]]):
 
 - **Divergent** — plates separate, as at the Mid-Atlantic Ridge or the East African Rift.
 - **Convergent** — plates collide. Oceanic plates **subduct** beneath others, forming trenches and volcanic arcs (Japan, the Andes); continents crumple into ranges (the Himalaya, where India meets Asia).
@@ -76,6 +76,6 @@ Plate tectonics explains where earthquakes, tsunamis and volcanoes strike, guidi
 - [[evolution]] — Drifting continents explain the distribution of fossils and living species, from marsupials in Australia to ratite birds.
 - [[em]] — Magnetic stripes on the sea floor, the key evidence for spreading, depend on Earth's electromagnetic field reversing.
 - [[thermo]] — Plates are moved by the Earth losing its internal heat through convection.
-- [[humanevo-africa]] — The East African Rift, a young divergent boundary, created the landscapes and fossil beds where human origins are studied.
-- [[gaia-cycles]] — Subduction and volcanism form the slow, long-term part of the carbon cycle.
+- [[out-of-africa]] — The East African Rift, a young divergent boundary, created the landscapes and fossil beds where human origins are studied.
+- [[biogeochemical-cycles]] — Subduction and volcanism form the slow, long-term part of the carbon cycle.
 - [[climate-change]] — Moving continents and rising mountains reshape ocean currents and climate over millions of years.

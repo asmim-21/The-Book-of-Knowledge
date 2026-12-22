@@ -24,9 +24,9 @@ For molecules to react they must meet, and they must meet with enough energy, in
 This picture explains the main observations of kinetics:
 
 - **Concentration.** More molecules per litre means more collisions per second, so rates usually rise with concentration.
-- **Temperature.** Warming raises the fraction of molecules above the barrier sharply. A common rule of thumb is that many reactions roughly double in rate for every 10 °C rise — which is why food lasts longer in the fridge. See [[kin-arrhenius]].
+- **Temperature.** Warming raises the fraction of molecules above the barrier sharply. A common rule of thumb is that many reactions roughly double in rate for every 10 °C rise — which is why food lasts longer in the fridge. See [[activation-energy]].
 - **Surface area.** Fine powders react faster than lumps; flour dust and coal dust can explode.
-- **Catalysts.** A catalyst offers an alternative route with a lower barrier. It speeds the forward and reverse reactions equally, so it changes how quickly equilibrium is reached, never where it lies. See [[kin-catalysis]].
+- **Catalysts.** A catalyst offers an alternative route with a lower barrier. It speeds the forward and reverse reactions equally, so it changes how quickly equilibrium is reached, never where it lies. See [[catalysis]].
 
 ## How it works
 
@@ -36,7 +36,7 @@ Chemists measure how the rate depends on each concentration and write a **rate l
 
 ### Mechanisms
 
-Most reactions happen in a sequence of simple **elementary steps**, each involving one, two or occasionally three molecules. The slowest step acts as a bottleneck — the **rate-determining step** — and controls the overall rate. Short-lived **intermediates** form and are consumed along the way. Working out a mechanism is detective work: chemists combine rate laws, isotope labelling, stereochemistry and spectroscopy to rule out alternatives. See [[kin-transition]].
+Most reactions happen in a sequence of simple **elementary steps**, each involving one, two or occasionally three molecules. The slowest step acts as a bottleneck — the **rate-determining step** — and controls the overall rate. Short-lived **intermediates** form and are consumed along the way. Working out a mechanism is detective work: chemists combine rate laws, isotope labelling, stereochemistry and spectroscopy to rule out alternatives. See [[mechanisms]].
 
 ### Chain reactions
 
@@ -45,7 +45,7 @@ In a **chain reaction**, a reactive species such as a **free radical** produces 
 ## Key arguments and examples
 
 - **Enzymes.** **Leonor Michaelis** and **Maud Menten** (1913) described how enzyme rates level off as the enzyme becomes saturated with substrate, giving the **Michaelis–Menten equation**, still a foundation of biochemistry and pharmacology.
-- **The ozone hole.** Chlorine atoms released from CFCs catalyse the breakdown of ozone in a chain cycle; this kinetic insight led to the Montreal Protocol. See [[kin-ozone]].
+- **The ozone hole.** Chlorine atoms released from CFCs catalyse the breakdown of ozone in a chain cycle; this kinetic insight led to the Montreal Protocol. See [[ozone-hole]].
 - **Oscillating reactions.** In the 1950s **Boris Belousov** in the Soviet Union found a reaction mixture that cycled repeatedly between colours; his work was initially rejected by journals, and **Anatol Zhabotinsky** later extended it. The **Belousov–Zhabotinsky reaction** became a model for self-organising patterns far from equilibrium.
 - **Industrial catalysts.** Ammonia synthesis, petroleum cracking, sulfuric acid manufacture and polymer production all depend on catalysts; it is often estimated that a large majority of industrial chemical processes use at least one.
 
@@ -76,9 +76,9 @@ Kinetics governs how long medicines last in the body, how quickly pollutants bre
 ## Threads
 
 - [[equilibrium]] — Thermodynamics fixes where a reaction ends up; kinetics decides whether it gets there in a second or a geological age.
-- [[chem-bond-orbitals]] — Activation barriers arise because bonds must be stretched and orbitals rearranged before new bonds can form.
+- [[valence-bond]] — Activation barriers arise because bonds must be stretched and orbitals rearranged before new bonds can form.
 - [[probability]] — Reaction rates are statistical: they depend on the fraction of molecules in the high-energy tail of the Boltzmann distribution.
-- [[archaeology-dating]] — Radiocarbon dating relies on first-order kinetics, whose constant half-life acts as a clock.
+- [[dating-the-past]] — Radiocarbon dating relies on first-order kinetics, whose constant half-life acts as a clock.
 - [[chaos]] — Oscillating reactions such as the Belousov–Zhabotinsky reaction are chemical examples of nonlinear dynamics and self-organising patterns.
 - [[ebm]] — Pharmacokinetics, the rates at which drugs are absorbed and cleared, determines doses tested in clinical trials.
 - [[ai]] — Machine learning is now used to screen catalyst candidates and predict reaction outcomes before experiments are run.

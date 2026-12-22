@@ -8,7 +8,7 @@ The university is one of the longest-lived institutions humans have ever built. 
 
 ## Who and when
 
-- **Before the university.** Plato's Academy (founded c. 387 BCE) and Aristotle's Lyceum were schools of philosophy, not degree-granting corporations (see [[classical-education]]). The Buddhist monastic centre of **Nalanda** in Bihar flourished from roughly the fifth to the twelfth century CE (see [[traditions-nalanda]]), and Chinese imperial academies trained officials for the state examinations.
+- **Before the university.** Plato's Academy (founded c. 387 BCE) and Aristotle's Lyceum were schools of philosophy, not degree-granting corporations (see [[classical-education]]). The Buddhist monastic centre of **Nalanda** in Bihar flourished from roughly the fifth to the twelfth century CE (see [[nalanda]]), and Chinese imperial academies trained officials for the state examinations.
 - **The madrasa.** In the Islamic world, mosques had long hosted study circles (*ḥalqa*). The mosque of **al-Qarawiyyin** in Fez, founded in 859 by **Fatima al-Fihri**, became a celebrated centre of learning; **al-Azhar** in Cairo was founded by the Fatimids in 970–972. In the eleventh century the Seljuk vizier **Nizam al-Mulk** endowed a network of colleges called the **Nizamiyya**, the most famous opening in Baghdad in 1067, where the theologian **al-Ghazali** taught from 1091.
 - **The European universities.** **Bologna** (traditionally dated to 1088) grew around the study of Roman and canon law; **Paris** emerged in the later twelfth century from the cathedral schools of Notre-Dame and the abbey of Saint-Victor; **Oxford** had organised teaching by the 1190s, and **Cambridge** was founded in 1209 by scholars fleeing Oxford. By 1500 Europe had some seventy universities, from Salamanca to Kraków.
 - **The research university.** In 1810 **Wilhelm von Humboldt** founded the University of Berlin around the unity of teaching and research. Its model spread to the United States through **Johns Hopkins University** (1876) and from there around the world.
@@ -22,24 +22,24 @@ A second idea was the **studium generale**: a school whose degrees were recognis
 
 ## How it worked
 
-The medieval curriculum began in the **faculty of arts**, where boys of fourteen or fifteen studied the seven liberal arts (see [[classical-liberalarts]]) and above all Aristotle's logic. Graduates could proceed to one of the three higher faculties: **theology**, **law** (civil and canon) and **medicine**. Degrees marked stages in a guild career: the *baccalaureus* was an apprentice who could assist, the master or doctor a full member entitled to teach.
+The medieval curriculum began in the **faculty of arts**, where boys of fourteen or fifteen studied the seven liberal arts (see [[seven-liberal-arts]]) and above all Aristotle's logic. Graduates could proceed to one of the three higher faculties: **theology**, **law** (civil and canon) and **medicine**. Degrees marked stages in a guild career: the *baccalaureus* was an apprentice who could assist, the master or doctor a full member entitled to teach.
 
 Teaching rested on two exercises:
 
 - The **lectio** (lecture), in which a master read an authoritative text — Aristotle, Justinian's *Digest*, Galen, Peter Lombard's *Sentences* — line by line and added a commentary, or *gloss*. Books were costly, so students copied and memorised.
-- The **disputatio** (disputation), a formal debate on a set question in which arguments for and against were marshalled, objections answered and a master gave a final "determination" (see [[university-medieval]]).
+- The **disputatio** (disputation), a formal debate on a set question in which arguments for and against were marshalled, objections answered and a master gave a final "determination" (see [[guilds]]).
 
 This method produced **scholasticism**, the attempt to reconcile Christian revelation with Greek philosophy by rigorous reasoning. Peter Abelard's *Sic et Non* (c. 1120) set apparently contradictory authorities side by side to train students in resolving them; Thomas Aquinas's *Summa Theologiae* (1265–74) is built entirely from disputed questions. The style owed much to translations from Arabic: works of Aristotle and the commentaries of **Ibn Sina** and **Ibn Rushd** reached Paris and Oxford via Toledo and Sicily (see [[islamicgolden]]).
 
-The madrasa worked differently. It was usually founded as a charitable endowment (*waqf*) by a ruler or patron, which paid professors' salaries and students' stipends, and its core was **fiqh** (Islamic jurisprudence) alongside Qur'an, hadith and Arabic grammar. Authority was personal rather than corporate: a student received an *ijāza*, a licence from an individual teacher certifying that he could transmit a text (see [[university-madrasa]]).
+The madrasa worked differently. It was usually founded as a charitable endowment (*waqf*) by a ruler or patron, which paid professors' salaries and students' stipends, and its core was **fiqh** (Islamic jurisprudence) alongside Qur'an, hadith and Arabic grammar. Authority was personal rather than corporate: a student received an *ijāza*, a licence from an individual teacher certifying that he could transmit a text (see [[madrasa]]).
 
 ## The research university
 
-By the eighteenth century many European universities were sleepy finishing schools. The French Revolution abolished France's universities in 1793, replacing them with specialised *grandes écoles*. Prussia took another path. After defeat by Napoleon, reformers led by Humboldt, with the philosophers Fichte and Schleiermacher, argued that a nation renews itself through **Bildung** — the cultivation of the whole person through free inquiry. The University of Berlin made research the professor's core duty, guaranteed **Lehrfreiheit** (freedom to teach) and **Lernfreiheit** (freedom to learn), and introduced the research **seminar** and laboratory. The modern **PhD**, awarded for an original contribution to knowledge, is its child (see [[university-humboldt]]).
+By the eighteenth century many European universities were sleepy finishing schools. The French Revolution abolished France's universities in 1793, replacing them with specialised *grandes écoles*. Prussia took another path. After defeat by Napoleon, reformers led by Humboldt, with the philosophers Fichte and Schleiermacher, argued that a nation renews itself through **Bildung** — the cultivation of the whole person through free inquiry. The University of Berlin made research the professor's core duty, guaranteed **Lehrfreiheit** (freedom to teach) and **Lernfreiheit** (freedom to learn), and introduced the research **seminar** and laboratory. The modern **PhD**, awarded for an original contribution to knowledge, is its child (see [[humboldtian-research-university]]).
 
 ## Mass higher education
 
-In 1900 only a tiny fraction of young people anywhere attended a university. In his 1973 essay on the transition from elite to mass higher education, Trow argued that systems pass through phases — **elite** (under about 15 per cent of the age group enrolled), **mass** (15–50 per cent) and **universal** (above 50 per cent) — and that each phase changes the purpose of the institution, from shaping a ruling class, to training a broad professional workforce, to preparing a whole population for rapid change (see [[university-mass]]). Most rich countries have now passed the universal threshold, and UNESCO data put global tertiary participation at around four in ten of the relevant age group.
+In 1900 only a tiny fraction of young people anywhere attended a university. In his 1973 essay on the transition from elite to mass higher education, Trow argued that systems pass through phases — **elite** (under about 15 per cent of the age group enrolled), **mass** (15–50 per cent) and **universal** (above 50 per cent) — and that each phase changes the purpose of the institution, from shaping a ruling class, to training a broad professional workforce, to preparing a whole population for rapid change (see [[mass-higher-education]]). Most rich countries have now passed the universal threshold, and UNESCO data put global tertiary participation at around four in ten of the relevant age group.
 
 ## Key terms
 
@@ -72,6 +72,6 @@ The university gave the world the idea that knowledge can be organised into **di
 - [[aristotle]] — Aristotle's logic and natural philosophy formed the backbone of the medieval arts faculty.
 - [[scirev]] — The Scientific Revolution unfolded partly inside and partly against the universities, which only later became science's main home.
 - [[classical-education]] — The medieval arts faculty inherited the Greek and Roman liberal arts curriculum.
-- [[traditions-nalanda]] — Nalanda was a great residential centre of higher learning centuries before Bologna or Paris.
+- [[nalanda]] — Nalanda was a great residential centre of higher learning centuries before Bologna or Paris.
 - [[weber]] — Weber's account of bureaucracy and professional "vocation" describes the credentialed expert the modern university produces.
 - [[kant]] — Kant's *The Conflict of the Faculties* (1798) argued for the philosophy faculty's freedom to question the state-serving faculties, anticipating Humboldt.

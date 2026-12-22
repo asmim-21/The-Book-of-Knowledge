@@ -69,4 +69,4 @@ Engineering is deeply connected to the rest of this book. It applies [[physics]]
 - [[computing]] — Computer and software engineering grew out of electrical engineering, and computation now underlies nearly all engineering design.
 - [[economics]] — Engineering choices are always economic choices about cost, efficiency and productivity, and new technologies reshape whole economies.
 - [[scirev]] — The Scientific Revolution's mathematical mechanics, from Galileo onwards, gave engineering its theoretical foundations.
-- [[archaeology-neolithic]] — The first farmers were also the first engineers of irrigation, storage and monumental building.
+- [[neolithic-revolution]] — The first farmers were also the first engineers of irrigation, storage and monumental building.

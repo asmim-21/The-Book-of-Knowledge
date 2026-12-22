@@ -8,20 +8,20 @@ For much of the twentieth century, the most original ideas in fashion came not f
 
 ## Who and when
 
-- **Late 1930s–1940s — the zoot suit.** In Harlem jazz clubs and among Mexican-American *pachucos* in Los Angeles, the exaggerated **zoot suit** became a flamboyant statement of youth and ethnic pride, leading to the **Zoot Suit Riots** of 1943 (see [[subculture-zoot]]). In occupied Paris, the *zazous* wore their own version as a gesture of nonconformity.
+- **Late 1930s–1940s — the zoot suit.** In Harlem jazz clubs and among Mexican-American *pachucos* in Los Angeles, the exaggerated **zoot suit** became a flamboyant statement of youth and ethnic pride, leading to the **Zoot Suit Riots** of 1943 (see [[zoot-suit]]). In occupied Paris, the *zazous* wore their own version as a gesture of nonconformity.
 - **1950s Britain — teddy boys.** Working-class youths in London revived Edwardian-style long drape jackets, narrow trousers and brothel-creeper shoes, borrowing a style recently pushed by Savile Row tailors for upper-class young men.
 - **Late 1950s–1960s — mods and rockers.** **Mods** ("modernists") wore sharp, slim Italian-style suits, parkas and Fred Perry shirts and rode scooters; **rockers** wore leather jackets and rode motorbikes. Their seaside clashes in 1964 caused a newspaper panic.
 - **Late 1960s — hippies and skinheads.** Hippies adopted long hair, flares, tie-dye and "ethnic" garments; early skinheads, influenced by Jamaican rude boys, wore cropped hair, braces and Dr. Martens boots.
-- **1970s — punk.** In London, **Vivienne Westwood** and **Malcolm McLaren**'s King's Road shop dressed the Sex Pistols in ripped, safety-pinned, bondage-strapped clothing (see [[subculture-punk]]).
-- **1970s–1990s — hip-hop.** In the Bronx, b-boys and MCs built a style from sportswear, sneakers and gold chains that grew into global **streetwear** (see [[subculture-hiphop]]).
-- **1980s–2000s — Tokyo.** Harajuku became the world's best-known laboratory of street fashion, from the *takenoko-zoku* dancers to Lolita and *decora* (see [[subculture-harajuku]]).
+- **1970s — punk.** In London, **Vivienne Westwood** and **Malcolm McLaren**'s King's Road shop dressed the Sex Pistols in ripped, safety-pinned, bondage-strapped clothing (see [[punk]]).
+- **1970s–1990s — hip-hop.** In the Bronx, b-boys and MCs built a style from sportswear, sneakers and gold chains that grew into global **streetwear** (see [[hip-hop-style]]).
+- **1980s–2000s — Tokyo.** Harajuku became the world's best-known laboratory of street fashion, from the *takenoko-zoku* dancers to Lolita and *decora* (see [[harajuku]]).
 - **1990s onwards — rave, grunge, goth, emo and online "-cores"**: styles that spread ever faster through magazines, and then the internet.
 
 ## The core idea: style as resistance
 
 The most influential explanation came from the **Centre for Contemporary Cultural Studies (CCCS)** at the University of Birmingham, founded in 1964 by Richard Hoggart and later led by **Stuart Hall**. In *Resistance Through Rituals* (1975), edited by Hall and Tony Jefferson, CCCS writers argued that post-war youth subcultures were symbolic responses to the experience of class. Unable to change their economic situation, working-class young people "solved" its contradictions imaginatively, through style.
 
-**Dick Hebdige**'s *Subculture: The Meaning of Style* (1979) is the classic statement. Hebdige read subcultural clothing as a kind of language, using the **semiotics** of Roland Barthes (see [[dress-barthes]]) and the anthropologist Claude Lévi-Strauss's idea of **bricolage**: making something new by recombining whatever is to hand. A punk took a safety pin, a bin liner or a school blazer and, by wearing it "wrongly", turned an ordinary object into an insult to respectable taste. Style, for Hebdige, was a form of **refusal** — "noise" in the orderly system of mainstream meanings.
+**Dick Hebdige**'s *Subculture: The Meaning of Style* (1979) is the classic statement. Hebdige read subcultural clothing as a kind of language, using the **semiotics** of Roland Barthes (see [[barthes]]) and the anthropologist Claude Lévi-Strauss's idea of **bricolage**: making something new by recombining whatever is to hand. A punk took a safety pin, a bin liner or a school blazer and, by wearing it "wrongly", turned an ordinary object into an insult to respectable taste. Style, for Hebdige, was a form of **refusal** — "noise" in the orderly system of mainstream meanings.
 
 Hebdige also described how subcultures are **incorporated** by the mainstream in two ways:
 
@@ -30,14 +30,14 @@ Hebdige also described how subcultures are **incorporated** by the mainstream in
 
 ## How it works: bubble-up fashion
 
-Classic theories of fashion, from **Georg Simmel** onwards, described styles trickling *down* from elites who are imitated by those below (see [[dress-trickle]]). Subcultural fashion showed the opposite movement, often called **bubble-up** or **trickle-up**: designers, stylists and brands scout the street and the club and translate what they find for the luxury market. Yves Saint Laurent's 1960 "Beat" collection for Dior drew on Left Bank beatnik leather jackets; Zandra Rhodes's 1977 collection put punk safety pins and rips into elegant evening dresses; luxury houses in the 2010s hired streetwear designers to lead them.
+Classic theories of fashion, from **Georg Simmel** onwards, described styles trickling *down* from elites who are imitated by those below (see [[trickle-down]]). Subcultural fashion showed the opposite movement, often called **bubble-up** or **trickle-up**: designers, stylists and brands scout the street and the club and translate what they find for the luxury market. Yves Saint Laurent's 1960 "Beat" collection for Dior drew on Left Bank beatnik leather jackets; Zandra Rhodes's 1977 collection put punk safety pins and rips into elegant evening dresses; luxury houses in the 2010s hired streetwear designers to lead them.
 
 The anthropologist **Ted Polhemus**, who curated the V&A exhibition *Streetstyle: From Sidewalk to Catwalk* (1994–95), argued that by the 1990s young people no longer belonged to one tribe for years, but browsed a **"supermarket of style"**, mixing references from every subculture's history.
 
 ## Key examples
 
 - **Teddy boys' Edwardian drape** — a working-class appropriation of upper-class tailoring, showing that subcultures often take mainstream items and change their meaning rather than inventing from nothing.
-- **Mod precision** — the mods' obsessive attention to detail, such as the exact number of jacket vents or the right shade of suede, recalls the **dandy**'s cult of perfection (see [[tailoring-brummell]]).
+- **Mod precision** — the mods' obsessive attention to detail, such as the exact number of jacket vents or the right shade of suede, recalls the **dandy**'s cult of perfection (see [[beau-brummell]]).
 - **Doc Martens** — industrial work boots adopted in turn by skinheads, punks, goths and grunge, each giving them a different meaning.
 - **The hoodie** — sportswear that became associated with hip-hop, skateboarding and, in British tabloids of the 2000s, a moral panic about youth crime.
 
@@ -67,10 +67,10 @@ It also raises a practical question for anyone studying fashion today: if every 
 
 ## Threads
 
-- [[structuralism-bricolage]] — Hebdige borrowed Lévi-Strauss's bricolage to explain how punks and mods remade the meaning of ordinary objects.
+- [[bricolage]] — Hebdige borrowed Lévi-Strauss's bricolage to explain how punks and mods remade the meaning of ordinary objects.
 - [[conflict]] — The Birmingham school read youth styles as symbolic responses to class conflict and inequality.
 - [[symbolic]] — Subcultural dress is identity performed in everyday interaction, as Goffman described social life.
-- [[dress-bourdieu]] — Subcultures build their own "subcultural capital" of cool, mirroring Bourdieu's cultural distinction.
-- [[couture-pretaporter]] — Saint Laurent's ready-to-wear borrowed from beatniks and the street, an early case of bubble-up fashion.
-- [[industry-fast]] — Fast fashion speeds the incorporation of street styles into mass-market goods.
+- [[bourdieu]] — Subcultures build their own "subcultural capital" of cool, mirroring Bourdieu's cultural distinction.
+- [[pret-a-porter]] — Saint Laurent's ready-to-wear borrowed from beatniks and the street, an early case of bubble-up fashion.
+- [[fast-fashion]] — Fast fashion speeds the incorporation of street styles into mass-market goods.
 - [[deconstruction]] — Punk's ripped, inside-out clothing anticipated designers' deconstruction of garments and their meanings.

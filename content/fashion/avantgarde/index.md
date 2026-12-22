@@ -34,11 +34,11 @@ Such shows draw on the language of **installation art** and theatre: lighting, n
 
 ## Key examples
 
-- **Schiaparelli's Lobster Dress** (1937), designed with Dalí and photographed on Wallis Simpson for *Vogue*; her **Shoe Hat** and **Tears Dress** (printed with trompe-l'œil rips). See [[avantgarde-schiaparelli]].
-- **Comme des Garçons, "Body Meets Dress, Dress Meets Body"** (spring/summer 1997), in which down-filled pads distorted the silhouette at the hip, shoulder and back — nicknamed "lumps and bumps". See [[avantgarde-japanese]].
+- **Schiaparelli's Lobster Dress** (1937), designed with Dalí and photographed on Wallis Simpson for *Vogue*; her **Shoe Hat** and **Tears Dress** (printed with trompe-l'œil rips). See [[schiaparelli]].
+- **Comme des Garçons, "Body Meets Dress, Dress Meets Body"** (spring/summer 1997), in which down-filled pads distorted the silhouette at the hip, shoulder and back — nicknamed "lumps and bumps". See [[japanese-avant-garde-paris]].
 - **Issey Miyake's *Pleats Please*** (from 1993), garments cut oversized and then heat-pleated, an industrial technique that turned engineering into form.
-- **Margiela's *Artisanal*** pieces, made by hand from army socks, broken crockery or old gloves, and his **Tabi boots** based on Japanese split-toe socks. See [[avantgarde-margiela]].
-- **"Alexander McQueen: Savage Beauty"** at the Met in 2011 and the V&A in 2015, one of the most visited fashion exhibitions ever mounted. See [[avantgarde-museum]].
+- **Margiela's *Artisanal*** pieces, made by hand from army socks, broken crockery or old gloves, and his **Tabi boots** based on Japanese split-toe socks. See [[margiela]].
+- **"Alexander McQueen: Savage Beauty"** at the Met in 2011 and the V&A in 2015, one of the most visited fashion exhibitions ever mounted. See [[fashion-in-the-museum]].
 
 ## Key terms
 
@@ -75,5 +75,5 @@ Above all, the avant-garde insists that clothes **think**. A garment can comment
 - [[sublime]] — McQueen's dark, overwhelming shows drew on Romantic ideas of terror and awe.
 - [[mimesis]] — Trompe-l'œil fashion plays with imitation, printing images of objects onto cloth.
 - [[couture]] — The avant-garde grew inside, and against, the Paris couture system.
-- [[subculture-punk]] — Punk's ripped, safety-pinned clothes prefigured deconstruction and inspired designers such as McQueen.
-- [[postcolonial-orientalism]] — Western reception of the Japanese designers in the 1980s showed Orientalist stereotyping at work.
+- [[punk]] — Punk's ripped, safety-pinned clothes prefigured deconstruction and inspired designers such as McQueen.
+- [[said-orientalism]] — Western reception of the Japanese designers in the 1980s showed Orientalist stereotyping at work.

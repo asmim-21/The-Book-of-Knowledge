@@ -16,7 +16,7 @@ From 1946 to 1953 the **Macy Conferences** in New York gathered mathematicians, 
 
 ## The core idea
 
-- **Feedback** — part of a system's output is returned as input. **Negative feedback** counteracts change and creates stability (a thermostat switching off the heater as the room warms). **Positive feedback** amplifies change (a microphone squealing near its speaker, a bank run, a melting ice sheet that reflects less sunlight) (see [[comp-cyber-feedback]]).
+- **Feedback** — part of a system's output is returned as input. **Negative feedback** counteracts change and creates stability (a thermostat switching off the heater as the room warms). **Positive feedback** amplifies change (a microphone squealing near its speaker, a bank run, a melting ice sheet that reflects less sunlight) (see [[feedback-loops]]).
 - **Homeostasis** — the physiologist **Walter Cannon**'s term (1926; popularised in *The Wisdom of the Body*, 1932) for the body's maintenance of a stable internal environment, building on **Claude Bernard**'s *milieu intérieur*.
 - **Circular causality** — effects loop back to become causes, so cause and effect cannot be cleanly separated.
 - **Information as control** — what matters is not the energy or matter flowing through a system, but the information steering it.
@@ -30,10 +30,10 @@ Cybernetics was a meta-discipline, and its ideas travelled everywhere:
 - **Control engineering and robotics** — autopilots, industrial process control and every modern drone.
 - **Neuroscience and AI** — McCulloch and Pitts's neurons, and the cybernetic idea of learning by feedback, fed directly into [[ai]].
 - **Anthropology and psychiatry** — Bateson applied feedback to family dynamics and the **double bind** theory of schizophrenia (1956), founding family systems therapy, and wrote *Steps to an Ecology of Mind* (1972).
-- **Management** — **Stafford Beer**'s **viable system model** and Chile's **Project Cybersyn** (see [[comp-cyber-cybersyn]]).
+- **Management** — **Stafford Beer**'s **viable system model** and Chile's **Project Cybersyn** (see [[project-cybersyn]]).
 - **The Soviet Union** — initially denounced in the early 1950s as a "bourgeois pseudoscience", cybernetics was rehabilitated after Stalin's death and became a prestigious field. **Viktor Glushkov** in Kyiv proposed **OGAS**, a nationwide computer network to plan the economy, which was never fully built (told in Benjamin Peters's *How Not to Network a Nation*, 2016).
-- **Systems theory** — the Austrian biologist **Ludwig von Bertalanffy**'s *General System Theory* (1968), **Jay Forrester**'s **system dynamics** at MIT and the Club of Rome's *The Limits to Growth* (1972) (see [[comp-cyber-systems]]).
-- **Biology and philosophy** — second-order cybernetics and the Chilean biologists **Humberto Maturana** and **Francisco Varela**'s theory of **autopoiesis** (see [[comp-cyber-autopoiesis]]).
+- **Systems theory** — the Austrian biologist **Ludwig von Bertalanffy**'s *General System Theory* (1968), **Jay Forrester**'s **system dynamics** at MIT and the Club of Rome's *The Limits to Growth* (1972) (see [[systems-thinking]]).
+- **Biology and philosophy** — second-order cybernetics and the Chilean biologists **Humberto Maturana** and **Francisco Varela**'s theory of **autopoiesis** (see [[second-order-cybernetics]]).
 
 Cybernetics also gave the prefix **cyber-**: the **cyborg** ("cybernetic organism", coined by Manfred Clynes and Nathan Kline in 1960 for space travel), and **cyberspace**, coined by the science-fiction writer **William Gibson** in 1982 and popularised in *Neuromancer* (1984).
 
@@ -72,4 +72,4 @@ The vocabulary of cybernetics is everywhere: feedback loops in climate science, 
 - [[neuroscience]] — McCulloch and Pitts modelled neurons as logical switches, uniting cybernetics and brain science.
 - [[industrial]] — Watt's governor, the emblematic feedback device, regulated the steam engines of the Industrial Revolution.
 - [[taoism]] — Systems thinkers often compare cybernetic balance and mutual causation to the Taoist interplay of yin and yang.
-- [[comp-ai-rl]] — Reinforcement learning is learning by feedback, adjusting behaviour according to reward signals.
+- [[reinforcement-learning]] — Reinforcement learning is learning by feedback, adjusting behaviour according to reward signals.

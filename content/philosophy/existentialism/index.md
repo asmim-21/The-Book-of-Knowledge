@@ -10,25 +10,25 @@ Existentialism is less a single doctrine than a family of philosophies that star
 
 The movement has two lives. Its **forerunners** were nineteenth-century writers who rebelled against grand systems. The Danish thinker **Søren Kierkegaard** (1813–1855) attacked Hegel's all-embracing philosophy (see [[hegel]]) for forgetting the single, anxious individual who has to decide how to live. In *Either/Or* (1843), *Fear and Trembling* (1843) and *The Concept of Anxiety* (1844), often published under pseudonyms, he explored despair, dread and faith. The German **Friedrich Nietzsche** (1844–1900) announced in *The Gay Science* (1882) that "God is dead" — meaning that belief in God could no longer ground European values — and asked how people could create new values without falling into **nihilism**. The Russian novelist **Fyodor Dostoevsky**, in *Notes from Underground* (1864) and *The Brothers Karamazov* (1880), dramatised the rebellion of human freedom against rational schemes.
 
-The **classic phase** came in twentieth-century Germany and above all in France. **Karl Jaspers** wrote of "limit situations" (death, guilt, struggle, suffering) that break open ordinary life. **Martin Heidegger**'s *Being and Time* (1927), though he rejected the label, supplied much of the vocabulary: thrownness, anxiety, authenticity and being-towards-death (see [[phenom-dasein]]). In Paris during and after the Nazi occupation, **Jean-Paul Sartre** (1905–1980), **Simone de Beauvoir** (1908–1986), **Albert Camus** (1913–1960) and **Maurice Merleau-Ponty** turned these themes into novels, plays, journalism and philosophy that reached a mass audience. The word *existentialisme* became fashionable around 1944–45 (its coinage is often credited to the Catholic philosopher **Gabriel Marcel**), and Sartre's packed public lecture *Existentialism Is a Humanism* (October 1945) became its manifesto.
+The **classic phase** came in twentieth-century Germany and above all in France. **Karl Jaspers** wrote of "limit situations" (death, guilt, struggle, suffering) that break open ordinary life. **Martin Heidegger**'s *Being and Time* (1927), though he rejected the label, supplied much of the vocabulary: thrownness, anxiety, authenticity and being-towards-death (see [[heidegger-dasein]]). In Paris during and after the Nazi occupation, **Jean-Paul Sartre** (1905–1980), **Simone de Beauvoir** (1908–1986), **Albert Camus** (1913–1960) and **Maurice Merleau-Ponty** turned these themes into novels, plays, journalism and philosophy that reached a mass audience. The word *existentialisme* became fashionable around 1944–45 (its coinage is often credited to the Catholic philosopher **Gabriel Marcel**), and Sartre's packed public lecture *Existentialism Is a Humanism* (October 1945) became its manifesto.
 
 ## The core idea
 
-Sartre's slogan was that **existence precedes essence** (see [[existentialism-essence]]). A manufactured object, such as a paper-knife, is designed for a purpose before it exists; its essence comes first. Human beings, Sartre argued, have no designer and no fixed nature. We first exist — we turn up in the world — and only afterwards define ourselves through what we do. A person is the sum of their acts.
+Sartre's slogan was that **existence precedes essence** (see [[existence-precedes-essence]]). A manufactured object, such as a paper-knife, is designed for a purpose before it exists; its essence comes first. Human beings, Sartre argued, have no designer and no fixed nature. We first exist — we turn up in the world — and only afterwards define ourselves through what we do. A person is the sum of their acts.
 
 From this flow the movement's main themes:
 
 - **Freedom**. Because nothing fixes what we are, we are always choosing, even when we pretend not to. Sartre said we are "condemned to be free".
 - **Responsibility**. If no God, nature or history decides for us, we carry the full weight of our choices — and, Sartre added, in choosing for ourselves we offer an image of what a human being should be.
 - **Anxiety** (*Angst*, *angoisse*). The dizzy awareness of this freedom. Kierkegaard compared it to looking down into a yawning abyss.
-- **Bad faith** and **inauthenticity**. Our habitual flight from freedom into excuses, roles and "what one does" (see [[existentialism-badfaith]]).
-- **The absurd**. The clash between our longing for meaning and a universe that offers none (see [[existentialism-absurd]]).
+- **Bad faith** and **inauthenticity**. Our habitual flight from freedom into excuses, roles and "what one does" (see [[bad-faith]]).
+- **The absurd**. The clash between our longing for meaning and a universe that offers none (see [[camus-and-absurd]]).
 - **Finitude and death**. Our lives are limited, and facing that fact can make them our own.
 - **Situation and the Other**. We are always free *within* a concrete situation — a body, a history, a society — and in relation to other people who look at us and judge us.
 
 ## Religious and atheist existentialism
 
-It is a mistake to think existentialism must be atheist. Kierkegaard was a fierce Christian thinker who argued that genuine faith is a passionate, risky commitment, not a comfortable inheritance from church and state (see [[existentialism-leap]]). Twentieth-century religious existentialists included Marcel, the Jewish philosopher **Martin Buber** (*I and Thou*, 1923), who contrasted treating others as objects ("I–It") with genuine encounter ("I–Thou"), the Russian Orthodox thinker **Nikolai Berdyaev**, and the Protestant theologian **Paul Tillich** (*The Courage to Be*, 1952). Sartre and Camus, by contrast, started from the absence of God and asked how to live well without him.
+It is a mistake to think existentialism must be atheist. Kierkegaard was a fierce Christian thinker who argued that genuine faith is a passionate, risky commitment, not a comfortable inheritance from church and state (see [[kierkegaard-stages]]). Twentieth-century religious existentialists included Marcel, the Jewish philosopher **Martin Buber** (*I and Thou*, 1923), who contrasted treating others as objects ("I–It") with genuine encounter ("I–Thou"), the Russian Orthodox thinker **Nikolai Berdyaev**, and the Protestant theologian **Paul Tillich** (*The Courage to Be*, 1952). Sartre and Camus, by contrast, started from the absence of God and asked how to live well without him.
 
 ## Key arguments and examples
 
@@ -40,7 +40,7 @@ It is a mistake to think existentialism must be atheist. Kierkegaard was a fierc
 
 ## De Beauvoir and existentialist ethics
 
-Critics charged that existentialism, by denying fixed values, could not tell right from wrong. **Simone de Beauvoir** answered in *The Ethics of Ambiguity* (1947). Human beings are ambiguous — both free subjects and material objects, both separate and bound to others. Because my freedom only has meaning in a world of other free people, to will myself free is also to will others free. Oppression is wrong because it shuts other people's freedom into "immanence", a life of mere repetition. In *The Second Sex* (1949) she applied this to women, arguing that "woman" had been constructed as man's Other (see [[existentialism-beauvoir]]).
+Critics charged that existentialism, by denying fixed values, could not tell right from wrong. **Simone de Beauvoir** answered in *The Ethics of Ambiguity* (1947). Human beings are ambiguous — both free subjects and material objects, both separate and bound to others. Because my freedom only has meaning in a world of other free people, to will myself free is also to will others free. Oppression is wrong because it shuts other people's freedom into "immanence", a life of mere repetition. In *The Second Sex* (1949) she applied this to women, arguing that "woman" had been constructed as man's Other (see [[de-beauvoir]]).
 
 ## Key terms
 

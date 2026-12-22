@@ -8,9 +8,9 @@ Ecology studies how organisms relate to each other and to their surroundings. It
 
 ## Who and when
 
-Practical ecology is as old as hunting and farming. Aboriginal Australians have managed Country with carefully timed fire for tens of thousands of years ([[systems-indigenous]]). In 1730 members of the **Bishnoi** community in Rajasthan, led by **Amrita Devi**, died protecting their *khejri* trees from the axe; tradition counts 363 of them.
+Practical ecology is as old as hunting and farming. Aboriginal Australians have managed Country with carefully timed fire for tens of thousands of years ([[indigenous-foodways]]). In 1730 members of the **Bishnoi** community in Rajasthan, led by **Amrita Devi**, died protecting their *khejri* trees from the axe; tradition counts 363 of them.
 
-The scientific tradition has several roots. **Alexander von Humboldt** mapped the zones of vegetation on Mount Chimborazo after climbing there in 1802 ([[climate-humboldt]]). **Alfred Russel Wallace** noticed a sharp boundary between Asian and Australian animals running through the islands of Indonesia, now called the **Wallace Line**. In 1866 the German zoologist **Ernst Haeckel** coined *Oecologie* from the Greek *oikos*, "household".
+The scientific tradition has several roots. **Alexander von Humboldt** mapped the zones of vegetation on Mount Chimborazo after climbing there in 1802 ([[humboldt-naturgemalde]]). **Alfred Russel Wallace** noticed a sharp boundary between Asian and Australian animals running through the islands of Indonesia, now called the **Wallace Line**. In 1866 the German zoologist **Ernst Haeckel** coined *Oecologie* from the Greek *oikos*, "household".
 
 - **Eugenius Warming** in Denmark wrote the first textbook of plant ecology in 1895.
 - **Frederic Clements** in Nebraska described how communities of plants develop over time.
@@ -20,7 +20,7 @@ The scientific tradition has several roots. **Alexander von Humboldt** mapped th
 - **Eugene Odum's** *Fundamentals of Ecology* (1953) made the ecosystem the centre of the subject.
 - In India **Ramdeo Misra** built ecology into a university discipline at Varanasi from the 1950s.
 
-**Rachel Carson's** *Silent Spring* (1962) then carried the science into public life ([[env-carson]]).
+**Rachel Carson's** *Silent Spring* (1962) then carried the science into public life ([[rachel-carson]]).
 
 ## The core idea
 
@@ -33,7 +33,7 @@ Nothing lives alone. Ecologists examine this at nested levels:
 - **Biome** — a large climatic type of ecosystem, such as savanna or tundra.
 - **Biosphere** — all of them together.
 
-Two principles run through every level. **Energy flows** in one direction, entering as sunlight and leaving as heat. **Matter cycles**: the carbon, nitrogen and phosphorus in a leaf have been used many times before and will be again ([[gaia-cycles]]).
+Two principles run through every level. **Energy flows** in one direction, entering as sunlight and leaving as heat. **Matter cycles**: the carbon, nitrogen and phosphorus in a leaf have been used many times before and will be again ([[biogeochemical-cycles]]).
 
 ## How it works
 
@@ -78,9 +78,9 @@ Ecologists combine field observation, experiments on plots or whole lakes, mathe
 
 **How connected are forests?** Work by **Suzanne Simard**, who showed in 1997 that carbon can pass between trees of different species through fungi, inspired the popular image of a "wood wide web". In 2023 a group of fungal ecologists argued that claims about trees deliberately helping their kin had run ahead of the evidence from real forests.
 
-**Whose nature?** Conservation has sometimes meant removing people from land they had long cared for, in the name of an untouched wilderness that never existed. Lands managed by Indigenous peoples contain a large share of the world's remaining biodiversity, and the field is slowly taking their knowledge and rights more seriously ([[env-tek]]).
+**Whose nature?** Conservation has sometimes meant removing people from land they had long cared for, in the name of an untouched wilderness that never existed. Lands managed by Indigenous peoples contain a large share of the world's remaining biodiversity, and the field is slowly taking their knowledge and rights more seriously ([[indigenous-knowledge]]).
 
-**What is nature worth?** Pricing ecosystem services can persuade governments. Critics such as those in the [[env-deepecology|deep ecology]] movement reply that other species matter for their own sake.
+**What is nature worth?** Pricing ecosystem services can persuade governments. Critics such as those in the [[deep-ecology|deep ecology]] movement reply that other species matter for their own sake.
 
 ## Legacy and why it matters now
 
@@ -93,5 +93,5 @@ Ecology offers practical tools as well as warnings: setting fishing limits, desi
 - [[cybernetics]] — Ecosystems regulate themselves through feedback loops — a cybernetic idea.
 - [[commons]] — Overfishing and climate change are tragedies of the commons.
 - [[dharma]] — Indian traditions of duty and non-harm have grounded the protection of trees and animals, as with the Bishnoi.
-- [[climate-feedbacks]] — Thawing permafrost and drying forests can turn ecosystems from carbon stores into sources.
+- [[feedbacks]] — Thawing permafrost and drying forests can turn ecosystems from carbon stores into sources.
 - [[evolution]] — Ecology is the theatre in which natural selection takes place, and evolution supplies the actors.

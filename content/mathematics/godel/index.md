@@ -16,7 +16,7 @@ His next result undid it. Gödel announced his **first incompleteness theorem** 
 
 ## The background: Hilbert's programme
 
-By 1900 mathematics had been shaken by paradoxes in the theory of sets, above all **Russell's paradox** (see [[math-logic-russell]]). Bertrand Russell and Alfred North Whitehead responded with the three-volume *Principia Mathematica* (1910–13), an attempt to derive mathematics from pure logic. Hilbert proposed a different rescue, now called **Hilbert's programme**: write all of mathematics as a **formal system** — a fixed list of symbols, axioms and mechanical rules of inference — and then prove, using only simple "finitary" reasoning, that the system is
+By 1900 mathematics had been shaken by paradoxes in the theory of sets, above all **Russell's paradox** (see [[russell-paradox]]). Bertrand Russell and Alfred North Whitehead responded with the three-volume *Principia Mathematica* (1910–13), an attempt to derive mathematics from pure logic. Hilbert proposed a different rescue, now called **Hilbert's programme**: write all of mathematics as a **formal system** — a fixed list of symbols, axioms and mechanical rules of inference — and then prove, using only simple "finitary" reasoning, that the system is
 
 - **complete** — every mathematical statement can be either proved or disproved within it;
 - **consistent** — it never proves a contradiction; and
@@ -32,7 +32,7 @@ The key trick is **self-reference without paradox**. The ancient **liar paradox*
 
 ## How it works
 
-The construction has three steps, explained further in [[math-godel-first]].
+The construction has three steps, explained further in [[first-incompleteness-theorem]].
 
 1. **Gödel numbering.** Every symbol, formula and proof is given a unique whole number, using the uniqueness of prime factorisation. Statements *about* formulas become statements *about* numbers — so arithmetic can talk about itself.
 2. **Representing provability.** Gödel showed that the relation "x is the number of a proof of the formula numbered y" can be defined by an arithmetic formula, using what are now called **primitive recursive functions**.
@@ -42,7 +42,7 @@ Gödel's original proof assumed a slightly stronger condition called **ω-consis
 
 ## Key arguments and examples
 
-- **Peano arithmetic** (PA), the standard axioms for the natural numbers formulated by Giuseppe Peano in 1889, is incomplete, and so is every consistent, effectively listed extension of it — including **ZFC** set theory, the usual foundation of modern mathematics (see [[math-infinity-zfc]]).
+- **Peano arithmetic** (PA), the standard axioms for the natural numbers formulated by Giuseppe Peano in 1889, is incomplete, and so is every consistent, effectively listed extension of it — including **ZFC** set theory, the usual foundation of modern mathematics (see [[zfc]]).
 - Adding G as a new axiom does not help: the enlarged system has its own new Gödel sentence. Incompleteness cannot be patched.
 - For decades unprovable statements looked artificial. Then natural examples appeared: the **Paris–Harrington theorem** (1977), a statement in combinatorics true but unprovable in PA; and **Goodstein's theorem**, about sequences of numbers that grow enormously yet always return to zero, shown unprovable in PA by Laurie Kirby and Jeff Paris in 1982.
 - **Hilbert's tenth problem** — find an algorithm to decide whether any polynomial equation has whole-number solutions — was shown impossible in 1970 by **Yuri Matiyasevich**, completing work by Martin Davis, Hilary Putnam and Julia Robinson. Incompleteness reaches into ordinary algebra.
@@ -63,13 +63,13 @@ Gödel's original proof assumed a slightly stronger condition called **ω-consis
 
 The theorems are among the most misquoted results in science. They do **not** say that "everything is relative", that mathematics is unreliable, or that any system whatever is incomplete. They apply only to formal systems that are consistent, effectively axiomatised and strong enough to encode arithmetic. Very weak systems, and some complete theories such as Tarski's axioms for elementary geometry and real algebra, are untouched. The logician **Torkel Franzén** wrote a whole book, *Gödel's Theorem: An Incomplete Guide to Its Use and Abuse* (2005), cataloguing loose applications to theology, law and literary theory.
 
-Genuine debates remain. **Philosophers of mathematics** disagree about what "true but unprovable" means: Gödel himself was a committed **mathematical Platonist**, believing numbers exist independently of us and that we grasp truths about them by a kind of intuition, so the Gödel sentence is simply a truth we can see. Formalists and constructivists are more cautious about talk of truth beyond proof. A second debate, over whether the theorems show that human minds are not machines, is covered in [[math-godel-penrose]]. Finally, **Gerhard Gentzen** proved the consistency of arithmetic in 1936 using a principle (transfinite induction up to the ordinal ε₀) stronger than Hilbert's finitary methods — so whether Hilbert's programme was wholly killed or only transformed is itself discussed (see [[math-godel-second]]).
+Genuine debates remain. **Philosophers of mathematics** disagree about what "true but unprovable" means: Gödel himself was a committed **mathematical Platonist**, believing numbers exist independently of us and that we grasp truths about them by a kind of intuition, so the Gödel sentence is simply a truth we can see. Formalists and constructivists are more cautious about talk of truth beyond proof. A second debate, over whether the theorems show that human minds are not machines, is covered in [[lucas-penrose-argument]]. Finally, **Gerhard Gentzen** proved the consistency of arithmetic in 1936 using a principle (transfinite induction up to the ordinal ε₀) stronger than Hilbert's finitary methods — so whether Hilbert's programme was wholly killed or only transformed is itself discussed (see [[second-incompleteness-theorem]]).
 
 ## Legacy and why it matters now
 
-Gödel's paper founded modern **mathematical logic**, including **proof theory**, **model theory** and **recursion theory** (computability). His technique of coding statements as numbers is essentially the idea that programs are data, which sits underneath the stored-program computer and the theory of [[algorithms]]. The direct descendant, **Turing's halting problem** ([[math-godel-halting]]), tells software engineers that no program can perfectly check every other program for bugs. In computer science, results on what can and cannot be verified, and in AI safety, worries about systems reasoning about themselves, still use Gödelian self-reference.
+Gödel's paper founded modern **mathematical logic**, including **proof theory**, **model theory** and **recursion theory** (computability). His technique of coding statements as numbers is essentially the idea that programs are data, which sits underneath the stored-program computer and the theory of [[algorithms]]. The direct descendant, **Turing's halting problem** ([[entscheidungsproblem]]), tells software engineers that no program can perfectly check every other program for bugs. In computer science, results on what can and cannot be verified, and in AI safety, worries about systems reasoning about themselves, still use Gödelian self-reference.
 
-Gödel's broader legacy is a picture of knowledge as necessarily open-ended. Any system of rules we write down is outrun by the truths it is trying to capture. Mathematicians still prove new theorems every day; Gödel simply showed that the work can never be finished. His later contributions were equally strange and deep: a solution to Einstein's equations of general relativity (1949) describing a rotating universe in which time travel is possible in principle, and, with Paul Cohen, the proof that the **continuum hypothesis** cannot be settled by the standard axioms (see [[math-infinity-continuum]]).
+Gödel's broader legacy is a picture of knowledge as necessarily open-ended. Any system of rules we write down is outrun by the truths it is trying to capture. Mathematicians still prove new theorems every day; Gödel simply showed that the work can never be finished. His later contributions were equally strange and deep: a solution to Einstein's equations of general relativity (1949) describing a rotating universe in which time travel is possible in principle, and, with Paul Cohen, the proof that the **continuum hypothesis** cannot be settled by the standard axioms (see [[continuum-hypothesis]]).
 
 ## Threads
 

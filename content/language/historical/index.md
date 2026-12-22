@@ -10,15 +10,15 @@ order: 6
 
 People had long noticed resemblances between languages. In the 10th century **Judah ibn Quraysh**, writing in North Africa, compared Hebrew with Aramaic and Arabic. In 1072–74 **Maḥmūd al-Kāshgharī** compiled the *Dīwān Lughāt al-Turk*, a comparative dictionary of Turkic dialects with a map of where they were spoken. European scholars of the 16th and 17th centuries, such as Marcus Zuerius van Boxhorn, proposed a "Scythian" ancestor for European and Asian languages.
 
-The decisive moment came in Calcutta. On 2 February 1786, **Sir William Jones**, a judge of the Supreme Court of Bengal and founder of the Asiatic Society, observed in his Third Anniversary Discourse that Sanskrit bore to Greek and Latin a stronger affinity in verb roots and grammatical forms than could have arisen by accident, and that all three must have sprung from some common source that perhaps no longer existed ([[historical-jones]]).
+The decisive moment came in Calcutta. On 2 February 1786, **Sir William Jones**, a judge of the Supreme Court of Bengal and founder of the Asiatic Society, observed in his Third Anniversary Discourse that Sanskrit bore to Greek and Latin a stronger affinity in verb roots and grammatical forms than could have arisen by accident, and that all three must have sprung from some common source that perhaps no longer existed ([[sir-william-jones]]).
 
-German and Danish scholars turned the insight into a science. **Franz Bopp** compared the verb systems of Sanskrit, Greek, Latin, Persian and Germanic (1816). **Rasmus Rask** (1818) and **Jacob Grimm** (in the 1822 edition of his *Deutsche Grammatik*) described the regular sound shifts separating Germanic from other branches — **Grimm's law** ([[historical-grimm]]). **August Schleicher** drew the first family trees of languages in the 1850s and 1860s, and even composed a short fable in reconstructed Proto-Indo-European (1868). In the 1870s the **Neogrammarians** (*Junggrammatiker*) of Leipzig — Karl Brugmann, Hermann Osthoff and others — declared that sound laws operate without exception.
+German and Danish scholars turned the insight into a science. **Franz Bopp** compared the verb systems of Sanskrit, Greek, Latin, Persian and Germanic (1816). **Rasmus Rask** (1818) and **Jacob Grimm** (in the 1822 edition of his *Deutsche Grammatik*) described the regular sound shifts separating Germanic from other branches — **Grimm's law** ([[grimm-law]]). **August Schleicher** drew the first family trees of languages in the 1850s and 1860s, and even composed a short fable in reconstructed Proto-Indo-European (1868). In the 1870s the **Neogrammarians** (*Junggrammatiker*) of Leipzig — Karl Brugmann, Hermann Osthoff and others — declared that sound laws operate without exception.
 
 ## The core idea
 
 Languages change constantly — in sound, grammar and vocabulary. Most importantly for comparison, **sound change is regular**: when a sound changes in a given environment, it changes in every word where that environment occurs. Latin *c* before *a* became French *ch* across the board: *cantare* > *chanter* (sing), *caballus* > *cheval* (horse), *castellum* > *château* (castle).
 
-Because of this regularity, related languages show **systematic correspondences**. Where Latin and Greek have *p*, English and German often have *f*: Latin *pater*, *piscis*, *pes* correspond to English *father*, *fish*, *foot*. Such correspondences, repeated across hundreds of basic words, cannot be due to chance or borrowing, and they allow the linguist to reconstruct the ancestor's sounds. This is the **comparative method** ([[historical-pie]]).
+Because of this regularity, related languages show **systematic correspondences**. Where Latin and Greek have *p*, English and German often have *f*: Latin *pater*, *piscis*, *pes* correspond to English *father*, *fish*, *foot*. Such correspondences, repeated across hundreds of basic words, cannot be due to chance or borrowing, and they allow the linguist to reconstruct the ancestor's sounds. This is the **comparative method** ([[reconstructing-proto-indo-european]]).
 
 ## How it works
 
@@ -35,7 +35,7 @@ Linguists also use **internal reconstruction** (inferring earlier stages from ir
 - **Indo-European** has around ten main branches: Indo-Iranian, Hellenic (Greek), Italic (Latin and the Romance languages), Celtic, Germanic, Balto-Slavic, Armenian, Albanian, and two extinct branches, **Anatolian** (including Hittite, the oldest attested Indo-European language, deciphered by Bedřich Hrozný in 1915) and **Tocharian** (from the Tarim Basin in today's Xinjiang).
 - **Austronesian** spread by sea from Taiwan across the Philippines and Indonesia to Madagascar in the west and Rapa Nui (Easter Island) and Aotearoa New Zealand in the east — the greatest maritime expansion before modern times.
 - **Bantu**, a branch of the vast Niger–Congo family, spread across central, eastern and southern Africa over the last few thousand years, carrying farming and iron-working.
-- **Pama–Nyungan** covers most of mainland Australia, while the far north holds many smaller families ([[historical-families]]).
+- **Pama–Nyungan** covers most of mainland Australia, while the far north holds many smaller families ([[world-language-families]]).
 
 ## Key terms
 
@@ -66,6 +66,6 @@ Historical linguistics gives us access to prehistory that no other evidence can 
 - [[evolution]] — Darwin saw the descent of languages from common ancestors as a parallel to the descent of species.
 - [[genetics]] — Ancient DNA and linguistic reconstruction now test each other's accounts of prehistoric migration.
 - [[archaeology]] — Archaeology and linguistics combine to locate the homelands of language families.
-- [[humanevo-race]] — The "Aryan" myth wrongly equated a language family with a race.
+- [[race-as-social-construct]] — The "Aryan" myth wrongly equated a language family with a race.
 - [[socio]] — Sociolinguists showed that the sound changes Grimm studied can be watched happening today.
-- [[lang-saussure-synchrony]] — Saussure's split between synchrony and diachrony was a reaction to historical linguistics' dominance.
+- [[synchrony-and-diachrony]] — Saussure's split between synchrony and diachrony was a reaction to historical linguistics' dominance.

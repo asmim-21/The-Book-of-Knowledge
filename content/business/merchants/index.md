@@ -74,7 +74,7 @@ These traditions are alive. **Islamic finance** is a global industry; diaspora n
 - [[kinship]] — Family firms and trade diasporas use kinship, marriage and adoption as business infrastructure.
 - [[islamicgolden]] — The Islamic Golden Age's cities and caravan routes made Muslim merchants the hub of medieval world trade.
 - [[weber]] — Weber's claim that only Protestant Europe produced rational capitalism is tested and challenged by the world's merchant histories.
-- [[postcolonial-orientalism]] — Portrayals of Asian traders as static or irrational echo the Orientalist habits that Said criticised.
-- [[corporation-jointstock]] — The VOC and the English East India Company entered, and eventually overpowered, existing Asian merchant networks.
-- [[finance-doubleentry]] — Venetian bookkeeping emerged from the same Mediterranean commerce that linked Italian and Muslim merchants.
-- [[orgbehaviour-hofstede]] — Cultural dimensions such as collectivism help explain why relationship-based trade persists in some societies.
+- [[said-orientalism]] — Portrayals of Asian traders as static or irrational echo the Orientalist habits that Said criticised.
+- [[joint-stock-companies]] — The VOC and the English East India Company entered, and eventually overpowered, existing Asian merchant networks.
+- [[double-entry-bookkeeping]] — Venetian bookkeeping emerged from the same Mediterranean commerce that linked Italian and Muslim merchants.
+- [[hofstede-cultural-dimensions]] — Cultural dimensions such as collectivism help explain why relationship-based trade persists in some societies.

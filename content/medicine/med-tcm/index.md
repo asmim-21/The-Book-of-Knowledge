@@ -72,6 +72,6 @@ Chinese medicine is integrated into China's health system, where hospitals offer
 - [[taoism]] — Chinese medicine shares Taoism's vocabulary of qi, yin–yang and harmony with the natural order.
 - [[placebo]] — Sham-controlled acupuncture trials have become a central test case for separating specific and placebo effects.
 - [[med-pharma]] — Artemisinin shows how a traditional pharmacopoeia can yield a modern drug.
-- [[fieldwork-emic]] — Understanding TCM's own categories, such as "spleen qi", requires an insider's view of a medical system.
+- [[emic-and-etic]] — Understanding TCM's own categories, such as "spleen qi", requires an insider's view of a medical system.
 - [[ecology]] — Demand for animal products in traditional medicine has contributed to the endangerment of tigers, rhinos and pangolins.
 - [[cybernetics]] — TCM's model of the body as interacting feedback cycles resembles systems thinking more than mechanical anatomy.

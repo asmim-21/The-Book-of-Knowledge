@@ -6,7 +6,7 @@ order: 9
 
 ## What money does
 
-Textbooks list three **functions of money**: a **medium of exchange** (accepted in payment), a **unit of account** (the measure in which prices and debts are written) and a **store of value** (a way to carry purchasing power into the future). Some add a fourth, a **standard of deferred payment**. Anything that does these jobs reliably is money, whether cowrie shells, gold coins, paper notes or numbers in a bank's database. How it came to do them is itself contested — see [[money-origins]].
+Textbooks list three **functions of money**: a **medium of exchange** (accepted in payment), a **unit of account** (the measure in which prices and debts are written) and a **store of value** (a way to carry purchasing power into the future). Some add a fourth, a **standard of deferred payment**. Anything that does these jobs reliably is money, whether cowrie shells, gold coins, paper notes or numbers in a bank's database. How it came to do them is itself contested — see [[origins-of-money]].
 
 ### Commodity, representative and fiat money
 
@@ -22,7 +22,7 @@ Britain went on a de facto **gold standard** in the eighteenth century — partl
 
 ## Quantity theory and monetarism
 
-The oldest theory of money's value is the **[[money-quantity|quantity theory]]**: more money chasing the same goods raises prices. The American **Irving Fisher** formalised it in *The Purchasing Power of Money* (1911) as the **equation of exchange**, MV = PT.
+The oldest theory of money's value is the **[[quantity-theory-of-money|quantity theory]]**: more money chasing the same goods raises prices. The American **Irving Fisher** formalised it in *The Purchasing Power of Money* (1911) as the **equation of exchange**, MV = PT.
 
 **Milton Friedman** and **Anna Schwartz** turned it into a research programme. *A Monetary History of the United States, 1867–1960* (1963) argued that the **Great Depression** was made great by the Federal Reserve, which allowed the money supply to shrink by roughly a third between 1929 and 1933 as thousands of banks failed. In 2002 Ben Bernanke, then a Fed governor, publicly told Friedman and Schwartz that the Fed had done it and was sorry. **Monetarism** held that inflation is caused by excessive money growth, that discretionary policy is destabilising, and that central banks should follow a steady rule — Friedman's **k-percent rule** of fixed annual money growth.
 
@@ -38,7 +38,7 @@ Hayek, brought to the London School of Economics in 1931 by Lionel Robbins, clas
 
 ## Central banks and their tools
 
-**[[money-centralbank|Central banks]]** now hold the main levers. After monetarism faded, **New Zealand** pioneered **inflation targeting**: the Reserve Bank of New Zealand Act 1989 made price stability the bank's goal, and the first target, 0–2%, was agreed in 1990. Canada, the UK, Australia (2–3%, from 1993) and dozens of others followed. When interest rates hit zero after 2008, the Fed, Bank of England and later the ECB adopted **quantitative easing (QE)**: creating central-bank money to buy government bonds and other assets, lowering long-term interest rates. The Bank of Japan had tried it first in 2001. QE was used again on a vast scale in 2020; critics blame it for inflating asset prices and widening wealth inequality.
+**[[central-banking|Central banks]]** now hold the main levers. After monetarism faded, **New Zealand** pioneered **inflation targeting**: the Reserve Bank of New Zealand Act 1989 made price stability the bank's goal, and the first target, 0–2%, was agreed in 1990. Canada, the UK, Australia (2–3%, from 1993) and dozens of others followed. When interest rates hit zero after 2008, the Fed, Bank of England and later the ECB adopted **quantitative easing (QE)**: creating central-bank money to buy government bonds and other assets, lowering long-term interest rates. The Bank of Japan had tried it first in 2001. QE was used again on a vast scale in 2020; critics blame it for inflating asset prices and widening wealth inequality.
 
 ## Hyperinflation
 
@@ -63,9 +63,9 @@ When governments print money to cover spending they cannot tax or borrow, the re
 ## Threads
 
 - [[keynes]] — The Hayek–Keynes and Friedman–Keynesian debates set money and credit against demand as the cause of slumps.
-- [[early-mercantilism]] — Mercantilists equated wealth with bullion, the confusion of money and riches that later monetary theory untangled.
+- [[mercantilism]] — Mercantilists equated wealth with bullion, the confusion of money and riches that later monetary theory untangled.
 - [[supplydemand]] — Menger's founding of the Austrian school was part of the marginal revolution in value theory.
-- [[econ-marx-fetishism]] — Marx saw money as the most mystified commodity, hiding social relations behind a thing.
+- [[commodity-fetishism]] — Marx saw money as the most mystified commodity, hiding social relations behind a thing.
 - [[gift]] — Anthropology's gift and credit economies challenge the economist's story that money grew out of barter.
 - [[democracy]] — Handing monetary power to unelected central bankers raises hard questions of democratic accountability.
 - [[liberalism]] — Hayek and Friedman made sound money a pillar of classical liberal thought.

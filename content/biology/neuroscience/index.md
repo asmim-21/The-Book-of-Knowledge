@@ -10,7 +10,7 @@ Neuroscience is the study of nervous systems, from the molecules in a single ner
 
 Ancient opinion was divided over where the mind lives. An Egyptian surgical text, the **Edwin Smith Papyrus** (copied about 1600 BCE from older sources), describes how head injuries affect movement elsewhere in the body, yet embalmers discarded the brain and kept the heart. In Greece **Alcmaeon** and the Hippocratic writers favoured the brain; **[[aristotle|Aristotle]]** preferred the heart and thought the brain cooled the blood. **Galen**, in the second century, showed by cutting nerves in animals that the brain controls the voice and muscles. In eleventh-century Cairo **Ibn al-Haytham** argued that much of vision consists of rapid, unnoticed judgement about what the eye receives.
 
-The modern science begins with electricity. In the 1780s **Luigi Galvani** of Bologna made the legs of dead frogs twitch with sparks and metals. During the nineteenth century **Paul Broca** and **Carl Wernicke** tied language to particular regions of the cortex ([[biol-neuro-localisation]]).
+The modern science begins with electricity. In the 1780s **Luigi Galvani** of Bologna made the legs of dead frogs twitch with sparks and metals. During the nineteenth century **Paul Broca** and **Carl Wernicke** tied language to particular regions of the cortex ([[mapping-the-brain]]).
 
 Then came the cell. In 1873 **Camillo Golgi** found a silver stain that blackened a few neurons completely and left the rest invisible. From 1888 **Santiago Ramón y Cajal** used it to draw nerve cells across the nervous system. Golgi believed that they fused into a continuous net. Cajal concluded that they were separate cells that touch without joining, a view called the **neuron doctrine**. They shared the 1906 Nobel Prize and disagreed in their acceptance lectures. Cajal was right in the main.
 
@@ -18,7 +18,7 @@ Then came the cell. In 1873 **Camillo Golgi** found a silver stain that blackene
 
 The nervous system is made of cells that signal to each other, and mental life depends on patterns of that signalling.
 
-A typical neuron has branching **dendrites** that receive input, a **cell body**, and a long **axon** that carries output. The signal along the axon is electrical ([[biol-neuro-actionpotential]]). At its end is a **synapse**, a term introduced by **Charles Sherrington** in 1897, where the signal usually becomes chemical: small packets of **neurotransmitter** cross a tiny gap and act on receptors on the next cell. **Otto Loewi** demonstrated chemical transmission in 1921 by stimulating the nerve of one frog's heart and showing that the surrounding fluid slowed a second heart. He said the experiment had come to him in a dream.
+A typical neuron has branching **dendrites** that receive input, a **cell body**, and a long **axon** that carries output. The signal along the axon is electrical ([[action-potential]]). At its end is a **synapse**, a term introduced by **Charles Sherrington** in 1897, where the signal usually becomes chemical: small packets of **neurotransmitter** cross a tiny gap and act on receptors on the next cell. **Otto Loewi** demonstrated chemical transmission in 1921 by stimulating the nerve of one frog's heart and showing that the surrounding fluid slowed a second heart. He said the experiment had come to him in a dream.
 
 Each neuron adds up thousands of inputs, some exciting it and others inhibiting it, and fires if the total passes a threshold.
 
@@ -73,7 +73,7 @@ In work begun in the late 1950s, **David Hubel** and **Torsten Wiesel** discover
 
 **Free will.** **Benjamin Libet** reported in the 1980s that brain activity builds up before people say they have decided to move. Whether this threatens free will has been argued ever since, and the interpretation of the signal itself has been questioned.
 
-**Consciousness.** Explaining which activity goes with which experience is one problem; explaining why there is any experience at all is what **David Chalmers** named the **hard problem** ([[mindbody-hardproblem]]). Leading scientific proposals include **global workspace theory**, which links awareness to information broadcast widely through the brain, and **integrated information theory**. No consensus exists.
+**Consciousness.** Explaining which activity goes with which experience is one problem; explaining why there is any experience at all is what **David Chalmers** named the **hard problem** ([[hard-problem-of-consciousness]]). Leading scientific proposals include **global workspace theory**, which links awareness to information broadcast widely through the brain, and **integrated information theory**. No consensus exists.
 
 ## Legacy and why it matters now
 
@@ -87,4 +87,4 @@ The subject has also entered classrooms, courts and marketing, sometimes ahead o
 - [[colortheory]] — Colour vision comes from three types of cone cells (the Young–Helmholtz theory).
 - [[cognitive]] — Cognitive neuroscience links mental processes to brain activity.
 - [[psychoanalysis]] — Freud began as a neurologist studying nerve cells, and tried in 1895 to found psychology on neurons.
-- [[mindbody-qualia]] — A full map of the visual system may still leave out what seeing red is like.
+- [[qualia]] — A full map of the visual system may still leave out what seeing red is like.

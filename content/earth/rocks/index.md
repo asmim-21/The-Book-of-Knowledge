@@ -24,7 +24,7 @@ The great eighteenth-century quarrel was over how rocks form. **Abraham Gottlob 
 
 ### The microscope and the lab
 
-In the 1850s **Henry Clifton Sorby** of Sheffield began cutting rock into **thin sections**, slices about 30 micrometres thick that let light through, and studying them under a **polarising microscope**. Petrology became a precise science. In the early twentieth century **Norman L. Bowen** at the Carnegie Institution in Washington melted and cooled rocks in the laboratory, working out the order in which minerals crystallise from magma (see [[rocks-igneous]]). **X-ray diffraction**, introduced by **Max von Laue** and the **Braggs** in 1912–13, revealed the atomic structure of crystals.
+In the 1850s **Henry Clifton Sorby** of Sheffield began cutting rock into **thin sections**, slices about 30 micrometres thick that let light through, and studying them under a **polarising microscope**. Petrology became a precise science. In the early twentieth century **Norman L. Bowen** at the Carnegie Institution in Washington melted and cooled rocks in the laboratory, working out the order in which minerals crystallise from magma (see [[igneous-rocks]]). **X-ray diffraction**, introduced by **Max von Laue** and the **Braggs** in 1912–13, revealed the atomic structure of crystals.
 
 ## How it works: the rock cycle
 
@@ -70,4 +70,4 @@ Everything we build depends on rocks and minerals: sand and gravel for concrete 
 - [[sacred]] — Rock formations such as Uluru are sacred sites whose meaning lies in creation law, not only geology.
 - [[industrial]] — Coal, iron ore and limestone, products of the rock cycle, powered the Industrial Revolution.
 - [[aristotle]] — Theophrastus, Aristotle's student, wrote the first systematic Western book on stones.
-- [[gaia-oxygen]] — Mineral evolution links the diversity of Earth's minerals to the oxygenation of the atmosphere by life.
+- [[great-oxidation-event]] — Mineral evolution links the diversity of Earth's minerals to the oxygenation of the atmosphere by life.

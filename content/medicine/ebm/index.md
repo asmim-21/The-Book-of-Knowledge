@@ -77,5 +77,5 @@ EBM underpins the work of bodies such as the UK's **National Institute for Healt
 - [[biases]] — Randomisation and blinding exist to defeat the cognitive biases that make doctors and patients see benefits that are not there.
 - [[rationalism]] — EBM's distrust of treatments deduced from theory is an empiricist rebuke to reasoning from first principles alone.
 - [[algorithms]] — Clinical guidelines and decision rules turn trial evidence into step-by-step algorithms for care.
-- [[aristotle-virtue]] — Critics of rule-bound EBM appeal to clinical judgement as a form of Aristotle's practical wisdom, phronesis.
+- [[eudaimonia]] — Critics of rule-bound EBM appeal to clinical judgement as a form of Aristotle's practical wisdom, phronesis.
 - [[behavioralecon]] — How risks are framed — relative versus absolute, NNT — strongly affects decisions by patients and doctors.

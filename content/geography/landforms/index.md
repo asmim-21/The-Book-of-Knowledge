@@ -16,11 +16,11 @@ Modern geomorphology began in the **Scottish Enlightenment**. **James Hutton**, 
 
 ### The classic models
 
-In the American West, **John Wesley Powell** (who led the first recorded expedition through the Grand Canyon in 1869) introduced the idea of **base level**, the lowest level to which a river can erode. **Grove Karl Gilbert**, in his *Report on the Geology of the Henry Mountains* (1877), analysed erosion as a physical system tending towards **equilibrium**. At Harvard, **William Morris Davis** built the most famous model of all, the **geographical cycle** or **cycle of erosion** (1899), in which landscapes pass through youth, maturity and old age (see [[landforms-davis]]). In Germany, **Walther Penck** challenged him with a model of slopes shaped by the changing rate of uplift, published posthumously in 1924, and the South African **Lester King** argued that slopes retreat parallel to themselves, leaving broad **pediments**.
+In the American West, **John Wesley Powell** (who led the first recorded expedition through the Grand Canyon in 1869) introduced the idea of **base level**, the lowest level to which a river can erode. **Grove Karl Gilbert**, in his *Report on the Geology of the Henry Mountains* (1877), analysed erosion as a physical system tending towards **equilibrium**. At Harvard, **William Morris Davis** built the most famous model of all, the **geographical cycle** or **cycle of erosion** (1899), in which landscapes pass through youth, maturity and old age (see [[davis-cycle-of-erosion]]). In Germany, **Walther Penck** challenged him with a model of slopes shaped by the changing rate of uplift, published posthumously in 1924, and the South African **Lester King** argued that slopes retreat parallel to themselves, leaving broad **pediments**.
 
 ### The process revolution
 
-After the Second World War, geomorphologists turned from grand historical cycles to measurement. **Robert Horton** (1945) analysed river networks quantitatively, **Arthur Strahler** (1952) called for a dynamic, physics-based geomorphology, and **Luna Leopold**, **M. Gordon Wolman** and **John Miller** published *Fluvial Processes in Geomorphology* (1964), the founding text of **process geomorphology**. At the same time the **plate tectonics** revolution of the 1960s finally explained where mountains, rifts and ocean basins come from (see [[landforms-plates]]).
+After the Second World War, geomorphologists turned from grand historical cycles to measurement. **Robert Horton** (1945) analysed river networks quantitatively, **Arthur Strahler** (1952) called for a dynamic, physics-based geomorphology, and **Luna Leopold**, **M. Gordon Wolman** and **John Miller** published *Fluvial Processes in Geomorphology* (1964), the founding text of **process geomorphology**. At the same time the **plate tectonics** revolution of the 1960s finally explained where mountains, rifts and ocean basins come from (see [[tectonics-and-landscape]]).
 
 ## How it works
 
@@ -31,7 +31,7 @@ Geomorphologists group processes into two families:
 
 The chain begins with **weathering**, the breakdown of rock in place. **Physical weathering** includes frost shattering (water expanding as it freezes in cracks) and salt crystal growth; **chemical weathering** includes the dissolving of limestone by slightly acidic rainwater and the conversion of feldspar in granite to clay; **biological weathering** includes roots prising rock apart. **Mass movement** — soil creep, landslides, rockfalls, mudflows — then moves weathered material downslope under gravity. Agents of **erosion** carry it away, and eventually it is **deposited** in floodplains, deltas, dunes and on the sea floor, where it may become new sedimentary rock.
 
-Each agent produces its own family of landforms: **fluvial** (rivers — see [[landforms-rivers]]), **glacial** and **periglacial** (ice and frozen ground — see [[landforms-glacial]]), **aeolian** (wind: dunes, yardangs, loess plains), **coastal** (cliffs, wave-cut platforms, spits, barrier islands) and **karst** (named after the Kras plateau in Slovenia: limestone caves, sinkholes, gorges and the tower landscapes of Guilin in southern China).
+Each agent produces its own family of landforms: **fluvial** (rivers — see [[drainage-basin]]), **glacial** and **periglacial** (ice and frozen ground — see [[glaciers]]), **aeolian** (wind: dunes, yardangs, loess plains), **coastal** (cliffs, wave-cut platforms, spits, barrier islands) and **karst** (named after the Kras plateau in Slovenia: limestone caves, sinkholes, gorges and the tower landscapes of Guilin in southern China).
 
 ## Key examples
 
@@ -66,5 +66,5 @@ Geomorphology is now essential to **hazard management** (landslides, river flood
 - [[determinism]] — Mountains, river valleys and deltas are the physical settings determinists claimed shape human societies.
 - [[enlightenment]] — Hutton's deep time was a product of the Scottish Enlightenment's confidence in reason and observation.
 - [[evolution]] — Lyell's uniformitarian geology gave Darwin the vast time spans that natural selection needed.
-- [[archaeology-dating]] — Stratigraphy, the reading of layered deposits, links landscape history to the dating of human remains.
+- [[dating-the-past]] — Stratigraphy, the reading of layered deposits, links landscape history to the dating of human remains.
 - [[chemistry]] — Chemical weathering, from limestone dissolving to granite turning to clay, is surface chemistry on a planetary scale.

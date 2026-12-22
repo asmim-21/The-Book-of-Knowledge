@@ -29,7 +29,7 @@ Many traditions sort foods into binary or graded categories: *kosher* / *treif*,
 
 ### Preparation and slaughter
 
-Both Judaism and Islam prescribe how animals must be killed — a single swift cut to the throat with a very sharp knife, draining the blood — and forbid consuming blood. Ritual words, the intention of the slaughterer and the status of the person performing it matter. See [[meaning-kashrut]] and [[meaning-halal]].
+Both Judaism and Islam prescribe how animals must be killed — a single swift cut to the throat with a very sharp knife, draining the blood — and forbid consuming blood. Ritual words, the intention of the slaughterer and the status of the person performing it matter. See [[kashrut]] and [[halal]].
 
 ### Fasting and feasting
 
@@ -41,11 +41,11 @@ Across ancient religions — Greek, Vedic, Israelite, Chinese — offering food 
 
 ## Key examples
 
-- **Kashrut** — permitted species, separation of meat and milk, ritual slaughter. See [[meaning-kashrut]].
-- **Halal** — permitted and forbidden foods in Islam, *dhabīḥa* slaughter, the prohibition of alcohol. See [[meaning-halal]].
-- **Ahimsa** — non-violence as the root of Jain, Hindu and Buddhist vegetarianism. See [[meaning-ahimsa]].
-- **The pig taboo** — the classic test case for symbolic versus materialist explanations. See [[meaning-pig]].
-- **The culinary triangle** — Lévi-Strauss's model of raw, cooked and rotten. See [[meaning-triangle]].
+- **Kashrut** — permitted species, separation of meat and milk, ritual slaughter. See [[kashrut]].
+- **Halal** — permitted and forbidden foods in Islam, *dhabīḥa* slaughter, the prohibition of alcohol. See [[halal]].
+- **Ahimsa** — non-violence as the root of Jain, Hindu and Buddhist vegetarianism. See [[ahimsa]].
+- **The pig taboo** — the classic test case for symbolic versus materialist explanations. See [[pig-taboo]].
+- **The culinary triangle** — Lévi-Strauss's model of raw, cooked and rotten. See [[culinary-triangle]].
 
 ## Key terms
 
@@ -71,11 +71,11 @@ Food rules shape global industries — kosher and halal certification are worth 
 
 ## Threads
 
-- [[ritual-purity]] — Douglas's theory of purity and pollution is the starting point for anthropological accounts of food taboos.
+- [[purity-and-danger]] — Douglas's theory of purity and pollution is the starting point for anthropological accounts of food taboos.
 - [[structuralism]] — Lévi-Strauss treated cuisine, like myth and kinship, as a structured language of oppositions.
 - [[sacred]] — Food laws are a daily way of separating the sacred from the profane, as Durkheim argued.
 - [[monotheism]] — Judaism and Islam share a scriptural tradition of dietary law, permitted species and ritual slaughter.
 - [[dharma]] — In Indian traditions what one eats is part of one's dharma, varying by caste, stage of life and vow.
 - [[gift]] — Feasts, offerings and shared meals are among the most important forms of gift exchange.
 - [[symbolic]] — Meals are rich symbolic interactions through which people perform identity, as symbolic interactionists study.
-- [[asia-rasas]] — The guṇa classification of foods sits alongside Ayurveda's six tastes in Indian thinking about diet.
+- [[six-tastes-of-ayurveda]] — The guṇa classification of foods sits alongside Ayurveda's six tastes in Indian thinking about diet.

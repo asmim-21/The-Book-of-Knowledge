@@ -8,7 +8,7 @@ A neuron and a liver cell in the same person contain the same DNA, yet they look
 
 ## Who and when
 
-**Conrad Hal Waddington** (1905–1975), a British embryologist, coined the word in 1942 for the study of how genes interact with their surroundings to produce an organism. He had in mind the old term *epigenesis*, the view that an embryo builds itself up step by step. His picture of a ball rolling through branching valleys ([[biol-epi-landscape]]) is still the field's emblem.
+**Conrad Hal Waddington** (1905–1975), a British embryologist, coined the word in 1942 for the study of how genes interact with their surroundings to produce an organism. He had in mind the old term *epigenesis*, the view that an embryo builds itself up step by step. His picture of a ball rolling through branching valleys ([[waddington-landscape]]) is still the field's emblem.
 
 The meaning later narrowed, through several discoveries.
 
@@ -63,7 +63,7 @@ These marks are added, recognised and removed by families of enzymes, so they ca
 
 ## Criticisms and debates
 
-**Can experience be inherited?** In plants and in the worm *C. elegans* there is good evidence that some epigenetic states pass through several generations. In mammals most marks are wiped in two waves of reprogramming, which sets a high barrier. Claims that people carry their grandparents' trauma or famine in their genes go beyond what has been shown ([[biol-epi-inheritance]]).
+**Can experience be inherited?** In plants and in the worm *C. elegans* there is good evidence that some epigenetic states pass through several generations. In mammals most marks are wiped in two waves of reprogramming, which sets a high barrier. Claims that people carry their grandparents' trauma or famine in their genes go beyond what has been shown ([[can-experience-be-inherited]]).
 
 **Is it a return to Lamarck?** Sometimes it is billed that way. But the marks known to pass between generations are often unstable, and few cases show that they carry an improvement acquired by the parent. Most biologists treat them as an addition to standard evolutionary theory.
 
@@ -82,7 +82,7 @@ Epigenetics has also reshaped an old argument. The question of nature *or* nurtu
 ## Threads
 
 - [[attachment]] — Animal studies show early maternal care can change gene expression for life.
-- [[chem-bond-ionic]] — DNA clings to histones because opposite charges attract, and adding acetyl groups loosens the grip.
-- [[critical-capital]] — Biological and social inheritance raise parallel questions about how advantage and hardship pass between generations.
-- [[prog-compilers]] — The same source code gives different programs depending on how it is built and configured, much as one genome gives many cell types.
+- [[ionic-and-metallic-bonding]] — DNA clings to histones because opposite charges attract, and adding acetyl groups loosens the grip.
+- [[cultural-capital]] — Biological and social inheritance raise parallel questions about how advantage and hardship pass between generations.
+- [[compilers]] — The same source code gives different programs depending on how it is built and configured, much as one genome gives many cell types.
 - [[biol-development]] — Epigenetic marks are how developing cells remember what they have become.

@@ -40,7 +40,7 @@ Modern versions add that cells carry hereditary information as DNA and pass it o
 - **Nucleus** — holds the chromosomes.
 - **Ribosomes** — build proteins from RNA instructions.
 - **Endoplasmic reticulum and Golgi apparatus** — fold, modify and sort proteins for delivery.
-- **Mitochondria** — release energy from food as ATP ([[bio-metabolism]]).
+- **Mitochondria** — release energy from food as ATP ([[metabolism]]).
 - **Chloroplasts** — capture light in plants and algae.
 - **Lysosomes** — digest waste.
 - **Cytoskeleton** — a changing scaffold of protein filaments along which motor proteins haul cargo.
@@ -87,7 +87,7 @@ It also underlies whole industries. Cells grown in culture produce vaccines and 
 ## Threads
 
 - [[germtheory]] — Microscopes revealed cells and microbes, paving the way for germ theory.
-- [[chem-atom-dalton]] — Cell theory gave biology what Dalton's atoms had given chemistry: a universal unit beneath the variety.
+- [[dalton]] — Cell theory gave biology what Dalton's atoms had given chemistry: a universal unit beneath the variety.
 - [[functionalism]] — Early sociology's picture of society as an organism of interdependent parts drew on cells and organs.
-- [[comp-cyber-autopoiesis]] — Maturana and Varela took the self-producing cell as their model of what it means to be alive.
+- [[second-order-cybernetics]] — Maturana and Varela took the self-producing cell as their model of what it means to be alive.
 - [[biol-development]] — Development is cell theory in motion: one cell dividing and specialising into a whole body.

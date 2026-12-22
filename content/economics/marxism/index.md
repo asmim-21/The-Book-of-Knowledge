@@ -16,10 +16,10 @@ In February 1848, on the eve of revolutions across Europe, they published *The C
 
 Marx combined three traditions, as Lenin later put it: **German philosophy** (Hegel's dialectic, read "materialistically"), **British political economy** (Smith and above all Ricardo's labour theory of value) and **French socialism**.
 
-1. **Historical materialism.** Societies are shaped, in the last instance, by how they produce their material life. Each **mode of production** — ancient slavery, feudalism, capitalism — has its own classes, and conflict between them drives change (see [[econ-marx-materialism]]).
-2. **Exploitation.** Under capitalism workers own nothing but their capacity to work, which they sell for a wage. Because a day's labour creates more value than the wage costs, the employer pockets a **surplus value** — the source of profit, interest and rent (see [[econ-marx-surplus]]).
-3. **Fetishism and alienation.** In a market society, relations between people appear as relations between things — prices, money, capital — which seem to rule us (see [[econ-marx-fetishism]]).
-4. **Crisis.** Competition forces capitalists to accumulate and mechanise, producing booms, gluts, unemployment and, Marx thought, a long-run tendency for profit rates to fall (see [[econ-marx-crisis]]).
+1. **Historical materialism.** Societies are shaped, in the last instance, by how they produce their material life. Each **mode of production** — ancient slavery, feudalism, capitalism — has its own classes, and conflict between them drives change (see [[historical-materialism]]).
+2. **Exploitation.** Under capitalism workers own nothing but their capacity to work, which they sell for a wage. Because a day's labour creates more value than the wage costs, the employer pockets a **surplus value** — the source of profit, interest and rent (see [[surplus-value]]).
+3. **Fetishism and alienation.** In a market society, relations between people appear as relations between things — prices, money, capital — which seem to rule us (see [[commodity-fetishism]]).
+4. **Crisis.** Competition forces capitalists to accumulate and mechanise, producing booms, gluts, unemployment and, Marx thought, a long-run tendency for profit rates to fall (see [[marxist-crisis-theory]]).
 
 From these Marx drew a political conclusion: capitalism produces its own gravediggers, as the *Manifesto* put it: an organised industrial working class, the **proletariat**, which would eventually replace private ownership of the means of production with collective ownership — first **socialism**, then a classless **communism** organised on the principle of from each according to ability, to each according to need (a slogan from his *Critique of the Gotha Programme*, 1875).
 
@@ -33,7 +33,7 @@ Marx contrasted two circuits. In simple commodity exchange, **C–M–C**, a wea
 - **Rosa Luxemburg**, in *The Accumulation of Capital* (1913), argued that capitalism needs non-capitalist regions to absorb its surplus, so expansion into colonies is built into it.
 - **Antonio Gramsci**, writing his *Prison Notebooks* in Mussolini's jails (1929–35), explained why revolution had not come in the West through **hegemony**: rule by consent, secured through culture, schools, churches and the press. His term "subaltern" was later taken up by South Asian historians.
 - **Mao Zedong** shifted the revolutionary subject from factory workers to the **peasantry**, and the Chinese Revolution of 1949 followed a rural guerrilla path Marx never foresaw.
-- In the global South, Marxism fused with anti-colonialism: **José Carlos Mariátegui** in Peru (*Seven Interpretive Essays on Peruvian Reality*, 1928) linked socialism to Andean Indigenous communal traditions; **Walter Rodney**'s *How Europe Underdeveloped Africa* (1972) and **Paul Baran**'s *The Political Economy of Growth* (1957) fed the **dependency theory** of Andre Gunder Frank and Samir Amin (see [[dev-dependency]]). In India, **D. D. Kosambi** pioneered Marxist history of ancient India, and Kerala elected a Communist government under E. M. S. Namboodiripad in 1957.
+- In the global South, Marxism fused with anti-colonialism: **José Carlos Mariátegui** in Peru (*Seven Interpretive Essays on Peruvian Reality*, 1928) linked socialism to Andean Indigenous communal traditions; **Walter Rodney**'s *How Europe Underdeveloped Africa* (1972) and **Paul Baran**'s *The Political Economy of Growth* (1957) fed the **dependency theory** of Andre Gunder Frank and Samir Amin (see [[prebisch-singer]]). In India, **D. D. Kosambi** pioneered Marxist history of ancient India, and Kerala elected a Communist government under E. M. S. Namboodiripad in 1957.
 
 ## Planning in practice: the USSR and China
 

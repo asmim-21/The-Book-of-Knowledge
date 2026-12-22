@@ -10,16 +10,16 @@ The thousand years between Ptolemy and Copernicus are often imagined as a gap in
 
 - **Late antiquity (c. 500–700)**: **John Philoponus** in sixth-century Alexandria attacked Aristotle's eternal universe and his theory of projectile motion, anticipating later ideas of impetus.
 - **The translation movement (c. 750–1000)**: under the Abbasid caliphs in Baghdad, especially around the court of al-Ma'mun (r. 813–833) and the library known as the **House of Wisdom**, Greek, Persian and Indian works were translated into Arabic. The *Almagest* was translated more than once; **Thabit ibn Qurra** (d. 901) revised one translation and wrote on astronomy himself.
-- **Observational astronomy (c. 850–1050)**: **al-Battani** at Raqqa, **al-Sufi** at Isfahan and Shiraz, **al-Biruni** in Central Asia and India and **Ibn al-Haytham** in Cairo improved on Ptolemy's data and criticised his methods. See [[medieval-observatories]].
-- **The Maragha school (13th–14th centuries)**: **Nasir al-Din al-Tusi** founded the Maragha observatory in north-western Iran in 1259; his successors, culminating in **Ibn al-Shatir** of Damascus, built non-Ptolemaic planetary models. See [[medieval-maragha]].
-- **Latin Europe (12th–15th centuries)**: translators in Toledo, above all **Gerard of Cremona**, rendered the *Almagest* from Arabic into Latin in 1175. Universities taught **Sacrobosco's** *De sphaera* (c. 1230). Parisian masters **Jean Buridan** and **Nicole Oresme** debated the Earth's motion. See [[medieval-oresme]].
+- **Observational astronomy (c. 850–1050)**: **al-Battani** at Raqqa, **al-Sufi** at Isfahan and Shiraz, **al-Biruni** in Central Asia and India and **Ibn al-Haytham** in Cairo improved on Ptolemy's data and criticised his methods. See [[observatories]].
+- **The Maragha school (13th–14th centuries)**: **Nasir al-Din al-Tusi** founded the Maragha observatory in north-western Iran in 1259; his successors, culminating in **Ibn al-Shatir** of Damascus, built non-Ptolemaic planetary models. See [[maragha-school]].
+- **Latin Europe (12th–15th centuries)**: translators in Toledo, above all **Gerard of Cremona**, rendered the *Almagest* from Arabic into Latin in 1175. Universities taught **Sacrobosco's** *De sphaera* (c. 1230). Parisian masters **Jean Buridan** and **Nicole Oresme** debated the Earth's motion. See [[buridan]].
 - **Timurid Samarkand (15th century)**: **Ulugh Beg** built a vast observatory in the 1420s and compiled the most important new star catalogue since Ptolemy.
 
 ## The core idea
 
 The medieval cosmos was a **closed, layered sphere** with the Earth at its centre. Its physics came from **Aristotle** (*On the Heavens*, *Physics*, *Metaphysics*), its mathematics from Ptolemy and its meaning from Christian, Muslim and Jewish theology.
 
-Below the sphere of the Moon lay the **sublunary** realm of the four elements: earth, water, air and fire, arranged in that order by their natural tendencies to fall or rise. Here things change, are born and decay. Above the Moon lay the **superlunary** realm, made of a fifth element, **aether** (later *quintessence*), whose only natural motion is perfect circular rotation. Each planet was carried by transparent spheres, nested like onion layers: Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn, then the sphere of fixed stars. Beyond that, medieval writers added a **Primum Mobile** (first moved sphere) that drove the daily rotation, and, in Christian versions, the motionless **Empyrean**, the dwelling place of God. See [[medieval-spheres]].
+Below the sphere of the Moon lay the **sublunary** realm of the four elements: earth, water, air and fire, arranged in that order by their natural tendencies to fall or rise. Here things change, are born and decay. Above the Moon lay the **superlunary** realm, made of a fifth element, **aether** (later *quintessence*), whose only natural motion is perfect circular rotation. Each planet was carried by transparent spheres, nested like onion layers: Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn, then the sphere of fixed stars. Beyond that, medieval writers added a **Primum Mobile** (first moved sphere) that drove the daily rotation, and, in Christian versions, the motionless **Empyrean**, the dwelling place of God. See [[crystalline-spheres]].
 
 This was not a flat-Earth cosmos. Educated medieval people, from Bede to Aquinas, took a spherical Earth for granted; the story that medieval people thought the world was flat was largely popularised in the nineteenth century.
 
@@ -74,4 +74,4 @@ The medieval cosmos also shaped how people felt about the world. C. S. Lewis's *
 - [[mathematics]] — Spherical trigonometry and new geometric devices were developed to solve astronomical problems.
 - [[language]] — Arabic star names and astronomical words such as zenith and azimuth live on in European languages.
 - [[heliocentrism]] — Medieval critiques and Maragha models prepared the ground for Copernicus's Sun-centred system.
-- [[ancient-india]] — Indian astronomical works were translated into Arabic and shaped early Islamic tables.
+- [[indian-cosmology]] — Indian astronomical works were translated into Arabic and shaped early Islamic tables.

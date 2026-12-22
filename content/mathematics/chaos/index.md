@@ -10,16 +10,16 @@ The discovery overturned a picture of nature that had dominated since [[newton]]
 
 ## Who and when
 
-- **Henri Poincaré** (1854–1912) found the first chaotic behaviour while studying the **three-body problem** for a prize offered by King Oscar II of Sweden and Norway (awarded 1889; corrected memoir 1890). See [[math-chaos-poincare]].
+- **Henri Poincaré** (1854–1912) found the first chaotic behaviour while studying the **three-body problem** for a prize offered by King Oscar II of Sweden and Norway (awarded 1889; corrected memoir 1890). See [[poincare]].
 - **Jacques Hadamard** (1898) showed that paths on certain curved surfaces diverge from one another; **George David Birkhoff** extended Poincaré's methods in the 1910s–30s.
 - **Andrey Kolmogorov** (1954), **Vladimir Arnold** and **Jürgen Moser** (early 1960s) proved the **KAM theorem**, explaining which orderly motions survive when a system is disturbed — and so where chaos can creep in.
 - **Yoshisuke Ueda** at Kyoto University saw chaotic oscillations in an electrical circuit on an analogue computer in 1961, though his result was slow to be recognised.
-- **Edward Lorenz** at MIT found sensitive dependence in a simplified weather model in 1961 and published *Deterministic Nonperiodic Flow* in 1963 — the founding paper of the modern subject. See [[math-chaos-lorenz]].
+- **Edward Lorenz** at MIT found sensitive dependence in a simplified weather model in 1961 and published *Deterministic Nonperiodic Flow* in 1963 — the founding paper of the modern subject. See [[lorenz]].
 - **Stephen Smale** (1960s) described the **horseshoe map**, a clean geometric picture of how stretching and folding create chaos.
 - **Oleksandr Sharkovsky** (1964) proved a theorem about the periods of one-dimensional maps; **Tien-Yien Li** and **James Yorke** (1975) reached a related result and gave the field its name in *Period Three Implies Chaos*.
-- **Robert May** (1976) showed that the simple **logistic map** from population biology contains chaos; **Mitchell Feigenbaum** (1975–78) found universal constants in the route to it. See [[math-chaos-logistic]].
+- **Robert May** (1976) showed that the simple **logistic map** from population biology contains chaos; **Mitchell Feigenbaum** (1975–78) found universal constants in the route to it. See [[logistic-map]].
 - **David Ruelle** and **Floris Takens** (1971) proposed that turbulence involves a **strange attractor**.
-- **Benoît Mandelbrot** coined the word **fractal** in 1975, giving chaos its geometry. See [[math-chaos-fractals]].
+- **Benoît Mandelbrot** coined the word **fractal** in 1975, giving chaos its geometry. See [[fractals]].
 
 James Gleick's bestseller *Chaos: Making a New Science* (1987) brought the story to the public.
 

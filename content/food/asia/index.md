@@ -16,19 +16,19 @@ Long before French chefs codified *haute cuisine*, the great civilisations of As
 
 Across these traditions three principles recur.
 
-1. **Balance.** A good meal balances opposites — hot and cold natures, the five or six flavours, textures and colours — and an unbalanced diet causes illness. In China this is expressed through yin–yang and the five phases (wood, fire, earth, metal, water); in India through the three doshas (**vata**, **pitta**, **kapha**) and six **rasas** (see [[asia-hotcold]] and [[asia-rasas]]).
+1. **Balance.** A good meal balances opposites — hot and cold natures, the five or six flavours, textures and colours — and an unbalanced diet causes illness. In China this is expressed through yin–yang and the five phases (wood, fire, earth, metal, water); in India through the three doshas (**vata**, **pitta**, **kapha**) and six **rasas** (see [[hot]] and [[six-tastes-of-ayurveda]]).
 2. **Food as medicine.** The old Chinese saying that medicine and food share a source, and Ayurveda's treatment of diet as the first therapy, mean there is no sharp line between kitchen and pharmacy. Herbs, spices, broths and teas are prescribed for seasons, ages and constitutions.
-3. **Food as ethics and spiritual practice.** Buddhist, Jain and Hindu ideas of **ahimsa** (non-violence) encouraged vegetarianism; Zen monasteries treated cooking as meditation; the tea ceremony made a simple bowl of tea into a discipline of attention and humility (see [[asia-tea]]).
+3. **Food as ethics and spiritual practice.** Buddhist, Jain and Hindu ideas of **ahimsa** (non-violence) encouraged vegetarianism; Zen monasteries treated cooking as meditation; the tea ceremony made a simple bowl of tea into a discipline of attention and humility (see [[tea-culture]]).
 
 ## How it works in the kitchen
 
 - **Chinese cooking** is classified by technique as much as by ingredient: *chao* (stir-frying over fierce heat in a wok, which gives *wok hei*, "breath of the wok"), *zheng* (steaming), *hongshao* (red-braising in soy sauce and sugar), *dun* (slow stewing). Ingredients are cut to uniform size before cooking so they cook quickly and can be eaten with chopsticks — the knife belongs in the kitchen, not on the table. The regional traditions are often grouped as the **Eight Great Cuisines**: Shandong, Sichuan, Cantonese, Jiangsu, Zhejiang, Fujian, Hunan and Anhui.
-- **Japanese cooking** builds on **dashi**, a quick stock of **kombu** kelp and shaved **katsuobushi** (dried, smoked, fermented bonito), which supplies the savoury taste that the chemist **Ikeda Kikunae** isolated as glutamate and named *umami* in 1908. The basic home meal is ***ichijū sansai***: rice, one soup and three side dishes, with pickles (see [[asia-washoku]]).
+- **Japanese cooking** builds on **dashi**, a quick stock of **kombu** kelp and shaved **katsuobushi** (dried, smoked, fermented bonito), which supplies the savoury taste that the chemist **Ikeda Kikunae** isolated as glutamate and named *umami* in 1908. The basic home meal is ***ichijū sansai***: rice, one soup and three side dishes, with pickles (see [[washoku]]).
 - **Indian cooking** depends on layering spices: whole spices bloomed in hot fat at the start or end of cooking (**tadka**, also called *chhaunk* or *tarka*), ground spice blends (**masala**) fried until their raw smell disappears, and souring agents such as tamarind, kokum, amchur or yoghurt. A **thali** — a platter of many small dishes — is designed to supply all six tastes in one meal.
 
 ## Key examples
 
-- **Mapo tofu** — a Sichuan dish whose *málà* (numbing-hot) flavour combines Sichuan pepper and chilli; chillies, an American plant, only reached China in the late Ming dynasty, so this "ancient" flavour profile is a few centuries old (see [[spice-columbian]]).
+- **Mapo tofu** — a Sichuan dish whose *málà* (numbing-hot) flavour combines Sichuan pepper and chilli; chillies, an American plant, only reached China in the late Ming dynasty, so this "ancient" flavour profile is a few centuries old (see [[columbian-exchange-food]]).
 - **Kaiseki** — a multi-course Japanese meal following the season, descending from the tea-ceremony meal; its name refers to the warm stones Zen monks are said to have held against their stomachs to stave off hunger.
 - **Shōjin ryōri** — Buddhist temple cuisine with no meat, fish or pungent alliums, using tofu, sesame, vegetables and wild plants.
 - **Khichdi** — rice and lentils cooked together, a classic Ayurvedic food for convalescence and fasting days.
@@ -63,7 +63,7 @@ Asian culinary ideas now shape global eating: umami is a recognised basic taste,
 - [[taoism]] — Chinese food theory draws on Daoist ideas of balance between yin and yang and harmony with nature's cycles.
 - [[buddhism]] — Buddhist ethics shaped Japanese temple cuisine, vegetarianism and the meditative discipline of the tea ceremony.
 - [[humours]] — Chinese hot/cold and Ayurvedic dosha dietetics parallel the Greek humoral theory of balancing the body through diet.
-- [[postcolonial-orientalism]] — Western portrayals of Asian food as exotic or mystical are a culinary case of Orientalism.
+- [[said-orientalism]] — Western portrayals of Asian food as exotic or mystical are a culinary case of Orientalism.
 - [[gastronomy]] — Asian traditions of gastronomic writing and restaurants predate and parallel French gastronomy.
-- [[meaning-ahimsa]] — Indian and Buddhist food ethics rest on the principle of non-violence towards living beings.
+- [[ahimsa]] — Indian and Buddhist food ethics rest on the principle of non-violence towards living beings.
 - [[dharma]] — In Hindu thought, what one eats and with whom is part of one's duty and ritual purity.

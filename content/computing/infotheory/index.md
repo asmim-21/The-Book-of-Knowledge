@@ -26,8 +26,8 @@ where *p*ᵢ is the probability of the *i*th symbol. A fair coin has entropy 1 b
 
 Shannon pictured every communication system as a chain: an **information source** produces a message; a **transmitter** encodes it as a signal; the signal passes through a **channel** where **noise** corrupts it; a **receiver** decodes it; and it reaches its **destination**. On this model he proved:
 
-- **The source coding theorem** — a source with entropy *H* bits per symbol can be compressed to about *H* bits per symbol on average, and no further, without losing information (see [[comp-info-compression]]).
-- **The noisy-channel coding theorem** — every channel has a **capacity** *C*. If you send at any rate below *C*, there exist codes that make the probability of error as small as you like; above *C*, reliable communication is impossible (see [[comp-info-channel]]).
+- **The source coding theorem** — a source with entropy *H* bits per symbol can be compressed to about *H* bits per symbol on average, and no further, without losing information (see [[compression]]).
+- **The noisy-channel coding theorem** — every channel has a **capacity** *C*. If you send at any rate below *C*, there exist codes that make the probability of error as small as you like; above *C*, reliable communication is impossible (see [[channel-capacity]]).
 - **The Shannon–Hartley theorem** — for a channel of bandwidth *B* hertz with signal-to-noise ratio *S*/*N*, capacity is *C* = *B* log₂(1 + *S*/*N*) bits per second.
 
 The coding theorem was an **existence proof**: Shannon showed that good codes exist (by averaging over randomly chosen codes) but not how to build practical ones. Finding them took half a century, from **Richard Hamming**'s error-correcting codes (1950) and **Reed–Solomon codes** (1960) to **turbo codes** (Berrou, Glavieux and Thitimajshima, 1993), the rediscovery of Robert Gallager's 1960 **low-density parity-check (LDPC) codes**, and **polar codes**, invented by the Turkish engineer **Erdal Arıkan** (2009) and adopted in 5G mobile networks. Modern codes come within a whisker of the Shannon limit.
@@ -64,8 +64,8 @@ Shannon's theory made the digital age possible by showing that any message — t
 ## Threads
 
 - [[llm]] — LLMs are trained to predict text — compression and prediction are central ideas from Shannon.
-- [[comp-cyber-feedback]] — Wiener's cybernetics and Shannon's information theory appeared in the same year and shared the language of signal and noise.
+- [[feedback-loops]] — Wiener's cybernetics and Shannon's information theory appeared in the same year and shared the language of signal and noise.
 - [[saussure]] — Shannon's insistence that information lies in choice among alternatives parallels Saussure's view that signs mean by difference.
 - [[quantum]] — Quantum information theory, built on qubits and entanglement, generalises Shannon's theory to quantum systems.
-- [[net-crypto]] — Shannon's 1949 secrecy paper founded the mathematical theory of cryptography.
+- [[cryptography]] — Shannon's 1949 secrecy paper founded the mathematical theory of cryptography.
 - [[probability]] — Entropy is defined by probabilities, making information theory a branch of applied probability.

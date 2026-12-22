@@ -78,7 +78,7 @@ It also reshaped wider thought. A universe with a history — one that evolves, 
 
 - [[darkmatter]] — Measurements of the early universe reveal the dark matter and dark energy that shape it.
 - [[multiverse]] — Some versions of cosmic inflation produce endless 'bubble universes'.
-- [[stars-nucleosynthesis]] — The Big Bang made hydrogen, helium and a little lithium; nearly every heavier element was forged later in stars.
+- [[stellar-nucleosynthesis]] — The Big Bang made hydrogen, helium and a little lithium; nearly every heavier element was forged later in stars.
 - [[stdmodel]] — The first minutes of the universe are a laboratory for particle physics, constraining the number of neutrino types and the behaviour of quarks.
 - [[thermo]] — The CMB is a near-perfect blackbody, and the cooling of an expanding universe follows thermodynamic laws.
 - [[philsci]] — The contest between the Big Bang and steady-state models is a classic case of a theory winning through risky, confirmed predictions.

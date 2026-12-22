@@ -64,6 +64,6 @@ Astrology shaped the history of science, medicine, literature (Chaucer and Dante
 - [[philsci]] — Popper and Kuhn both used astrology as a case study in demarcating science from non-science.
 - [[humours]] — Medieval medical astrology tied planets and signs to the four humours and timed treatments by the Moon.
 - [[jyotish]] — Indian jyotiṣa grew from the same Hellenistic horoscopic tradition, then developed its own sidereal system.
-- [[islamic-picatrix]] — Islamic astral magic built on astrology to make talismans that captured planetary powers.
+- [[picatrix]] — Islamic astral magic built on astrology to make talismans that captured planetary powers.
 - [[biases]] — Psychologists cite generic personality readings (the Barnum effect) in debates about why horoscopes feel accurate.
 - [[stoicism]] — The Stoics defended astrology and divination as expressions of a cosmos bound together by sympathy and fate.

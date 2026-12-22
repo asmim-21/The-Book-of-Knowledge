@@ -8,13 +8,13 @@ order: 9
 
 Surrealism was launched in Paris in October 1924, when the poet **André Breton** (1896–1966) published his *Manifesto of Surrealism* (*Manifeste du surréalisme*). Breton had trained in medicine and, during the First World War, worked in a neuropsychiatric ward at Saint-Dizier, where he tried out Freud's methods on shell-shocked soldiers. He came out of the war convinced that rational, bourgeois European civilisation had produced the slaughter of the trenches, and that a deeper source of truth lay in the parts of the mind reason suppresses: dreams, desire, chance and madness.
 
-The movement grew directly out of **Dada** (see [[art-surrealism-dada]]), the anti-art revolt born in Zurich in 1916. Breton, **Louis Aragon** and **Philippe Soupault** ran the Paris review *Littérature*, and in 1919 Breton and Soupault wrote *Les Champs magnétiques* (*The Magnetic Fields*), usually counted as the first deliberately automatic text. By 1924 they had broken with Dada's pure negation and wanted something constructive: a method for liberating the imagination and, eventually, society itself.
+The movement grew directly out of **Dada** (see [[dada]]), the anti-art revolt born in Zurich in 1916. Breton, **Louis Aragon** and **Philippe Soupault** ran the Paris review *Littérature*, and in 1919 Breton and Soupault wrote *Les Champs magnétiques* (*The Magnetic Fields*), usually counted as the first deliberately automatic text. By 1924 they had broken with Dada's pure negation and wanted something constructive: a method for liberating the imagination and, eventually, society itself.
 
 The core group in the 1920s included poets — **Paul Éluard**, **Robert Desnos**, **Benjamin Péret** — and painters such as **Max Ernst**, **André Masson**, **Joan Miró**, **Yves Tanguy** and the photographer **Man Ray**. The Belgian **René Magritte** led a parallel Brussels circle, and the Catalan **Salvador Dalí** arrived in 1929 and became, for a decade, its most famous face. Filmmaker **Luis Buñuel** made *Un Chien andalou* (1929) with Dalí and *L'Âge d'or* (1930). Breton remained the movement's self-appointed guardian for forty years, expelling members who strayed — which is why Surrealism is sometimes described as having a "pope".
 
 ## The core idea
 
-Breton's manifesto defined Surrealism as **psychic automatism** in its pure state: expressing the real functioning of thought, without control by reason and free of aesthetic or moral concern (see [[art-surrealism-manifesto]]). Two beliefs stand behind this.
+Breton's manifesto defined Surrealism as **psychic automatism** in its pure state: expressing the real functioning of thought, without control by reason and free of aesthetic or moral concern (see [[surrealist-manifesto]]). Two beliefs stand behind this.
 
 First, from **Freud**, the conviction that the unconscious is the real seat of desire and meaning, and that dreams are its royal road. Breton had visited Freud in Vienna in 1921 (a disappointing meeting for both). Surrealists treated dreams not as nonsense but as a second reality, and the goal was a fusion of dream and waking life into what Breton called a **surreality** — an absolute reality in which the two states resolve.
 
@@ -24,11 +24,11 @@ Second, a theory of the **poetic image**. Following the poet Pierre Reverdy, Bre
 
 Surrealism was less a style than a set of procedures for getting past the conscious mind.
 
-- **Automatic writing and drawing** — writing or drawing as fast as possible without planning or correcting (see [[art-surrealism-automatism]]). André Masson's tangled pen drawings of 1924 and his poured-sand paintings of 1926–27 are classic examples.
+- **Automatic writing and drawing** — writing or drawing as fast as possible without planning or correcting (see [[automatism]]). André Masson's tangled pen drawings of 1924 and his poured-sand paintings of 1926–27 are classic examples.
 - **Games of chance** — above all the **exquisite corpse** (*cadavre exquis*), in which several people add to a sentence or drawing without seeing the others' contributions.
 - **Material techniques** — Max Ernst's **frottage** (rubbing graphite over wood grain or leaves, from 1925) and **grattage** (scraping paint off a canvas laid over textured objects); Óscar Domínguez's **decalcomania** (pressing paint between sheets and pulling them apart, 1936).
 - **Dream sleeps** — Robert Desnos's trance sessions of 1922–23, in which he spoke and wrote while apparently asleep.
-- **Veristic dream painting** — the opposite route: painting impossible scenes with academic precision so that they look photographically real. Dalí, Magritte, Tanguy and Paul Delvaux worked this way (see [[art-surrealism-image]]).
+- **Veristic dream painting** — the opposite route: painting impossible scenes with academic precision so that they look photographically real. Dalí, Magritte, Tanguy and Paul Delvaux worked this way (see [[dali]]).
 - **The surrealist object** — found or assembled objects charged with desire, such as **Meret Oppenheim**'s fur-covered teacup, *Object* (1936).
 
 Art historians often divide surrealist painting into two streams: the **automatist** or **organic** (Masson, Miró, Ernst, Arshile Gorky later), which led towards abstraction, and the **illusionist** or **oneiric** (Dalí, Magritte, Tanguy), which kept a recognisable, dreamlike world.
@@ -40,7 +40,7 @@ Art historians often divide surrealist painting into two streams: the **automati
 - **René Magritte**, *The Treachery of Images* (1929) — a pipe captioned "This is not a pipe".
 - **Salvador Dalí**, *The Persistence of Memory* (1931) — the melting watches; *Metamorphosis of Narcissus* (1937), a double image.
 - **Meret Oppenheim**, *Object* (1936), now in the Museum of Modern Art, New York.
-- **Frida Kahlo**, *The Two Fridas* (1939) — claimed by Breton, though Kahlo rejected the label (see [[art-surrealism-women]]).
+- **Frida Kahlo**, *The Two Fridas* (1939) — claimed by Breton, though Kahlo rejected the label (see [[women-of-surrealism]]).
 - The **International Surrealist Exhibition** in London (1936), where Dalí lectured in a diving suit and nearly suffocated, and the **Exposition Internationale du Surréalisme** in Paris (1938), with Marcel Duchamp's ceiling of coal sacks.
 
 ## Politics and the wider world
@@ -72,7 +72,7 @@ Surrealism was also anti-colonial in an era when that was rare. In 1931 the grou
 
 Wartime exile carried Surrealism to New York: Breton, Ernst, Masson, Tanguy and Matta arrived around 1941, and their automatism fed directly into **Abstract Expressionism** — Jackson Pollock's drip paintings and Robert Motherwell's improvisations owe it a clear debt. Surrealist ideas run through Latin American **magic realism**, the films of David Lynch and Jan Švankmajer, music videos, and the endless use of the word "surreal" for anything strange.
 
-Its deeper legacy is the idea that art can be a tool of psychological investigation — that making images without censorship reveals something about the mind. That idea passes straight into the practice of art as healing (see [[arttherapy]]), into the appreciation of the art of psychiatric patients (see [[art-arttherapy-outsider]]), and into contemporary debates about creativity, chance and even AI image-making, which often produces exactly the kind of uncanny juxtapositions Breton prized.
+Its deeper legacy is the idea that art can be a tool of psychological investigation — that making images without censorship reveals something about the mind. That idea passes straight into the practice of art as healing (see [[arttherapy]]), into the appreciation of the art of psychiatric patients (see [[prinzhorn]]), and into contemporary debates about creativity, chance and even AI image-making, which often produces exactly the kind of uncanny juxtapositions Breton prized.
 
 ## Threads
 
@@ -81,5 +81,5 @@ Its deeper legacy is the idea that art can be a tool of psychological investigat
 - [[myth]] — Surrealists mined myth and fairy tale as the collective dream-language of humanity.
 - [[postcolonial]] — Through Aimé and Suzanne Césaire, surrealism fed Négritude and early anti-colonial thought.
 - [[arttherapy]] — Both treat spontaneous image-making as a window onto the unconscious.
-- [[art-arttherapy-outsider]] — Surrealists prized the art of psychiatric patients in Prinzhorn's collection as pure automatism.
+- [[prinzhorn]] — Surrealists prized the art of psychiatric patients in Prinzhorn's collection as pure automatism.
 - [[llm]] — Generative AI's uncanny mash-ups revive surrealist questions about chance, authorship and the machine unconscious.

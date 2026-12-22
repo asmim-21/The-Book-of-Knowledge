@@ -20,10 +20,10 @@ The montage filmmakers belonged to a wider explosion of revolutionary art: **Con
 
 ### The classic decade
 
-- **Lev Kuleshov** (1899–1970) taught at the film school and directed the satire *The Extraordinary Adventures of Mr West in the Land of the Bolsheviks* (1924). His editing experiments gave the movement its founding principle ([[montage-kuleshov]]).
-- **Sergei Eisenstein** (1898–1948) made *Strike* (1925), *Battleship Potemkin* (1925), *October* (1928) and *The General Line* (1929), and wrote the movement's most ambitious theory ([[montage-eisenstein]]).
+- **Lev Kuleshov** (1899–1970) taught at the film school and directed the satire *The Extraordinary Adventures of Mr West in the Land of the Bolsheviks* (1924). His editing experiments gave the movement its founding principle ([[kuleshov-effect]]).
+- **Sergei Eisenstein** (1898–1948) made *Strike* (1925), *Battleship Potemkin* (1925), *October* (1928) and *The General Line* (1929), and wrote the movement's most ambitious theory ([[eisenstein]]).
 - **Vsevolod Pudovkin** (1893–1953), Kuleshov's student, directed *Mother* (1926, after Gorky), *The End of St Petersburg* (1927) and *Storm over Asia* (1928), and wrote *Film Technique* (1926).
-- **Dziga Vertov** (1896–1954) rejected fiction for the documentary "Kino-Eye", culminating in *Man with a Movie Camera* (1929) ([[montage-vertov]]).
+- **Dziga Vertov** (1896–1954) rejected fiction for the documentary "Kino-Eye", culminating in *Man with a Movie Camera* (1929) ([[vertov]]).
 - **Alexander Dovzhenko** (1894–1956), from Ukraine, made the lyrical trilogy *Zvenigora* (1928), *Arsenal* (1929) and *Earth* (1930).
 
 ### The end
@@ -41,7 +41,7 @@ Montage theory holds that **a shot gains its meaning from its relation to other 
 
 The movement agreed on montage's centrality but argued fiercely about its nature.
 
-- **Linkage (Pudovkin).** Shots are like bricks laid one after another to build a scene, guiding the viewer's attention smoothly through narrative and emotion. Pudovkin stressed **relational editing** devices — contrast, parallelism, symbolism, simultaneity, leitmotif. This is close to, though more expressive than, Hollywood's continuity cutting ([[hollywood-continuity]]).
+- **Linkage (Pudovkin).** Shots are like bricks laid one after another to build a scene, guiding the viewer's attention smoothly through narrative and emotion. Pudovkin stressed **relational editing** devices — contrast, parallelism, symbolism, simultaneity, leitmotif. This is close to, though more expressive than, Hollywood's continuity cutting ([[continuity-editing]]).
 - **Collision (Eisenstein).** Shots should **conflict** — in direction, scale, volume, light, rhythm, idea — and the shock of conflict produces a new meaning in the viewer's mind, much as the dialectic of Hegel and Marx produces a synthesis from thesis and antithesis.
 - **The Kino-Eye (Vertov).** Montage operates at every stage, from choosing what to film to the final cut, and its purpose is to reveal the hidden rhythms and truths of real life, which the human eye misses.
 
@@ -68,18 +68,18 @@ Montage films often favour the **mass hero** — the strikers, the sailors, the 
 
 ## Criticisms and debates
 
-The French critic **André Bazin** argued in the 1940s and 1950s that montage manipulates the viewer by imposing meaning, whereas the long take and deep focus respect the ambiguity of reality ([[neorealism-bazin]]). Bazin's contrast between directors who "believe in the image" and those who "believe in reality" set the agenda of film theory for decades. Others have questioned whether audiences, especially the peasant and worker audiences the films were made for, actually understood intellectual montage; contemporary Soviet viewers often preferred American adventure films and comedies. Historians also note the tension between the movement's avant-garde experimentation and its role as state propaganda — and its fate under Stalin, which raises lasting questions about art and political power.
+The French critic **André Bazin** argued in the 1940s and 1950s that montage manipulates the viewer by imposing meaning, whereas the long take and deep focus respect the ambiguity of reality ([[bazin]]). Bazin's contrast between directors who "believe in the image" and those who "believe in reality" set the agenda of film theory for decades. Others have questioned whether audiences, especially the peasant and worker audiences the films were made for, actually understood intellectual montage; contemporary Soviet viewers often preferred American adventure films and comedies. Historians also note the tension between the movement's avant-garde experimentation and its role as state propaganda — and its fate under Stalin, which raises lasting questions about art and political power.
 
 ## Legacy and why it matters now
 
-Montage theory is the foundation of how editing is taught worldwide. Its devices appear in Hitchcock's shower scene in *Psycho* (1960), in Brian De Palma's explicit homage to the Odessa Steps in *The Untouchables* (1987), in the baptism cross-cutting of *The Godfather* (1972), in advertising, music videos and the "montage sequence" that compresses time in countless films. Jean-Luc Godard named his radical collective of 1968–72 the **Dziga Vertov Group**, and Jean Rouch's *cinéma vérité* translated Vertov's *Kino-Pravda* ([[documentary-verite]]). In the age of TikTok and algorithmic feeds, where meaning arises from rapid juxtaposition, the Soviet insight that sequence shapes perception is more relevant than ever — as is the warning that whoever controls the cut can control what audiences believe.
+Montage theory is the foundation of how editing is taught worldwide. Its devices appear in Hitchcock's shower scene in *Psycho* (1960), in Brian De Palma's explicit homage to the Odessa Steps in *The Untouchables* (1987), in the baptism cross-cutting of *The Godfather* (1972), in advertising, music videos and the "montage sequence" that compresses time in countless films. Jean-Luc Godard named his radical collective of 1968–72 the **Dziga Vertov Group**, and Jean Rouch's *cinéma vérité* translated Vertov's *Kino-Pravda* ([[cinema-verite]]). In the age of TikTok and algorithmic feeds, where meaning arises from rapid juxtaposition, the Soviet insight that sequence shapes perception is more relevant than ever — as is the warning that whoever controls the cut can control what audiences believe.
 
 ## Threads
 
-- [[hegel-dialectic]] — Eisenstein modelled collision montage on the dialectic: thesis and antithesis yielding a synthesis.
+- [[dialectic]] — Eisenstein modelled collision montage on the dialectic: thesis and antithesis yielding a synthesis.
 - [[marxism]] — Montage cinema aimed to awaken class consciousness and serve the revolution Marx had theorised.
 - [[silent]] — Montage was born within silent cinema, out of the study of Griffith's cross-cutting.
 - [[cognitive]] — Montage depends on the viewer's mind actively constructing meaning from separate fragments.
 - [[abstraction]] — Constructivist artists alongside the montage directors built works from geometric and rhythmic fragments.
 - [[saussure]] — Like a sign in Saussure's system, a shot takes its meaning from its differences and relations to others.
-- [[silent-expressionism]] — German Expressionism and Soviet montage were the two great rival avant-gardes of 1920s European cinema.
+- [[german-expressionist-film]] — German Expressionism and Soviet montage were the two great rival avant-gardes of 1920s European cinema.

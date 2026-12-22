@@ -67,10 +67,10 @@ Global fashion is increasingly multipolar: Lagos, Mumbai, Seoul, Shanghai and To
 
 ## Threads
 
-- [[postcolonial-orientalism]] — Western depictions of "Eastern" dress as exotic and unchanging are a classic case of Orientalism.
-- [[postcolonial-indigenous]] — Indigenous peoples have revived cloaks, regalia and weaving as acts of cultural sovereignty.
+- [[said-orientalism]] — Western depictions of "Eastern" dress as exotic and unchanging are a classic case of Orientalism.
+- [[decolonising-methodologies]] — Indigenous peoples have revived cloaks, regalia and weaving as acts of cultural sovereignty.
 - [[culturalrel]] — Understanding dress on its own cultural terms rather than by Western standards is cultural relativism applied.
 - [[religion]] — Veils, turbans and ritual garments express religious devotion and identity.
 - [[politics]] — From the Hat Law to khadi and kente, states and movements have used dress as political symbol.
-- [[dress-sumptuary]] — Reserved batik patterns and Chinese rank badges are non-Western sumptuary systems.
-- [[textiles-cotton]] — Indian cotton weaving was the basis of the world's most traded textiles before industrialisation.
+- [[sumptuary-laws]] — Reserved batik patterns and Chinese rank badges are non-Western sumptuary systems.
+- [[cotton]] — Indian cotton weaving was the basis of the world's most traded textiles before industrialisation.

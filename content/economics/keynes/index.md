@@ -26,11 +26,11 @@ Keynes noted that **money wages** are **sticky downwards**: workers resist pay c
 
 ### The multiplier and the paradox of thrift
 
-An initial burst of spending is re-spent several times over — the **[[econ-keynes-multiplier|multiplier]]**, developed by his student Richard Kahn. The flip side is the **paradox of thrift**, an idea Keynes traced back to Bernard Mandeville's *Fable of the Bees* (1714): if everyone tries to save more at once, spending falls, incomes fall, and total saving may not rise at all. What is prudent for a household can be ruinous for a nation.
+An initial burst of spending is re-spent several times over — the **[[fiscal-multiplier|multiplier]]**, developed by his student Richard Kahn. The flip side is the **paradox of thrift**, an idea Keynes traced back to Bernard Mandeville's *Fable of the Bees* (1714): if everyone tries to save more at once, spending falls, incomes fall, and total saving may not rise at all. What is prudent for a household can be ruinous for a nation.
 
 ### Interest, money and uncertainty
 
-Classical theory said the interest rate balances saving and investment. Keynes said it is the price of giving up **liquidity** — the reward for parting with cash — and that people's desire to hold money can rise sharply in a panic ([[econ-keynes-liquidity|liquidity preference]]). In a deep slump, interest rates may not fall far enough to revive investment: the **liquidity trap**.
+Classical theory said the interest rate balances saving and investment. Keynes said it is the price of giving up **liquidity** — the reward for parting with cash — and that people's desire to hold money can rise sharply in a panic ([[liquidity-preference|liquidity preference]]). In a deep slump, interest rates may not fall far enough to revive investment: the **liquidity trap**.
 
 ### Animal spirits
 
@@ -38,9 +38,9 @@ Investment depends on expectations of profits years ahead, which cannot be calcu
 
 ## The Keynesian era
 
-The ideas were made teachable by others. **John Hicks**, in "Mr. Keynes and the 'Classics'" (1937), condensed them into the **[[econ-keynes-islm|IS–LM]]** diagram. **Paul Samuelson**'s textbook *Economics* (1948) spread them through American universities and coined the **neoclassical synthesis**: Keynesian in the short run, classical in the long run. Michał Kalecki in Poland had reached similar conclusions independently, publishing in 1933.
+The ideas were made teachable by others. **John Hicks**, in "Mr. Keynes and the 'Classics'" (1937), condensed them into the **[[is-lm|IS–LM]]** diagram. **Paul Samuelson**'s textbook *Economics* (1948) spread them through American universities and coined the **neoclassical synthesis**: Keynesian in the short run, classical in the long run. Michał Kalecki in Poland had reached similar conclusions independently, publishing in 1933.
 
-From roughly 1945 to the early 1970s, Western governments practised **demand management**, aiming at full employment. Britain's 1944 White Paper on employment, Australia's 1945 White Paper *Full Employment in Australia* and the US Employment Act of 1946 all committed the state to high employment. Economists used the **[[econ-keynes-phillips|Phillips curve]]** as a menu of inflation and unemployment. This was the "golden age" of rapid growth, and in 1965 *Time* put Keynes on its cover.
+From roughly 1945 to the early 1970s, Western governments practised **demand management**, aiming at full employment. Britain's 1944 White Paper on employment, Australia's 1945 White Paper *Full Employment in Australia* and the US Employment Act of 1946 all committed the state to high employment. Economists used the **[[phillips-curve|Phillips curve]]** as a menu of inflation and unemployment. This was the "golden age" of rapid growth, and in 1965 *Time* put Keynes on its cover.
 
 The era ended in the 1970s with **stagflation** — high inflation and high unemployment together, worsened by the 1973 oil shock — which the simple models said should not happen. Milton Friedman's monetarism and Robert Lucas's **new classical** economics, with its **rational expectations**, took the lead; see [[money]].
 
@@ -76,8 +76,8 @@ Modern macroeconomics is unthinkable without Keynes. National accounts (the GDP 
 ## Threads
 
 - [[behavioralecon]] — Keynes's 'animal spirits' anticipated the emotional side of economics.
-- [[econ-classical-sayslaw]] — The *General Theory* was built as a refutation of Say's law that supply creates its own demand.
-- [[early-mercantilism]] — Keynes's "Notes on Mercantilism" in the *General Theory* partly rehabilitated the mercantilists' concern with spending and interest.
+- [[say-law]] — The *General Theory* was built as a refutation of Say's law that supply creates its own demand.
+- [[mercantilism]] — Keynes's "Notes on Mercantilism" in the *General Theory* partly rehabilitated the mercantilists' concern with spending and interest.
 - [[supplydemand]] — Keynes was Marshall's pupil and argued that partial-equilibrium market logic misleads when applied to the whole economy.
 - [[probability]] — Keynes's *Treatise on Probability* underpins his distinction between calculable risk and radical uncertainty.
 - [[liberalism]] — Keynes saw himself as a New Liberal, using the state to rescue a free society from mass unemployment.

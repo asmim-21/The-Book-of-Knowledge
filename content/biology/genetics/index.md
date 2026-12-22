@@ -20,7 +20,7 @@ Progress was then quick.
 - **1952** — **Alfred Hershey** and **Martha Chase** showed that a virus injects DNA, rather than protein, into the bacteria it infects.
 - **1953** — Watson and Crick proposed the double helix, relying on **Rosalind Franklin's** and **Raymond Gosling's** X-ray photographs and measurements, seen without Franklin's knowledge. Franklin died in 1958, before the 1962 Nobel Prize went to Watson, Crick and **Maurice Wilkins**.
 
-The chemistry of that discovery has its own page at [[bio-dna]].
+The chemistry of that discovery has its own page at [[chemistry-of-dna]].
 
 ## The core idea
 
@@ -51,7 +51,7 @@ Sexual reproduction creates variety through **meiosis**, the division that makes
 
 - **Sickle-cell disease** became the first "molecular disease" when **Linus Pauling** and colleagues showed in 1949 that patients' haemoglobin was physically different. The cause is a change in a single DNA letter.
 - **Lactase persistence**, the ability to digest milk sugar as an adult, evolved several times over in herding populations through different mutations.
-- **Maize, wheat and rice** were all transformed by selective breeding long before genes were known, and in the 1960s dwarfing genes helped to produce the short, high-yielding varieties of the **Green Revolution** ([[systems-greenrev]]).
+- **Maize, wheat and rice** were all transformed by selective breeding long before genes were known, and in the 1960s dwarfing genes helped to produce the short, high-yielding varieties of the **Green Revolution** ([[green-revolution]]).
 - **Down syndrome** was traced to an extra copy of chromosome 21 in 1959, in work published by **Jérôme Lejeune**. His colleague **Marthe Gautier**, who had set up the cell cultures that made it possible, was given too little of the credit.
 - **BRCA1** was mapped to chromosome 17 by **Mary-Claire King** in 1990. Inherited variants in it greatly raise the risk of breast and ovarian cancer.
 
@@ -87,5 +87,5 @@ Genetics has become an everyday technology. Newborn screening catches treatable 
 - [[infotheory]] — DNA is a code: four letters storing biological information.
 - [[ai]] — AlphaFold's AI predicted the 3D structures of proteins from their genetic sequences.
 - [[epigenetics]] — Epigenetics adds a layer of control over the genes.
-- [[spec-xray]] — X-ray diffraction gave the measurements from which the double helix was worked out.
-- [[criminal-innocence]] — DNA testing has overturned wrongful convictions and changed what counts as proof.
+- [[x-ray-crystallography]] — X-ray diffraction gave the measurements from which the double helix was worked out.
+- [[presumption-of-innocence]] — DNA testing has overturned wrongful convictions and changed what counts as proof.

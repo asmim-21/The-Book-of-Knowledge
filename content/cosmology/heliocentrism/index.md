@@ -8,14 +8,14 @@ order: 1
 
 ## Who and when
 
-The idea itself was old. **Aristarchus of Samos** (c. 310–230 BCE) proposed that the Earth moves round a stationary Sun; we know this mainly because Archimedes mentions it in *The Sand Reckoner*. Aristarchus found few followers. The dominant picture came from Aristotle's physics and was turned into a precise predictive machine by **Claudius Ptolemy** of Alexandria in the *Almagest* (c. 150 CE). See [[cosmo-helio-ptolemy]].
+The idea itself was old. **Aristarchus of Samos** (c. 310–230 BCE) proposed that the Earth moves round a stationary Sun; we know this mainly because Archimedes mentions it in *The Sand Reckoner*. Aristarchus found few followers. The dominant picture came from Aristotle's physics and was turned into a precise predictive machine by **Claudius Ptolemy** of Alexandria in the *Almagest* (c. 150 CE). See [[almagest]].
 
 The modern story has four main characters:
 
-- **Nicolaus Copernicus** (1473–1543), a canon of the cathedral chapter of Warmia in Royal Prussia (now Poland), sketched a Sun-centred system in a short manuscript, the *Commentariolus* (c. 1514), and published the full version, *De revolutionibus orbium coelestium* ("On the Revolutions of the Heavenly Spheres"), in Nuremberg in 1543, the year he died. See [[cosmo-helio-copernicus]].
+- **Nicolaus Copernicus** (1473–1543), a canon of the cathedral chapter of Warmia in Royal Prussia (now Poland), sketched a Sun-centred system in a short manuscript, the *Commentariolus* (c. 1514), and published the full version, *De revolutionibus orbium coelestium* ("On the Revolutions of the Heavenly Spheres"), in Nuremberg in 1543, the year he died. See [[copernicus]].
 - **Tycho Brahe** (1546–1601), a Danish nobleman, built the observatory of Uraniborg on the island of Hven and gathered the most accurate naked-eye observations ever made. He rejected a moving Earth and proposed a compromise, the **Tychonic system**.
-- **Johannes Kepler** (1571–1630) used Tycho's data on Mars to discover that planets move in ellipses, publishing his first two laws in *Astronomia nova* (1609) and the third in *Harmonices mundi* (1619). See [[cosmo-helio-kepler]].
-- **Galileo Galilei** (1564–1642) turned a telescope on the sky in 1609–10, found evidence that undermined the old cosmos, argued publicly for Copernicus and was tried by the Roman Inquisition in 1633. See [[cosmo-helio-galileo]].
+- **Johannes Kepler** (1571–1630) used Tycho's data on Mars to discover that planets move in ellipses, publishing his first two laws in *Astronomia nova* (1609) and the third in *Harmonices mundi* (1619). See [[kepler-laws]].
+- **Galileo Galilei** (1564–1642) turned a telescope on the sky in 1609–10, found evidence that undermined the old cosmos, argued publicly for Copernicus and was tried by the Roman Inquisition in 1633. See [[galileo-telescope]].
 
 The story ends, in a sense, with **Isaac Newton's** *Principia* (1687), which showed that a single law of universal gravitation explains Kepler's laws, the fall of an apple and the tides.
 
@@ -57,13 +57,13 @@ However, Copernicus kept circular orbits and **uniform circular motion**, so he 
 
 In its own time heliocentrism faced serious objections, many of them scientific rather than religious. If the Earth moved, why was there no stellar parallax? Copernicans answered that the stars must be unimaginably far away, which seemed extravagant. Tycho calculated that, at such distances, stars would have to be enormous. Why don't falling objects get left behind by a spinning Earth, or birds blown westward? Answering this needed a new physics of inertia, which Galileo began and Newton completed. Scripture also contained passages, such as Joshua commanding the Sun to stand still, which seemed to assume a moving Sun.
 
-Historians still debate how much the Catholic Church's 1616 decree and Galileo's 1633 condemnation reflected a clash of science and religion as such, versus local politics, personalities and questions of authority over interpreting Scripture. The simple "martyr to science" story is widely regarded as too crude, and Galileo was not tortured or imprisoned in a dungeon, though he spent his last years under house arrest. Another live debate concerns whether Copernicus drew on earlier work by astronomers of the Maragha school in the Islamic world, whose geometric devices appear in his book; see [[medieval-maragha]].
+Historians still debate how much the Catholic Church's 1616 decree and Galileo's 1633 condemnation reflected a clash of science and religion as such, versus local politics, personalities and questions of authority over interpreting Scripture. The simple "martyr to science" story is widely regarded as too crude, and Galileo was not tortured or imprisoned in a dungeon, though he spent his last years under house arrest. Another live debate concerns whether Copernicus drew on earlier work by astronomers of the Maragha school in the Islamic world, whose geometric devices appear in his book; see [[maragha-school]].
 
 Thomas Kuhn's *The Copernican Revolution* (1957) used this episode as a model for how whole worldviews change, an idea he generalised in his account of scientific revolutions.
 
 ## Legacy and why it matters now
 
-Heliocentrism opened the way to a universe with no centre at all. Within a few centuries astronomers found that the Sun is an ordinary star in the outer part of the Milky Way, that the Milky Way is one galaxy among billions, and that the expanding universe has no special middle point. The **Copernican principle** is now built into cosmology: the assumption that our vantage point is typical underpins the [[cosmo-bigbang-expansion|expanding-universe]] models used today.
+Heliocentrism opened the way to a universe with no centre at all. Within a few centuries astronomers found that the Sun is an ordinary star in the outer part of the Milky Way, that the Milky Way is one galaxy among billions, and that the expanding universe has no special middle point. The **Copernican principle** is now built into cosmology: the assumption that our vantage point is typical underpins the [[expanding-universe|expanding-universe]] models used today.
 
 It also left a cultural legacy. "Copernican revolution" became a phrase for any reversal of perspective; Kant described his own philosophy in such terms. And the Galileo affair remains the most cited case in arguments about science, authority and freedom of inquiry.
 
@@ -75,5 +75,5 @@ It also left a cultural legacy. "Copernican revolution" became a phrase for any 
 - [[renaissance]] — Copernicus was a product of Renaissance humanism, which revived Greek texts such as those reporting Aristarchus.
 - [[kant]] — Kant compared his reversal of how mind and objects relate to Copernicus's reversal of Earth and Sun.
 - [[mathematics]] — The case for heliocentrism rested on geometry and, with Kepler, on conic sections and numerical laws.
-- [[medieval-maragha]] — Islamic astronomers' geometric devices reappear in Copernicus's models, raising questions of transmission.
-- [[gal-milkyway]] — Decentring the Earth was the first step towards seeing the Sun as one star among many in our galaxy.
+- [[maragha-school]] — Islamic astronomers' geometric devices reappear in Copernicus's models, raising questions of transmission.
+- [[milky-way]] — Decentring the Earth was the first step towards seeing the Sun as one star among many in our galaxy.

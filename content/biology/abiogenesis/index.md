@@ -87,6 +87,6 @@ The question also guides the search for life beyond Earth. Missions to Mars, to 
 
 - [[bonding]] — The Miller–Urey experiment made amino acids from simple chemicals and sparks.
 - [[creation]] — Creation stories and origin-of-life science address the same moment, asking of it different kinds of question.
-- [[cosmo-ft-anthropic]] — We could only find ourselves on a world where life began, which limits what our one example can tell us.
+- [[anthropic-principle]] — We could only find ourselves on a world where life began, which limits what our one example can tell us.
 - [[aristotle]] — Aristotle's belief that some animals arise from mud or decay held sway until Redi and Pasteur.
 - [[celltheory]] — If every cell comes from a cell, the first cell is the exception that has to be explained.

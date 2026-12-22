@@ -77,10 +77,10 @@ Fine-tuning has made anthropic reasoning respectable, if still controversial, in
 
 - [[multiverse]] — Many universes would explain fine-tuning: we find ourselves in one that allows life.
 - [[religion]] — Fine-tuning is the basis of the leading contemporary argument that the universe was designed by God.
-- [[aristotle-causes]] — The question of whether the cosmos is "for" life revives Aristotle's final causes and teleology.
+- [[four-causes]] — The question of whether the cosmos is "for" life revives Aristotle's final causes and teleology.
 - [[probability]] — Fine-tuning arguments rest on Bayesian reasoning and face hard problems in defining probabilities over constants.
 - [[evolution]] — Darwin's natural selection is the classic example of a non-design explanation of apparent design.
 - [[abiogenesis]] — The chemistry that fine-tuning protects is the chemistry from which life first arose.
 - [[stdmodel]] — The Standard Model's unexplained parameters are the numbers whose values seem finely tuned.
-- [[stars-nucleosynthesis]] — Hoyle's carbon resonance is a crucial step in how stars make the elements of life.
+- [[stellar-nucleosynthesis]] — Hoyle's carbon resonance is a crucial step in how stars make the elements of life.
 - [[heliocentrism]] — Carter framed the anthropic principle as a qualification of the Copernican principle that we are not special.

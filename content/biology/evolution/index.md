@@ -8,9 +8,9 @@ Evolution is the idea that species are not fixed. Populations change over genera
 
 ## Who and when
 
-Ideas of change in nature are old. **Empedocles** and [[atomism-lucretius|Lucretius]] imagined ill-fitted creatures dying out. The ninth-century writer **al-Jāḥiẓ** of Basra described how animals struggle for food and safety, though how close he came to a theory of evolution is debated. Closer to Darwin, **Erasmus Darwin** (Charles's grandfather) speculated about common descent, and in 1809 **Jean-Baptiste Lamarck** published the first full theory of evolution, in which organisms change through use and disuse and pass on what they acquire.
+Ideas of change in nature are old. **Empedocles** and [[lucretius-de-rerum-natura|Lucretius]] imagined ill-fitted creatures dying out. The ninth-century writer **al-Jāḥiẓ** of Basra described how animals struggle for food and safety, though how close he came to a theory of evolution is debated. Closer to Darwin, **Erasmus Darwin** (Charles's grandfather) speculated about common descent, and in 1809 **Jean-Baptiste Lamarck** published the first full theory of evolution, in which organisms change through use and disuse and pass on what they acquire.
 
-**Charles Darwin** (1809–1882) sailed on HMS *Beagle* from 1831 to 1836, collecting fossils of extinct giant mammals in South America and noticing that the animals of the Galápagos differed from island to island while resembling those of the nearby mainland. In 1838 he read **Thomas Malthus's** essay on population ([[econ-classical-malthus]]) and saw that if far more creatures are born than can survive, favourable variations will tend to be preserved.
+**Charles Darwin** (1809–1882) sailed on HMS *Beagle* from 1831 to 1836, collecting fossils of extinct giant mammals in South America and noticing that the animals of the Galápagos differed from island to island while resembling those of the nearby mainland. In 1838 he read **Thomas Malthus's** essay on population ([[malthus-principle-of-population]]) and saw that if far more creatures are born than can survive, favourable variations will tend to be preserved.
 
 He worked on the idea privately for twenty years. In 1858 a letter arrived from **Alfred Russel Wallace** (1823–1913), a collector working in the Malay Archipelago, who had reached the same mechanism independently. Papers by both men were read at the Linnean Society of London on 1 July 1858, and *On the Origin of Species* followed in November 1859.
 
@@ -61,7 +61,7 @@ In 1968 the Japanese geneticist **Motoo Kimura** proposed the **neutral theory**
 
 ## Criticisms and debates
 
-Early scientific objections were serious. The physicist **William Thomson** (Lord Kelvin) calculated that the Earth was too young for slow evolution; radioactivity later showed that his assumptions were wrong ([[deeptime-radiometric]]). The engineer **Fleeming Jenkin** pressed the problem of blending inheritance, which genetics resolved.
+Early scientific objections were serious. The physicist **William Thomson** (Lord Kelvin) calculated that the Earth was too young for slow evolution; radioactivity later showed that his assumptions were wrong ([[radiometric-dating]]). The engineer **Fleeming Jenkin** pressed the problem of blending inheritance, which genetics resolved.
 
 Debates within evolutionary biology continue, and they concern how evolution works, with its reality settled among biologists.
 
@@ -85,5 +85,5 @@ It has also changed how we see ourselves. Humans are one twig on a very large tr
 - [[genetics]] — The 'modern synthesis' joined Darwin's selection with Mendel's genetics.
 - [[invisiblehand]] — Darwin was spurred by Malthus's economics of population and competition.
 - [[attachment]] — Bowlby drew on evolution and animal studies: attachment keeps infants close to protectors.
-- [[deeptime-siccar]] — Hutton's evidence of immense time at Siccar Point opened the span that slow evolution needs.
+- [[siccar-point]] — Hutton's evidence of immense time at Siccar Point opened the span that slow evolution needs.
 - [[biol-taxonomy]] — Common descent turned classification from a filing system into a family tree.

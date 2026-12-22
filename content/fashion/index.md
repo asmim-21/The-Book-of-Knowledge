@@ -33,7 +33,7 @@ Fashion studies is deliberately interdisciplinary. It borrows from **history** (
 - **Sumptuary law** — legislation restricting who may wear which fabrics, colours or furs.
 - **Conspicuous consumption** — Thorstein Veblen's term (1899) for spending to display status.
 - **Habitus and distinction** — Pierre Bourdieu's account of taste as class-learned disposition.
-- **Bricolage** — subcultures' borrowing and recombining of objects to make new meanings, adapted from Lévi-Strauss by Dick Hebdige; see [[structuralism-bricolage]].
+- **Bricolage** — subcultures' borrowing and recombining of objects to make new meanings, adapted from Lévi-Strauss by Dick Hebdige; see [[bricolage]].
 - **Supply chain and fast fashion** — the global network from fibre farm to retailer, compressed by firms such as Zara into weeks rather than seasons.
 
 ## A short history

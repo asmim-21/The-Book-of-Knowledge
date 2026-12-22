@@ -30,19 +30,19 @@ In the 1990s the field widened beyond Marxism into **critical geography**, incor
 
 ### Space is produced
 
-The French Marxist philosopher **Henri Lefebvre** argued in *La production de l'espace* (1974) that every society produces its own space — the medieval town, the capitalist city of offices and suburbs — and that space in turn reproduces social relations (see [[radical-lefebvre]]). He also coined the slogan **the right to the city** (*Le droit à la ville*, 1968).
+The French Marxist philosopher **Henri Lefebvre** argued in *La production de l'espace* (1974) that every society produces its own space — the medieval town, the capitalist city of offices and suburbs — and that space in turn reproduces social relations (see [[production-of-space]]). He also coined the slogan **the right to the city** (*Le droit à la ville*, 1968).
 
 ### Capitalism develops unevenly
 
-Capital accumulates in some places and abandons others. Harvey's theory of the **spatial fix** explains how crises of overaccumulation are temporarily resolved by building new infrastructure and expanding into new territories, and why booming regions can become rust belts (see [[radical-spatialfix]]). Smith described a "see-saw" of investment moving between places. Harvey later popularised **time–space compression** (*The Condition of Postmodernity*, 1989) and **accumulation by dispossession** (*The New Imperialism*, 2003).
+Capital accumulates in some places and abandons others. Harvey's theory of the **spatial fix** explains how crises of overaccumulation are temporarily resolved by building new infrastructure and expanding into new territories, and why booming regions can become rust belts (see [[spatial-fix]]). Smith described a "see-saw" of investment moving between places. Harvey later popularised **time–space compression** (*The Condition of Postmodernity*, 1989) and **accumulation by dispossession** (*The New Imperialism*, 2003).
 
 ### Power is geometric
 
-Massey insisted that globalisation affects groups very differently: some people control flows of money and travel, others are trapped or displaced by them (see [[radical-powergeometry]]).
+Massey insisted that globalisation affects groups very differently: some people control flows of money and travel, others are trapped or displaced by them (see [[power-geometry]]).
 
 ### Environments are unequal
 
-Pollution, flooding and toxic waste are not spread randomly but concentrate on poor and racialised communities — the core finding of **environmental justice** (see [[radical-envjustice]]).
+Pollution, flooding and toxic waste are not spread randomly but concentrate on poor and racialised communities — the core finding of **environmental justice** (see [[environmental-justice-geography]]).
 
 ## Key arguments and examples
 
@@ -85,5 +85,5 @@ Radical geography transformed the discipline. Concepts born in it — gentrifica
 - [[determinism]] — Critical geographers exposed how environmental determinism served racist and imperial ends.
 - [[marxism]] — Radical geography extended Marx's analysis of capital to land, cities and the built environment.
 - [[feminism]] — Feminist geographers showed how the layout of cities and the discipline itself encoded gender inequality.
-- [[postcolonial-orientalism]] — Said's imaginative geographies became a founding concept of postcolonial geography.
+- [[said-orientalism]] — Said's imaginative geographies became a founding concept of postcolonial geography.
 - [[humanrights]] — Environmental justice and the right to the city frame spatial inequality as a question of rights.

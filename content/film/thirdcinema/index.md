@@ -18,7 +18,7 @@ In Brazil, **Cinema Novo** ("new cinema") took up the poverty of the arid north-
 
 ### The manifestos
 
-Three texts define the movement ([[thirdcinema-manifesto]]):
+Three texts define the movement ([[third-cinema-manifestos]]):
 
 - **Glauber Rocha**, "An Aesthetic of Hunger" (*Estética da fome*, 1965), delivered at a conference in Genoa: violence is the authentic cultural expression of the colonised.
 - **Fernando Solanas and Octavio Getino**, "Towards a Third Cinema" (*Hacia un tercer cine*, 1969), written by the members of the **Grupo Cine Liberación** after their four-hour documentary *The Hour of the Furnaces* (*La hora de los hornos*, 1968).
@@ -28,7 +28,7 @@ To these can be added **Jorge Sanjinés** in Bolivia, whose Grupo Ukamau made *B
 
 ### Spreading outward
 
-The idea travelled across the Global South. **Gillo Pontecorvo**'s *The Battle of Algiers* (1966), an Italian–Algerian co-production restaging the urban war against French rule with non-professional actors, became a model of political cinema. In **Senegal**, **Ousmane Sembène** built an African cinema of social critique ([[thirdcinema-africa]]). In India, **Ritwik Ghatak** and **Mrinal Sen** made a politically charged "parallel cinema" alongside Satyajit Ray (see [[neorealism-ray]]). In the Philippines, **Lino Brocka**'s *Manila in the Claws of Light* (1975) attacked poverty under Marcos. In 1982 the Ethiopian-born scholar **Teshome Gabriel** gave the movement its first systematic theory in *Third Cinema in the Third World: The Aesthetics of Liberation*.
+The idea travelled across the Global South. **Gillo Pontecorvo**'s *The Battle of Algiers* (1966), an Italian–Algerian co-production restaging the urban war against French rule with non-professional actors, became a model of political cinema. In **Senegal**, **Ousmane Sembène** built an African cinema of social critique ([[african-cinema]]). In India, **Ritwik Ghatak** and **Mrinal Sen** made a politically charged "parallel cinema" alongside Satyajit Ray (see [[satyajit-ray]]). In the Philippines, **Lino Brocka**'s *Manila in the Claws of Light* (1975) attacked poverty under Marcos. In 1982 the Ethiopian-born scholar **Teshome Gabriel** gave the movement its first systematic theory in *Third Cinema in the Third World: The Aesthetics of Liberation*.
 
 ## The core idea
 
@@ -49,7 +49,7 @@ Gabriel described **three phases** through which Third World film cultures pass:
 
 ## Beyond the manifestos: world cinemas
 
-The term **world cinema** is now used for the huge and varied production outside Hollywood. It includes the popular industries of **India** ([[asian-bollywood]]) and **Nigeria** ([[thirdcinema-nollywood]]), the festival-championed national cinemas of **Iran** ([[thirdcinema-iran]]), Taiwan and Romania, and the Indigenous screen movements of Aotearoa New Zealand, Australia and Canada ([[thirdcinema-indigenous]]). These cinemas do not all share Third Cinema's revolutionary aims, but they share its starting problem: how to make images of one's own people when the screens are dominated by other people's images of them.
+The term **world cinema** is now used for the huge and varied production outside Hollywood. It includes the popular industries of **India** ([[bollywood]]) and **Nigeria** ([[nollywood]]), the festival-championed national cinemas of **Iran** ([[iranian-cinema]]), Taiwan and Romania, and the Indigenous screen movements of Aotearoa New Zealand, Australia and Canada ([[fourth-cinema]]). These cinemas do not all share Third Cinema's revolutionary aims, but they share its starting problem: how to make images of one's own people when the screens are dominated by other people's images of them.
 
 ## Key terms
 
@@ -76,8 +76,8 @@ Third Cinema's questions — who owns the means of image-making, whose stories g
 
 - [[postcolonial]] — Third Cinema was the film wing of the same anti-colonial thought, drawing directly on Fanon.
 - [[marxism]] — Its manifestos frame Hollywood as cultural imperialism and film as a weapon in class and national struggle.
-- [[postcolonial-orientalism]] — World cinema answers the West's exoticising images of the colonised with self-representation.
-- [[hegel-masterslave]] — Fanon's account of colonial recognition, which shapes Third Cinema, reworks Hegel's master and slave.
+- [[said-orientalism]] — World cinema answers the West's exoticising images of the colonised with self-representation.
+- [[master-slave-dialectic]] — Fanon's account of colonial recognition, which shapes Third Cinema, reworks Hegel's master and slave.
 - [[conflict]] — Third Cinema sees culture itself as a battlefield between dominant and subordinate groups.
 - [[neorealism]] — Neorealism's non-professional actors and real locations were a direct model for Cinema Novo and Latin American realism.
 - [[newwave]] — Third Cinema defined itself against the auteur cinema the New Wave celebrated, which it called Second Cinema.

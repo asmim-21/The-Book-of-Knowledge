@@ -25,5 +25,5 @@ The idea's best-known descendant is **jobs-to-be-done (JTBD)**, developed by Cla
 ## Threads
 
 - [[creativedestruction]] — Levitt's railways are a case of Schumpeter's creative destruction, in which new industries displace firms that misread their market.
-- [[aristotle-causes]] — The drill and the hole echo Aristotle's final cause: a thing is understood by the purpose it serves.
-- [[management-drucker]] — Drucker's question "what is our business?" is the managerial root of Levitt's challenge.
+- [[four-causes]] — The drill and the hole echo Aristotle's final cause: a thing is understood by the purpose it serves.
+- [[drucker]] — Drucker's question "what is our business?" is the managerial root of Levitt's challenge.

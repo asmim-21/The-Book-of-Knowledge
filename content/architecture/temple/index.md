@@ -15,7 +15,7 @@ Across South and Southeast Asia, for more than two thousand years, sacred buildi
 
 ## The core idea: the temple as cosmos
 
-The organising idea is that the sacred building **reproduces the order of the universe** at human scale. Sanskrit treatises on architecture and image-making, the **Vastu Shastras** and **Shilpa Shastras** — such as the *Mayamata*, the *Manasara* and the *Samarangana Sutradhara* attributed to King Bhoja (11th century) — lay out the rules. Their foundation is the **vastu-purusha-mandala**, a square grid on which a cosmic being is imagined lying, with deities assigned to each square and the creator Brahma at the centre (see [[temple-vastu]]). The temple's sanctum sits over that centre.
+The organising idea is that the sacred building **reproduces the order of the universe** at human scale. Sanskrit treatises on architecture and image-making, the **Vastu Shastras** and **Shilpa Shastras** — such as the *Mayamata*, the *Manasara* and the *Samarangana Sutradhara* attributed to King Bhoja (11th century) — lay out the rules. Their foundation is the **vastu-purusha-mandala**, a square grid on which a cosmic being is imagined lying, with deities assigned to each square and the creator Brahma at the centre (see [[vastu-shastra]]). The temple's sanctum sits over that centre.
 
 The vertical axis matters just as much. The tower over the sanctum represents **Mount Meru**, the axis of the world in Hindu, Buddhist and Jain cosmology, the mountain around which continents and oceans are arranged. Its many miniature repeated towers suggest the mountain range of Meru's peaks; its crowning ornaments point to the heavens. The art historian **Stella Kramrisch**, in her two-volume *The Hindu Temple* (1946), argued that the whole building is a symbolic body and a vertical path from the world of form to the formless, and her reading still shapes the field — although later scholars such as **Adam Hardy** and **Michael Meister** have stressed how far design was also a matter of evolving workshop practice, proportion and craft.
 
@@ -32,11 +32,11 @@ A mature Hindu temple is a sequence of spaces along an axis, usually facing east
 
 The outer walls carry dense sculpture: guardians of the directions, river goddesses at the door (Ganga and Yamuna), scenes from the epics, celestial women (*apsaras*, *surasundaris*), and at Khajuraho and Konark famous erotic couples (*mithuna*) whose meaning — auspicious fertility, tantric symbolism, or simply the fullness of worldly life — remains debated. Moving inward from crowded, figured exterior to bare, dark interior enacts a movement from multiplicity to unity, a theme close to [[vedanta]].
 
-The two big families — **Nagara** with its curving beehive-like *rekha* tower crowned by a ribbed disc called the *amalaka*, and **Dravida** with its stepped pyramidal tiers crowned by a dome-shaped *stupi* — are explained in [[temple-nagara-dravida]].
+The two big families — **Nagara** with its curving beehive-like *rekha* tower crowned by a ribbed disc called the *amalaka*, and **Dravida** with its stepped pyramidal tiers crowned by a dome-shaped *stupi* — are explained in [[nagara]].
 
 ## How a Buddhist stupa works
 
-The stupa began as a burial mound and became a diagram of the Buddhist path. Its parts are the drum or terrace (*medhi*), the solid hemispherical dome (*anda*, literally "egg"), a small railed box on top (*harmika*) and a mast (*yashti*) carrying umbrellas (*chhatra*) as signs of honour. A stone railing (*vedika*) encloses the circumambulation path. There is no interior to enter: devotion takes the form of walking around, offering flowers and lamps, and contemplating. At **Borobudur** the stupa idea was expanded into a whole stepped mountain in which pilgrims ascend through galleries of narrative relief to open terraces of latticed stupas — a journey from the world of desire to formlessness (see [[temple-stupa]]).
+The stupa began as a burial mound and became a diagram of the Buddhist path. Its parts are the drum or terrace (*medhi*), the solid hemispherical dome (*anda*, literally "egg"), a small railed box on top (*harmika*) and a mast (*yashti*) carrying umbrellas (*chhatra*) as signs of honour. A stone railing (*vedika*) encloses the circumambulation path. There is no interior to enter: devotion takes the form of walking around, offering flowers and lamps, and contemplating. At **Borobudur** the stupa idea was expanded into a whole stepped mountain in which pilgrims ascend through galleries of narrative relief to open terraces of latticed stupas — a journey from the world of desire to formlessness (see [[stupa]]).
 
 ## Key examples
 
@@ -46,7 +46,7 @@ The stupa began as a burial mound and became a diagram of the Buddhist path. Its
 - **Brihadeeswarar, Thanjavur** (c. 1010) — a Chola royal temple whose vimana rises roughly 60 metres, a statement of imperial power as well as devotion.
 - **Sun Temple, Konark** (13th century) — conceived as the chariot of the sun god Surya, with carved stone wheels and horses.
 - **Borobudur, Java** (c. 800) — the world's largest Buddhist monument.
-- **Angkor Wat, Cambodia** (12th century) — the temple mountain perfected, originally dedicated to Vishnu (see [[temple-angkor]]).
+- **Angkor Wat, Cambodia** (12th century) — the temple mountain perfected, originally dedicated to Vishnu (see [[angkor]]).
 
 ## Key terms
 
@@ -66,7 +66,7 @@ The stupa began as a burial mound and became a diagram of the Buddhist path. Its
 ## Criticisms and debates
 
 - **Texts and buildings.** The Vastu and Shilpa texts are often later than the buildings they seem to describe, and surviving temples frequently depart from their prescriptions. Historians debate whether the texts were working manuals, idealised codifications, or a mixture.
-- **Colonial classification.** British surveyors such as **James Fergusson** (*History of Indian and Eastern Architecture*, 1876) classified Indian buildings by race and religion, and often ranked them as decorative rather than structural. Postcolonial scholarship has challenged these categories and their assumptions (compare [[postcolonial-orientalism]]).
+- **Colonial classification.** British surveyors such as **James Fergusson** (*History of Indian and Eastern Architecture*, 1876) classified Indian buildings by race and religion, and often ranked them as decorative rather than structural. Postcolonial scholarship has challenged these categories and their assumptions (compare [[said-orientalism]]).
 - **"Indianisation" of Southeast Asia.** Older scholarship, notably **George Cœdès**, described Southeast Asian temples as derivatives of Indian models. More recent work stresses local agency: Khmer and Javanese builders selected, transformed and invented forms for their own kingships and landscapes.
 - **Destruction, conversion and reuse.** Temples were raided, converted and rebuilt across their history, and some sites remain politically contested in modern India; any account of this history requires care with evidence.
 

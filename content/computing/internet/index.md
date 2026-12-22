@@ -12,13 +12,13 @@ Long-distance communication networks predate computers: optical semaphore system
 
 The computer internet grew from three developments of the 1960s:
 
-- **Packet switching** — **Paul Baran** at the RAND Corporation (from 1960–64) and **Donald Davies** at Britain's National Physical Laboratory (1965, who coined the word "packet") independently proposed breaking messages into small blocks routed separately across a network (see [[net-packet]]).
+- **Packet switching** — **Paul Baran** at the RAND Corporation (from 1960–64) and **Donald Davies** at Britain's National Physical Laboratory (1965, who coined the word "packet") independently proposed breaking messages into small blocks routed separately across a network (see [[packet-switching]]).
 - **The ARPANET** — funded by the US Defense Department's Advanced Research Projects Agency (ARPA), inspired by **J. C. R. Licklider**'s vision of an "Intergalactic Computer Network", and managed by **Larry Roberts**. Its first message was sent on 29 October 1969 from UCLA to the Stanford Research Institute; the system crashed after two letters, so the first word transmitted was "LO".
 - **Internetworking** — French researcher **Louis Pouzin**'s **CYCLADES** network (early 1970s) pioneered the idea that hosts, not the network, should ensure reliable delivery. **Vint Cerf** and **Bob Kahn** built on this in their 1974 design for **TCP**, later split into TCP and IP. The ARPANET switched to TCP/IP on 1 January 1983, often called the birthday of the internet.
 
 **Ray Tomlinson** sent the first network email in 1971 and chose the **@** sign to separate user from host. The **Domain Name System** (Paul Mockapetris, 1983) replaced numeric addresses with names like *example.com*. Australia joined the internet through **AARNet** (the Australian Academic and Research Network) in 1989.
 
-In March 1989, **Tim Berners-Lee**, a British physicist at **CERN** in Geneva, proposed an information system based on **hypertext**. With **Robert Cailliau**, he built the first web server, browser and pages by the end of 1990, defining **HTML**, **HTTP** and the **URL** (see [[net-web]]). CERN placed the web software in the public domain in April 1993; the same year the **Mosaic** browser, from the University of Illinois, made the web graphical and popular. Commercial restrictions on the internet were lifted in the early 1990s, and the dot-com boom (and 2000 bust), search engines, social media, smartphones (the iPhone, 2007) and cloud computing followed.
+In March 1989, **Tim Berners-Lee**, a British physicist at **CERN** in Geneva, proposed an information system based on **hypertext**. With **Robert Cailliau**, he built the first web server, browser and pages by the end of 1990, defining **HTML**, **HTTP** and the **URL** (see [[world-wide-web]]). CERN placed the web software in the public domain in April 1993; the same year the **Mosaic** browser, from the University of Illinois, made the web graphical and popular. Commercial restrictions on the internet were lifted in the early 1990s, and the dot-com boom (and 2000 bust), search engines, social media, smartphones (the iPhone, 2007) and cloud computing followed.
 
 ## The core idea: an open, layered design
 
@@ -35,8 +35,8 @@ Because IP does not care what runs on top or what runs underneath, it became the
 
 - **Undersea cables** — the great majority of intercontinental internet traffic travels through fibre-optic cables on the sea floor.
 - **Search** — from early directories to Google (1998), whose PageRank algorithm made the web navigable.
-- **Encryption** — public-key cryptography and **HTTPS** make online banking and private messaging possible (see [[net-crypto]]).
-- **Platforms and social media** — Facebook (2004), YouTube (2005), Twitter (2006), WeChat (2011) and TikTok (2016 in China as Douyin, international 2017) turned the web into a few giant platforms (see [[net-platforms]]).
+- **Encryption** — public-key cryptography and **HTTPS** make online banking and private messaging possible (see [[cryptography]]).
+- **Platforms and social media** — Facebook (2004), YouTube (2005), Twitter (2006), WeChat (2011) and TikTok (2016 in China as Douyin, international 2017) turned the web into a few giant platforms (see [[platforms]]).
 - **Mobile internet** — in much of Africa and Asia, people went online first on mobile phones; Kenya's **M-Pesa** (2007) mobile-money service became a global model.
 - **Cloud computing** — Amazon Web Services (2006) and its rivals rent computing power over the network, hosting much of the internet in vast data centres.
 - **Alternative paths** — not every country followed the American model. France's **Minitel** (launched nationally in 1982) put videotex terminals in millions of homes for directories, banking and chat a decade before the web; Chile's Cybersyn and the Soviet OGAS proposal imagined national computer networks for planning; and India's government-built **Unified Payments Interface** (UPI, 2016) shows how public digital infrastructure can be built as an open protocol that private apps plug into.
@@ -67,6 +67,6 @@ The internet made information nearly free to copy and send, collapsing distance 
 - [[democracy]] — The internet was hailed as a democratising force, but platforms, misinformation and surveillance now test democratic institutions.
 - [[industrial]] — The telegraph and undersea cables of the industrial age were the first global communication networks.
 - [[symbolic]] — Online identities, likes and follows are new arenas for the symbolic interactions through which people construct the self.
-- [[comp-cyber-systems]] — The internet is a vast decentralised system whose behaviour emerges from local routing decisions, a case study for systems thinking.
+- [[systems-thinking]] — The internet is a vast decentralised system whose behaviour emerges from local routing decisions, a case study for systems thinking.
 - [[physics]] — The web was invented at CERN so that physicists could share research across institutions.
-- [[prog-opensource]] — Open protocols and open-source servers built the internet's core infrastructure.
+- [[open-source-software]] — Open protocols and open-source servers built the internet's core infrastructure.

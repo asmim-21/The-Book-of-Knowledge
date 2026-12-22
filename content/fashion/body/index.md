@@ -42,9 +42,9 @@ Silhouette is engineered through a toolkit of techniques:
 
 ## Gender and dress
 
-Gendered dress has often been enforced by law and custom. Biblical injunctions against cross-dressing were cited in European laws; in Paris, an ordinance of **1800** required women to obtain police permission to wear trousers, and although long ignored it was only formally declared void in **2013**. Women who adopted trousers — from the American **bloomer** campaigners of 1851 to the cyclists of the 1890s — met ridicule (see [[body-rational]]).
+Gendered dress has often been enforced by law and custom. Biblical injunctions against cross-dressing were cited in European laws; in Paris, an ordinance of **1800** required women to obtain police permission to wear trousers, and although long ignored it was only formally declared void in **2013**. Women who adopted trousers — from the American **bloomer** campaigners of 1851 to the cyclists of the 1890s — met ridicule (see [[dress-reform]]).
 
-The 20th century saw steady **convergence**. Women took up trousers through work in the World Wars, sport and the example of film stars such as **Marlene Dietrich** and **Katharine Hepburn**; Yves Saint Laurent's **Le Smoking** tuxedo (1966) made the trouser suit couture. From the 1960s menswear borrowed back colour, long hair and jewellery in the "peacock revolution", and glam rock performers such as **David Bowie** played with gender openly. In the 21st century, **gender-fluid** and **genderless** collections, and figures such as Harry Styles and Billy Porter in gowns on the red carpet, push further (see [[body-androgyny]]).
+The 20th century saw steady **convergence**. Women took up trousers through work in the World Wars, sport and the example of film stars such as **Marlene Dietrich** and **Katharine Hepburn**; Yves Saint Laurent's **Le Smoking** tuxedo (1966) made the trouser suit couture. From the 1960s menswear borrowed back colour, long hair and jewellery in the "peacock revolution", and glam rock performers such as **David Bowie** played with gender openly. In the 21st century, **gender-fluid** and **genderless** collections, and figures such as Harry Styles and Billy Porter in gowns on the red carpet, push further (see [[androgyny]]).
 
 ## Key terms
 
@@ -67,13 +67,13 @@ A second debate concerns the **thin ideal**. Critics argue that fashion images a
 
 ## Legacy and why it matters now
 
-The dressed body connects fashion to medicine, psychology, feminism and the politics of identity. Today's debates about **body positivity**, adaptive clothing for disabled people, size inclusivity (see [[body-sizing]]), modest fashion, and gender-neutral design all continue the old question of who gets to decide what a body should look like. The corset has returned as outerwear, from Vivienne Westwood's 1980s designs to Jean Paul Gaultier's cone bra for Madonna (1990) — no longer a hidden discipline but a statement worn on the outside.
+The dressed body connects fashion to medicine, psychology, feminism and the politics of identity. Today's debates about **body positivity**, adaptive clothing for disabled people, size inclusivity (see [[standard-sizing]]), modest fashion, and gender-neutral design all continue the old question of who gets to decide what a body should look like. The corset has returned as outerwear, from Vivienne Westwood's 1980s designs to Jean Paul Gaultier's cone bra for Madonna (1990) — no longer a hidden discipline but a statement worn on the outside.
 
 ## Threads
 
 - [[feminism]] — Feminist thinkers from Mary Wollstonecraft to Simone de Beauvoir treated women's dress as a key site of gendered power.
-- [[dress-trickle]] — Veblen read the corset as conspicuous leisure, proof that its wearer did no labour.
-- [[tailoring-renunciation]] — While men's dress became sober, the female silhouette became the main site of fashion's display.
+- [[trickle-down]] — Veblen read the corset as conspicuous leisure, proof that its wearer did no labour.
+- [[great-masculine-renunciation]] — While men's dress became sober, the female silhouette became the main site of fashion's display.
 - [[medicine]] — Nineteenth-century doctors fiercely debated the corset's effects on health, a debate historians still revisit.
 - [[psychology]] — Body image, self-objectification and the psychology of dress are now major research areas.
 - [[symbolic]] — Gendered dress is learned and performed in everyday interaction, marking how we expect bodies to behave.

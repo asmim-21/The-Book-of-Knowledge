@@ -10,11 +10,11 @@ Most theories of education ask how people learn and how teaching can be improved
 
 The intellectual roots run back to Karl Marx and Max Weber, but the sociology of education as a field took shape with **Émile Durkheim** (1858–1917), who saw schooling as society's means of creating moral and social solidarity. In the mid-twentieth century, functionalist sociologists such as Talcott Parsons treated schools as neutral sorting machines that allocated talent to roles. From the late 1960s this optimism was challenged from several directions at once:
 
-- **Paulo Freire** (1921–1997), a Brazilian educator from Recife, wrote *Pedagogy of the Oppressed* in exile in Chile; it was completed in 1968 and first published in English in 1970. See [[critical-banking]].
-- **Ivan Illich** (1926–2002), an Austrian-born priest and social critic based at the Centre for Intercultural Documentation (CIDOC) in Cuernavaca, Mexico, published *Deschooling Society* in 1971. See [[critical-deschooling]].
-- **Pierre Bourdieu** (1930–2002) and **Jean-Claude Passeron** published *Les Héritiers* (*The Inheritors*, 1964) and *La Reproduction* (1970), arguing that French schooling converted the cultural advantages of privileged families into academic success. See [[critical-capital]].
+- **Paulo Freire** (1921–1997), a Brazilian educator from Recife, wrote *Pedagogy of the Oppressed* in exile in Chile; it was completed in 1968 and first published in English in 1970. See [[freire]].
+- **Ivan Illich** (1926–2002), an Austrian-born priest and social critic based at the Centre for Intercultural Documentation (CIDOC) in Cuernavaca, Mexico, published *Deschooling Society* in 1971. See [[deschooling]].
+- **Pierre Bourdieu** (1930–2002) and **Jean-Claude Passeron** published *Les Héritiers* (*The Inheritors*, 1964) and *La Reproduction* (1970), arguing that French schooling converted the cultural advantages of privileged families into academic success. See [[cultural-capital]].
 - **Basil Bernstein** (1924–2000), at the Institute of Education in London, studied how social class shapes language and how schools reward particular ways of speaking.
-- **Philip Jackson**'s *Life in Classrooms* (1968) and **Samuel Bowles and Herbert Gintis**'s *Schooling in Capitalist America* (1976) analysed the **hidden curriculum**. See [[critical-hidden]].
+- **Philip Jackson**'s *Life in Classrooms* (1968) and **Samuel Bowles and Herbert Gintis**'s *Schooling in Capitalist America* (1976) analysed the **hidden curriculum**. See [[hidden-curriculum]].
 
 In 1970 the French Marxist **Louis Althusser** named the school the dominant "ideological state apparatus" of modern capitalist societies — the institution that, more than the church or the family, prepares people for their place in the order of production. **Antonio Gramsci**'s concept of **hegemony**, the winning of consent through culture rather than force, was equally influential.
 
@@ -72,9 +72,9 @@ Freire's ideas inspired literacy campaigns from Guinea-Bissau to Nicaragua and r
 
 - [[marxism]] — Reproduction theory and Freire's pedagogy both adapt Marx's analysis of class domination to the institution of the school.
 - [[conflict]] — The sociology of schooling is one of conflict theory's main applications: schools as arenas of struggle between groups.
-- [[hegel-masterslave]] — Freire's account of oppressor and oppressed, and the need for the oppressed to free both, reworks Hegel's master–slave dialectic.
+- [[master-slave-dialectic]] — Freire's account of oppressor and oppressed, and the need for the oppressed to free both, reworks Hegel's master–slave dialectic.
 - [[postcolonial]] — Freire's work in post-independence Guinea-Bissau and the push to decolonise curricula connect critical pedagogy to postcolonial thought.
 - [[feminism]] — bell hooks's engaged pedagogy and feminist critiques of the "liberating" teacher brought gender and race into critical pedagogy.
 - [[democracy]] — Critical educators argue that democratic societies need schools that produce questioning citizens rather than compliant workers.
 - [[schooling]] — Critical pedagogy is largely a critique of the mass state schooling systems built in the nineteenth century.
-- [[progressive-dewey]] — Dewey's vision of school as a democratic community is the liberal ancestor that critical pedagogy radicalised.
+- [[dewey]] — Dewey's vision of school as a democratic community is the liberal ancestor that critical pedagogy radicalised.

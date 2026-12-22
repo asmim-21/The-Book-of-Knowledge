@@ -12,7 +12,7 @@ Ethical worries about computing are as old as the field. **Norbert Wiener**'s *T
 
 The modern field took shape in the 2010s, as machine learning moved into consequential decisions. Key moments include:
 
-- **2016** — ProPublica's investigation of the **COMPAS** risk-assessment tool used in US courts (see [[comp-ethics-bias]]); Cathy O'Neil's *Weapons of Math Destruction*.
+- **2016** — ProPublica's investigation of the **COMPAS** risk-assessment tool used in US courts (see [[algorithmic-bias]]); Cathy O'Neil's *Weapons of Math Destruction*.
 - **2018** — **Joy Buolamwini** and **Timnit Gebru**'s **Gender Shades** study of facial analysis; Safiya Umoja Noble's *Algorithms of Oppression*; the **Cambridge Analytica** scandal over Facebook data; Europe's **General Data Protection Regulation (GDPR)** takes effect.
 - **2019** — Ruha Benjamin's *Race After Technology* describes the "New Jim Code"; a study in *Science* by Ziad Obermeyer and colleagues finds racial bias in a widely used US health-care algorithm.
 - **2020–21** — the departures of Timnit Gebru and Margaret Mitchell from Google after a dispute over the "Stochastic Parrots" paper make the politics of AI ethics research headline news; UNESCO adopts its **Recommendation on the Ethics of Artificial Intelligence** (2021).
@@ -21,13 +21,13 @@ The modern field took shape in the 2010s, as machine learning moved into consequ
 
 ## The core questions
 
-- **Bias and discrimination** — systems trained on historical data reproduce and can amplify historical injustice (see [[comp-ethics-bias]]).
-- **Fairness** — what it would even mean for an algorithm to be fair, given that different mathematical definitions conflict (see [[comp-ethics-fairness]]).
+- **Bias and discrimination** — systems trained on historical data reproduce and can amplify historical injustice (see [[algorithmic-bias]]).
+- **Fairness** — what it would even mean for an algorithm to be fair, given that different mathematical definitions conflict (see [[fairness-definitions]]).
 - **Transparency and explainability** — whether people affected by automated decisions can understand and challenge them. GDPR gives people rights concerning solely automated decisions with significant effects, and researchers have developed **explainable AI (XAI)** methods such as LIME and SHAP.
 - **Accountability** — who is responsible when an AI system causes harm: the developer, the deployer, the user? Scholars speak of a **responsibility gap**.
-- **Privacy and surveillance** — data collection, facial recognition and prediction of personal traits (see [[comp-ethics-privacy]]).
+- **Privacy and surveillance** — data collection, facial recognition and prediction of personal traits (see [[privacy]]).
 - **Labour and power** — automation of jobs, the hidden workforce of data labellers, and the concentration of AI capability in a few companies and states.
-- **Safety and alignment** — preventing accidents, misuse and the loss of human control over very capable systems (see [[comp-ethics-safety]]).
+- **Safety and alignment** — preventing accidents, misuse and the loss of human control over very capable systems (see [[ai-safety]]).
 - **Autonomous weapons** — whether machines should ever select and attack targets without meaningful human control, debated at the United Nations since 2014.
 
 ## How it is approached: frameworks
@@ -70,7 +70,7 @@ As AI systems shape decisions in welfare, policing, hiring, health and warfare, 
 ## Threads
 
 - [[rawls]] — Rawls's veil of ignorance is often proposed as a test for fair algorithms that no one would reject without knowing their place.
-- [[aristotle-virtue]] — Virtue-ethics approaches ask what kind of character technology cultivates in its designers and users.
+- [[eudaimonia]] — Virtue-ethics approaches ask what kind of character technology cultivates in its designers and users.
 - [[weber]] — Weber's iron cage of bureaucratic rationality anticipates the impersonal power of automated decision-making.
 - [[democracy]] — Algorithmic feeds, deepfakes and microtargeting raise questions about informed public debate and fair elections.
-- [[comp-cyber-feedback]] — Predictive policing can create feedback loops, sending officers where past arrests were made and generating more arrests there.
+- [[feedback-loops]] — Predictive policing can create feedback loops, sending officers where past arrests were made and generating more arrests there.

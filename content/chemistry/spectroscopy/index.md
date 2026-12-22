@@ -11,11 +11,11 @@ Most of chemistry's other great ideas are answers to the question "why?" — why
 Analysis is as old as chemistry. Ancient assayers tested gold by **cupellation** and with the **touchstone**; Islamic and European alchemists refined distillation and crystallisation; 18th-century chemists such as **Torbern Bergman** in Uppsala systematised wet tests with reagents. The 19th and 20th centuries then transformed the field:
 
 - **1802–1814** — William Hyde Wollaston and then **Joseph von Fraunhofer** saw hundreds of dark lines in the spectrum of sunlight.
-- **1859–1860** — **Robert Bunsen** and **Gustav Kirchhoff** at Heidelberg showed that each element gives its own pattern of spectral lines, founding **spectral analysis**. (See [[spec-flame]].)
-- **1903–1906** — the botanist **Mikhail Tsvet** separated plant pigments in a column of chalk and named the method **chromatography**. (See [[spec-chromatography]].)
-- **1912–1913** — **Max von Laue** showed that crystals diffract X-rays, and **William Henry Bragg** and his son **William Lawrence Bragg** turned this into a method for working out atomic structures. (See [[spec-xray]].)
-- **1913–1919** — **J. J. Thomson** and **Francis Aston** built the first instruments for weighing individual atoms: **mass spectrometry**. (See [[spec-mass]].)
-- **1946** — **Felix Bloch** and **Edward Purcell** independently detected **nuclear magnetic resonance** in ordinary matter, the basis of NMR spectroscopy and later MRI. (See [[spec-nmr]].)
+- **1859–1860** — **Robert Bunsen** and **Gustav Kirchhoff** at Heidelberg showed that each element gives its own pattern of spectral lines, founding **spectral analysis**. (See [[flame-tests]].)
+- **1903–1906** — the botanist **Mikhail Tsvet** separated plant pigments in a column of chalk and named the method **chromatography**. (See [[chromatography]].)
+- **1912–1913** — **Max von Laue** showed that crystals diffract X-rays, and **William Henry Bragg** and his son **William Lawrence Bragg** turned this into a method for working out atomic structures. (See [[x-ray-crystallography]].)
+- **1913–1919** — **J. J. Thomson** and **Francis Aston** built the first instruments for weighing individual atoms: **mass spectrometry**. (See [[mass-spectrometry]].)
+- **1946** — **Felix Bloch** and **Edward Purcell** independently detected **nuclear magnetic resonance** in ordinary matter, the basis of NMR spectroscopy and later MRI. (See [[nuclear-magnetic-resonance]].)
 - **Mid-20th century onwards** — infrared and ultraviolet–visible spectrophotometers, gas and liquid chromatography, and computers made instrumental analysis routine. By the 1970s the "wet" analytical laboratory of titrations and precipitates had largely given way to the instrument room.
 
 ## The core idea
@@ -38,7 +38,7 @@ Chemists distinguish **qualitative analysis** (what is present?) from **quantita
 
 ### Structure determination
 
-The great achievement of 20th-century analysis was **structure determination**: not just knowing what elements a compound contains but where every atom sits. In 1900, establishing the structure of a complex natural product could take decades of degradation reactions. By the 1960s a combination of NMR, IR, UV and mass spectrometry, with X-ray crystallography as the final arbiter, could do it in weeks. That speed is what made modern [[org-synthesis|synthetic chemistry]] and drug discovery possible.
+The great achievement of 20th-century analysis was **structure determination**: not just knowing what elements a compound contains but where every atom sits. In 1900, establishing the structure of a complex natural product could take decades of degradation reactions. By the 1960s a combination of NMR, IR, UV and mass spectrometry, with X-ray crystallography as the final arbiter, could do it in weeks. That speed is what made modern [[organic-synthesis|synthetic chemistry]] and drug discovery possible.
 
 ### Sensitivity and separation
 
@@ -47,7 +47,7 @@ Modern instruments detect astonishingly small quantities — parts per billion o
 ## Key examples
 
 - **The chemistry of the stars**: in the 1830s Auguste Comte cited the chemical make-up of the stars as an example of knowledge forever beyond reach. Within three decades Kirchhoff had identified sodium, iron and other elements in the Sun, and in 1868 a new element, **helium**, was discovered in the solar spectrum before it was found on Earth.
-- **The double helix**: X-ray diffraction images of DNA made by **Rosalind Franklin** and **Raymond Gosling** in 1952 were crucial evidence for the structure proposed by Watson and Crick in 1953. (See [[bio-dna]].)
+- **The double helix**: X-ray diffraction images of DNA made by **Rosalind Franklin** and **Raymond Gosling** in 1952 were crucial evidence for the structure proposed by Watson and Crick in 1953. (See [[chemistry-of-dna]].)
 - **Medical imaging**: MRI scanners are NMR spectrometers adapted to map the hydrogen in the human body.
 - **Forensics and doping control**: gas chromatography–mass spectrometry (**GC–MS**) is the standard confirmatory test for drugs, poisons and banned substances.
 - **Archaeology and art**: accelerator mass spectrometry dates tiny samples by radiocarbon; X-ray fluorescence and Raman spectroscopy identify pigments in paintings without damaging them.
@@ -73,14 +73,14 @@ A further debate concerns **automation**. As instruments and software produce an
 
 ## Legacy and why it matters now
 
-Spectroscopy changed what counts as knowable. It turned astronomy into astrophysics, gave biology the atomic structures of its molecules, and gave medicine imaging and precise diagnostics. Each new method has also fed the others: X-ray crystallography supplied the structures that taught chemists to read NMR spectra, and mass spectrometry, once a physicist's tool for isotopes, now sequences proteins in [[bio-proteins|proteomics]]. In everyday life, analytical chemistry is the invisible quality control of modern society — the testing that stands behind clean water, safe food, honest fuel, reliable medicines and fair sport.
+Spectroscopy changed what counts as knowable. It turned astronomy into astrophysics, gave biology the atomic structures of its molecules, and gave medicine imaging and precise diagnostics. Each new method has also fed the others: X-ray crystallography supplied the structures that taught chemists to read NMR spectra, and mass spectrometry, once a physicist's tool for isotopes, now sequences proteins in [[protein-folding|proteomics]]. In everyday life, analytical chemistry is the invisible quality control of modern society — the testing that stands behind clean water, safe food, honest fuel, reliable medicines and fair sport.
 
 ## Threads
 
 - [[quantum]] — The sharp lines of spectra were the puzzle that quantum theory was invented to solve, and they remain its most precise test.
 - [[bigbang]] — The redshift of spectral lines in distant galaxies is the primary evidence that the universe is expanding.
-- [[chem-atom-structure]] — Line spectra, especially hydrogen's, guided Bohr's model of electrons in fixed energy levels.
+- [[bohr-atom]] — Line spectra, especially hydrogen's, guided Bohr's model of electrons in fixed energy levels.
 - [[medicine]] — MRI, pulse oximetry and laboratory diagnostics all rest on spectroscopic and analytical methods.
 - [[philsci]] — Comte's confident claim that the composition of the stars could never be known is a classic warning about declaring limits to science.
-- [[bio-dna]] — X-ray diffraction images supplied key evidence for the double helix.
+- [[chemistry-of-dna]] — X-ray diffraction images supplied key evidence for the double helix.
 - [[archaeology]] — Isotope analysis, radiocarbon dating and pigment spectroscopy have become core tools of archaeological science.

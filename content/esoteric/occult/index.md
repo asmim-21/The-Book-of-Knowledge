@@ -65,5 +65,5 @@ The occult revival created the vocabulary of contemporary alternative spirituali
 - [[weber]] — The occult revival was a modern "re-enchantment" in the very decades Weber diagnosed disenchantment.
 - [[buddhism]] — Theosophists, especially Olcott, played a major role in the nineteenth-century Buddhist revival in Sri Lanka.
 - [[tarot]] — The revival turned the tarot into the occultist's book of symbols.
-- [[hermeticism-rosicrucian]] — Victorian occult orders claimed descent from the legendary Rosicrucian brotherhood.
+- [[rosicrucian-manifestos]] — Victorian occult orders claimed descent from the legendary Rosicrucian brotherhood.
 - [[industrial]] — The revival flourished amid industrial modernity, offering spirit in an age of machines and materialism.

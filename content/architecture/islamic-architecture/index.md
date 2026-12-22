@@ -12,7 +12,7 @@ order: 4
 - **Abbasids (750–1258).** At **Samarra** in Iraq, the caliph al-Mutawakkil built a vast mosque (848–851) with a spiral minaret, the *Malwiya*, and Baghdad was founded in 762 as a perfectly round city. Brick, stucco and the pointed arch spread east and west.
 - **Al-Andalus.** In Spain, **Abd al-Rahman I** began the **Great Mosque of Córdoba** in 785; its forest of columns carrying double-tiered red-and-white horseshoe arches was enlarged over two centuries, and **al-Hakam II** added a ribbed-dome mihrab bay in the 960s. In Granada the **Nasrid** sultans built the **Alhambra** palaces (13th–14th centuries), with the Court of the Lions and ceilings of breathtaking muqarnas.
 - **Iran and Central Asia.** Under the Seljuks the **Friday Mosque of Isfahan** took the **four-iwan** plan: a courtyard with a great vaulted hall (*iwan*) opening on each side. The **Timurids** of Samarkand and Herat built turquoise-domed tombs and madrasas such as the **Gur-e Amir** and the **Registan**. Under the Safavid **Shah Abbas I**, Isfahan was rebuilt around the great **Naqsh-e Jahan** square, with the Shah Mosque (begun 1611) clad in glazed tile.
-- **Ottomans.** After conquering Constantinople in 1453, Ottoman sultans responded to **Hagia Sophia** (537) with central-domed mosques. The architect **Mimar Sinan** (c. 1490–1588) perfected the type (see [[islamic-sinan]]).
+- **Ottomans.** After conquering Constantinople in 1453, Ottoman sultans responded to **Hagia Sophia** (537) with central-domed mosques. The architect **Mimar Sinan** (c. 1490–1588) perfected the type (see [[mimar-sinan]]).
 - **Mughals.** In India, **Humayun's Tomb** in Delhi (completed 1570s) introduced the Persian garden-tomb on a monumental scale, leading to the **Taj Mahal** at Agra, built for Shah Jahan in memory of his wife Mumtaz Mahal (begun 1632; main tomb completed around 1643, the complex around 1653).
 - **Beyond the heartlands.** The earthen mosques of the **Sahel** — Djenné, Timbuktu's Djinguereber — the pagoda-roofed mosques of Java, and the Chinese-style courtyard mosque of **Xi'an** show Islam adapting to local building cultures.
 
@@ -26,18 +26,18 @@ The mosque (*masjid*, "place of prostration") needs remarkably little: a clean s
 - **Minaret** — a tower from which the call to prayer (*adhan*) is given, and a landmark of Muslim presence.
 - **Sahn** — the courtyard, usually with a fountain for ablutions.
 
-Because Islamic religious art largely avoids figural images in sacred contexts (**aniconism**), ornament developed into abstract systems: **calligraphy** carrying Qur'anic verses and poetry, the **arabesque** of endlessly growing vegetal scrolls, and complex **geometric patterns** (see [[islamic-geometry]]). These suggest a cosmos of infinite, ordered unity — an aesthetic often linked with the doctrine of *tawhid*, God's oneness, although historians caution against reading every pattern theologically.
+Because Islamic religious art largely avoids figural images in sacred contexts (**aniconism**), ornament developed into abstract systems: **calligraphy** carrying Qur'anic verses and poetry, the **arabesque** of endlessly growing vegetal scrolls, and complex **geometric patterns** (see [[geometric-pattern]]). These suggest a cosmos of infinite, ordered unity — an aesthetic often linked with the doctrine of *tawhid*, God's oneness, although historians caution against reading every pattern theologically.
 
 ## How it works
 
 Islamic builders inherited Roman, Byzantine and Sasanian Persian techniques and transformed them. Key structural and spatial devices include:
 
 - **Arches** — horseshoe (Córdoba), pointed (widely used from the Abbasid period and later taken up in Gothic Europe), multifoil and four-centred (Persia).
-- **Domes on squinches and pendentives** — devices that turn a square room into a circular base for a dome. Persian builders made the **squinch** into a decorative honeycomb, the **muqarnas** (see [[islamic-muqarnas]]).
+- **Domes on squinches and pendentives** — devices that turn a square room into a circular base for a dome. Persian builders made the **squinch** into a decorative honeycomb, the **muqarnas** (see [[muqarnas]]).
 - **Iwan** — a vaulted hall open at one end, from Sasanian palaces, organising courtyards in Iran and Central Asia.
 - **Double domes** — an inner shell for the interior and a taller outer shell for the skyline, as at the Gur-e Amir and the Taj Mahal.
 - **Climate design** — courtyards, fountains, thick walls, **windcatchers** (*badgir*), carved wooden screens (*mashrabiya*) and pierced stone screens (*jali*) that cool, shade and give privacy.
-- **Gardens** — the four-part **charbagh** with crossing water channels (see [[islamic-charbagh]]).
+- **Gardens** — the four-part **charbagh** with crossing water channels (see [[charbagh]]).
 
 ## Key examples
 
@@ -64,7 +64,7 @@ Islamic builders inherited Roman, Byzantine and Sasanian Persian techniques and 
 
 ## Criticisms and debates
 
-- **Is "Islamic architecture" a real category?** Historians such as **Oleg Grabar** (*The Formation of Islamic Art*, 1973) asked what made art "Islamic" when much of it was secular and built by Christians, Jews and others. **Marshall Hodgson** proposed the term **Islamicate** for culture associated with Muslim societies but not strictly religious. The category also has colonial roots in 19th-century European surveys that grouped diverse traditions under "Saracenic" or "Moorish" (compare [[postcolonial-orientalism]]).
+- **Is "Islamic architecture" a real category?** Historians such as **Oleg Grabar** (*The Formation of Islamic Art*, 1973) asked what made art "Islamic" when much of it was secular and built by Christians, Jews and others. **Marshall Hodgson** proposed the term **Islamicate** for culture associated with Muslim societies but not strictly religious. The category also has colonial roots in 19th-century European surveys that grouped diverse traditions under "Saracenic" or "Moorish" (compare [[said-orientalism]]).
 - **Theology and pattern.** Did geometric ornament express a specific theology, or was it a craft aesthetic shared across religions? Scholars such as **Gülru Necipoğlu** (*The Topkapı Scroll*, 1995) tie pattern to particular courts and periods rather than a timeless Islamic spirit.
 - **Heritage under threat.** War and deliberate destruction — the minaret of the Great Mosque of Aleppo (2013), the Nuri mosque in Mosul (2017), Timbuktu's shrines (2012) — have made conservation and reconstruction urgent and contested.
 
@@ -76,7 +76,7 @@ Islamic architecture transmitted the pointed arch, ribbed vaults and new geometr
 
 - [[islamicgolden]] — The mathematical, astronomical and craft knowledge of the Islamic Golden Age fed directly into architectural geometry.
 - [[monotheism]] — The mosque's empty, oriented space and aniconic ornament express a strict monotheism of one unseen God.
-- [[classical-roman-vault]] — Islamic builders inherited Roman and Byzantine domes and vaults and transformed them with squinches, muqarnas and double shells.
+- [[arches-and-vaults]] — Islamic builders inherited Roman and Byzantine domes and vaults and transformed them with squinches, muqarnas and double shells.
 - [[temple]] — Mughal builders absorbed Indian temple craft, from carved stone brackets to chhatri kiosks.
 - [[eastasia]] — The courtyard mosques of Xi'an and Beijing show Islamic religious needs expressed in Chinese timber architecture.
 - [[mysticism]] — Sufi lodges and shrines, and the play of light and infinity in ornament, connect Islamic architecture to Sufi spirituality.

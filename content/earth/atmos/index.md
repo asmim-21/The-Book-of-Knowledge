@@ -26,19 +26,19 @@ The **troposphere** (up to about 8 km at the poles and 16–18 km at the equator
 
 ### Global circulation
 
-Three cells in each hemisphere — **Hadley**, **Ferrel** and **polar** — produce the **trade winds**, the **westerlies** and the **polar easterlies**. Rising air at the **Intertropical Convergence Zone** gives tropical rainforests; sinking air near 30° gives the great deserts. High in the troposphere, **jet streams** steer storms. See [[atmos-circulation]].
+Three cells in each hemisphere — **Hadley**, **Ferrel** and **polar** — produce the **trade winds**, the **westerlies** and the **polar easterlies**. Rising air at the **Intertropical Convergence Zone** gives tropical rainforests; sinking air near 30° gives the great deserts. High in the troposphere, **jet streams** steer storms. See [[global-atmospheric-circulation]].
 
 ### Weather systems
 
-**Fronts** mark boundaries between air masses; **mid-latitude cyclones** grow along them. **Tropical cyclones** — hurricanes, typhoons, and in Australia simply cyclones — draw energy from warm sea water above about 26 °C. **Convection** builds thunderstorms. Forecasting all this is the subject of [[atmos-forecasting]].
+**Fronts** mark boundaries between air masses; **mid-latitude cyclones** grow along them. **Tropical cyclones** — hurricanes, typhoons, and in Australia simply cyclones — draw energy from warm sea water above about 26 °C. **Convection** builds thunderstorms. Forecasting all this is the subject of [[weather-forecasting]].
 
 ### The ocean
 
-Winds drive surface currents and the great **subtropical gyres**; Ekman transport moves water at right angles to the wind, causing **upwelling** of cold, nutrient-rich water off Peru, California and Namibia. Deep water moves through the **thermohaline circulation**, driven by differences in temperature and salt. See [[atmos-ocean]].
+Winds drive surface currents and the great **subtropical gyres**; Ekman transport moves water at right angles to the wind, causing **upwelling** of cold, nutrient-rich water off Peru, California and Namibia. Deep water moves through the **thermohaline circulation**, driven by differences in temperature and salt. See [[ocean-currents]].
 
 ### Coupled systems
 
-The ocean and atmosphere couple in the **El Niño–Southern Oscillation** ([[atmos-enso]]), the **Indian Ocean Dipole**, the **Southern Annular Mode**, and the seasonal **monsoons** ([[atmos-monsoon]]) — the climate drivers that most shape Australian droughts and floods.
+The ocean and atmosphere couple in the **El Niño–Southern Oscillation** ([[el-nino]]), the **Indian Ocean Dipole**, the **Southern Annular Mode**, and the seasonal **monsoons** ([[monsoon]]) — the climate drivers that most shape Australian droughts and floods.
 
 ## Key examples
 
@@ -75,7 +75,7 @@ Forecasts save lives every day: cyclone warnings, bushfire weather alerts and fl
 - [[thermo]] — The atmosphere is a heat engine moving energy from hot tropics to cold poles.
 - [[newton]] — Weather prediction is Newton's laws applied to a rotating fluid.
 - [[ai]] — Machine-learning weather models now challenge traditional numerical forecasting.
-- [[postcolonial-indigenous]] — Indigenous seasonal calendars encode centuries of local weather observation.
+- [[decolonising-methodologies]] — Indigenous seasonal calendars encode centuries of local weather observation.
 - [[scirev]] — The barometer and thermometer turned weather from omen into measurement.
 - [[climate-change]] — Climate is the long-run statistics of the weather this system produces.
 - [[gaia]] — Air and ocean chemistry are shaped by life, a core claim of Earth system science.

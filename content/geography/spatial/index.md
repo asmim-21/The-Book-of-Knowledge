@@ -26,10 +26,10 @@ Waldo Tobler's **First Law of Geography** (1970) put the spirit in a single line
 
 ## How it works: the main models
 
-- **Von Thünen's rings.** Land use is set by the rent each activity can pay after transport costs; perishable or bulky goods sit close to the market, extensive grazing far away. (See [[spatial-vonthunen]].)
+- **Von Thünen's rings.** Land use is set by the rent each activity can pay after transport costs; perishable or bulky goods sit close to the market, extensive grazing far away. (See [[von-thunen-rings]].)
 - **Weber's least-cost location.** Industries that lose weight in processing, such as smelting or sugar refining, locate near raw materials; those that gain weight, such as brewing, locate near markets.
-- **Central place theory.** Settlements form a nested hierarchy of hexagonal market areas, with many small villages and few large cities. (See [[spatial-christaller]].)
-- **Spatial interaction and the gravity model.** Flows between places rise with their size and fall with the distance between them. (See [[spatial-gravity]].)
+- **Central place theory.** Settlements form a nested hierarchy of hexagonal market areas, with many small villages and few large cities. (See [[central-place-theory]].)
+- **Spatial interaction and the gravity model.** Flows between places rise with their size and fall with the distance between them. (See [[ravenstein-laws]].)
 - **Spatial diffusion.** Hägerstrand showed that innovations spread outward from a source like ripples (**contagious diffusion**) and down the urban hierarchy from big cities to small (**hierarchical diffusion**).
 - **Hotelling's law.** The economist **Harold Hotelling** (1929) showed why two competing sellers on a beach end up side by side in the middle, explaining clustering of shops and even the convergence of political parties.
 
@@ -54,7 +54,7 @@ There was also a darker history: Christaller served Nazi planners who designed G
 
 ## Legacy and why it matters now
 
-Spatial science never disappeared; it changed form. Its methods became the foundation of **geographic information systems (GIS)**, **spatial statistics** and **geocomputation**, and of fields from crime mapping to logistics. Retailers site shops with gravity models; transport planners forecast traffic with spatial interaction models; epidemiologists trace outbreaks with spatial clustering methods, following [[spatial-snow|John Snow]]. In economics, **Paul Krugman's** **New Economic Geography** (from 1991) revived von Thünen and Christaller to explain why industries cluster, contributing to his 2008 Nobel Memorial Prize. Today, ride-hailing apps, delivery routes, mobile phone data and machine learning have produced a new wave of quantitative "spatial data science", and with it fresh versions of the old debates about privacy, power and what numbers leave out.
+Spatial science never disappeared; it changed form. Its methods became the foundation of **geographic information systems (GIS)**, **spatial statistics** and **geocomputation**, and of fields from crime mapping to logistics. Retailers site shops with gravity models; transport planners forecast traffic with spatial interaction models; epidemiologists trace outbreaks with spatial clustering methods, following [[john-snow-cholera-map|John Snow]]. In economics, **Paul Krugman's** **New Economic Geography** (from 1991) revived von Thünen and Christaller to explain why industries cluster, contributing to his 2008 Nobel Memorial Prize. Today, ride-hailing apps, delivery routes, mobile phone data and machine learning have produced a new wave of quantitative "spatial data science", and with it fresh versions of the old debates about privacy, power and what numbers leave out.
 
 Perhaps the deepest legacy is a habit of mind. Spatial science taught geographers to ask whether a pattern on a map is real or could have arisen by chance, to separate the effect of distance from the effect of place, and to state assumptions openly so that others can test them. Even its critics now use these habits, combining models and statistics with interviews, archives and fieldwork in what is often called **mixed-methods** geography.
 
@@ -67,4 +67,4 @@ Perhaps the deepest legacy is a habit of mind. Spatial science taught geographer
 - [[algorithms]] — Shortest paths, networks and spatial search are both geography's tools and core problems of computing.
 - [[cartography]] — Spatial science turned the map from a picture into a data set to be measured and analysed.
 - [[determinism]] — The quantitative revolution replaced environmental causes with distance, cost and choice as explanations.
-- [[climate-koppen]] — Both are systems of classification that impose clear categories on continuous variation.
+- [[koppen-climate-classification]] — Both are systems of classification that impose clear categories on continuous variation.

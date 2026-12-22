@@ -65,6 +65,6 @@ Kabbalah reshaped Jewish prayer, ethics and imagination; the idea of ***tikkun o
 - [[monotheism]] — Kabbalah reconciles strict monotheism with a dynamic inner life of God through the ten sefirot.
 - [[saussure]] — Kabbalah's vision of letters as building blocks of reality is an extreme theory of the power of the linguistic sign.
 - [[deconstruction]] — Derrida and other theorists drew on kabbalistic hermeneutics of endless interpretation.
-- [[islamic-huruf]] — Gematria and the Islamic science of letters are parallel arts of reading meaning in letters and numbers.
+- [[science-of-letters]] — Gematria and the Islamic science of letters are parallel arts of reading meaning in letters and numbers.
 - [[tarot]] — Occultists linked the 22 tarot trumps to the 22 Hebrew letters and paths on the Tree of Life.
 - [[renaissance]] — Pico and Reuchlin brought Kabbalah into the centre of Renaissance Christian thought.

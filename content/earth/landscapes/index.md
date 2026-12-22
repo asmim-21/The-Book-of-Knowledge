@@ -16,7 +16,7 @@ The 20th century replaced Davis's storytelling with measurement. **Robert Horton
 
 ## The core idea
 
-The surface of the Earth is a **conveyor belt of sediment**. Rock is broken down by **weathering** — mechanically (frost wedging, root growth, salt crystallisation) and chemically (carbonic acid dissolving limestone, feldspar turning to clay). The debris is moved by **erosion** and **transport**: rivers, glaciers, wind, waves and the slow creep and sudden slides of **mass wasting**. Eventually it settles by **deposition** in floodplains, deltas, dunes and the deep ocean, where it may one day become sedimentary rock (see [[rocks-sedimentary]]). Uplift lifts new rock into the path of erosion, and the cycle continues.
+The surface of the Earth is a **conveyor belt of sediment**. Rock is broken down by **weathering** — mechanically (frost wedging, root growth, salt crystallisation) and chemically (carbonic acid dissolving limestone, feldspar turning to clay). The debris is moved by **erosion** and **transport**: rivers, glaciers, wind, waves and the slow creep and sudden slides of **mass wasting**. Eventually it settles by **deposition** in floodplains, deltas, dunes and the deep ocean, where it may one day become sedimentary rock (see [[sedimentary-rocks]]). Uplift lifts new rock into the path of erosion, and the cycle continues.
 
 Every landform is a snapshot of a contest between **driving forces** (gravity, flowing water and ice, tectonic uplift) and **resisting forces** (rock strength, vegetation, friction). Where uplift outpaces erosion, mountains grow; where erosion wins, they wear down. Geomorphologists talk about **thresholds** — points where a small change, such as a heavy storm or the loss of forest cover, flips a slope from stable to failing or a river from one channel pattern to another.
 
@@ -24,19 +24,19 @@ Every landform is a snapshot of a contest between **driving forces** (gravity, f
 
 ### Rivers and drainage basins
 
-A river's **drainage basin** (catchment, watershed) is all the land that sheds water to it, bounded by **divides**. Streams join in a branching network that Strahler numbered by **stream order**. A river's **long profile** is usually steep in its headwaters and gentle near its mouth, and it adjusts toward a **graded** condition. Rivers carry sediment as **bedload** (rolled and bounced), **suspended load** and **dissolved load**. Their channels **braid** where sediment is abundant, **meander** where banks are cohesive, and build **deltas** where they meet still water. See [[landscapes-rivers]].
+A river's **drainage basin** (catchment, watershed) is all the land that sheds water to it, bounded by **divides**. Streams join in a branching network that Strahler numbered by **stream order**. A river's **long profile** is usually steep in its headwaters and gentle near its mouth, and it adjusts toward a **graded** condition. Rivers carry sediment as **bedload** (rolled and bounced), **suspended load** and **dissolved load**. Their channels **braid** where sediment is abundant, **meander** where banks are cohesive, and build **deltas** where they meet still water. See [[rivers]].
 
 ### Ice
 
-Glaciers are rivers of ice that flow under their own weight. They pluck and grind bedrock, carving **cirques**, **arêtes**, **U-shaped valleys** and **fjords**, and dump unsorted debris as **moraines** and **till**. The discovery that ice once covered much of the Northern Hemisphere changed how people read the land. See [[landscapes-glacial]].
+Glaciers are rivers of ice that flow under their own weight. They pluck and grind bedrock, carving **cirques**, **arêtes**, **U-shaped valleys** and **fjords**, and dump unsorted debris as **moraines** and **till**. The discovery that ice once covered much of the Northern Hemisphere changed how people read the land. See [[ice-ages]].
 
 ### Water in and on the land
 
-The **water cycle** links ocean, atmosphere and land: evaporation, condensation, precipitation, infiltration, runoff and groundwater flow. Much of a river's flow arrives not as overland runoff but as **baseflow** seeping out from **aquifers**. See [[landscapes-watercycle]].
+The **water cycle** links ocean, atmosphere and land: evaporation, condensation, precipitation, infiltration, runoff and groundwater flow. Much of a river's flow arrives not as overland runoff but as **baseflow** seeping out from **aquifers**. See [[water-cycle]].
 
 ### Soil
 
-Soil forms where weathered rock is colonised by life. It develops layers called **horizons** and is shaped by five factors — climate, organisms, relief, parent material and time. See [[landscapes-soil]].
+Soil forms where weathered rock is colonised by life. It develops layers called **horizons** and is shaped by five factors — climate, organisms, relief, parent material and time. See [[soil-and-pedology]].
 
 ### Coasts, deserts and karst
 
@@ -64,7 +64,7 @@ Waves erode **headlands**, build **spits** and **barrier islands**, and move san
 
 ## Criticisms and debates
 
-Davis's cycle of erosion dominated teaching for half a century, but it was criticised as a neat narrative that was hard to test. **Walther Penck** in Germany argued in the 1920s that landforms reflect the *rate* of uplift, not a fixed life cycle, and later process geomorphologists largely set Davis aside in favour of Gilbert's equilibrium thinking. A newer debate concerns **tectonics versus climate**: do mountains rise because of plate collision, or are they partly pulled up because erosion removes weight and the crust rebounds (see [[interior-isostasy]])? Researchers also argue over how much of today's landscape is the work of ordinary everyday processes and how much the work of rare extreme events — the old uniformitarianism–catastrophism question (see [[deeptime]]) in a modern form.
+Davis's cycle of erosion dominated teaching for half a century, but it was criticised as a neat narrative that was hard to test. **Walther Penck** in Germany argued in the 1920s that landforms reflect the *rate* of uplift, not a fixed life cycle, and later process geomorphologists largely set Davis aside in favour of Gilbert's equilibrium thinking. A newer debate concerns **tectonics versus climate**: do mountains rise because of plate collision, or are they partly pulled up because erosion removes weight and the crust rebounds (see [[isostasy]])? Researchers also argue over how much of today's landscape is the work of ordinary everyday processes and how much the work of rare extreme events — the old uniformitarianism–catastrophism question (see [[deeptime]]) in a modern form.
 
 ## Legacy and why it matters now
 
@@ -72,11 +72,11 @@ Landscape science underlies flood mapping, dam design, landslide warning, coasta
 
 ## Threads
 
-- [[archaeology-neolithic]] — The first farming villages grew on floodplains and loess soils, tying the agricultural revolution to landscape processes.
+- [[neolithic-revolution]] — The first farming villages grew on floodplains and loess soils, tying the agricultural revolution to landscape processes.
 - [[chaos]] — River networks, coastlines and drainage patterns show the fractal, scale-free geometry studied by chaos and complexity theory.
 - [[ecology]] — Vegetation and landforms shape each other: roots hold slopes and beavers rebuild whole river systems.
 - [[commons]] — Rivers and groundwater are classic shared resources, prone to overuse where many draw on them without coordination.
 - [[taoism]] — Laozi's image of soft water overcoming hard rock is, literally, how rivers carve canyons.
 - [[history]] — Hydraulic civilisations from the Nile to the Yellow River rose and fell with floods, silt and salt.
 - [[atmos]] — Rain and evaporation are the hinge between the atmosphere and the land's water.
-- [[anthropocene-acceleration]] — Human sediment movement and damming are among the clearest signals of the Great Acceleration.
+- [[great-acceleration]] — Human sediment movement and damming are among the clearest signals of the Great Acceleration.

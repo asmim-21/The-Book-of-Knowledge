@@ -10,11 +10,11 @@ The **French New Wave** (*la Nouvelle Vague*) was a burst of filmmaking in Franc
 
 ### The ground: cinephilia in post-war Paris
 
-The New Wave grew out of an intense film culture. **Henri Langlois**'s **Cinémathèque française**, founded in 1936, screened silent classics, Soviet montage, German Expressionism and American genre films side by side, and the future directors practically lived there. Film clubs (*ciné-clubs*) flourished. In 1948 the critic **Alexandre Astruc** published an essay on the **caméra-stylo** ("camera-pen"), arguing that cinema should become a language in which a filmmaker could write as personally as a novelist or essayist. In April **1951** **André Bazin**, **Jacques Doniol-Valcroze** and **Joseph-Marie Lo Duca** founded *Cahiers du cinéma*, the yellow-covered monthly where the "Young Turks" learnt to argue ([[newwave-cahiers]]).
+The New Wave grew out of an intense film culture. **Henri Langlois**'s **Cinémathèque française**, founded in 1936, screened silent classics, Soviet montage, German Expressionism and American genre films side by side, and the future directors practically lived there. Film clubs (*ciné-clubs*) flourished. In 1948 the critic **Alexandre Astruc** published an essay on the **caméra-stylo** ("camera-pen"), arguing that cinema should become a language in which a filmmaker could write as personally as a novelist or essayist. In April **1951** **André Bazin**, **Jacques Doniol-Valcroze** and **Joseph-Marie Lo Duca** founded *Cahiers du cinéma*, the yellow-covered monthly where the "Young Turks" learnt to argue ([[cahiers-du-cinema]]).
 
 ### The polemic
 
-In January **1954** the 21-year-old Truffaut published "A Certain Tendency of French Cinema" in *Cahiers*. It attacked the respectable **tradition of quality** (*tradition de la qualité*) — polished studio literary adaptations scripted by **Jean Aurenche** and **Pierre Bost** and directed by men such as **Claude Autant-Lara** and **Jean Delannoy** — as a cinema of screenwriters, not of directors. Against it he praised genuine **auteurs** such as **Jean Renoir, Robert Bresson, Jacques Tati, Jean Cocteau** and **Max Ophüls**. The critics also championed Hollywood directors such as **Alfred Hitchcock, Howard Hawks, Nicholas Ray** and **Fritz Lang**, whose personal vision, they argued, shone through studio assignments. This became the **politique des auteurs** ([[newwave-auteur]]).
+In January **1954** the 21-year-old Truffaut published "A Certain Tendency of French Cinema" in *Cahiers*. It attacked the respectable **tradition of quality** (*tradition de la qualité*) — polished studio literary adaptations scripted by **Jean Aurenche** and **Pierre Bost** and directed by men such as **Claude Autant-Lara** and **Jean Delannoy** — as a cinema of screenwriters, not of directors. Against it he praised genuine **auteurs** such as **Jean Renoir, Robert Bresson, Jacques Tati, Jean Cocteau** and **Max Ophüls**. The critics also championed Hollywood directors such as **Alfred Hitchcock, Howard Hawks, Nicholas Ray** and **Fritz Lang**, whose personal vision, they argued, shone through studio assignments. This became the **politique des auteurs** ([[auteur-theory]]).
 
 ### The breakthrough, 1958–60
 
@@ -23,7 +23,7 @@ The label *Nouvelle Vague* was first used by the journalist **Françoise Giroud*
 - **Claude Chabrol**'s *Le Beau Serge* (1958) and *Les Cousins* (1959), financed partly with an inheritance.
 - **François Truffaut**'s *The 400 Blows* (*Les Quatre Cents Coups*, 1959), a semi-autobiographical story of the boy Antoine Doinel (Jean-Pierre Léaud), which won the best director prize at **Cannes** in 1959 — only a year after Truffaut had been banned from the festival as a critic.
 - **Alain Resnais**'s *Hiroshima mon amour* (1959), written by **Marguerite Duras**, shown at the same Cannes.
-- **Jean-Luc Godard**'s *Breathless* (*À bout de souffle*, 1960), from a story by Truffaut, with Chabrol as technical adviser ([[newwave-jumpcut]]).
+- **Jean-Luc Godard**'s *Breathless* (*À bout de souffle*, 1960), from a story by Truffaut, with Chabrol as technical adviser ([[jump-cut]]).
 
 A favourable state policy helped: the **avance sur recettes** (advance on receipts), a state loan system introduced around 1959–60 under the culture minister **André Malraux**, supported first-time and low-budget directors. Within a few years dozens of debutants had made features.
 
@@ -45,7 +45,7 @@ The New Wave held that a film should bear the signature of one person, the direc
 
 New Wave films are typically about young urban people — lovers, drifters, petty criminals, students — and their restlessness, freedom and failures to connect. They borrow from American *film noir* and gangster pictures, but strip out the moral certainty and narrative closure. Many are **reflexive**: they show the camera, discuss cinema, or remind viewers that they are watching a construction. Godard's characters quote books, look into the lens and step out of the story. Truffaut's *Jules and Jim* (1962), with **Jeanne Moreau**, uses voice-over narration, freeze-frames and newsreel footage to tell a love triangle across two decades. Godard's *Contempt* (*Le Mépris*, 1963) is a film about the making of a film, with Fritz Lang playing himself.
 
-The influence of **Italian Neorealism** is clear: location shooting, non-professional or unglamorous casts, everyday time ([[neorealism]]). So is Bazin's preference for long takes and depth over manipulative montage ([[neorealism-bazin]]) — though Godard, with his aggressive editing, honoured Soviet montage just as much.
+The influence of **Italian Neorealism** is clear: location shooting, non-professional or unglamorous casts, everyday time ([[neorealism]]). So is Bazin's preference for long takes and depth over manipulative montage ([[bazin]]) — though Godard, with his aggressive editing, honoured Soviet montage just as much.
 
 ## Key terms
 
@@ -61,9 +61,9 @@ The influence of **Italian Neorealism** is clear: location shooting, non-profess
 ## Criticisms and debates
 
 - **How new?** Historians point out that location shooting, low budgets and personal films existed before 1958 — in Jean Vigo, Jean Renoir, Jean-Pierre Melville and Italian Neorealism. The "wave" was partly a marketing label.
-- **The auteur problem**: critics from **Pauline Kael** onward objected that film is a collaborative industrial art, and that auteurism undervalues writers, cinematographers, editors and actors ([[newwave-auteur]]).
+- **The auteur problem**: critics from **Pauline Kael** onward objected that film is a collaborative industrial art, and that auteurism undervalues writers, cinematographers, editors and actors ([[auteur-theory]]).
 - **Gender**: the movement was overwhelmingly male, and its films often treat women as mysterious objects of desire. Varda — sometimes called the "grandmother of the New Wave" — was for decades under-credited; later feminist criticism has restored her centrality.
-- **Politics**: early New Wave films were often criticised as apolitical while France fought the **Algerian War** (1954–62); Godard's *Le Petit Soldat* (1960/63) was banned for touching on it. After 1968 Godard turned to explicitly Maoist collective work with the **Dziga Vertov Group**, a nod to Soviet montage ([[montage-vertov]]).
+- **Politics**: early New Wave films were often criticised as apolitical while France fought the **Algerian War** (1954–62); Godard's *Le Petit Soldat* (1960/63) was banned for touching on it. After 1968 Godard turned to explicitly Maoist collective work with the **Dziga Vertov Group**, a nod to Soviet montage ([[vertov]]).
 
 ## May 1968 and after
 
@@ -71,7 +71,7 @@ In February 1968 the government tried to remove Langlois from the Cinémathèque
 
 ## Legacy and why it matters now
 
-The New Wave inspired "new waves" across the world, from Tokyo to Prague to Rio and Sydney ([[newwave-global]]). It shaped **New Hollywood** directors such as Arthur Penn, Martin Scorsese and Francis Ford Coppola, and later independents from Jim Jarmusch to Quentin Tarantino (whose production company, A Band Apart, is named after Godard's *Bande à part*, 1964). Auteur theory reorganised film criticism, festivals, film schools and DVD collections around directors. Above all, the New Wave proved that a passionate person with a light camera could make a film that mattered — an idea that runs straight through digital filmmaking, YouTube and smartphone cinema today.
+The New Wave inspired "new waves" across the world, from Tokyo to Prague to Rio and Sydney ([[new-waves]]). It shaped **New Hollywood** directors such as Arthur Penn, Martin Scorsese and Francis Ford Coppola, and later independents from Jim Jarmusch to Quentin Tarantino (whose production company, A Band Apart, is named after Godard's *Bande à part*, 1964). Auteur theory reorganised film criticism, festivals, film schools and DVD collections around directors. Above all, the New Wave proved that a passionate person with a light camera could make a film that mattered — an idea that runs straight through digital filmmaking, YouTube and smartphone cinema today.
 
 ## Threads
 

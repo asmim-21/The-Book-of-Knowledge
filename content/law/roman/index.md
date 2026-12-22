@@ -59,7 +59,7 @@ Every time a lawyer speaks of contract, delict, possession, servitudes, legal pe
 
 - [[history]] — Roman law's survival through Byzantium, Bologna and Napoleon is one of history's great continuities.
 - [[renaissance]] — Humanist scholars such as Poliziano and Budé applied philology to the Digest, launching legal humanism.
-- [[aristotle-causes]] — Medieval jurists used Aristotelian logic and categories to systematise Justinian's texts.
+- [[four-causes]] — Medieval jurists used Aristotelian logic and categories to systematise Justinian's texts.
 - [[stoicism]] — Stoic ideas of natural reason shaped Roman jurists' concepts of *ius naturale* and *ius gentium*.
 - [[enlightenment]] — Enlightenment rationalism inspired the dream of a complete, rational code of law.
 - [[commonlaw]] — The civil law and common law are the two great legal families of the modern world.

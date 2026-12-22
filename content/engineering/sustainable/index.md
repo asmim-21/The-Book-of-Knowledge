@@ -14,16 +14,16 @@ For most of its history engineering treated nature as a source of materials and 
 - **Climate.** The Intergovernmental Panel on Climate Change was founded in 1988; the Paris Agreement (2015) set the goal of keeping warming well below 2 °C. Since then **decarbonisation** — cutting greenhouse emissions to **net zero** — has become one of the defining engineering projects of the century.
 - **Frameworks.** **Paul Anastas** and **John Warner** set out twelve principles of green chemistry (1998); Anastas and **Julie Zimmerman** followed with twelve principles of green engineering (2003). Architect William McDonough and chemist Michael Braungart published *Cradle to Cradle* (2002). Johan Rockström and colleagues proposed **planetary boundaries** (2009), nine Earth-system limits within which humanity can operate safely.
 
-Non-Western and Indigenous traditions offer much older models. Aboriginal Australian land management, including **cultural burning**, and engineered systems such as the Gunditjmara eel and fish traps at [[ancient-budjbim|Budj Bim]] sustained communities over thousands of years by working with ecological cycles.
+Non-Western and Indigenous traditions offer much older models. Aboriginal Australian land management, including **cultural burning**, and engineered systems such as the Gunditjmara eel and fish traps at [[budj-bim-eel-traps|Budj Bim]] sustained communities over thousands of years by working with ecological cycles.
 
 ## The core idea
 
 Sustainable engineering widens the boundary of what an engineer is responsible for. A conventional design asks whether a product works, is safe and is affordable. A sustainable design also asks:
 
-- **Where do its materials come from and where do they end up?** — answered with [[sustainable-lca|life cycle assessment]].
-- **Can its materials circulate rather than be thrown away?** — the aim of the [[sustainable-circular|circular economy]].
-- **What energy does it use, and can that energy be renewable?** — see [[sustainable-renewables]].
-- **Will it cope with the climate of the future rather than the past?** — the question of [[sustainable-adaptation|climate adaptation]].
+- **Where do its materials come from and where do they end up?** — answered with [[life-cycle-assessment|life cycle assessment]].
+- **Can its materials circulate rather than be thrown away?** — the aim of the [[circular-economy|circular economy]].
+- **What energy does it use, and can that energy be renewable?** — see [[renewable-energy-engineering]].
+- **Will it cope with the climate of the future rather than the past?** — the question of [[climate-adaptation|climate adaptation]].
 
 Two strategies run in parallel. **Mitigation** reduces the causes of environmental harm — emissions, waste, extraction. **Adaptation** prepares infrastructure for impacts that can no longer be avoided — floods, heatwaves, droughts, rising seas.
 
@@ -82,9 +82,9 @@ Sustainability is shifting from a specialism to a requirement. Engineers Austral
 ## Threads
 
 - [[steam]] — The heat engines that made the Industrial Revolution also began the large-scale burning of fossil fuels that sustainable engineering must now undo.
-- [[electrical-grid]] — Decarbonisation depends on rebuilding the grid to carry variable renewable power and electrified transport and heating.
+- [[power-grid]] — Decarbonisation depends on rebuilding the grid to carry variable renewable power and electrified transport and heating.
 - [[massprod]] — Mass production's linear make-use-discard model is the main target of circular and life-cycle thinking.
 - [[ecology]] — Sustainable design borrows ecology's insight that natural systems cycle matter and energy with almost no waste.
 - [[commons]] — The atmosphere is a global commons, and climate change a tragedy of the commons on a planetary scale.
 - [[thermo]] — Georgescu-Roegen argued that entropy sets hard physical limits on recycling and endless economic growth.
-- [[postcolonial-indigenous]] — Indigenous land and water management offers long-tested sustainable practice, and Indigenous rights shape new mining and energy projects.
+- [[decolonising-methodologies]] — Indigenous land and water management offers long-tested sustainable practice, and Indigenous rights shape new mining and energy projects.

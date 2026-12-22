@@ -8,7 +8,7 @@ Around two million species have been given scientific names, about half of them 
 
 ## Who and when
 
-Every human society classifies plants and animals ([[biol-tax-folk]]). Written systems appear in many places.
+Every human society classifies plants and animals ([[folk-taxonomy]]). Written systems appear in many places.
 
 - In Greece **[[aristotle|Aristotle]]** divided animals into those with blood and those without, close to our vertebrates and invertebrates, and recognised that dolphins breathe air and suckle their young. **Theophrastus** sorted plants into trees, shrubs and herbs.
 - In India the *Caraka Saṃhitā* grouped plants by form and by use, and other texts classed animals by how they are born: from a womb, an egg, moisture or a sprout.
@@ -89,9 +89,9 @@ The idea travels too. Librarians, linguists and programmers all face the same de
 
 ## Threads
 
-- [[historical-families]] — Linguists sort languages into families by descent, meeting many of the same problems of borrowing and splitting.
-- [[plato-soul]] — Plato's method of dividing kinds at their natural joints stands behind the long search for natural categories.
-- [[chem-periodic-mendeleev]] — Mendeleev's table and Linnaeus's ranks both found an order whose deeper cause was explained later.
-- [[prog-paradigms]] — Class hierarchies and inheritance in programming face the taxonomist's old problem of exceptions.
-- [[anthropocene-extinctions]] — Many species are vanishing before anyone has named them.
-- [[emp-columbian]] — Specimens brought back along imperial routes swamped old schemes and made a universal naming system necessary.
+- [[world-language-families]] — Linguists sort languages into families by descent, meeting many of the same problems of borrowing and splitting.
+- [[tripartite-soul]] — Plato's method of dividing kinds at their natural joints stands behind the long search for natural categories.
+- [[mendeleev-predictions]] — Mendeleev's table and Linnaeus's ranks both found an order whose deeper cause was explained later.
+- [[programming-paradigms]] — Class hierarchies and inheritance in programming face the taxonomist's old problem of exceptions.
+- [[big-five-mass-extinctions]] — Many species are vanishing before anyone has named them.
+- [[columbian-exchange]] — Specimens brought back along imperial routes swamped old schemes and made a universal naming system necessary.

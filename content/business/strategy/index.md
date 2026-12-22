@@ -68,6 +68,6 @@ Strategy language is now universal: charities, universities, governments and ind
 - [[chaos]] — The limits of long-range planning reflect the unpredictability of complex systems, which scenario planning tries to work around.
 - [[realism]] — Strategy's martial vocabulary mirrors realist thinking about power, rivalry and the balance between competitors.
 - [[economics]] — Porter turned industrial-organisation economics upside down, using its models of market power to help firms earn rather than prevent excess profits.
-- [[management-drucker]] — Drucker's study of General Motors and his question "what is our business?" anticipated much of corporate strategy.
-- [[orgbehaviour-learning]] — Mintzberg's emergent strategy treats strategy-making as organisational learning rather than top-down planning.
+- [[drucker]] — Drucker's study of General Motors and his question "what is our business?" anticipated much of corporate strategy.
+- [[learning-organisation]] — Mintzberg's emergent strategy treats strategy-making as organisational learning rather than top-down planning.
 - [[leadership]] — Setting strategic direction is often treated as the defining task that separates leadership from management.

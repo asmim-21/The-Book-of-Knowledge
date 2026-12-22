@@ -8,13 +8,13 @@ Greece and Rome were not the only cradles of education. Some of the oldest, long
 
 ## Who and when
 
-- **Vedic India (from c. 1500 BCE).** The *Vedas* were preserved orally for well over two thousand years before being written down, through a disciplined system of memorisation in the teacher's household — the **gurukula** (see [[traditions-gurukula]]).
-- **Confucius (Kong Qiu, traditionally 551–479 BCE).** In the state of Lu, Confucius became China's archetypal teacher, accepting pupils regardless of birth and teaching ritual, music, poetry, history and ethics. His sayings were compiled by later followers as the *Analects* (*Lunyu*) (see [[traditions-confucius]]).
+- **Vedic India (from c. 1500 BCE).** The *Vedas* were preserved orally for well over two thousand years before being written down, through a disciplined system of memorisation in the teacher's household — the **gurukula** (see [[gurukula]]).
+- **Confucius (Kong Qiu, traditionally 551–479 BCE).** In the state of Lu, Confucius became China's archetypal teacher, accepting pupils regardless of birth and teaching ritual, music, poetry, history and ethics. His sayings were compiled by later followers as the *Analects* (*Lunyu*) (see [[confucius-the-teacher]]).
 - **Han China (206 BCE–220 CE).** Emperor Wu established an Imperial Academy (*Taixue*) in 124 BCE to train officials in the Confucian classics.
-- **Buddhist monastic learning (from the last centuries BCE).** Monasteries across India became centres of study; **Nalanda** in Bihar, flourishing from the fifth century CE, drew students from China, Korea, Tibet and Southeast Asia (see [[traditions-nalanda]]).
-- **Sui and Tang China (from c. 605 CE).** The **imperial examinations** (*keju*) began recruiting officials by written test, a system that lasted until 1905 (see [[traditions-keju]]).
+- **Buddhist monastic learning (from the last centuries BCE).** Monasteries across India became centres of study; **Nalanda** in Bihar, flourishing from the fifth century CE, drew students from China, Korea, Tibet and Southeast Asia (see [[nalanda]]).
+- **Sui and Tang China (from c. 605 CE).** The **imperial examinations** (*keju*) began recruiting officials by written test, a system that lasted until 1905 (see [[imperial-examinations]]).
 - **Neo-Confucian academies (Song dynasty, 960–1279).** **Zhu Xi** (1130–1200) revived the White Deer Grotto Academy and fixed the **Four Books** — *Analects*, *Mencius*, *Great Learning* and *Doctrine of the Mean* — as the core curriculum of East Asia.
-- **Indigenous learning, continuous and ongoing.** Aboriginal and Torres Strait Islander peoples have sustained knowledge systems for tens of thousands of years; initiation schools across Africa, such as the Poro and Sande societies of West Africa, trained young people into adult knowledge (see [[traditions-indigenous]]).
+- **Indigenous learning, continuous and ongoing.** Aboriginal and Torres Strait Islander peoples have sustained knowledge systems for tens of thousands of years; initiation schools across Africa, such as the Poro and Sande societies of West Africa, trained young people into adult knowledge (see [[indigenous-ways-of-knowing]]).
 
 ## The core ideas
 
@@ -71,6 +71,6 @@ East Asian school systems — China, Japan, Korea, Singapore — still bear Conf
 - [[buddhism]] — Buddhist monasteries built Asia's great centres of learning, from Nalanda to Tibet.
 - [[taoism]] — Daoist teachers offered a counter-ideal to Confucian study: unlearning, spontaneity and *wu wei*.
 - [[axial]] — Confucius, the Buddha and the Upanishadic teachers belong to the Axial Age's new teaching traditions.
-- [[postcolonial-indigenous]] — Indigenous knowledge systems and their revival are central to postcolonial thought.
-- [[ritual-passage]] — Initiation schools are rites of passage that turn learning into transformation of status.
+- [[decolonising-methodologies]] — Indigenous knowledge systems and their revival are central to postcolonial thought.
+- [[rites-of-passage]] — Initiation schools are rites of passage that turn learning into transformation of status.
 - [[classical-education]] — Greek paideia and Confucian self-cultivation are parallel ideals of education as moral formation.

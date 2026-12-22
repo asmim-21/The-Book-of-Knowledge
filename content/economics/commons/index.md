@@ -14,7 +14,7 @@ The intuition is ancient. In the *Politics*, Aristotle criticised Plato's propos
 
 ### Hardin (1968)
 
-The American ecologist **Garrett Hardin** (1915–2003) revived Lloyd's example in "The Tragedy of the Commons", published in *Science* in December 1968. Hardin used "tragedy" in the old sense of an inexorable working-out of events: rational individuals, each doing what is sensible for themselves, collectively destroy what they depend on. His real concern was human **population**. He argued that no technical solution exists; the "freedom to breed" in a world of shared resources would lead to ruin, and the answer was "mutual coercion, mutually agreed upon". For other commons, he proposed either **privatisation** or **government regulation**. The game-theoretic structure of his argument is explored in [[econ-commons-hardin]].
+The American ecologist **Garrett Hardin** (1915–2003) revived Lloyd's example in "The Tragedy of the Commons", published in *Science* in December 1968. Hardin used "tragedy" in the old sense of an inexorable working-out of events: rational individuals, each doing what is sensible for themselves, collectively destroy what they depend on. His real concern was human **population**. He argued that no technical solution exists; the "freedom to breed" in a world of shared resources would lead to ruin, and the answer was "mutual coercion, mutually agreed upon". For other commons, he proposed either **privatisation** or **government regulation**. The game-theoretic structure of his argument is explored in [[hardin-tragedy]].
 
 ## The core idea
 
@@ -30,11 +30,11 @@ Economists sort goods on these two dimensions:
 | **Rival** | Private goods (bread, cars) | Common-pool resources (fisheries, groundwater, pastures) |
 | **Non-rival** | Club goods (cinemas, toll roads, streaming) | Public goods (lighthouses, national defence, basic research) |
 
-The typology builds on Paul Samuelson's 1954 definition of public goods and James Buchanan's 1965 theory of clubs, and was refined by Vincent and Elinor Ostrom in 1977. Commons problems concern the rival, non-excludable box; [[econ-commons-publicgoods|public goods]] face a related but different problem, the free rider.
+The typology builds on Paul Samuelson's 1954 definition of public goods and James Buchanan's 1965 theory of clubs, and was refined by Vincent and Elinor Ostrom in 1977. Commons problems concern the rival, non-excludable box; [[public-goods|public goods]] face a related but different problem, the free rider.
 
 ### Externalities
 
-The tragedy is a special case of an **externality**: a cost (or benefit) that one person's action imposes on others without payment. Each herder's extra cow imposes a negative externality on the rest. Arthur Pigou proposed taxing such harms; Ronald Coase argued that clear property rights and bargaining could solve them (see [[econ-commons-externality]]).
+The tragedy is a special case of an **externality**: a cost (or benefit) that one person's action imposes on others without payment. Each herder's extra cow imposes a negative externality on the rest. Arthur Pigou proposed taxing such harms; Ronald Coase argued that clear property rights and bargaining could solve them (see [[externalities]]).
 
 ### Collective action
 
@@ -69,9 +69,9 @@ These cases rest on **communal property**, not open access. Hardin, critics note
 
 ## Criticisms and debates
 
-Hardin's essay has been sharply criticised beyond its economics. His argument was openly **Malthusian** (compare [[econ-classical-malthus]]): he wanted to restrict reproduction and argued, in his 1974 essay "Lifeboat Ethics", that rich nations should refuse food aid and close their borders to the poor. He expressed sympathy for eugenic ideas and was active in anti-immigration causes; the Southern Poverty Law Center later described him as a white nationalist. The political scientist Matto Mildenberger (2019) has argued that the essay should not be taught as neutral science, given the politics it was written to serve.
+Hardin's essay has been sharply criticised beyond its economics. His argument was openly **Malthusian** (compare [[malthus-principle-of-population]]): he wanted to restrict reproduction and argued, in his 1974 essay "Lifeboat Ethics", that rich nations should refuse food aid and close their borders to the poor. He expressed sympathy for eugenic ideas and was active in anti-immigration causes; the Southern Poverty Law Center later described him as a white nationalist. The political scientist Matto Mildenberger (2019) has argued that the essay should not be taught as neutral science, given the politics it was written to serve.
 
-Economically, Ostrom's work showed that Hardin's binary — private property or the state — leaves out community self-governance (see [[econ-commons-ostrom]]). Critics of enclosure and privatisation, from historians of the English commons to campaigners for Indigenous land rights, argue that "tragedy" narratives have been used to justify taking land from communities who were managing it well.
+Economically, Ostrom's work showed that Hardin's binary — private property or the state — leaves out community self-governance (see [[ostrom-design-principles]]). Critics of enclosure and privatisation, from historians of the English commons to campaigners for Indigenous land rights, argue that "tragedy" narratives have been used to justify taking land from communities who were managing it well.
 
 ## Legacy and why it matters now
 
@@ -81,9 +81,9 @@ The tragedy of the commons remains the basic template for thinking about climate
 
 - [[aristotle]] — Aristotle's critique of Plato's communal property is the oldest statement of the commons problem.
 - [[socialcontract]] — Hardin's call for agreed-upon coercion restates the Hobbesian case for a sovereign to escape a self-destructive state of nature.
-- [[postcolonial-indigenous]] — Indigenous fire, water and land management are among the strongest counterexamples to Hardin's pessimism.
-- [[utilitarian-singer]] — Hardin's lifeboat ethics against food aid is the polar opposite of Singer's argument for a duty to help distant strangers.
+- [[decolonising-methodologies]] — Indigenous fire, water and land management are among the strongest counterexamples to Hardin's pessimism.
+- [[peter-singer]] — Hardin's lifeboat ethics against food aid is the polar opposite of Singer's argument for a duty to help distant strangers.
 - [[politics]] — Climate treaties show the politics of governing a global commons without a world government.
 - [[early]] — Aristotle's oikonomia and scholastic ideas of stewardship frame the oldest debates about common property.
-- [[econ-classical-malthus]] — Hardin's essay was at heart a Malthusian argument about population pressing on resources.
+- [[malthus-principle-of-population]] — Hardin's essay was at heart a Malthusian argument about population pressing on resources.
 - [[marxism]] — Marx read English enclosure as primitive accumulation that separated peasants from the commons.

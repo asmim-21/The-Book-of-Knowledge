@@ -32,21 +32,21 @@ This is an old ideal: Aristotle's *Poetics* already praised plots with a unified
 
 ### The invisible style
 
-The key technique is **continuity editing** ([[hollywood-continuity]]): rules such as the **180-degree rule**, the **eyeline match**, **shot/reverse shot** and **matching on action** keep space and time coherent so that cuts pass unnoticed. Scenes typically open with an **establishing shot**, move in to medium shots and close-ups as the drama intensifies, and return to wider framings at the end — a pattern called **analytical editing**. Camera movement is motivated by character movement; lighting follows the **three-point** system (key, fill and back light) to model stars' faces; music, largely developed by composers such as **Max Steiner** (*King Kong*, 1933) and **Erich Wolfgang Korngold**, underlines emotion without drawing attention to itself.
+The key technique is **continuity editing** ([[continuity-editing]]): rules such as the **180-degree rule**, the **eyeline match**, **shot/reverse shot** and **matching on action** keep space and time coherent so that cuts pass unnoticed. Scenes typically open with an **establishing shot**, move in to medium shots and close-ups as the drama intensifies, and return to wider framings at the end — a pattern called **analytical editing**. Camera movement is motivated by character movement; lighting follows the **three-point** system (key, fill and back light) to model stars' faces; music, largely developed by composers such as **Max Steiner** (*King Kong*, 1933) and **Erich Wolfgang Korngold**, underlines emotion without drawing attention to itself.
 
 The contrast with the Soviet montage directors is instructive ([[montage]]). Both inherited D. W. Griffith's editing, but where Eisenstein wanted cuts to collide and shock, Hollywood wanted them to disappear.
 
 ### The factory
 
-The studios ran on a **division of labour** akin to an assembly line. Under the **central producer system**, pioneered by **Thomas Ince** in the 1910s, a producer supervised many films at once while specialised departments — scenario, art direction, costume, make-up, sound, music, editing — each did their part. Writers, directors, cinematographers and stars worked under long-term contracts, typically **seven-year contracts** that the studio could renew or drop at intervals ([[hollywood-studio]]). The major studios released dozens of features a year each, and cinemas often showed **double bills** of an expensive **A picture** with a cheaper **B picture**.
+The studios ran on a **division of labour** akin to an assembly line. Under the **central producer system**, pioneered by **Thomas Ince** in the 1910s, a producer supervised many films at once while specialised departments — scenario, art direction, costume, make-up, sound, music, editing — each did their part. Writers, directors, cinematographers and stars worked under long-term contracts, typically **seven-year contracts** that the studio could renew or drop at intervals ([[studio-system]]). The major studios released dozens of features a year each, and cinemas often showed **double bills** of an expensive **A picture** with a cheaper **B picture**.
 
 ### Stars and genres
 
-Two systems helped sell this volume of product. The **star system** cultivated actors as brands — Greta Garbo, Clark Gable, Bette Davis, Cary Grant, Humphrey Bogart — with managed publicity and carefully chosen roles. The **genre system** gave audiences familiar types of film whose pleasures they could anticipate: the western, the musical, the gangster film, the screwball comedy, the horror film, the melodrama and, retrospectively named, **film noir** ([[hollywood-genre]]).
+Two systems helped sell this volume of product. The **star system** cultivated actors as brands — Greta Garbo, Clark Gable, Bette Davis, Cary Grant, Humphrey Bogart — with managed publicity and carefully chosen roles. The **genre system** gave audiences familiar types of film whose pleasures they could anticipate: the western, the musical, the gangster film, the screwball comedy, the horror film, the melodrama and, retrospectively named, **film noir** ([[genre]]).
 
 ### Censorship
 
-From 1934 every major studio film needed a certificate from the **Production Code Administration**, which enforced a moral code forbidding, among much else, sympathetic criminals, explicit sexuality and mockery of religion ([[hollywood-code]]). Much of the era's wit — innuendo, ellipsis, the fade-out at the bedroom door — grew from working around these rules.
+From 1934 every major studio film needed a certificate from the **Production Code Administration**, which enforced a moral code forbidding, among much else, sympathetic criminals, explicit sexuality and mockery of religion ([[production-code]]). Much of the era's wit — innuendo, ellipsis, the fade-out at the bedroom door — grew from working around these rules.
 
 ## Key examples
 
@@ -69,8 +69,8 @@ From 1934 every major studio film needed a certificate from the **Production Cod
 
 ## Criticisms and debates
 
-- **Who is the author?** The French critics of *Cahiers du cinéma* argued in the 1950s that directors such as Hitchcock, Hawks and Ford were genuine artists who imposed personal visions despite the factory ([[newwave-auteur]]). Others, notably **Thomas Schatz** in *The Genius of the System* (1988), credited producers and studio collaboration instead.
-- **Ideology.** Marxist and feminist critics from the 1970s argued that the invisible style naturalises a particular view of the world — individual heroes, private solutions to social problems, women as objects of the male look ([[screentheory-gaze]]).
+- **Who is the author?** The French critics of *Cahiers du cinéma* argued in the 1950s that directors such as Hitchcock, Hawks and Ford were genuine artists who imposed personal visions despite the factory ([[auteur-theory]]). Others, notably **Thomas Schatz** in *The Genius of the System* (1988), credited producers and studio collaboration instead.
+- **Ideology.** Marxist and feminist critics from the 1970s argued that the invisible style naturalises a particular view of the world — individual heroes, private solutions to social problems, women as objects of the male look ([[male-gaze]]).
 - **Exclusion.** The system largely shut out women as directors (**Dorothy Arzner** was the notable exception of the 1930s) and confined Black performers to stereotyped roles; **Hattie McDaniel**, the first Black Oscar winner (for *Gone with the Wind*), had to sit apart from her co-stars at the 1940 ceremony. A parallel tradition of **race films** made for Black audiences, led by **Oscar Micheaux** (*Within Our Gates*, 1920), existed outside the studios.
 - **"Classical" for whom?** Some historians argue the label makes the style seem more uniform and timeless than it was, smoothing over the variety of B movies, musicals and exploitation pictures.
 

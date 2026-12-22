@@ -17,11 +17,11 @@ Much of what the West still means by "an education" — a sequence of subjects, 
 
 ## The core idea
 
-The Greek word for education, **paideia**, came to mean far more than schooling: it meant culture itself, the shaping of a human being into a member of a civilisation (see [[classical-paideia]]). Three convictions ran through it.
+The Greek word for education, **paideia**, came to mean far more than schooling: it meant culture itself, the shaping of a human being into a member of a civilisation (see [[paideia]]). Three convictions ran through it.
 
 1. **Education forms character, not just skill.** Plato and Aristotle agreed that the aim was *aretē* — virtue or excellence — and that habits trained in childhood make adult reason possible.
 2. **Language is the core of humanity.** For Isocrates and later Cicero, the power of speech (*logos*) is what lifts humans above animals and founds cities; to teach eloquence is to teach civic wisdom.
-3. **There is an ordered curriculum.** Learning moves from foundations (letters, grammar, numbers) to higher studies (rhetoric, philosophy), with some arts "fitting a free person" — the origin of the **liberal arts** (see [[classical-liberalarts]]).
+3. **There is an ordered curriculum.** Learning moves from foundations (letters, grammar, numbers) to higher studies (rhetoric, philosophy), with some arts "fitting a free person" — the origin of the **liberal arts** (see [[seven-liberal-arts]]).
 
 ## How it worked in practice
 
@@ -39,17 +39,17 @@ A Greek institution worth noting is the **paidagōgos**, the household slave who
 
 ### Philosophy against rhetoric
 
-Plato's dialogues *Gorgias* and *Phaedrus* attack rhetoric as a knack for flattery that produces belief without knowledge. In the *Republic* he proposes a state-directed education in which the most able are trained for years in mathematics and then dialectic until they can grasp the Form of the Good — the journey dramatised in [[plato-cave]] and leading to [[plato-kings]]. He even proposed censoring Homer, whose gods behave badly.
+Plato's dialogues *Gorgias* and *Phaedrus* attack rhetoric as a knack for flattery that produces belief without knowledge. In the *Republic* he proposes a state-directed education in which the most able are trained for years in mathematics and then dialectic until they can grasp the Form of the Good — the journey dramatised in [[allegory-of-the-cave]] and leading to [[philosopher-kings]]. He even proposed censoring Homer, whose gods behave badly.
 
-**Isocrates** answered that certain knowledge of how to act is rarely available; what a citizen needs is good *doxa* (judgement) trained by practising speech on worthy subjects. Cicero later tried to reconcile the two: in *De Oratore* (55 BCE) the perfect orator must also be learned in philosophy, law and history. This quarrel — truth versus persuasion, specialist knowledge versus broad civic culture — runs through the whole history of education (see [[classical-rhetoric]]).
+**Isocrates** answered that certain knowledge of how to act is rarely available; what a citizen needs is good *doxa* (judgement) trained by practising speech on worthy subjects. Cicero later tried to reconcile the two: in *De Oratore* (55 BCE) the perfect orator must also be learned in philosophy, law and history. This quarrel — truth versus persuasion, specialist knowledge versus broad civic culture — runs through the whole history of education (see [[rhetorical-education]]).
 
 ### Teaching as questioning
 
-The Socratic **elenchus** showed that education could be a process of drawing out rather than pouring in. In the *Meno*, Socrates leads an enslaved boy to a geometrical result through questions alone, which Plato explains with his theory of [[plato-recollection]]. The idea that learners hold the seeds of understanding — and that the teacher is a midwife — returns again and again, from Augustine's *De Magistro* to modern progressive and constructivist teaching (see [[classical-socratic]]).
+The Socratic **elenchus** showed that education could be a process of drawing out rather than pouring in. In the *Meno*, Socrates leads an enslaved boy to a geometrical result through questions alone, which Plato explains with his theory of [[recollection]]. The idea that learners hold the seeds of understanding — and that the teacher is a midwife — returns again and again, from Augustine's *De Magistro* to modern progressive and constructivist teaching (see [[socratic-method]]).
 
 ### Habit before reason
 
-Aristotle's *Nicomachean Ethics* and *Politics* argue that virtues are acquired by practice, as a builder becomes a builder by building ([[aristotle-virtue]]). Book VIII of the *Politics* insists that education should be public and the same for all citizens, and that leisure (*scholē*, the root of "school") is the purpose for which work exists — so education must prepare people to use leisure well, through music and contemplation, not only to earn a living.
+Aristotle's *Nicomachean Ethics* and *Politics* argue that virtues are acquired by practice, as a builder becomes a builder by building ([[eudaimonia]]). Book VIII of the *Politics* insists that education should be public and the same for all citizens, and that leisure (*scholē*, the root of "school") is the purpose for which work exists — so education must prepare people to use leisure well, through music and contemplation, not only to earn a living.
 
 ## Key terms
 

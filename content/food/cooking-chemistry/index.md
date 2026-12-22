@@ -15,7 +15,7 @@ Cooks understood the effects long before anyone could explain them. The scientif
 - **Count Rumford** (Benjamin Thompson) designed enclosed ranges and studied slow cooking around 1800.
 - **Louis-Camille Maillard**, a French physician-chemist, described in 1912 the browning reaction between sugars and amino acids that now carries his name.
 - **Harold McGee**'s *On Food and Cooking: The Science and Lore of the Kitchen* (1984; revised 2004) became the standard reference for cooks.
-- **Nicholas Kurti** and **Hervé This** launched "molecular and physical gastronomy" in 1988 (see [[gastronomy-molecular]]).
+- **Nicholas Kurti** and **Hervé This** launched "molecular and physical gastronomy" in 1988 (see [[molecular-gastronomy]]).
 
 ## The core idea
 
@@ -29,19 +29,19 @@ Heat moves by **conduction** (through a pan or the food itself), **convection** 
 
 ### Browning
 
-At high, dry heat, sugars and amino acids react in the **Maillard reaction**, producing hundreds of flavour compounds and brown **melanoidins** — the crust of bread, the sear on meat, roasted coffee. Sugars on their own break down in **caramelisation**. Because water holds the temperature near 100 °C, browning only really happens once a surface dries. See [[chemistry-maillard]].
+At high, dry heat, sugars and amino acids react in the **Maillard reaction**, producing hundreds of flavour compounds and brown **melanoidins** — the crust of bread, the sear on meat, roasted coffee. Sugars on their own break down in **caramelisation**. Because water holds the temperature near 100 °C, browning only really happens once a surface dries. See [[maillard-reaction]].
 
 ### Proteins
 
-Proteins are long chains of amino acids folded into precise shapes. Heat, acid, salt and beating **denature** them, unfolding the chains, which then tangle and bond into networks — a fried egg's white, a curd, a meringue. Kneading wheat dough develops **gluten**; slow, moist cooking dissolves tough **collagen** into silky **gelatin**. See [[chemistry-proteins]].
+Proteins are long chains of amino acids folded into precise shapes. Heat, acid, salt and beating **denature** them, unfolding the chains, which then tangle and bond into networks — a fried egg's white, a curd, a meringue. Kneading wheat dough develops **gluten**; slow, moist cooking dissolves tough **collagen** into silky **gelatin**. See [[gluten-and-gelatin]].
 
 ### Starches and sugars
 
-Starch granules swell and burst in hot water — **gelatinisation** — thickening sauces, gravies and custards. On cooling, starch molecules realign and squeeze out water — **retrogradation** — which is why bread goes stale and cold rice hardens. See [[chemistry-starch]].
+Starch granules swell and burst in hot water — **gelatinisation** — thickening sauces, gravies and custards. On cooling, starch molecules realign and squeeze out water — **retrogradation** — which is why bread goes stale and cold rice hardens. See [[starch]].
 
 ### Fats, emulsions and foams
 
-Oil and water do not mix, but **emulsifiers** such as egg-yolk lecithin or mustard can hold droplets of one suspended in the other, making mayonnaise, hollandaise and vinaigrette. **Foams** trap air in protein films (whipped egg white) or fat crystals (whipped cream). See [[chemistry-emulsions]].
+Oil and water do not mix, but **emulsifiers** such as egg-yolk lecithin or mustard can hold droplets of one suspended in the other, making mayonnaise, hollandaise and vinaigrette. **Foams** trap air in protein films (whipped egg white) or fat crystals (whipped cream). See [[emulsions]].
 
 ### Acids, bases and salt
 
@@ -53,7 +53,7 @@ Oil and water do not mix, but **emulsifiers** such as egg-yolk lecithin or musta
 - **Searing a steak**: Maillard browning on a dry surface at 150 °C or more, then gentle cooking so the interior proteins do not over-contract and squeeze out juice.
 - **Stock**: long simmering of bones and connective tissue releases gelatin, giving body to sauces and the wobble of a chilled jelly.
 - **Tempering chocolate**: cocoa butter can crystallise in six different forms; only **Form V** gives a glossy surface and clean snap, so chocolatiers melt, cool and rewarm it to encourage those crystals.
-- **Dashi**: Japanese stock from kombu and bonito flakes is rich in **glutamate** and **inosinate**, which together amplify umami (see [[taste-umami]]).
+- **Dashi**: Japanese stock from kombu and bonito flakes is rich in **glutamate** and **inosinate**, which together amplify umami (see [[umami]]).
 - **Meringue**: whisking egg whites partly unfolds their proteins, which gather around air bubbles and form a stable foam; a trace of yolk fat disrupts it, while sugar and an acid such as cream of tartar help it hold its shape.
 - **Ceviche**: lime or lemon juice lowers the pH enough to denature fish proteins, turning the flesh opaque and firm without heat — though, unlike cooking, acid does not reliably kill parasites or bacteria.
 
@@ -76,7 +76,7 @@ Some chefs and food writers have pushed back against an over-scientific view of 
 
 ## Legacy and why it matters now
 
-Food chemistry underpins the food industry — from bread improvers and emulsifiers to shelf-stable sauces — and the critique of it in debates about **ultra-processed food** (see [[nutrition-upf]]). It has transformed restaurant cooking through sous vide, precision temperature control and new textures, and it gives home cooks the power to troubleshoot: a split sauce, a dense cake or a grey steak each have a molecular cause and a fix. It is also a vivid bridge between everyday life and the physical sciences: the same bonds, energies and phase changes described in [[chemistry]] and [[physics]] happen in every pan.
+Food chemistry underpins the food industry — from bread improvers and emulsifiers to shelf-stable sauces — and the critique of it in debates about **ultra-processed food** (see [[ultra-processed-food]]). It has transformed restaurant cooking through sous vide, precision temperature control and new textures, and it gives home cooks the power to troubleshoot: a split sauce, a dense cake or a grey steak each have a molecular cause and a fix. It is also a vivid bridge between everyday life and the physical sciences: the same bonds, energies and phase changes described in [[chemistry]] and [[physics]] happen in every pan.
 
 ## Threads
 

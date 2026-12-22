@@ -68,5 +68,5 @@ The lesson anthropology drew was lasting: **context before comparison**, **histo
 
 - [[evolution]] — Victorian cultural evolutionism drew on Darwin's prestige, though it owed more to Herbert Spencer's idea of progress than to natural selection.
 - [[enlightenment]] — The idea of all humanity progressing through stages came from Enlightenment theories of history (Condorcet, the Scottish "four stages" theory).
-- [[hegel-geist]] — Hegel's sweeping history of civilisations and the evolutionists' ladder of stages shared the same faith in a direction to history.
+- [[geist]] — Hegel's sweeping history of civilisations and the evolutionists' ladder of stages shared the same faith in a direction to history.
 - [[industrial]] — Industrial Britain placed itself at the top of the evolutionary ladder, justifying empire as a "civilising mission".

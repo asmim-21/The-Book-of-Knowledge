@@ -8,15 +8,15 @@ For most of history, clothes were expensive. A shirt meant hours of spinning, we
 
 ## Who and when
 
-- **c. 1760–1830 — the textile revolution.** In Britain, Hargreaves's spinning jenny (c. 1764), Arkwright's water frame (1769) and Crompton's spinning mule (1779), followed by Cartwright's power loom (1785), mechanised cloth-making. Manchester became "Cottonopolis", fed by cotton grown by enslaved people in the American South (see [[textiles-cotton]]).
+- **c. 1760–1830 — the textile revolution.** In Britain, Hargreaves's spinning jenny (c. 1764), Arkwright's water frame (1769) and Crompton's spinning mule (1779), followed by Cartwright's power loom (1785), mechanised cloth-making. Manchester became "Cottonopolis", fed by cotton grown by enslaved people in the American South (see [[cotton]]).
 - **1818 — ready-made men's clothing.** Firms such as **Brooks Brothers** in New York sold ready-made suits, at first mostly to sailors and labourers. Paris had *confection* houses making off-the-peg garments by the 1820s–40s.
-- **1846–1851 — the sewing machine.** **Elias Howe** patented a lockstitch machine in 1846; **Isaac Singer** patented an improved, practical design in 1851 (see [[industry-sewing]]).
-- **1852 onwards — the department store.** Aristide Boucicaut's **Le Bon Marché** in Paris pioneered fixed prices, free entry and returns (see [[industry-department]]).
+- **1846–1851 — the sewing machine.** **Elias Howe** patented a lockstitch machine in 1846; **Isaac Singer** patented an improved, practical design in 1851 (see [[sewing-machine]]).
+- **1852 onwards — the department store.** Aristide Boucicaut's **Le Bon Marché** in Paris pioneered fixed prices, free entry and returns (see [[department-stores]]).
 - **1860s — paper patterns and sizing.** **Ebenezer Butterick** began selling graded tissue-paper patterns in 1863, spreading standard sizes to home dressmakers. Military uniform production during the American Civil War gave manufacturers huge data on men's body measurements.
-- **1880s–1910s — the sweatshop era.** Immigrant garment workers in London's East End, New York's Lower East Side and elsewhere worked long hours for piece-rates. The **Triangle Shirtwaist Factory fire** of 1911 killed 146 workers (see [[industry-sweatshop]]).
+- **1880s–1910s — the sweatshop era.** Immigrant garment workers in London's East End, New York's Lower East Side and elsewhere worked long hours for piece-rates. The **Triangle Shirtwaist Factory fire** of 1911 killed 146 workers (see [[sweatshops]]).
 - **1940s–1970s — mass production at home.** Factories in Europe, the US and Australia produced standardised clothing for growing consumer markets, while couture houses began licensing ready-to-wear lines.
 - **1974–2005 — the quota era and offshoring.** The **Multi Fibre Arrangement** (MFA, 1974) set import quotas on textiles and clothing; its phase-out, completed on 1 January 2005 under the World Trade Organization, accelerated a shift of production to China, Bangladesh, Vietnam and other low-cost countries.
-- **1975 onwards — fast fashion.** Amancio Ortega opened the first **Zara** in A Coruña, Spain, in 1975; Zara's parent **Inditex**, Sweden's **H&M** (founded 1947) and later online retailers such as **Shein** (founded 2008) compressed the time from design to shop floor to weeks or days (see [[industry-fast]]).
+- **1975 onwards — fast fashion.** Amancio Ortega opened the first **Zara** in A Coruña, Spain, in 1975; Zara's parent **Inditex**, Sweden's **H&M** (founded 1947) and later online retailers such as **Shein** (founded 2008) compressed the time from design to shop floor to weeks or days (see [[fast-fashion]]).
 
 ## The core idea
 
@@ -61,8 +61,8 @@ Economists call this a **buyer-driven commodity chain** (Gary Gereffi's term, 19
 
 - **Exploitation or development?** Critics, from Victorian reformers to today's anti-sweatshop campaigners, point to poverty wages, forced overtime, union-busting and deadly buildings. Some economists reply that garment work has been the first rung on the industrial ladder for many countries — Britain, then Japan, South Korea, Taiwan and now Bangladesh — and that it has given millions of women their own wages. Both sides agree that conditions depend heavily on law, inspection and workers' ability to organise; the size of the benefit is debated.
 - **Who is responsible?** Brands long argued that factory conditions were their suppliers' business. After Rana Plaza, the legally binding **Accord on Fire and Building Safety in Bangladesh** (2013) made signatory brands share responsibility for inspections and repairs — a significant departure from purely voluntary codes of conduct.
-- **Democratisation or disposability?** Cheap clothing has let ordinary people dress in ways once reserved for the rich (compare [[dress-trickle]]). But the same cheapness encourages people to buy more and wear each item less, with heavy environmental costs.
-- **Deskilling.** Historians of labour, following Marx's analysis of the factory, note that mechanisation broke tailoring and dressmaking crafts into repetitive tasks, lowering workers' bargaining power — though some skilled trades, such as bespoke tailoring (see [[tailoring-bespoke]]), survived at the top of the market.
+- **Democratisation or disposability?** Cheap clothing has let ordinary people dress in ways once reserved for the rich (compare [[trickle-down]]). But the same cheapness encourages people to buy more and wear each item less, with heavy environmental costs.
+- **Deskilling.** Historians of labour, following Marx's analysis of the factory, note that mechanisation broke tailoring and dressmaking crafts into repetitive tasks, lowering workers' bargaining power — though some skilled trades, such as bespoke tailoring (see [[bespoke]]), survived at the top of the market.
 
 ## Legacy and why it matters now
 
@@ -74,7 +74,7 @@ Almost everything most people wear was made this way. The industrial system expl
 - [[marxism]] — Marx used the textile mills of Manchester as his model of factory exploitation and commodity production.
 - [[creativedestruction]] — Each new technology, from the power loom to e-commerce, wiped out older clothing trades and created new ones.
 - [[supplydemand]] — Producing to stock means betting on demand, which is why markdowns, sales and rapid replenishment shape the industry.
-- [[textiles-loom]] — The power loom and Jacquard mechanism supplied the cheap cloth that made mass-produced clothing possible.
-- [[body-sizing]] — Ready-to-wear depends on standard sizes, which grew out of uniform production and paper patterns.
-- [[couture-worth]] — Worth's ready-made model gowns borrowed the logic of the department store, while couture defined itself against mass production.
+- [[loom]] — The power loom and Jacquard mechanism supplied the cheap cloth that made mass-produced clothing possible.
+- [[standard-sizing]] — Ready-to-wear depends on standard sizes, which grew out of uniform production and paper patterns.
+- [[charles-frederick-worth]] — Worth's ready-made model gowns borrowed the logic of the department store, while couture defined itself against mass production.
 - [[humanrights]] — Garment workers' safety, wages and freedom to unionise are central cases in labour and human rights campaigns.

@@ -59,7 +59,7 @@ A persistent difficulty is that classrooms are complex: what works in one contex
 
 Education is how a civilisation remembers. Every other page in this book — physics, music, law — survives only because someone taught it to someone else. It is also among the most powerful levers a society has: mass literacy underpinned industrialisation and democracy, and access to schooling remains one of the strongest predictors of health, income and political voice. At the same time, education is a battleground over values — religion versus secularism, national identity, the canon, freedom of speech, the purpose of universities — and over who gets ahead.
 
-Its threads run everywhere. Plato's [[plato-cave|cave]] is an allegory of education; Rousseau's and Locke's ideas sprang from [[empiricism]]; Piaget and Vygotsky belong as much to [[psychology]] as here; Bourdieu's cultural capital is a key idea in [[society]]; and AI tutors bring the story into [[computing]]. To study education is to study how human beings become who they are.
+Its threads run everywhere. Plato's [[allegory-of-the-cave|cave]] is an allegory of education; Rousseau's and Locke's ideas sprang from [[empiricism]]; Piaget and Vygotsky belong as much to [[psychology]] as here; Bourdieu's cultural capital is a key idea in [[society]]; and AI tutors bring the story into [[computing]]. To study education is to study how human beings become who they are.
 
 ## Threads
 

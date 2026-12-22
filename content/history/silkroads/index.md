@@ -69,5 +69,5 @@ The Silk Roads are the classic case of **connected history**: they show that civ
 - [[gametheory]] — Long-distance merchants built trust through family firms and reputation, a classic repeated-game problem.
 - [[germtheory]] — The Black Death's spread along trade routes is the textbook case of a pandemic following human networks.
 - [[gift]] — Tribute missions to the Chinese court were gift exchanges that disguised trade and asserted hierarchy.
-- [[hist-axial-sramana]] — The ascetic and monastic traditions of the Ganges plain became, via the Silk Roads, the Buddhism of East Asia.
-- [[emp-columbian]] — European ocean routes from the 1490s bypassed the old overland networks and created the first truly global exchange.
+- [[sramana-movement]] — The ascetic and monastic traditions of the Ganges plain became, via the Silk Roads, the Buddhism of East Asia.
+- [[columbian-exchange]] — European ocean routes from the 1490s bypassed the old overland networks and created the first truly global exchange.

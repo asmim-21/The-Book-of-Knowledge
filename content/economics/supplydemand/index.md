@@ -18,7 +18,7 @@ They had forerunners largely ignored in their lifetimes: Antoine Augustin **Cour
 
 ## The core idea: value at the margin
 
-Classical economists such as Smith and Ricardo explained long-run prices mainly by **cost of production**, especially labour. The marginalists argued that value is **subjective**: it depends on how much a good matters to the person choosing. And what matters for decisions is not the total usefulness of a good but the **marginal utility** — the extra satisfaction from one more unit — which tends to fall as you have more (see [[econ-sd-marginal]]).
+Classical economists such as Smith and Ricardo explained long-run prices mainly by **cost of production**, especially labour. The marginalists argued that value is **subjective**: it depends on how much a good matters to the person choosing. And what matters for decisions is not the total usefulness of a good but the **marginal utility** — the extra satisfaction from one more unit — which tends to fall as you have more (see [[marginal-utility]]).
 
 ### The diamond–water paradox
 
@@ -32,14 +32,14 @@ Marshall's key tools:
 
 - **Ceteris paribus** ("other things being equal"). To study one market, hold everything else — incomes, other prices, tastes — constant, and change one variable at a time.
 - **Time periods.** In the very short run (the market period) supply is fixed and demand rules price; in the **short run** firms can vary labour but not plant; in the **long run** everything can adjust and cost of production dominates.
-- **Elasticity**, a measure of how responsive quantity is to price (see [[econ-sd-elasticity]]).
-- **Consumer and producer surplus**, measures of the gains from trade (see [[econ-sd-surplus]]).
+- **Elasticity**, a measure of how responsive quantity is to price (see [[price-elasticity-of-demand]]).
+- **Consumer and producer surplus**, measures of the gains from trade (see [[consumer-and-producer-surplus]]).
 
 When price is above equilibrium, sellers cannot sell everything they offer — a **surplus** that pushes price down; below it, buyers queue for scarce goods — a **shortage** that pushes price up. Equilibrium is where the plans of buyers and sellers are mutually consistent.
 
 ## Partial and general equilibrium
 
-Marshall's method is **partial equilibrium**: one market at a time, assuming spillovers are small. Walras's is **general equilibrium**: every price depends on every other, because a change in the price of coal changes costs for steel, rail fares, wages and incomes everywhere (see [[econ-sd-equilibrium]]).
+Marshall's method is **partial equilibrium**: one market at a time, assuming spillovers are small. Walras's is **general equilibrium**: every price depends on every other, because a change in the price of coal changes costs for steel, rail fares, wages and incomes everywhere (see [[general-equilibrium]]).
 
 The Italian **Vilfredo Pareto**, Walras's successor at Lausanne, defined the efficiency standard still used today in his *Manuale di economia politica* (1906): an allocation is **Pareto efficient** if nobody can be made better off without making someone else worse off. Pareto also helped move the theory from measurable (cardinal) to **ordinal** utility — consumers need only rank options — a programme completed by John Hicks and Roy Allen in the 1930s and by Paul Samuelson's revealed preference theory.
 
@@ -74,7 +74,7 @@ Supply and demand remains the working language of economics, from rent control a
 
 ## Threads
 
-- [[early-khaldun]] — Ibn Khaldun described prices rising and falling with urban supply and demand five centuries before the marginalists.
+- [[ibn-khaldun-muqaddimah]] — Ibn Khaldun described prices rising and falling with urban supply and demand five centuries before the marginalists.
 - [[invisiblehand]] — The marginalists solved Smith's diamond–water paradox and gave the invisible hand a formal proof in the welfare theorems.
 - [[marxism]] — The marginal revolution replaced the labour theory of value on which Marx's theory of exploitation depended.
 - [[gametheory]] — Game theory extended equilibrium thinking from anonymous markets to strategic interaction among a few players.

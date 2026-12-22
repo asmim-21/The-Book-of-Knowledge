@@ -56,9 +56,9 @@ Customary and Indigenous law shape some of the most important legal questions of
 
 ## Threads
 
-- [[postcolonial-indigenous]] — Indigenous legal orders are central to the anthropology of Indigenous sovereignty and self-determination.
+- [[decolonising-methodologies]] — Indigenous legal orders are central to the anthropology of Indigenous sovereignty and self-determination.
 - [[kinship]] — In many customary systems, kinship is itself the structure of law, allocating rights, duties and authority.
 - [[fieldwork]] — Legal anthropology began with fieldworkers recording how stateless societies keep order.
 - [[ecology]] — Indigenous custodianship of Country and legal personality for rivers bring ecological relationships into law.
 - [[sacred]] — In many Indigenous traditions, law is sacred knowledge held in sites, songs and ceremony.
-- [[postcolonial-repatriation]] — Return of ancestral remains and sacred objects has become a key arena where Indigenous law meets state law.
+- [[museums]] — Return of ancestral remains and sacred objects has become a key arena where Indigenous law meets state law.

@@ -9,14 +9,14 @@ order: 7
 ## Who and when
 
 - **Herophilus** of Chalcedon and **Erasistratus** of Ceos, working in **Alexandria** in the third century BCE, were the first to dissect human bodies systematically (ancient sources accused them of vivisecting condemned criminals). Herophilus distinguished nerves from tendons, described the brain's ventricles and named the duodenum; Erasistratus distinguished sensory and motor nerves.
-- **Galen** (second century CE) dissected animals and produced the anatomy and physiology that dominated for 1,400 years (see [[med-humours-galen]]).
+- **Galen** (second century CE) dissected animals and produced the anatomy and physiology that dominated for 1,400 years (see [[galen]]).
 - **Ibn al-Nafis** (1213–1288) in Cairo argued that blood passes from the right to the left side of the heart through the lungs, not through the septum.
 - **Mondino de Luzzi** performed public dissections at **Bologna** and wrote the *Anathomia* (1316), the standard dissection manual for two centuries.
 - **Leonardo da Vinci** (1452–1519) made some of the finest anatomical drawings ever, based on around thirty human dissections, though they remained unpublished for centuries.
-- **Andreas Vesalius** (1514–1564) published *De humani corporis fabrica* in 1543 (see [[med-anatomy-vesalius]]).
-- **William Harvey** (1578–1657) published *De motu cordis* in 1628 (see [[med-anatomy-harvey]]); **Marcello Malpighi** saw the **capillaries** that completed the circuit in 1661.
-- **Giovanni Battista Morgagni**, **Xavier Bichat** and **Rudolf Virchow** founded the sciences of organ, tissue and cellular pathology (see [[med-anatomy-pathology]]).
-- **Claude Bernard** (1813–1878) and **Walter Cannon** (1871–1945) developed the concepts of the internal environment and **homeostasis** (see [[med-anatomy-homeostasis]]).
+- **Andreas Vesalius** (1514–1564) published *De humani corporis fabrica* in 1543 (see [[vesalius]]).
+- **William Harvey** (1578–1657) published *De motu cordis* in 1628 (see [[harvey]]); **Marcello Malpighi** saw the **capillaries** that completed the circuit in 1661.
+- **Giovanni Battista Morgagni**, **Xavier Bichat** and **Rudolf Virchow** founded the sciences of organ, tissue and cellular pathology (see [[pathological-anatomy]]).
+- **Claude Bernard** (1813–1878) and **Walter Cannon** (1871–1945) developed the concepts of the internal environment and **homeostasis** (see [[internal-environment]]).
 
 ## The core idea
 
@@ -64,5 +64,5 @@ Anatomy and physiology remain the first subjects of every medical education. Sur
 - [[heliocentrism]] — Vesalius's Fabrica and Copernicus's De revolutionibus were both published in 1543.
 - [[scirev]] — Harvey's quantitative argument for circulation is a model experiment of the Scientific Revolution.
 - [[perspective]] — Renaissance artists and anatomists shared techniques of accurate, perspective drawing of the body.
-- [[rationalism-dualism]] — Descartes treated the body as a hydraulic machine, inspiring mechanistic physiology.
-- [[postcolonial-repatriation]] — Many Indigenous remains in anatomy collections are now being returned to their communities.
+- [[cartesian-dualism]] — Descartes treated the body as a hydraulic machine, inspiring mechanistic physiology.
+- [[museums]] — Many Indigenous remains in anatomy collections are now being returned to their communities.

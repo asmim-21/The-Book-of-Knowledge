@@ -10,9 +10,9 @@ order: 6
 
 ### Early Renaissance in Florence (c. 1400–1500)
 
-Florence was a rich mercantile republic proud of its supposed Roman origins. Its key figure was **Filippo Brunelleschi** (1377–1446), a goldsmith turned architect. He won the commission to vault the enormous crossing of Florence Cathedral, and his **dome** (built 1420–1436) remains one of the greatest engineering feats of the age (see [[renaissance-brunelleschi]]). In buildings such as the **Ospedale degli Innocenti** (begun 1419), the church of **San Lorenzo** and the **Pazzi Chapel**, he used round arches, Corinthian columns and grey *pietra serena* stone against white plaster to create calm, measurable spaces in which every part relates to a basic module. Brunelleschi is also credited with the first demonstration of **linear perspective**, around 1415.
+Florence was a rich mercantile republic proud of its supposed Roman origins. Its key figure was **Filippo Brunelleschi** (1377–1446), a goldsmith turned architect. He won the commission to vault the enormous crossing of Florence Cathedral, and his **dome** (built 1420–1436) remains one of the greatest engineering feats of the age (see [[brunelleschi-dome]]). In buildings such as the **Ospedale degli Innocenti** (begun 1419), the church of **San Lorenzo** and the **Pazzi Chapel**, he used round arches, Corinthian columns and grey *pietra serena* stone against white plaster to create calm, measurable spaces in which every part relates to a basic module. Brunelleschi is also credited with the first demonstration of **linear perspective**, around 1415.
 
-The second founder was **Leon Battista Alberti** (1404–1472), a humanist scholar who wrote the first great architectural treatise since antiquity, *De re aedificatoria* (completed around 1452, printed 1485), and designed the façades of Santa Maria Novella and Palazzo Rucellai in Florence, the Tempio Malatestiano in Rimini and Sant'Andrea in Mantua (see [[renaissance-alberti]]). Michelozzo's **Palazzo Medici** set the model of the urban palace, with rusticated stone at the bottom, smoother storeys above and a great projecting cornice.
+The second founder was **Leon Battista Alberti** (1404–1472), a humanist scholar who wrote the first great architectural treatise since antiquity, *De re aedificatoria* (completed around 1452, printed 1485), and designed the façades of Santa Maria Novella and Palazzo Rucellai in Florence, the Tempio Malatestiano in Rimini and Sant'Andrea in Mantua (see [[alberti]]). Michelozzo's **Palazzo Medici** set the model of the urban palace, with rusticated stone at the bottom, smoother storeys above and a great projecting cornice.
 
 ### High Renaissance in Rome (c. 1500–1530)
 
@@ -20,7 +20,7 @@ Under ambitious popes, the centre moved to Rome. **Donato Bramante** (1444–151
 
 ### Mannerism and Palladio (c. 1520–1600)
 
-After the Sack of Rome (1527), architects such as **Giulio Romano** at the Palazzo Te in Mantua played deliberately with the rules — slipping triglyphs, oversized keystones — a style called **Mannerism**. In the Veneto, **Andrea Palladio** (1508–1580) created the most influential body of work of all: villas for the landed nobility, churches in Venice and *I quattro libri dell'architettura* (1570), whose clear woodcut plates carried his designs worldwide (see [[renaissance-palladio]]).
+After the Sack of Rome (1527), architects such as **Giulio Romano** at the Palazzo Te in Mantua played deliberately with the rules — slipping triglyphs, oversized keystones — a style called **Mannerism**. In the Veneto, **Andrea Palladio** (1508–1580) created the most influential body of work of all: villas for the landed nobility, churches in Venice and *I quattro libri dell'architettura* (1570), whose clear woodcut plates carried his designs worldwide (see [[palladio]]).
 
 ### Spread
 
@@ -28,7 +28,7 @@ The Renaissance arrived north of the Alps first as fashionable ornament on other
 
 ### Baroque (c. 1600–1750)
 
-The **Baroque** began in Rome around 1600, closely tied to the Catholic **Counter-Reformation** after the Council of Trent (1545–1563), which encouraged art that would move worshippers emotionally. Its giants were **Gian Lorenzo Bernini** and **Francesco Borromini**, followed by Guarino Guarini in Turin, Balthasar Neumann in Germany and, in Protestant England, **Christopher Wren**, whose **St Paul's Cathedral** (1675–1710) rose after the Great Fire of 1666. Absolute monarchs adopted Baroque grandeur too: Louis XIV's **Versailles** became the model palace of Europe. Baroque travelled to Latin America, Goa and the Philippines with Spanish and Portuguese missions, often mixing with local craft traditions. See [[renaissance-baroque]].
+The **Baroque** began in Rome around 1600, closely tied to the Catholic **Counter-Reformation** after the Council of Trent (1545–1563), which encouraged art that would move worshippers emotionally. Its giants were **Gian Lorenzo Bernini** and **Francesco Borromini**, followed by Guarino Guarini in Turin, Balthasar Neumann in Germany and, in Protestant England, **Christopher Wren**, whose **St Paul's Cathedral** (1675–1710) rose after the Great Fire of 1666. Absolute monarchs adopted Baroque grandeur too: Louis XIV's **Versailles** became the model palace of Europe. Baroque travelled to Latin America, Goa and the Philippines with Spanish and Portuguese missions, often mixing with local craft traditions. See [[baroque-architecture]].
 
 ## The core idea
 
@@ -70,7 +70,7 @@ The Renaissance gave the West the profession of the architect, the printed treat
 
 - [[renaissance]] — Architecture was one of the central arts of the wider Renaissance, embodying its humanism and revival of antiquity.
 - [[perspective]] — Brunelleschi's perspective experiments and Alberti's theory of painting tied architecture to the new science of the visual.
-- [[classical-vitruvius]] — Renaissance architects took Vitruvius as their authority and tried to recover and surpass him.
+- [[vitruvius]] — Renaissance architects took Vitruvius as their authority and tried to recover and surpass him.
 - [[gothic]] — The Renaissance defined itself against Gothic, which its writers named and despised.
 - [[scirev]] — Renaissance faith in mathematical order in design anticipated the Scientific Revolution's mathematical picture of nature.
 - [[goldenratio]] — Renaissance theorists such as Luca Pacioli, author of *De divina proportione* (1509), linked ideal proportion in art and architecture to the "divine" ratio.

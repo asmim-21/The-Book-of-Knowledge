@@ -16,13 +16,13 @@ The world's first national park, **Yellowstone**, was created in the United Stat
 
 ### Ecology and ethics
 
-The forester **Aldo Leopold**, who began as a Pinchot-style manager, came to believe that ecology demanded a new ethic. His posthumous *A Sand County Almanac* (1949) proposed the **land ethic** ([[env-landethic]]), extending moral concern to soils, waters, plants and animals. In 1962 the marine biologist **Rachel Carson**'s *Silent Spring* ([[env-carson]]) exposed the damage done by synthetic pesticides and is often credited with launching the modern movement.
+The forester **Aldo Leopold**, who began as a Pinchot-style manager, came to believe that ecology demanded a new ethic. His posthumous *A Sand County Almanac* (1949) proposed the **land ethic** ([[leopold-land-ethic]]), extending moral concern to soils, waters, plants and animals. In 1962 the marine biologist **Rachel Carson**'s *Silent Spring* ([[rachel-carson]]) exposed the damage done by synthetic pesticides and is often credited with launching the modern movement.
 
 ### The environmental decade
 
 The years around 1970 saw an explosion. The first **Earth Day**, on 22 April 1970, drew an estimated 20 million Americans; the US **Environmental Protection Agency** was set up the same year. In 1972 the **United Nations Conference on the Human Environment** met in Stockholm and created the UN Environment Programme, and the Club of Rome's report ***The Limits to Growth***, by **Donella Meadows**, **Dennis Meadows**, **Jørgen Randers** and **William Behrens**, used computer models to warn that exponential growth in population and resource use could not continue on a finite planet. The **United Tasmania Group**, formed in 1972 to fight the flooding of Lake Pedder, is often counted as the world's first green party. Greenpeace was born in Vancouver in 1971 from protests against nuclear tests.
 
-Philosophers sharpened the debate. The Norwegian **Arne Næss** coined **deep ecology** in 1973 ([[env-deepecology]]); the Australian **Peter Singer** (*Animal Liberation*, 1975) extended utilitarian concern to animals; **Val Plumwood** and **Richard Routley** (later Sylvan) in Australia pioneered environmental ethics; the American anarchist **Murray Bookchin** developed **social ecology**, arguing that domination of nature grows out of human hierarchies. The French writer **Françoise d'Eaubonne** coined **ecofeminism** in 1974, linking the domination of women and of nature.
+Philosophers sharpened the debate. The Norwegian **Arne Næss** coined **deep ecology** in 1973 ([[deep-ecology]]); the Australian **Peter Singer** (*Animal Liberation*, 1975) extended utilitarian concern to animals; **Val Plumwood** and **Richard Routley** (later Sylvan) in Australia pioneered environmental ethics; the American anarchist **Murray Bookchin** developed **social ecology**, arguing that domination of nature grows out of human hierarchies. The French writer **Françoise d'Eaubonne** coined **ecofeminism** in 1974, linking the domination of women and of nature.
 
 ### Movements of the Global South
 
@@ -36,8 +36,8 @@ In 1987 the UN's World Commission on Environment and Development, chaired by Nor
 
 - **Anthropocentrism** values nature for what it does for humans — resources, health, beauty. Pinchot and most economic policy sit here.
 - **Biocentrism** gives moral weight to every living thing; **ecocentrism** gives weight to whole ecosystems and species, as in Leopold and Næss.
-- **Environmental justice** ([[env-justice]]) focuses on who suffers pollution and who benefits from extraction.
-- **Traditional ecological knowledge** ([[env-tek]]) holds that Indigenous peoples' long relationships with Country are a form of environmental science in their own right.
+- **Environmental justice** ([[environmental-justice]]) focuses on who suffers pollution and who benefits from extraction.
+- **Traditional ecological knowledge** ([[indigenous-knowledge]]) holds that Indigenous peoples' long relationships with Country are a form of environmental science in their own right.
 - **Ecomodernism**, set out in *An Ecomodernist Manifesto* (2015), argues that technologies such as nuclear power and intensive agriculture can "decouple" human wellbeing from environmental harm.
 - **Degrowth**, associated with thinkers such as **Serge Latouche**, **Giorgos Kallis** and **Jason Hickel**, argues that rich economies must deliberately shrink material throughput.
 
@@ -60,11 +60,11 @@ Environmental thought has transformed law, from clean air and water acts to the 
 
 ## Threads
 
-- [[utilitarian-singer]] — Peter Singer's extension of moral concern to animals is one root of environmental ethics.
+- [[peter-singer]] — Peter Singer's extension of moral concern to animals is one root of environmental ethics.
 - [[commons]] — Hardin's tragedy of the commons (1968) became one of environmentalism's defining arguments.
 - [[sublime]] — The Romantic sublime of mountains and wild places shaped the wilderness ideal of Muir and the national parks.
 - [[feminism]] — Ecofeminism links the domination of women and the domination of nature.
 - [[humanrights]] — Environmental justice movements recast a healthy environment as a human right.
-- [[postcolonial-indigenous]] — Indigenous land movements are at the heart of contemporary environmental politics.
+- [[decolonising-methodologies]] — Indigenous land movements are at the heart of contemporary environmental politics.
 - [[democracy]] — Maathai's Green Belt Movement fused tree planting with the struggle for democracy in Kenya.
 - [[taoism]] — Deep ecologists drew on Daoist ideals of harmony with the natural way.

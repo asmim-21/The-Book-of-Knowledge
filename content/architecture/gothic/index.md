@@ -14,7 +14,7 @@ No medieval builder called their work "Gothic". Contemporaries in France called 
 
 ### Saint-Denis and the beginning
 
-The usual starting point is the abbey church of **Saint-Denis**, just north of Paris, burial place of French kings. Its abbot, **Suger** (c. 1081–1151), adviser to Louis VI and Louis VII, rebuilt the west front and then the **choir**, consecrated in 1144. The choir combined elements that already existed separately — the **pointed arch**, the **rib vault**, slender columns and large windows — into a new, unified whole: a ring of chapels flooded with light from stained glass. Suger wrote about the rebuilding, explaining the jewel-like light in theological terms (see [[gothic-light]]).
+The usual starting point is the abbey church of **Saint-Denis**, just north of Paris, burial place of French kings. Its abbot, **Suger** (c. 1081–1151), adviser to Louis VI and Louis VII, rebuilt the west front and then the **choir**, consecrated in 1144. The choir combined elements that already existed separately — the **pointed arch**, the **rib vault**, slender columns and large windows — into a new, unified whole: a ring of chapels flooded with light from stained glass. Suger wrote about the rebuilding, explaining the jewel-like light in theological terms (see [[suger]]).
 
 ### The great cathedral age
 
@@ -36,8 +36,8 @@ Gothic took different national forms. In England, scholars distinguish **Early E
 Gothic builders wanted height and light. Romanesque churches before them used round arches and thick walls, which made interiors massive and dim. Gothic solved this with a **skeleton** of stone:
 
 1. The **pointed arch** can be made taller or wider at will and pushes less outward than a round arch.
-2. The **rib vault** concentrates the roof's weight onto a few points (see [[gothic-rib-vault]]).
-3. The **flying buttress** carries those thrusts over the side aisles to heavy outer piers (see [[gothic-flying-buttress]]).
+2. The **rib vault** concentrates the roof's weight onto a few points (see [[rib-vault]]).
+3. The **flying buttress** carries those thrusts over the side aisles to heavy outer piers (see [[flying-buttress]]).
 
 With loads channelled onto piers, the wall between them was no longer needed to hold anything up, so it could become **stained glass**. The result is a building that seems weightless inside while being, in truth, an elaborate network of forces held in balance outside.
 
@@ -73,6 +73,6 @@ Gothic was scorned by Renaissance classicists, then reborn in the 18th and 19th 
 - [[sacred]] — The cathedral was conceived as an image of the heavenly Jerusalem, a building designed to make the sacred visible.
 - [[mysticism]] — Medieval theologians read the coloured light of Gothic glass as a path for the soul to rise towards God.
 - [[sublime]] — Romantic writers found in Gothic ruins and soaring naves a model of the sublime, overwhelming and awe-filled.
-- [[classical-roman-vault]] — Gothic builders inherited the Roman arch and vault and transformed them into a lighter skeletal system.
+- [[arches-and-vaults]] — Gothic builders inherited the Roman arch and vault and transformed them into a lighter skeletal system.
 - [[islamicgolden]] — Pointed arches and advanced geometry were part of the Islamic architectural heritage that medieval Europe encountered.
 - [[monotheism]] — The cathedral was the central public building of Latin Christianity, shaping the medieval town around the worship of one God.

@@ -9,12 +9,12 @@ For most of human history, most children were never in a classroom. They learned
 ## Who and when
 
 - **Reformation roots (1500s–1600s).** Martin Luther urged German towns in 1524 to found schools so that all could read scripture; Protestant territories and Calvinist Scotland (whose 1696 Act for Settling of Schools called for a school in every parish) became early leaders in literacy.
-- **Comenius (1592–1670).** The Czech bishop and educator **Jan Amos Komenský** argued in his *Didactica Magna* (*The Great Didactic*) for teaching "all things to all people, thoroughly" — boys and girls, rich and poor — in graded schools with picture-filled textbooks (see [[schooling-comenius]]).
-- **Prussia (1700s–1800s).** Frederick William I's decree of 1717 and Frederick the Great's **General Rural School Regulations** (*Generallandschulreglement*, 1763) required children of roughly five to thirteen or fourteen to attend school. After 1806 reformers built a state system of *Volksschulen*, *Gymnasien* and teacher-training seminaries that became a model for the world (see [[schooling-prussia]]).
+- **Comenius (1592–1670).** The Czech bishop and educator **Jan Amos Komenský** argued in his *Didactica Magna* (*The Great Didactic*) for teaching "all things to all people, thoroughly" — boys and girls, rich and poor — in graded schools with picture-filled textbooks (see [[comenius]]).
+- **Prussia (1700s–1800s).** Frederick William I's decree of 1717 and Frederick the Great's **General Rural School Regulations** (*Generallandschulreglement*, 1763) required children of roughly five to thirteen or fourteen to attend school. After 1806 reformers built a state system of *Volksschulen*, *Gymnasien* and teacher-training seminaries that became a model for the world (see [[prussian-schooling]]).
 - **The common school (1830s–1850s).** In Massachusetts, **Horace Mann**, secretary of the new state Board of Education from 1837, campaigned for free, non-sectarian "common schools" for all children and professionally trained teachers; Massachusetts passed the first general compulsory attendance law in the United States in 1852.
 - **Britain and the empire (1870s–1880s).** The **Elementary Education Act 1870**, steered by **W. E. Forster**, created elected school boards to "fill the gaps" left by church schools; attendance became compulsory in 1880 and elementary schooling effectively free in 1891. In Australia, Victoria's **Education Act 1872** was the first to make schooling "free, compulsory and secular", followed by the other colonies — New South Wales under **Henry Parkes**'s Public Instruction Act of 1880. Meiji Japan's **Gakusei** (Education System Order) of 1872 laid the basis of universal schooling there.
-- **Colonial schooling.** Empires exported schools as tools of rule and of religious mission, from **Thomas Babington Macaulay**'s 1835 *Minute on Indian Education* to residential schools for Indigenous children in Canada, the United States and Australia (see [[schooling-colonial]]).
-- **The global project (1945–today).** The **Universal Declaration of Human Rights** (1948) made elementary education a free and compulsory right; UNESCO, the 1990 **World Conference on Education for All** in Jomtien, Thailand, the **Millennium Development Goals** (2000) and **Sustainable Development Goal 4** (2015) turned universal schooling into a worldwide target (see [[schooling-global]]).
+- **Colonial schooling.** Empires exported schools as tools of rule and of religious mission, from **Thomas Babington Macaulay**'s 1835 *Minute on Indian Education* to residential schools for Indigenous children in Canada, the United States and Australia (see [[colonial-schooling]]).
+- **The global project (1945–today).** The **Universal Declaration of Human Rights** (1948) made elementary education a free and compulsory right; UNESCO, the 1990 **World Conference on Education for All** in Jomtien, Thailand, the **Millennium Development Goals** (2000) and **Sustainable Development Goal 4** (2015) turned universal schooling into a worldwide target (see [[education-for-all]]).
 
 ## The core idea
 
@@ -54,7 +54,7 @@ The mass school invented much of what we now take for granted:
 - **Who controls schooling?** Fierce struggles were fought between churches and states — in Britain over church schools, in France over *laïcité*, in Australia over state aid to Catholic schools — and continue today over religious schools, homeschooling and parental choice.
 - **Assimilation and harm.** Colonial and Indigenous schooling often aimed to erase languages and cultures, and in Canada, the United States and Australia it was bound up with separating children from families. Truth commissions and official inquiries have documented lasting intergenerational trauma.
 - **Schooling is not learning.** Global enrolment soared, but the World Bank's *World Development Report 2018* warned of a "learning crisis": many children attend school for years without acquiring basic literacy and numeracy.
-- **Inequality.** Universal systems can still reproduce class, race and gender inequalities through unequal funding, selection and streaming (see [[assessment]] and [[critical-capital]]).
+- **Inequality.** Universal systems can still reproduce class, race and gender inequalities through unequal funding, selection and streaming (see [[assessment]] and [[cultural-capital]]).
 
 ## Legacy and why it matters now
 
@@ -68,4 +68,4 @@ Mass schooling produced the near-universal literacy that modern democracy, scien
 - [[functionalism]] — Durkheim, himself a professor of education, saw schooling as the means by which society instils shared moral rules.
 - [[conflict]] — Conflict theorists read mass schooling as a device for reproducing class power and discipline.
 - [[university]] — Mass schooling's spread to secondary level created the pool of graduates whose numbers drove university massification.
-- [[traditions-keju]] — China's imperial examinations were an earlier state-run system linking education to public office.
+- [[imperial-examinations]] — China's imperial examinations were an earlier state-run system linking education to public office.

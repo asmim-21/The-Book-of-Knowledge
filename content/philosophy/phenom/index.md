@@ -10,7 +10,7 @@ order: 12
 
 ### Background
 
-The word was used earlier by Lambert, Kant and, famously, Hegel, whose *Phenomenology of Spirit* (1807) traced the stages of consciousness (see [[hegel-geist]]). But the movement's direct ancestor was **Franz Brentano**, whose *Psychology from an Empirical Standpoint* (1874) revived the medieval notion of **intentionality**: every mental act is directed at an object (see [[phenom-intentionality]]).
+The word was used earlier by Lambert, Kant and, famously, Hegel, whose *Phenomenology of Spirit* (1807) traced the stages of consciousness (see [[geist]]). But the movement's direct ancestor was **Franz Brentano**, whose *Psychology from an Empirical Standpoint* (1874) revived the medieval notion of **intentionality**: every mental act is directed at an object (see [[intentionality]]).
 
 ### Husserl
 
@@ -18,11 +18,11 @@ The word was used earlier by Lambert, Kant and, famously, Hegel, whose *Phenomen
 
 ### Heidegger and the existential turn
 
-Husserl's assistant at Freiburg, **Martin Heidegger** (1889–1976), transformed the project in *Being and Time* (1927). The basic question, he argued, is the meaning of **Being**, and the way into it is through the being for whom Being is an issue: the human being, which he called **Dasein** ("being-there"). Dasein is not a detached consciousness but **being-in-the-world**, already absorbed in practical activity, moods and relations with others (see [[phenom-dasein]]).
+Husserl's assistant at Freiburg, **Martin Heidegger** (1889–1976), transformed the project in *Being and Time* (1927). The basic question, he argued, is the meaning of **Being**, and the way into it is through the being for whom Being is an issue: the human being, which he called **Dasein** ("being-there"). Dasein is not a detached consciousness but **being-in-the-world**, already absorbed in practical activity, moods and relations with others (see [[heidegger-dasein]]).
 
 ### French phenomenology
 
-In the 1930s Emmanuel Levinas and Jean-Paul Sartre brought phenomenology to France. Sartre's *Being and Nothingness* (1943) is subtitled "A Phenomenological Essay on Ontology", and Simone de Beauvoir's *The Second Sex* is a phenomenology of women's lived experience (see [[existentialism]]). **Maurice Merleau-Ponty** (1908–1961), in *Phenomenology of Perception* (1945), made the **lived body** the centre of experience (see [[phenom-body]]). **Emmanuel Levinas** (1906–1995), in *Totality and Infinity* (1961), argued that ethics — the encounter with the face of the Other — comes before ontology (see [[phenom-other]]).
+In the 1930s Emmanuel Levinas and Jean-Paul Sartre brought phenomenology to France. Sartre's *Being and Nothingness* (1943) is subtitled "A Phenomenological Essay on Ontology", and Simone de Beauvoir's *The Second Sex* is a phenomenology of women's lived experience (see [[existentialism]]). **Maurice Merleau-Ponty** (1908–1961), in *Phenomenology of Perception* (1945), made the **lived body** the centre of experience (see [[merleau-ponty]]). **Emmanuel Levinas** (1906–1995), in *Totality and Infinity* (1961), argued that ethics — the encounter with the face of the Other — comes before ontology (see [[empathy]]).
 
 ### Other voices
 
@@ -79,4 +79,4 @@ Phenomenology underlies qualitative research in nursing, education and psycholog
 - [[ai]] — Dreyfus used Heidegger and Merleau-Ponty to predict the failure of rule-based AI, which lacked embodied know-how.
 - [[sacred]] — Rudolf Otto's description of the "numinous" and later phenomenology of religion apply Husserl's method to holy experience.
 - [[perspective]] — Linear perspective fixes one ideal viewpoint; phenomenology studies the moving, embodied viewer it leaves out.
-- [[kant-noumena]] — Phenomenology narrows philosophy to what appears, setting aside Kant's unknowable things-in-themselves.
+- [[things-in-themselves]] — Phenomenology narrows philosophy to what appears, setting aside Kant's unknowable things-in-themselves.

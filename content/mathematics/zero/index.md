@@ -10,10 +10,10 @@ The ten symbols 0 to 9, arranged so that a digit's value depends on its position
 
 Several cultures took part, and the story is not a single invention:
 
-- **Babylonia** (from about 2000 BCE) used a base-60 (*sexagesimal*) place-value system, and from roughly the 4th–3rd centuries BCE scribes marked empty positions with a special sign — but not at the end of a number, so context was needed (see [[math-zero-placeholder]]).
+- **Babylonia** (from about 2000 BCE) used a base-60 (*sexagesimal*) place-value system, and from roughly the 4th–3rd centuries BCE scribes marked empty positions with a special sign — but not at the end of a number, so context was needed (see [[placeholder-zeros-in-babylon]]).
 - **The Maya** of Mesoamerica independently used a zero sign, often a shell glyph, in their Long Count calendar and base-20 counting by the early centuries CE.
 - **Greek astronomers**, including **Ptolemy** in the *Almagest* (c. 150 CE), used a small circle-like sign for empty places in sexagesimal tables, though Greek everyday numerals had no place value.
-- **India** developed the decimal place-value system with nine digits descended from **Brāhmī** numerals, and by the 7th century CE treated zero (*śūnya*, "empty") as a number. **Brahmagupta**'s *Brāhmasphuṭasiddhānta* (628 CE) gave the first known rules for calculating with it (see [[math-zero-brahmagupta]]).
+- **India** developed the decimal place-value system with nine digits descended from **Brāhmī** numerals, and by the 7th century CE treated zero (*śūnya*, "empty") as a number. **Brahmagupta**'s *Brāhmasphuṭasiddhānta* (628 CE) gave the first known rules for calculating with it (see [[brahmagupta-rules-for-zero]]).
 - **China** used counting rods on a board, leaving a blank space for an empty position; a written circle for zero appears in Chinese texts by the 13th century, for example in **Qin Jiushao**'s *Shushu jiuzhang* (1247).
 
 ## The core idea: place value
@@ -32,7 +32,7 @@ The deeper step was to treat zero as a quantity. In Indian mathematics, zero sit
 
 Dating is difficult because early Indian texts survive in later copies. Key evidence includes:
 
-- The **Bakhshali manuscript**, found in 1881 near Peshawar, which uses a dot for zero. Radiocarbon tests announced in 2017 gave some leaves dates as early as the 3rd–4th centuries CE, but scholars dispute what that means (see [[math-zero-bakhshali]]).
+- The **Bakhshali manuscript**, found in 1881 near Peshawar, which uses a dot for zero. Radiocarbon tests announced in 2017 gave some leaves dates as early as the 3rd–4th centuries CE, but scholars dispute what that means (see [[bakhshali-manuscript]]).
 - A stone inscription from **Sambor**, Cambodia, dated to the Śaka year 605 (683 CE), whose date is written with a dot for zero; it is one of the earliest dated zeros in the Indian-derived tradition.
 - An inscription in the **Chaturbhuj temple** at **Gwalior**, India (876 CE), which writes the number 270 with a round zero.
 - **Āryabhaṭa** (499 CE), who used place value in his astronomy, encoding numbers with syllables rather than a zero symbol.
@@ -41,7 +41,7 @@ Dating is difficult because early Indian texts survive in later copies. Key evid
 
 Indian astronomical texts were translated into Arabic in Baghdad in the 8th century. Around 825, **Muḥammad ibn Mūsā al-Khwārizmī** wrote a treatise on calculating with Indian numerals; its 12th-century Latin translation, beginning *Algoritmi de numero Indorum*, turned his name into the word **algorithm**. The Arabic word for zero, *ṣifr* ("empty"), became Latin *zephirum*, Italian *zero*, and also English **cipher**.
 
-The numerals reached Europe slowly. They appear without zero in the Spanish *Codex Vigilanus* of 976, and **Gerbert of Aurillac**, later Pope Sylvester II, used them on abacus counters. The decisive popularisation was **Leonardo of Pisa** (Fibonacci), whose *Liber Abaci* (1202) taught merchants the nine Indian figures and the sign 0 (see [[math-zero-fibonacci]]). Resistance was real: in 1299 the bankers' guild of Florence restricted their use in account books, partly because written digits were easy to alter. By the 16th century, with printing and double-entry bookkeeping, they had won.
+The numerals reached Europe slowly. They appear without zero in the Spanish *Codex Vigilanus* of 976, and **Gerbert of Aurillac**, later Pope Sylvester II, used them on abacus counters. The decisive popularisation was **Leonardo of Pisa** (Fibonacci), whose *Liber Abaci* (1202) taught merchants the nine Indian figures and the sign 0 (see [[al-khwarizmi-to-fibonacci]]). Resistance was real: in 1299 the bankers' guild of Florence restricted their use in account books, partly because written digits were easy to alter. By the 16th century, with printing and double-entry bookkeeping, they had won.
 
 ## Key terms
 
@@ -67,7 +67,7 @@ Place value with zero is arguably the most widely used technology humans have in
 
 - [[islamicgolden]] — Al-Khwarizmi's book on Hindu numerals carried zero and place value to the Islamic world and then Europe.
 - [[computing]] — Digital computers run on binary, a place-value system with just two digits, 0 and 1.
-- [[atomism-void]] — Greek unease about the void, and Aristotle's denial that it could exist, parallels the West's slow acceptance of zero as "something that is nothing".
+- [[atoms-and-void]] — Greek unease about the void, and Aristotle's denial that it could exist, parallels the West's slow acceptance of zero as "something that is nothing".
 - [[renaissance]] — Hindu–Arabic numerals powered the merchant arithmetic and abacus schools of Renaissance Italy.
 - [[calculus]] — Calculus tamed division by zero with the idea of a limit, approaching zero without reaching it.
 - [[logicmath]] — Boole's algebra of logic uses 0 and 1 for false and true.

@@ -10,7 +10,7 @@ Physiology is the study of function: how a heart pumps, how a leaf breathes, how
 
 Old medical systems contained theories of function. Greek physicians thought health lay in a balance of four **humours** ([[humours]]). The *Caraka Saṃhitā* in India described three **doṣas**, *vāta*, *pitta* and *kapha*, whose proportions shape health and temperament. The Chinese *Huangdi Neijing* described organs linked by the circulation of *qi* and blood. These traditions have different foundations, but all share the insight that a body is a system in balance.
 
-**Galen** (129–c. 216) made physiology experimental, tying arteries to show that they carry blood instead of air. His belief that blood is made in the liver and consumed by the body stood for some 1,400 years, with **Ibn al-Nafīs** a notable dissenter ([[biol-phys-circulation]]). **William Harvey** overturned it in 1628.
+**Galen** (129–c. 216) made physiology experimental, tying arteries to show that they carry blood instead of air. His belief that blood is made in the liver and consumed by the body stood for some 1,400 years, with **Ibn al-Nafīs** a notable dissenter ([[circulation-of-the-blood]]). **William Harvey** overturned it in 1628.
 
 - **Antoine Lavoisier** showed in the 1780s that breathing is a kind of slow combustion, by comparing the heat and gases given off by a guinea pig and by burning charcoal.
 - **Claude Bernard** (1813–1878) proposed the idea of a stable internal environment, and in 1865 wrote a classic defence of experiment in medicine.
@@ -22,7 +22,7 @@ Old medical systems contained theories of function. Greek physicians thought hea
 
 Bernard observed that complex animals live in two environments: the outer world, and the fluid that bathes their cells, which he called the *milieu intérieur*. Keeping the second constant, he said, is the condition for a free life. A lizard on a cold morning must wait for the sun, while a mouse can go about its business.
 
-Cannon's **homeostasis** describes how that constancy is achieved. The set of conditions kept within narrow limits includes temperature, water, salt, acidity, oxygen and blood sugar. The main tool is **negative feedback**: a change sets off a response that opposes it ([[biol-phys-homeostasis]]).
+Cannon's **homeostasis** describes how that constancy is achieved. The set of conditions kept within narrow limits includes temperature, water, salt, acidity, oxygen and blood sugar. The main tool is **negative feedback**: a change sets off a response that opposes it ([[homeostasis]]).
 
 ## How the systems work
 
@@ -31,8 +31,8 @@ Cannon's **homeostasis** describes how that constancy is achieved. The set of co
 - **Digestion** breaks food into molecules small enough to absorb, with help from gut microbes.
 - **Excretion** — kidneys filter the blood and return most of the water and salt.
 - **Nerves and muscles** give rapid control and movement.
-- **Endocrine system** — glands send slower and longer-lasting messages by hormone ([[biol-phys-hormones]]).
-- **Immune system** — tells self from non-self and remembers past invaders ([[biol-phys-immunity]]).
+- **Endocrine system** — glands send slower and longer-lasting messages by hormone ([[hormones]]).
+- **Immune system** — tells self from non-self and remembers past invaders ([[immune-system]]).
 - **Reproduction** — the one system an individual can live without, and a species can't.
 
 ### Structure fits function
@@ -83,6 +83,6 @@ The notion of self-regulation has spread far beyond the body. Cannon himself sug
 
 - [[control]] — Homeostasis and control engineering are the same mathematics of feedback, found in flesh and in machines.
 - [[humours]] — Humoral medicine was the older theory of bodily balance that physiology inherited and replaced.
-- [[asia-hotcold]] — Food traditions that balance heating and cooling express an everyday idea of bodily equilibrium.
-- [[nutrition-calorie]] — Lavoisier's work on breathing and heat led to measuring food as fuel for the body.
-- [[bio-metabolism]] — Organs exist to keep each cell's chemistry supplied and its wastes removed.
+- [[hot]] — Food traditions that balance heating and cooling express an everyday idea of bodily equilibrium.
+- [[calorie]] — Lavoisier's work on breathing and heat led to measuring food as fuel for the body.
+- [[metabolism]] — Organs exist to keep each cell's chemistry supplied and its wastes removed.

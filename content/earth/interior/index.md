@@ -20,7 +20,7 @@ In 1774 **Nevil Maskelyne** measured how much the mountain **Schiehallion** in S
 
 ### Listening to earthquakes
 
-In 132 CE the Han dynasty astronomer **Zhang Heng** built a bronze **seismoscope** for the court at Luoyang: a jar with eight dragons around its rim, each holding a ball above a waiting toad, so that a tremor would drop a ball and indicate a direction. Modern **seismographs**, developed in the 1880s by **John Milne**, **James Ewing** and **Thomas Gray** in Japan, recorded waves precisely enough to read the interior. Earthquakes send out two main kinds of **body wave** (see [[interior-layers]]): fast **P-waves** (primary, compressional) that pass through solids and liquids, and slower **S-waves** (secondary, shear) that cannot travel through liquids. Their paths bend and reflect at boundaries, so their arrival times around the globe reveal the layers.
+In 132 CE the Han dynasty astronomer **Zhang Heng** built a bronze **seismoscope** for the court at Luoyang: a jar with eight dragons around its rim, each holding a ball above a waiting toad, so that a tremor would drop a ball and indicate a direction. Modern **seismographs**, developed in the 1880s by **John Milne**, **James Ewing** and **Thomas Gray** in Japan, recorded waves precisely enough to read the interior. Earthquakes send out two main kinds of **body wave** (see [[seismic-waves]]): fast **P-waves** (primary, compressional) that pass through solids and liquids, and slower **S-waves** (secondary, shear) that cannot travel through liquids. Their paths bend and reflect at boundaries, so their arrival times around the globe reveal the layers.
 
 - **Richard Dixon Oldham**, of the Geological Survey of India, identified P- and S-waves in records of the 1897 Assam earthquake and in 1906 inferred a **core**.
 - **Andrija Mohorovičić**, studying a 1909 earthquake in the Kupa valley near Zagreb, found a sharp jump in wave speed at a few tens of kilometres down — the base of the crust, now the **Moho**.
@@ -34,15 +34,15 @@ Since the 1970s–80s, **seismic tomography** — pioneered by **Adam Dziewońsk
 
 - **Crust** — 5–10 kilometres under oceans, 30–70 under continents; under 1 per cent of Earth's mass.
 - **Mantle** — down to about 2,900 kilometres; about two-thirds of the planet's mass, made of hot silicate rock such as peridotite that is solid but **creeps** over geological time, convecting at centimetres a year.
-- **Outer core** — liquid iron–nickel alloy, about 2,200 kilometres thick; its flow generates the magnetic field (see [[interior-magnetism]]).
+- **Outer core** — liquid iron–nickel alloy, about 2,200 kilometres thick; its flow generates the magnetic field (see [[geodynamo]]).
 - **Inner core** — a solid iron–nickel ball about 1,220 kilometres in radius, at roughly 5,000–6,000 °C, kept solid by immense pressure. It grows slowly as the core cools.
 
 The interior is hot for two reasons: leftover heat from the Earth's violent formation, and heat produced by the decay of radioactive uranium, thorium and potassium. About 47 terawatts of heat flows out through the surface, and the escape of this heat drives mantle convection, plate tectonics, volcanoes and the magnetic field. Some of the radioactive part has been measured directly since 2005 by detecting **geoneutrinos**.
 
 ## Key arguments and examples
 
-- **Isostasy** — the crust floats on the mantle like icebergs on water, so mountains have deep roots (see [[interior-isostasy]]).
-- **Earthquakes** — sudden slips on faults release stored strain; magnitude scales measure their energy (see [[interior-earthquakes]]).
+- **Isostasy** — the crust floats on the mantle like icebergs on water, so mountains have deep roots (see [[isostasy]]).
+- **Earthquakes** — sudden slips on faults release stored strain; magnitude scales measure their energy (see [[earthquakes]]).
 - **Magnetic reversals** — the field has flipped hundreds of times, recorded in rocks.
 - **Meteorites** — iron meteorites are thought to be fragments of the cores of shattered small planets, supporting an iron core for the Earth.
 - **Moonquakes and Marsquakes** — seismometers left by Apollo astronauts and NASA's InSight lander (2018–22) used the same methods to probe the Moon and Mars, showing Mars has a large liquid core.
@@ -73,4 +73,4 @@ Seismology underpins earthquake hazard maps, building codes and tsunami warnings
 - [[thermo]] — The Earth is a heat engine: escaping internal heat drives convection, plates and volcanoes.
 - [[physics]] — Geophysics applies physics to infer the structure of a planet we cannot see inside.
 - [[cosmology]] — Earth's layered, iron-cored structure is a product of how planets formed in the early solar system.
-- [[atmos-forecasting]] — Both seismology and weather forecasting rely on global networks of instruments sharing data.
+- [[weather-forecasting]] — Both seismology and weather forecasting rely on global networks of instruments sharing data.

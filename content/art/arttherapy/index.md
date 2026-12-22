@@ -6,12 +6,12 @@ order: 10
 
 ## Who and when
 
-The belief that making images can heal is ancient and worldwide. Diné (Navajo) singers create sandpaintings on which a patient sits during a ceremony; Tibetan monks build sand mandalas as offerings and meditations; shamanic, votive and protective images appear in almost every culture (see [[art-arttherapy-sandpainting]]). In Europe, the asylum reformers of the late eighteenth and nineteenth centuries — **Philippe Pinel** in Paris, the **York Retreat** of the Quaker William Tuke — introduced occupation, including craft, as part of "moral treatment". By the late nineteenth century psychiatrists had begun collecting their patients' drawings as diagnostic curiosities, and in 1922 **Hans Prinzhorn** published a landmark study of such work (see [[art-arttherapy-outsider]]).
+The belief that making images can heal is ancient and worldwide. Diné (Navajo) singers create sandpaintings on which a patient sits during a ceremony; Tibetan monks build sand mandalas as offerings and meditations; shamanic, votive and protective images appear in almost every culture (see [[sandpainting]]). In Europe, the asylum reformers of the late eighteenth and nineteenth centuries — **Philippe Pinel** in Paris, the **York Retreat** of the Quaker William Tuke — introduced occupation, including craft, as part of "moral treatment". By the late nineteenth century psychiatrists had begun collecting their patients' drawings as diagnostic curiosities, and in 1922 **Hans Prinzhorn** published a landmark study of such work (see [[prinzhorn]]).
 
 **Art therapy** as a named profession, however, is a mid-twentieth-century invention, arising almost simultaneously in Britain and the United States.
 
 - In Britain, the artist **Adrian Hill** discovered the value of drawing while recovering from tuberculosis in a sanatorium in 1938, and is usually credited with coining the term *art therapy* in 1942. **Edward Adamson**, appointed to Netherne Hospital in Surrey in 1946, became the first artist employed full-time in a British psychiatric hospital.
-- In the United States, the educator **Margaret Naumburg** developed a psychoanalytic "dynamically oriented" art therapy in the 1940s, while the Austrian-born artist **Edith Kramer** stressed the healing power of the creative process itself (see [[art-arttherapy-pioneers]]).
+- In the United States, the educator **Margaret Naumburg** developed a psychoanalytic "dynamically oriented" art therapy in the 1940s, while the Austrian-born artist **Edith Kramer** stressed the healing power of the creative process itself (see [[pioneers-of-art-therapy]]).
 
 Professional bodies followed: the **British Association of Art Therapists** (1964), the **American Art Therapy Association** (1969) and, in Australia, what is now **ANZACATA** (the Australian, New Zealand and Asian Creative Arts Therapies Association). In the UK "art therapist" and "art psychotherapist" are protected titles, regulated by the Health and Care Professions Council.
 
@@ -32,7 +32,7 @@ Different schools frame the work differently:
 
 - **Psychodynamic** art therapy (Naumburg, many British practitioners) attends to transference, unconscious content and symbolism.
 - **Art as therapy** (Kramer) focuses on the integrating effect of making itself.
-- **Jungian** approaches treat images as messages from the unconscious and use techniques like active imagination and mandala drawing (see [[art-arttherapy-mandala]]).
+- **Jungian** approaches treat images as messages from the unconscious and use techniques like active imagination and mandala drawing (see [[jung-mandalas]]).
 - **Humanistic** and person-centred approaches emphasise self-expression and growth; Natalie Rogers, daughter of Carl Rogers, developed "expressive arts therapy".
 - **Cognitive-behavioural** and **mindfulness-based** art therapies use art-making for skills, relaxation and reframing.
 - The **Expressive Therapies Continuum** (Sandra Kagin and Vija Lusebrink, 1978) gives a framework for choosing materials: fluid paint invites emotion and sensation; structured materials like pencils invite thinking and control.
@@ -46,7 +46,7 @@ Art therapy is used with children, people with psychosis, dementia, autism, lear
 - **Friedl Dicker-Brandeis**, a Bauhaus-trained artist who taught drawing to children in the Theresienstadt ghetto (1942–44) to help them cope; around 4,500 of the children's drawings survived. Edith Kramer had been her student.
 - **Carl Jung's** *Red Book*, a private illuminated manuscript made during his crisis of 1913–1930, published in 2009.
 - **Frida Kahlo**, who began painting while bedridden after a bus accident in 1925, and whose self-portraits are often read as working through pain.
-- Contemporary **arts on prescription** schemes, in which doctors or link workers refer patients to community arts activities (see [[art-arttherapy-practice]]).
+- Contemporary **arts on prescription** schemes, in which doctors or link workers refer patients to community arts activities (see [[art-therapy-today]]).
 
 ## Key terms
 

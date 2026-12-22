@@ -9,11 +9,11 @@ Economics is often said to begin with Adam Smith's *Wealth of Nations* in 1776. 
 ## Who and when
 
 - **Ancient Greece (c. 700–300 BCE).** The poet **Hesiod**'s *Works and Days* (c. 700 BCE) is a farmer's manual on toil, scarcity and good household management. **Xenophon**'s *Oikonomikos* (4th century BCE) — the source of our word "economics" — is a dialogue about running an estate well. **Aristotle**, in the *Politics* and *Nicomachean Ethics*, drew the famous distinction between **oikonomia** and **chrematistics**.
-- **India (Mauryan tradition).** The *Arthashastra*, attributed to **Kautilya** (also called Chanakya), adviser to Chandragupta Maurya in the late 4th century BCE, is a vast manual of state economic administration. Its final form is debated; many scholars date the surviving text to the early centuries CE. See [[early-arthashastra]].
-- **China (Warring States to Han).** The *Guanzi*, a compilation named after the 7th-century BCE minister **Guan Zhong**, discusses price management and state monopolies. In 81 BCE the Han court staged the **Debate on Salt and Iron** between state officials and Confucian scholars. See [[early-saltiron]].
-- **The Islamic world (9th–14th centuries).** Jurists and philosophers such as **al-Ghazali** and **Nasir al-Din al-Tusi** wrote on markets, money and household management. The towering figure is **Ibn Khaldun**, whose *Muqaddimah* (1377) offers a theory of the rise and fall of dynasties grounded in labour, taxation and social cohesion. See [[early-khaldun]].
-- **Medieval and early modern Europe (13th–16th centuries).** The **scholastics** — **Thomas Aquinas** above all — debated the **just price** and **usury**. **Nicole Oresme**'s treatise on money (c. 1360) attacked debasement of the coinage. The **School of Salamanca** in 16th-century Spain developed an early quantity theory of money. See [[early-justprice]].
-- **The age of mercantilism (c. 1500–1750)** and the **physiocrats** (1750s–1770s), the immediate predecessors whom Smith argued against. See [[early-mercantilism]].
+- **India (Mauryan tradition).** The *Arthashastra*, attributed to **Kautilya** (also called Chanakya), adviser to Chandragupta Maurya in the late 4th century BCE, is a vast manual of state economic administration. Its final form is debated; many scholars date the surviving text to the early centuries CE. See [[kautilya-arthashastra]].
+- **China (Warring States to Han).** The *Guanzi*, a compilation named after the 7th-century BCE minister **Guan Zhong**, discusses price management and state monopolies. In 81 BCE the Han court staged the **Debate on Salt and Iron** between state officials and Confucian scholars. See [[guanzi]].
+- **The Islamic world (9th–14th centuries).** Jurists and philosophers such as **al-Ghazali** and **Nasir al-Din al-Tusi** wrote on markets, money and household management. The towering figure is **Ibn Khaldun**, whose *Muqaddimah* (1377) offers a theory of the rise and fall of dynasties grounded in labour, taxation and social cohesion. See [[ibn-khaldun-muqaddimah]].
+- **Medieval and early modern Europe (13th–16th centuries).** The **scholastics** — **Thomas Aquinas** above all — debated the **just price** and **usury**. **Nicole Oresme**'s treatise on money (c. 1360) attacked debasement of the coinage. The **School of Salamanca** in 16th-century Spain developed an early quantity theory of money. See [[just-price]].
+- **The age of mercantilism (c. 1500–1750)** and the **physiocrats** (1750s–1770s), the immediate predecessors whom Smith argued against. See [[mercantilism]].
 
 ## The core idea: the economy embedded in society
 
@@ -79,5 +79,5 @@ Reading these thinkers also widens the story of economics beyond a single Britis
 - [[islamicgolden]] — Ibn Khaldun and the jurists of markets and money were products of the Islamic world's scholarly flowering.
 - [[naturallaw]] — Scholastic debates on just price and usury were conducted within the natural-law tradition.
 - [[politics]] — Before 1776 economics was a branch of statecraft, concerned with how rulers should tax, trade and govern.
-- [[gift-polanyi]] — Polanyi's idea of an economy "embedded" in society describes exactly how pre-modern thinkers saw wealth.
+- [[polanyi]] — Polanyi's idea of an economy "embedded" in society describes exactly how pre-modern thinkers saw wealth.
 - [[history]] — The rise and fall of dynasties, empires and trading powers was the raw material of these early theories.

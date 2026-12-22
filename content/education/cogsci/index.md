@@ -22,11 +22,11 @@ A second insight concerns the bottleneck of **working memory**. We can hold and 
 
 ## How it works: the main findings
 
-- **The spacing effect** — material reviewed over several sessions separated in time is remembered far better than the same amount of study massed into one session. See [[cogsci-spacing]].
-- **Retrieval practice (the testing effect)** — the act of recalling information from memory strengthens it more than re-exposure does. Low-stakes quizzes, flashcards and "brain dumps" exploit this. See [[cogsci-retrieval]].
+- **The spacing effect** — material reviewed over several sessions separated in time is remembered far better than the same amount of study massed into one session. See [[forgetting-curve]].
+- **Retrieval practice (the testing effect)** — the act of recalling information from memory strengthens it more than re-exposure does. Low-stakes quizzes, flashcards and "brain dumps" exploit this. See [[retrieval-practice]].
 - **Interleaving** — mixing different types of problem in one practice session (say, area, volume and angle questions shuffled together) improves the learner's ability to choose the right method, even though it feels harder than blocked practice. Doug Rohrer and Kelli Taylor demonstrated this with maths problems in 2007; Nate Kornell and Robert Bjork found a similar effect for learning to recognise painters' styles in 2008.
 - **Desirable difficulties** — Bjork's umbrella term (introduced in 1994) for conditions that slow apparent progress but enhance long-term retention: spacing, interleaving, testing, and varying the conditions of practice.
-- **Cognitive load and worked examples** — novices learn more from studying fully worked solutions than from solving problems unaided, because problem-solving consumes working memory that could otherwise build schemas. See [[cogsci-load]].
+- **Cognitive load and worked examples** — novices learn more from studying fully worked solutions than from solving problems unaided, because problem-solving consumes working memory that could otherwise build schemas. See [[cognitive-load-theory]].
 - **Elaboration and dual coding** — explaining why something is true, connecting it to what you know, and pairing words with diagrams (Allan Paivio's **dual coding theory**, 1971) all add retrieval routes.
 - **Metacognition** — learners are often poor judges of their own learning, mistaking familiarity for mastery. This **fluency illusion** is one of the reasons ineffective strategies stay popular.
 
@@ -47,15 +47,15 @@ Surveys of students consistently find that rereading and highlighting are the mo
 - **Interleaving** — mixing different kinds of problems or material within practice.
 - **Desirable difficulty** — a challenge that slows performance in the short term but strengthens long-term learning.
 - **Transfer** — applying learning in a new context; "near" transfer is to similar tasks, "far" transfer to very different ones.
-- **Neuromyth** — a misconception about the brain that is used to justify teaching practices. See [[cogsci-myths]].
+- **Neuromyth** — a misconception about the brain that is used to justify teaching practices. See [[learning-styles]].
 
 ## Criticisms and debates
 
 The science of learning is not without critics. Many classic effects were established with university students learning word lists or short texts in laboratory sessions; whether they scale to a year-long curriculum, to young children, or to complex creative work is an active research question. Classroom studies since the 2000s have generally supported spacing and retrieval practice, but effect sizes vary.
 
-A sharper debate concerns **guidance versus discovery**. Paul Kirschner, John Sweller and Richard Clark's 2006 paper, "Why minimal guidance during instruction does not work", argued that discovery, inquiry and problem-based learning are inefficient for novices. Defenders of inquiry approaches, building on [[learning-constructivism|constructivism]] and the progressive tradition, replied that the paper caricatured their methods, which usually include substantial scaffolding, and that motivation, curiosity and understanding matter as well as retention. The disagreement has become part of wider "knowledge-rich curriculum" debates in England, Australia and the United States.
+A sharper debate concerns **guidance versus discovery**. Paul Kirschner, John Sweller and Richard Clark's 2006 paper, "Why minimal guidance during instruction does not work", argued that discovery, inquiry and problem-based learning are inefficient for novices. Defenders of inquiry approaches, building on [[constructivism|constructivism]] and the progressive tradition, replied that the paper caricatured their methods, which usually include substantial scaffolding, and that motivation, curiosity and understanding matter as well as retention. The disagreement has become part of wider "knowledge-rich curriculum" debates in England, Australia and the United States.
 
-The field has also lived through psychology's **replication crisis**. Some findings, notably the growth-mindset intervention effects discussed at [[cogsci-mindset]], have proved smaller and more conditional than early reports suggested, while others — the spacing and testing effects — have replicated robustly over more than a century.
+The field has also lived through psychology's **replication crisis**. Some findings, notably the growth-mindset intervention effects discussed at [[growth-mindset]], have proved smaller and more conditional than early reports suggested, while others — the spacing and testing effects — have replicated robustly over more than a century.
 
 ## Legacy and why it matters now
 
@@ -69,4 +69,4 @@ The science of learning has given teachers a shared, evidence-based language, an
 - [[ebm]] — The push for "evidence-based education" deliberately borrowed the model of evidence-based medicine, including systematic reviews and trials.
 - [[empiricism]] — Ebbinghaus's experiments turned the empiricists' associations of ideas into measurable, testable memory processes.
 - [[learning]] — The science of learning tests and refines the broad theories of learning with controlled experiments.
-- [[learning-bloom]] — Bloom's mastery learning, with frequent formative checks and corrective feedback, anticipated the case for retrieval and spacing.
+- [[bloom-taxonomy]] — Bloom's mastery learning, with frequent formative checks and corrective feedback, anticipated the case for retrieval and spacing.

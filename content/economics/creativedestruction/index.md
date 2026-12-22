@@ -20,13 +20,13 @@ Schumpeter did not invent the image from nothing. In the *Communist Manifesto* (
 
 Schumpeter began from a model he called the **circular flow**: an economy in which the same goods are produced the same way year after year, prices settle at their equilibrium, and profits are competed away to nothing. This is roughly the world of Walrasian general equilibrium (see [[supplydemand]]). In such a world there is management but no development.
 
-Development, for Schumpeter, comes from inside the economy, not from outside shocks such as harvests or wars. It happens when someone carries out **new combinations** of resources: a new product, a new production method, a new market, a new source of supply or a new form of organisation (see [[econ-cd-entrepreneur]]). The person who does this is the entrepreneur. Crucially, the entrepreneur need not own capital; bankers create the credit that lets them pull labour and materials away from their old uses. Schumpeter therefore saw money and credit as active forces, not a neutral veil (compare [[money]]).
+Development, for Schumpeter, comes from inside the economy, not from outside shocks such as harvests or wars. It happens when someone carries out **new combinations** of resources: a new product, a new production method, a new market, a new source of supply or a new form of organisation (see [[entrepreneur]]). The person who does this is the entrepreneur. Crucially, the entrepreneur need not own capital; bankers create the credit that lets them pull labour and materials away from their old uses. Schumpeter therefore saw money and credit as active forces, not a neutral veil (compare [[money]]).
 
 The innovation is **destructive** because it makes existing skills, machines and firms obsolete. Stagecoach makers were ruined by railways, sailing-ship yards by steamers, gas lighting by electricity. Competition, in Schumpeter's view, is not mainly about rivals shaving prices on identical goods; it is about the new commodity or technology that strikes at the very existence of established firms.
 
 ### Monopoly profit as reward
 
-This led Schumpeter to a provocative conclusion. The temporary **monopoly profits** that an innovator earns are not a flaw in the market but its engine: they are the reward that makes risky innovation worthwhile. Perfect competition, the textbook ideal, would actually be bad for progress, because no one could earn enough to fund research. Large firms with market power, he suggested, might innovate more than many small ones. Those profits are always threatened, though, because imitators and new innovators arrive in swarms, eroding them and producing the boom-and-bust pattern of the business cycle (see [[econ-cd-waves]]).
+This led Schumpeter to a provocative conclusion. The temporary **monopoly profits** that an innovator earns are not a flaw in the market but its engine: they are the reward that makes risky innovation worthwhile. Perfect competition, the textbook ideal, would actually be bad for progress, because no one could earn enough to fund research. Large firms with market power, he suggested, might innovate more than many small ones. Those profits are always threatened, though, because imitators and new innovators arrive in swarms, eroding them and producing the boom-and-bust pattern of the business cycle (see [[long-waves]]).
 
 ### Mark I and Mark II
 
@@ -35,7 +35,7 @@ Later scholars distinguish two Schumpeters. **Schumpeter Mark I**, from the 1911
 ## Key arguments and examples
 
 - **Kodak.** Eastman Kodak dominated film photography for a century. One of its own engineers, Steven Sasson, built an early digital camera in 1975, but the firm was slow to cannibalise its profitable film business. Digital cameras and then smartphones destroyed the film market, and Kodak filed for bankruptcy protection in 2012.
-- **Blockbuster.** At its peak the video-rental chain had thousands of stores. Netflix (founded 1997) first mailed DVDs and then streamed films; Blockbuster filed for bankruptcy in 2010. The pattern — an incumbent outrun by a cheaper, more convenient model — later inspired Clayton Christensen's theory of [[econ-cd-disruption|disruptive innovation]].
+- **Blockbuster.** At its peak the video-rental chain had thousands of stores. Netflix (founded 1997) first mailed DVDs and then streamed films; Blockbuster filed for bankruptcy in 2010. The pattern — an incumbent outrun by a cheaper, more convenient model — later inspired Clayton Christensen's theory of [[disruptive-innovation|disruptive innovation]].
 - **The Luddites.** Between 1811 and 1816, textile workers in Nottinghamshire, Yorkshire and Lancashire smashed knitting frames and power looms. They were not simply anti-technology; they protested wage cuts, poor-quality goods and the loss of skilled trades. They remain the emblem of creative destruction's human cost: the long-run gains to society can coexist with real ruin for particular workers and towns.
 - **Beyond the West.** Mobile money such as Kenya's M-Pesa (launched 2007) leapfrogged traditional bank branches; China's Shenzhen grew from a small border town into a global electronics hub within a few decades of becoming a Special Economic Zone in 1980; India's IT outsourcing industry reshaped back-office work worldwide.
 
@@ -49,7 +49,7 @@ Schumpeter's ideas were sidelined by the Keynesian revolution in the 1940s and 1
 
 - **Evolutionary economics.** Richard Nelson and Sidney Winter's *An Evolutionary Theory of Economic Change* (1982) modelled firms as bundles of **routines** that are copied, varied and selected by the market, in loose analogy to biological evolution.
 - **Innovation studies.** Christopher Freeman, Carlota Perez and others at the Science Policy Research Unit in Sussex studied national innovation systems and technological revolutions.
-- **Growth theory.** Paul Romer's endogenous growth theory (1990) made ideas the engine of growth (see [[econ-cd-growth]]). Philippe Aghion and Peter Howitt's paper "A Model of Growth Through Creative Destruction" (*Econometrica*, 1992) put Schumpeter's idea into mathematics: each innovation makes the previous technology obsolete, so the incumbent's profits are destroyed by the next entrant.
+- **Growth theory.** Paul Romer's endogenous growth theory (1990) made ideas the engine of growth (see [[growth-theory]]). Philippe Aghion and Peter Howitt's paper "A Model of Growth Through Creative Destruction" (*Econometrica*, 1992) put Schumpeter's idea into mathematics: each innovation makes the previous technology obsolete, so the incumbent's profits are destroyed by the next entrant.
 
 ### The 2025 Nobel
 

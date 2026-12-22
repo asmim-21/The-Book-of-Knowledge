@@ -10,7 +10,7 @@ The **corporation** is one of the most consequential inventions in history, yet 
 
 ### Ancient and medieval roots
 
-Rome had *societates publicanorum*, associations of tax-farmers and public contractors whose shares (*partes*) could change hands. Roman law also recognised bodies such as towns and colleges as a *universitas*, a collective with its own rights. Medieval Europe multiplied such bodies: monasteries, boroughs, guilds and universities. Canon lawyers, notably Pope **Innocent IV** in the 13th century, described the corporation as a *persona ficta*, a fictional person — handy because, having no soul, it could not be excommunicated. For trade, Italian cities used the **commenda**, in which a sleeping partner funded a voyage and risked only that stake, a cousin of the Islamic *mudaraba* (see [[merchants-islamic]]).
+Rome had *societates publicanorum*, associations of tax-farmers and public contractors whose shares (*partes*) could change hands. Roman law also recognised bodies such as towns and colleges as a *universitas*, a collective with its own rights. Medieval Europe multiplied such bodies: monasteries, boroughs, guilds and universities. Canon lawyers, notably Pope **Innocent IV** in the 13th century, described the corporation as a *persona ficta*, a fictional person — handy because, having no soul, it could not be excommunicated. For trade, Italian cities used the **commenda**, in which a sleeping partner funded a voyage and risked only that stake, a cousin of the Islamic *mudaraba* (see [[islamic-commerce]]).
 
 ### Chartered trading companies
 
@@ -43,7 +43,7 @@ Directors' decisions are protected in American law by the **business judgement r
 Governance differs sharply between countries:
 
 - **Germany** has two-tier boards and **codetermination** (*Mitbestimmung*): under the 1976 Codetermination Act, employees elect half the supervisory board of large companies.
-- **Japan** developed **keiretsu**, groups linked by cross-shareholdings and a main bank, descendants of the pre-war **zaibatsu** (see [[merchants-japan]]).
+- **Japan** developed **keiretsu**, groups linked by cross-shareholdings and a main bank, descendants of the pre-war **zaibatsu** (see [[japanese-merchant-houses]]).
 - **South Korea** has family-controlled **chaebol** such as Samsung and Hyundai.
 - **India** has great business houses; Tata Sons is majority-owned by philanthropic trusts, and the Companies Act 2013 requires larger companies to spend 2 per cent of average net profits on corporate social responsibility.
 - **China** combines private giants with state-owned enterprises in which Communist Party committees have a formal role.
@@ -81,4 +81,4 @@ The corporation organises most of the world's production, research and employmen
 - [[industrial]] — Railways and factories demanded the vast pooled capital that free incorporation and limited liability made possible.
 - [[humanrights]] — Corporate personhood and the UN Guiding Principles on Business and Human Rights raise the question of what rights and duties firms have.
 - [[finance]] — Audited accounts and corporate finance are the main ways shareholders monitor and value the corporation.
-- [[management-drucker]] — Drucker's *Concept of the Corporation* treated the large firm as a social institution as well as an economic one.
+- [[drucker]] — Drucker's *Concept of the Corporation* treated the large firm as a social institution as well as an economic one.

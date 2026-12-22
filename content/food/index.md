@@ -43,7 +43,7 @@ Food is where biology, culture and politics meet most directly. Diet is one of t
 
 ## Connections across the book
 
-Food threads into almost every other subject. Its chemistry rests on [[chemistry]] and [[bonding]]; its fermentations on [[biology]] and [[germtheory]]. Its origins belong to [[anthropology]] and the [[archaeology-neolithic|Neolithic revolution]], its rules and feasts to [[ritual]] and [[gift]], and its meanings to [[religion]] and [[myth]]. Its markets and famines belong to [[economics]] and [[history]]; its effects on bodies to [[medicine]]; its pleasures to [[psychology]] and [[art]]. Read the ideas below in any order: each opens one of these doors.
+Food threads into almost every other subject. Its chemistry rests on [[chemistry]] and [[bonding]]; its fermentations on [[biology]] and [[germtheory]]. Its origins belong to [[anthropology]] and the [[neolithic-revolution|Neolithic revolution]], its rules and feasts to [[ritual]] and [[gift]], and its meanings to [[religion]] and [[myth]]. Its markets and famines belong to [[economics]] and [[history]]; its effects on bodies to [[medicine]]; its pleasures to [[psychology]] and [[art]]. Read the ideas below in any order: each opens one of these doors.
 
 ## Threads
 

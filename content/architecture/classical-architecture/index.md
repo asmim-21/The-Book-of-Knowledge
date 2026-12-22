@@ -20,7 +20,7 @@ In the **Hellenistic** period (after Alexander's death in 323 BCE) building spre
 
 Rome absorbed Etruscan and Greek models, then transformed them with engineering. Roman builders mastered the **true arch**, the **vault** and, from about the 2nd century BCE, a strong hydraulic **concrete** (*opus caementicium*) made with volcanic ash from around Pozzuoli near Naples. These let them enclose huge interior spaces, something Greek post-and-lintel building could never do. Landmarks include the aqueduct bridge of the **Pont du Gard** (1st century CE), the **Colosseum** (begun under Vespasian c. 70 CE and opened in 80 CE), the imperial baths of Caracalla and Diocletian, and above all the **Pantheon** in Rome, rebuilt under **Hadrian** around 113–125 CE, whose unreinforced concrete dome spans about 43 metres and is still the largest of its kind in the world.
 
-Rome also gave classical architecture its first theorist. **Marcus Vitruvius Pollio**, an engineer who served under Julius Caesar, wrote *De architectura* (*Ten Books on Architecture*) around 30–15 BCE and dedicated it to Augustus. It is the only full architectural treatise to survive from antiquity — see [[classical-vitruvius]].
+Rome also gave classical architecture its first theorist. **Marcus Vitruvius Pollio**, an engineer who served under Julius Caesar, wrote *De architectura* (*Ten Books on Architecture*) around 30–15 BCE and dedicated it to Augustus. It is the only full architectural treatise to survive from antiquity — see [[vitruvius]].
 
 ## The core idea
 
@@ -28,7 +28,7 @@ Classical architecture rests on three linked ideas.
 
 1. **The orders.** A column and the beam it carries are not just structure; together they form a fixed system of parts and proportions called an **order** — Doric, Ionic and Corinthian for the Greeks, with Tuscan and Composite added by the Romans. Each order has its own character, and to choose one is to choose a mood. See [[classical-orders]].
 2. **Proportion and the module.** Every dimension of a temple was derived from a basic unit, usually the diameter of a column at its base. Because every part was a multiple or fraction of that unit, the whole building hung together like a body. Vitruvius explicitly compared a well-proportioned temple to a well-proportioned human body — the idea behind Leonardo's later drawing of the *Vitruvian Man* (c. 1490).
-3. **Perfection through refinement.** Greek builders believed that a building should look right, not merely be geometrically regular. So they bent "straight" lines and tilted "vertical" columns by tiny amounts — the famous **optical refinements**. See [[classical-refinements]].
+3. **Perfection through refinement.** Greek builders believed that a building should look right, not merely be geometrically regular. So they bent "straight" lines and tilted "vertical" columns by tiny amounts — the famous **optical refinements**. See [[optical-refinements]].
 
 ## How it works
 
@@ -40,7 +40,7 @@ Many details are fossils of timber construction. The Doric **triglyphs** — ver
 
 ### The Roman revolution in space
 
-The Romans kept the orders but increasingly used them as **decoration applied to walls** of brick and concrete. On the Colosseum the three storeys of arches are framed by engaged columns — Tuscan-Doric at the bottom, Ionic in the middle, Corinthian above — a stacking sequence (**superimposition**) that Renaissance architects copied endlessly. The real structure, though, was the arch and the vault. Arches made of wedge-shaped **voussoirs** locked by a central **keystone** turn downward loads into sideways thrusts carried to the ground. Extend an arch and you get a **barrel vault**; cross two barrel vaults and you get a **groin vault**; rotate an arch around its centre and you get a **dome**. See [[classical-roman-vault]].
+The Romans kept the orders but increasingly used them as **decoration applied to walls** of brick and concrete. On the Colosseum the three storeys of arches are framed by engaged columns — Tuscan-Doric at the bottom, Ionic in the middle, Corinthian above — a stacking sequence (**superimposition**) that Renaissance architects copied endlessly. The real structure, though, was the arch and the vault. Arches made of wedge-shaped **voussoirs** locked by a central **keystone** turn downward loads into sideways thrusts carried to the ground. Extend an arch and you get a **barrel vault**; cross two barrel vaults and you get a **groin vault**; rotate an arch around its centre and you get a **dome**. See [[arches-and-vaults]].
 
 ## Key examples
 

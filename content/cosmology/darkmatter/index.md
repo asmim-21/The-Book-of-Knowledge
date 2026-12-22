@@ -73,4 +73,4 @@ Today the dark sector shapes huge international projects: underground detectors 
 - [[newton]] — Rotation-curve anomalies are measured against Newtonian expectations, and MOND proposes modifying Newton's law itself.
 - [[stdmodel]] — No particle in the Standard Model can be the cold dark matter, so its discovery would mean new physics.
 - [[philsci]] — Dark matter versus modified gravity is a live case of how scientists weigh unseen entities against changing a theory.
-- [[atomism-void]] — Dark energy suggests that empty space is not nothing but has energy of its own, reopening an ancient question about the void.
+- [[atoms-and-void]] — Dark energy suggests that empty space is not nothing but has energy of its own, reopening an ancient question about the void.

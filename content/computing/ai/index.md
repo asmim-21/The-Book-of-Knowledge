@@ -10,16 +10,16 @@ order: 5
 
 Dreams of artificial beings are ancient: the bronze giant **Talos** of Greek myth, the mechanical figures in Chinese texts such as the *Liezi*, al-Jazari's programmable automata (1206), the Jewish legend of the **golem** and the clockwork automata of eighteenth-century Europe. **Mary Shelley**'s *Frankenstein* (1818) and Karel Čapek's play *R.U.R.* (1920), which coined the word **robot** (from Czech *robota*, forced labour), framed the anxieties.
 
-The scientific field has clear origins. In 1943 **Warren McCulloch** and **Walter Pitts** modelled neurons as logic gates. In 1950 **Alan Turing** published "Computing Machinery and Intelligence", proposing the **imitation game** (see [[comp-ai-turingtest]]). In the summer of 1956, **John McCarthy**, **Marvin Minsky**, **Claude Shannon** and **Nathaniel Rochester** organised the **Dartmouth Summer Research Project on Artificial Intelligence**, where McCarthy's term "artificial intelligence" was adopted. Their proposal conjectured that every aspect of learning or intelligence could in principle be described so precisely that a machine could simulate it.
+The scientific field has clear origins. In 1943 **Warren McCulloch** and **Walter Pitts** modelled neurons as logic gates. In 1950 **Alan Turing** published "Computing Machinery and Intelligence", proposing the **imitation game** (see [[turing-test]]). In the summer of 1956, **John McCarthy**, **Marvin Minsky**, **Claude Shannon** and **Nathaniel Rochester** organised the **Dartmouth Summer Research Project on Artificial Intelligence**, where McCarthy's term "artificial intelligence" was adopted. Their proposal conjectured that every aspect of learning or intelligence could in principle be described so precisely that a machine could simulate it.
 
 ## The core idea and its two great traditions
 
 AI has always had two competing approaches.
 
-- **Symbolic AI** ("good old-fashioned AI", or **GOFAI**, as the philosopher John Haugeland called it in 1985) holds that intelligence is the manipulation of **symbols** by explicit rules. **Allen Newell**, **Herbert Simon** and **Cliff Shaw**'s **Logic Theorist** (1956) proved theorems from *Principia Mathematica*; their **General Problem Solver** (1957) searched for solutions by means–ends analysis. This tradition led to **expert systems** in the 1970s and 80s (see [[comp-ai-symbolic]]).
-- **Connectionism** holds that intelligence emerges from many simple units, like neurons, whose connections are **learned** from data. **Frank Rosenblatt**'s **perceptron** (1958) learned to classify simple patterns. After decades in the shadows, this approach returned as **deep learning** (see [[comp-ai-neural]]).
+- **Symbolic AI** ("good old-fashioned AI", or **GOFAI**, as the philosopher John Haugeland called it in 1985) holds that intelligence is the manipulation of **symbols** by explicit rules. **Allen Newell**, **Herbert Simon** and **Cliff Shaw**'s **Logic Theorist** (1956) proved theorems from *Principia Mathematica*; their **General Problem Solver** (1957) searched for solutions by means–ends analysis. This tradition led to **expert systems** in the 1970s and 80s (see [[symbolic-ai]]).
+- **Connectionism** holds that intelligence emerges from many simple units, like neurons, whose connections are **learned** from data. **Frank Rosenblatt**'s **perceptron** (1958) learned to classify simple patterns. After decades in the shadows, this approach returned as **deep learning** (see [[neural-networks]]).
 
-A third strand, **reinforcement learning**, studies agents that learn by trial, error and reward (see [[comp-ai-rl]]), and a fourth, **probabilistic AI**, pioneered by **Judea Pearl**'s **Bayesian networks** (1980s), handles uncertainty and causation.
+A third strand, **reinforcement learning**, studies agents that learn by trial, error and reward (see [[reinforcement-learning]]), and a fourth, **probabilistic AI**, pioneered by **Judea Pearl**'s **Bayesian networks** (1980s), handles uncertainty and causation.
 
 ## How machine learning works
 
@@ -70,5 +70,5 @@ AI is now embedded in search engines, phones, medicine, science, finance and war
 - [[myth]] — Golems, Talos and other artificial beings of myth anticipated the hopes and fears now attached to AI.
 - [[existentialism]] — Dreyfus's critique of AI drew on Heidegger's account of skilful, embodied being-in-the-world.
 - [[medicine]] — Machine learning now reads scans, flags disease risk and speeds drug discovery, raising new questions of evidence and trust.
-- [[comp-algo-graphs]] — Classic AI planning and game-playing programs search vast graphs of possible states.
+- [[graphs]] — Classic AI planning and game-playing programs search vast graphs of possible states.
 - [[machines]] — The deep-learning revolution was unlocked by GPUs originally built for video games.

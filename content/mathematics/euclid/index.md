@@ -26,14 +26,14 @@ The work has **thirteen books** and some 465 propositions:
 
 ## The core idea: the axiomatic method
 
-Book I begins with 23 **definitions** ("a point is that which has no part"), five **postulates** specific to geometry and five **common notions** true of any magnitudes ("things equal to the same thing are also equal to one another"). From these alone, every proposition is derived. Each proof cites earlier results, so the whole book forms a dependency tree rooted in a few starting assumptions (see [[math-euclid-axioms]]).
+Book I begins with 23 **definitions** ("a point is that which has no part"), five **postulates** specific to geometry and five **common notions** true of any magnitudes ("things equal to the same thing are also equal to one another"). From these alone, every proposition is derived. Each proof cites earlier results, so the whole book forms a dependency tree rooted in a few starting assumptions (see [[postulates]]).
 
 Several features make this new and powerful:
 
 - **Generality.** A proof about "a triangle" covers every triangle that could ever be drawn, not just the one in the diagram.
-- **Construction.** Euclid's existence proofs are constructions with an unmarked straightedge and compass; to show something exists is to show how to make it (see [[math-euclid-constructions]]).
-- **Economy.** Euclid delays using the fifth postulate, about parallels, until Proposition I.29, as though aware it was the least obvious of his assumptions — the seed of [[math-euclid-noneuclid|non-Euclidean geometry]].
-- **Reductio ad absurdum.** Many proofs assume the opposite of what is to be shown and derive a contradiction, as in the proof that there are infinitely many primes ([[math-euclid-primes]]).
+- **Construction.** Euclid's existence proofs are constructions with an unmarked straightedge and compass; to show something exists is to show how to make it (see [[ruler-and-compass-constructions]]).
+- **Economy.** Euclid delays using the fifth postulate, about parallels, until Proposition I.29, as though aware it was the least obvious of his assumptions — the seed of [[non-euclidean-geometry|non-Euclidean geometry]].
+- **Reductio ad absurdum.** Many proofs assume the opposite of what is to be shown and derive a contradiction, as in the proof that there are infinitely many primes ([[infinitude-of-primes]]).
 
 The method owes much to **Aristotle**, whose *Posterior Analytics* described a demonstrative science as one built from indemonstrable first principles. Euclid gave that ideal its most complete working example.
 
@@ -45,7 +45,7 @@ The *Elements* reached the medieval world through Arabic. **Al-Hajjaj ibn Yusuf*
 
 ## Geometry beyond Greece
 
-Euclid did not invent geometry. Babylonian scribes knew Pythagorean triples about 1,800 BCE; the Indian *Śulba Sūtras* gave rules for building fire altars that include the diagonal rule; and Chinese texts such as the *Zhoubi suanjing* and the *Nine Chapters on the Mathematical Art* contain the **gougu** theorem, later proved by dissection in **Liu Hui**'s commentary of 263 CE (see [[math-euclid-pythagoras]]). These traditions were often more computational and practical. What was distinctive about the Greek line was its obsession with proof from stated axioms, rather than rules justified by use.
+Euclid did not invent geometry. Babylonian scribes knew Pythagorean triples about 1,800 BCE; the Indian *Śulba Sūtras* gave rules for building fire altars that include the diagonal rule; and Chinese texts such as the *Zhoubi suanjing* and the *Nine Chapters on the Mathematical Art* contain the **gougu** theorem, later proved by dissection in **Liu Hui**'s commentary of 263 CE (see [[pythagorean-theorem-across-cultures]]). These traditions were often more computational and practical. What was distinctive about the Greek line was its obsession with proof from stated axioms, rather than rules justified by use.
 
 ## Key terms
 
@@ -76,9 +76,9 @@ Today Euclidean geometry is the default geometry of engineering drawings, comput
 - [[perspective]] — Alberti built Renaissance perspective on Euclid's geometry of vision.
 - [[relativity]] — Non-Euclidean geometry, once a curiosity, became the shape of spacetime in general relativity.
 - [[goldenratio]] — Euclid defined the golden ratio as the 'extreme and mean ratio'.
-- [[rationalism-spinoza]] — Spinoza set out his *Ethics* in Euclid's format of definitions, axioms and propositions.
+- [[spinoza-god-or-nature]] — Spinoza set out his *Ethics* in Euclid's format of definitions, axioms and propositions.
 - [[newton]] — Newton modelled the *Principia* on Euclid and proved many results with classical geometry rather than calculus.
 - [[islamicgolden]] — Baghdad's translators preserved the *Elements*, and Islamic mathematicians probed its parallel postulate.
-- [[aristotle-syllogism]] — Aristotle's theory of demonstration from first principles is the logical ideal Euclid's axiomatic method realised.
+- [[syllogism]] — Aristotle's theory of demonstration from first principles is the logical ideal Euclid's axiomatic method realised.
 - [[logicmath]] — Hilbert's rigorous re-axiomatisation of geometry fed the push to formalise all mathematics in symbolic logic.
 - [[algebra]] — Euclid's Book II "geometric algebra" was the language Islamic algebraists such as Khayyam used to prove their solutions.

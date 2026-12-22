@@ -62,6 +62,6 @@ Tarot is arguably the most popular esoteric practice in the contemporary West. T
 - [[renaissance]] — The tarot trumps were born in the courtly culture of fifteenth-century Milan and Ferrara.
 - [[jung]] — Many modern readers interpret the Major Arcana as Jungian archetypes, from the Fool to the Shadow-like Devil.
 - [[surrealism]] — Fascinated by chance and the occult, the Surrealists designed their own card deck in Marseille in 1941, and Breton named his book *Arcane 17* after the Star trump.
-- [[occult-goldendawn]] — Golden Dawn correspondences between tarot, Kabbalah and astrology are the basis of most modern decks.
+- [[hermetic-order-golden-dawn]] — Golden Dawn correspondences between tarot, Kabbalah and astrology are the basis of most modern decks.
 - [[probability]] — Card-game mathematics and the chance of each draw underlie both tarot games and readings.
 - [[hermeticism]] — Court de Gébelin's theory that the tarot was the Egyptian Book of Thoth tied the cards to Hermes Trismegistus.
