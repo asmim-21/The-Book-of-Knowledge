@@ -72,14 +72,14 @@ Surrealism was also anti-colonial in an era when that was rare. In 1931 the grou
 
 Wartime exile carried Surrealism to New York: Breton, Ernst, Masson, Tanguy and Matta arrived around 1941, and their automatism fed directly into **Abstract Expressionism** — Jackson Pollock's drip paintings and Robert Motherwell's improvisations owe it a clear debt. Surrealist ideas run through Latin American **magic realism**, the films of David Lynch and Jan Švankmajer, music videos, and the endless use of the word "surreal" for anything strange.
 
-Its deeper legacy is the idea that art can be a tool of psychological investigation — that making images without censorship reveals something about the mind. That idea passes straight into the practice of art as healing (see [[arttherapy]]), into the appreciation of the art of psychiatric patients (see [[prinzhorn]]), and into contemporary debates about creativity, chance and even AI image-making, which often produces exactly the kind of uncanny juxtapositions Breton prized.
+Its deeper legacy is the idea that art can be a tool of psychological investigation — that making images without censorship reveals something about the mind. That idea passes straight into the practice of art as healing (see [[art-therapy]]), into the appreciation of the art of psychiatric patients (see [[prinzhorn]]), and into contemporary debates about creativity, chance and even AI image-making, which often produces exactly the kind of uncanny juxtapositions Breton prized.
 
 ## Threads
 
 - [[neuroscience]] — Neuroscience of dreaming and REM sleep now studies the states surrealists tried to harvest for art.
 - [[marxism]] — Surrealists saw themselves as revolutionaries and spent years in an uneasy alliance with communism.
-- [[myth]] — Surrealists mined myth and fairy tale as the collective dream-language of humanity.
-- [[postcolonial]] — Through Aimé and Suzanne Césaire, surrealism fed Négritude and early anti-colonial thought.
-- [[arttherapy]] — Both treat spontaneous image-making as a window onto the unconscious.
+- [[heros-journey]] — Surrealists mined myth and fairy tale as the collective dream-language of humanity.
+- [[postcolonial-anthropology]] — Through Aimé and Suzanne Césaire, surrealism fed Négritude and early anti-colonial thought.
+- [[art-therapy]] — Both treat spontaneous image-making as a window onto the unconscious.
 - [[prinzhorn]] — Surrealists prized the art of psychiatric patients in Prinzhorn's collection as pure automatism.
-- [[llm]] — Generative AI's uncanny mash-ups revive surrealist questions about chance, authorship and the machine unconscious.
+- [[large-language-models]] — Generative AI's uncanny mash-ups revive surrealist questions about chance, authorship and the machine unconscious.

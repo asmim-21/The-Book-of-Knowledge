@@ -22,6 +22,6 @@ The most consequential examples are medical and agricultural. Bacteria exposed t
 
 ## Threads
 
-- [[germtheory]] — Antibiotic resistance is natural selection among the very microbes that germ theory identified.
-- [[industrial]] — Coal smoke from Britain's factories turned the peppered moth into an accidental experiment.
+- [[germ-theory]] — Antibiotic resistance is natural selection among the very microbes that germ theory identified.
+- [[industrial-revolution]] — Coal smoke from Britain's factories turned the peppered moth into an accidental experiment.
 - [[barbara-mcclintock]] — The dark moth's colour comes from a transposable element, the kind of "jumping gene" McClintock discovered.

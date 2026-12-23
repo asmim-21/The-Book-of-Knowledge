@@ -23,6 +23,6 @@ A **foam** disperses gas in a liquid or solid. Whisked egg white traps air bubbl
 
 ## Threads
 
-- [[bonding]] — Hydrogen bonding and polarity explain why oil and water separate and emulsifiers bridge them.
+- [[chemical-bonding]] — Hydrogen bonding and polarity explain why oil and water separate and emulsifiers bridge them.
 - [[mother-sauces]] — Hollandaise and mayonnaise are classic emulsion sauces of French cuisine.
 - [[physics]] — Surface tension and colloid physics describe how droplets and bubbles stay stable.

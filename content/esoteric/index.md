@@ -13,11 +13,11 @@ This subject studies those traditions in their own terms: their texts, symbols, 
 
 Scholars usually distinguish several overlapping areas:
 
-- **Western esotericism** — the family of currents that runs from the Hellenistic *Hermetica* through Renaissance Neoplatonism, Christian Kabbalah, Rosicrucianism, Freemasonry's mystical wing, Swedenborg, mesmerism, spiritualism, Theosophy, the Golden Dawn and modern Paganism. See [[hermeticism]] and [[occult]].
+- **Western esotericism** — the family of currents that runs from the Hellenistic *Hermetica* through Renaissance Neoplatonism, Christian Kabbalah, Rosicrucianism, Freemasonry's mystical wing, Swedenborg, mesmerism, spiritualism, Theosophy, the Golden Dawn and modern Paganism. See [[hermeticism]] and [[occult-revival]].
 - **Astral sciences** — astrology in its Babylonian, Hellenistic, Islamic, Indian and modern forms, historically inseparable from astronomy and medicine. See [[astrology]] and [[jyotish]].
 - **Jewish and Islamic esoteric traditions** — Kabbalah, the science of letters (*ʿilm al-ḥurūf*), astral magic and dream interpretation. See [[kabbalah]] and [[islamic-esotericism]].
 - **Asian esoteric systems** — Chinese correlative cosmology and divination (oracle bones, the *Yijing*, the five phases, *fengshui*), and the Hindu, Buddhist and Jain tantric traditions with their mantras, yantras and subtle body. See [[chinese-divination]] and [[tantra]].
-- **African and diaspora divination** — Ifá among the Yoruba, sand-cutting geomancy across the Sahel and Indian Ocean, Southern African divining bones, and the Orisha and lwa traditions of the Americas. See [[african]].
+- **African and diaspora divination** — Ifá among the Yoruba, sand-cutting geomancy across the Sahel and Indian Ocean, Southern African divining bones, and the Orisha and lwa traditions of the Americas. See [[african-divination]].
 - **Cartomancy** — tarot and other card systems, which began as games in Renaissance Italy and became one of the most popular divinatory tools in the world. See [[tarot]].
 
 ## Key concepts
@@ -55,6 +55,6 @@ Esoteric and divinatory traditions are woven through the rest of this book. Astr
 
 - [[mysticism]] — Esoteric traditions supply the techniques and symbol systems through which many mystics pursued direct experience of the divine.
 - [[alchemy]] — Alchemy is the bridge between esotericism and chemistry, a laboratory art and a spiritual discipline at once.
-- [[weber]] — Weber's "disenchantment of the world" describes the modern retreat of magic that esoteric revivals push back against.
+- [[protestant-ethic]] — Weber's "disenchantment of the world" describes the modern retreat of magic that esoteric revivals push back against.
 - [[ritual]] — Anthropologists study divination as ritual action that turns uncertainty into decision.
-- [[philsci]] — Astrology became a test case for the demarcation between science and non-science.
+- [[philosophy-of-science]] — Astrology became a test case for the demarcation between science and non-science.

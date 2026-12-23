@@ -24,6 +24,6 @@ The Tablet compresses the whole Hermetic worldview — unity, correspondence, tr
 
 ## Threads
 
-- [[newton]] — Newton translated and commented on the Emerald Tablet among his extensive alchemical manuscripts.
-- [[islamicgolden]] — The Tablet survives first in Arabic, a product of the translation and alchemy of the early Abbasid world.
+- [[newtonian-mechanics]] — Newton translated and commented on the Emerald Tablet among his extensive alchemical manuscripts.
+- [[islamic-golden-age]] — The Tablet survives first in Arabic, a product of the translation and alchemy of the early Abbasid world.
 - [[spiritual-alchemy]] — Alchemists treated the Tablet as the master key to the Great Work.

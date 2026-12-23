@@ -72,8 +72,8 @@ Jyotiṣa drove Indian astronomy and mathematics for more than a thousand years,
 
 ## Threads
 
-- [[dharma]] — Jyotiṣa reads the birth chart as a map of karma ripening within a life of dharma.
+- [[dharma-and-karma]] — Jyotiṣa reads the birth chart as a map of karma ripening within a life of dharma.
 - [[zero]] — The mathematical astronomers who served jyotiṣa, such as Āryabhaṭa and Brahmagupta, also developed Indian numerals and zero.
 - [[mantra]] — Remedies for afflicted grahas include planetary mantras and yantras drawn from tantric ritual.
 - [[rites-of-passage]] — Naming, marriage and other rites of passage in South Asia are timed and matched by astrology.
-- [[islamicgolden]] — Sanskrit astronomical tables were translated in Abbasid Baghdad and shaped Islamic astronomy.
+- [[islamic-golden-age]] — Sanskrit astronomical tables were translated in Abbasid Baghdad and shaped Islamic astronomy.

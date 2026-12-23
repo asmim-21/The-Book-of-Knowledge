@@ -17,5 +17,5 @@ The idea remains a useful lens for later rebellions — the peacock revolution o
 ## Threads
 
 - [[psychoanalysis]] — Flügel built his theory of clothing on Freudian ideas of sublimation and competing drives.
-- [[weber]] — The renunciation of display parallels Weber's account of the Protestant ethic's suspicion of luxury.
+- [[protestant-ethic]] — The renunciation of display parallels Weber's account of the Protestant ethic's suspicion of luxury.
 - [[beau-brummell]] — Brummell's austere elegance is often cited as the first stage of the renunciation.

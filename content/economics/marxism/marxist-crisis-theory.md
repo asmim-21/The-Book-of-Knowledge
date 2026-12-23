@@ -28,5 +28,5 @@ Marxist economists such as Andrew Kliman and Michael Roberts have read the 2007�
 
 - [[marxism]] — Crisis theory is Marx's account of why capitalism cannot be stable.
 - [[say-law]] — Marx attacked Say's law as the denial that general gluts can happen.
-- [[ai]] — Debates about AI-driven unemployment revive Marx's idea of a reserve army created by machinery.
-- [[industrial]] — Marx drew his picture of booms, slumps and factory unemployment from industrial Britain.
+- [[artificial-intelligence]] — Debates about AI-driven unemployment revive Marx's idea of a reserve army created by machinery.
+- [[industrial-revolution]] — Marx drew his picture of booms, slumps and factory unemployment from industrial Britain.

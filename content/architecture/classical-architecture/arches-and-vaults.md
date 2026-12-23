@@ -32,4 +32,4 @@ Research by materials scientists, including a 2023 study led at MIT, suggests th
 
 - [[chemistry]] — The durability of Roman concrete depends on the reaction between lime and volcanic ash, still being studied by chemists.
 - [[history]] — Roman engineering of roads, aqueducts and baths was a foundation of imperial power and urban life.
-- [[newton]] — The thrusts that Roman builders handled by rule of thumb were only explained quantitatively after Newtonian mechanics.
+- [[newtonian-mechanics]] — The thrusts that Roman builders handled by rule of thumb were only explained quantitatively after Newtonian mechanics.

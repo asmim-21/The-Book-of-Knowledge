@@ -26,7 +26,7 @@ Tarab remains the ideal against which Arab singers are judged, from Fairuz and S
 
 ## Threads
 
-- [[rasa]] — Like rasa, tarab describes an aesthetic emotion shared between performer and connoisseur.
+- [[rasa-theory]] — Like rasa, tarab describes an aesthetic emotion shared between performer and connoisseur.
 - [[turner-liminality]] — Tarab concerts create a temporary state outside ordinary time in which a community is transformed.
 - [[mcluhan]] — Umm Kulthum's radio broadcasts show how a new medium turned a singer into a region-wide shared experience.
 - [[kindi-farabi-and-the-systematists]] — Medieval theorists already analysed music's power to move the soul that tarab names.

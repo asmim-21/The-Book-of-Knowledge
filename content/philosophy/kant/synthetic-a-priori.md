@@ -14,6 +14,6 @@ This claim has been heavily contested. The **logical positivists** argued all a 
 
 ## Threads
 
-- [[euclid]] — Kant's prime example of synthetic a priori knowledge was Euclidean geometry — later challenged by non-Euclidean geometry.
+- [[euclidean-geometry]] — Kant's prime example of synthetic a priori knowledge was Euclidean geometry — later challenged by non-Euclidean geometry.
 - [[relativity]] — General relativity showed physical space is not Euclidean, undercutting Kant's claim that Euclid describes the necessary form of experience.
-- [[philsci]] — Kuhn's paradigms and Carnap's linguistic frameworks are historical, relativised versions of Kant's built-in categories.
+- [[philosophy-of-science]] — Kuhn's paradigms and Carnap's linguistic frameworks are historical, relativised versions of Kant's built-in categories.

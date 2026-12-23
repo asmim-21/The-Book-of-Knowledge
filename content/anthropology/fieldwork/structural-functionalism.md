@@ -16,5 +16,5 @@ Critics argued functionalism couldn't explain change, ignored history and coloni
 ## Threads
 
 - [[functionalism]] — Radcliffe-Brown's structural-functionalism applied Durkheim's sociology to small-scale societies.
-- [[myth]] — Malinowski saw myth as a "charter" that justifies present institutions.
+- [[heros-journey]] — Malinowski saw myth as a "charter" that justifies present institutions.
 - [[placebo]] — Malinowski argued magic reduces anxiety where knowledge runs out — a psychological function like the placebo effect.

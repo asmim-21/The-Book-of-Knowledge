@@ -10,7 +10,7 @@ order: 1
 
 Eratosthenes reasoned from three assumptions: the Earth is a sphere; the Sun is so far away that its rays arrive parallel; and **Syene** (modern Aswan) lies due south of Alexandria. At Syene, he had heard, the noon Sun at the summer solstice shone straight down a well, so it stood directly overhead. At the same moment in Alexandria, a vertical rod (a *gnomon*) cast a shadow whose angle was about one-fiftieth of a full circle — roughly 7.2°.
 
-By the geometry of parallel lines cut by a transversal (proved in [[euclid|Euclid's]] *Elements*), the angle of the shadow equals the angle between the two cities measured at the Earth's centre. So the distance between them must be one-fiftieth of the circumference. Taking that distance as **5,000 stadia**, he obtained **250,000 stadia**, later adjusted to 252,000.
+By the geometry of parallel lines cut by a transversal (proved in [[euclidean-geometry|Euclid's]] *Elements*), the angle of the shadow equals the angle between the two cities measured at the Earth's centre. So the distance between them must be one-fiftieth of the circumference. Taking that distance as **5,000 stadia**, he obtained **250,000 stadia**, later adjusted to 252,000.
 
 ## How accurate was it?
 
@@ -22,5 +22,5 @@ Eratosthenes' figure was later replaced by a smaller one, attributed to Posidoni
 
 ## Threads
 
-- [[euclid]] — The measurement rests on Euclid's theorem that alternate angles on parallel lines are equal.
+- [[euclidean-geometry]] — The measurement rests on Euclid's theorem that alternate angles on parallel lines are equal.
 - [[mathematics]] — A classic demonstration of how simple geometry can measure what cannot be reached directly.

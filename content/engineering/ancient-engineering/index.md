@@ -68,13 +68,13 @@ A tradition running from Ktesibios through Hero, the Banu Musa and al-Jazari bui
 
 ## Legacy and why it matters now
 
-Ancient engineering is not merely a museum piece. The Pont du Gard still stands, the Pantheon's concrete dome is still the largest unreinforced one in the world, Dujiangyan still irrigates farmland, and qanats still supply villages in Iran and Oman. Materials scientists study Roman marine concrete for clues to more durable, lower-carbon cements. Hydrologists look at qanats and Budj Bim for models of water and food systems that sustained communities for millennia without exhausting them — the opposite of much twentieth-century infrastructure. And the ancient method itself — careful observation, conservative rules, learning from failure — remains at the heart of the profession, as later ideas on [[design]] and [[failure]] show.
+Ancient engineering is not merely a museum piece. The Pont du Gard still stands, the Pantheon's concrete dome is still the largest unreinforced one in the world, Dujiangyan still irrigates farmland, and qanats still supply villages in Iran and Oman. Materials scientists study Roman marine concrete for clues to more durable, lower-carbon cements. Hydrologists look at qanats and Budj Bim for models of water and food systems that sustained communities for millennia without exhausting them — the opposite of much twentieth-century infrastructure. And the ancient method itself — careful observation, conservative rules, learning from failure — remains at the heart of the profession, as later ideas on [[design-engineering]] and [[engineering-failure]] show.
 
 ## Threads
 
 - [[neolithic-revolution]] — Farming settlements created the first irrigation canals, granaries and fortified walls: engineering grew out of the Neolithic revolution.
-- [[islamicgolden]] — The Banu Musa and al-Jazari carried Hellenistic mechanics forward and added new mechanisms in Baghdad and the Artuqid courts.
-- [[euclid]] — Greek geometry gave builders and surveyors such as Eupalinos the tools to set out tunnels, levels and right angles.
+- [[islamic-golden-age]] — The Banu Musa and al-Jazari carried Hellenistic mechanics forward and added new mechanisms in Baghdad and the Artuqid courts.
+- [[euclidean-geometry]] — Greek geometry gave builders and surveyors such as Eupalinos the tools to set out tunnels, levels and right angles.
 - [[decolonising-methodologies]] — The World Heritage listing of Budj Bim recognised Aboriginal engineering that colonial accounts had long denied.
 - [[history]] — The great works of irrigation, roads and walls are inseparable from the rise of states, empires and taxation.
-- [[commons]] — Shared canals, qanats and weirs were governed by community rules for allocating water, classic examples of managed commons.
+- [[tragedy-of-the-commons]] — Shared canals, qanats and weirs were governed by community rules for allocating water, classic examples of managed commons.

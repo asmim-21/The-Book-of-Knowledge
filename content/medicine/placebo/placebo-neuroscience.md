@@ -29,4 +29,4 @@ A recent framework treats the brain as a **prediction machine** that combines in
 ## Threads
 
 - [[neuroscience]] — Placebo research is a major field of cognitive and affective neuroscience.
-- [[cognitive]] — Predictive-processing accounts of placebo treat perception as the brain's inference from expectations and evidence, a core idea of cognitive science.
+- [[cognitive-psychology]] — Predictive-processing accounts of placebo treat perception as the brain's inference from expectations and evidence, a core idea of cognitive science.

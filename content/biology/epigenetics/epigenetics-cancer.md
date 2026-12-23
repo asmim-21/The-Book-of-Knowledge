@@ -25,5 +25,5 @@ What the clocks actually measure is uncertain. They might track a cause of agein
 ## Threads
 
 - [[probability]] — An epigenetic clock is a statistical prediction, reliable for groups and uncertain for any one person.
-- [[ebm]] — Commercial "biological age" tests show the gap between a useful research measure and a proven clinical one.
+- [[evidence-based-medicine]] — Commercial "biological age" tests show the gap between a useful research measure and a proven clinical one.
 - [[cell-division]] — Silenced suppressor genes remove the brakes from the cell cycle.

@@ -24,7 +24,7 @@ The CAPM performs poorly in tests; Fama and Kenneth French (1992–93) added siz
 
 ## Threads
 
-- [[atomictheory]] — Bachelier's random walk anticipated the mathematics Einstein used for Brownian motion, evidence for atoms.
-- [[biases]] — Overconfidence, herding and loss aversion are the behavioural objections to efficient markets.
-- [[chaos]] — Mandelbrot's fractal, fat-tailed view of prices grew from the same mathematics as chaos theory.
+- [[atomic-theory]] — Bachelier's random walk anticipated the mathematics Einstein used for Brownian motion, evidence for atoms.
+- [[cognitive-biases]] — Overconfidence, herding and loss aversion are the behavioural objections to efficient markets.
+- [[chaos-theory]] — Mandelbrot's fractal, fat-tailed view of prices grew from the same mathematics as chaos theory.
 - [[time-value-of-money]] — The CAPM supplies the risk-adjusted discount rate that NPV calculations need.

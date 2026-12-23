@@ -78,8 +78,8 @@ The Enlightenment gave the modern world its vocabulary of **human rights**, **co
 ## Threads
 
 - [[liberalism]] — Locke, Montesquieu and Smith laid the foundations of liberal political thought.
-- [[humanrights]] — The Rights of Man of 1789 is the direct ancestor of modern human rights.
-- [[socialcontract]] — Locke and Rousseau's social contracts grounded government in consent.
-- [[feminism]] — Wollstonecraft and de Gouges applied Enlightenment principles to the rights of women.
-- [[utilitarian]] — Bentham's greatest-happiness principle was a late Enlightenment science of morals.
-- [[scirev]] — The Enlightenment set out to extend the methods of the Scientific Revolution to society.
+- [[human-rights]] — The Rights of Man of 1789 is the direct ancestor of modern human rights.
+- [[social-contract]] — Locke and Rousseau's social contracts grounded government in consent.
+- [[feminist-theory]] — Wollstonecraft and de Gouges applied Enlightenment principles to the rights of women.
+- [[utilitarianism]] — Bentham's greatest-happiness principle was a late Enlightenment science of morals.
+- [[scientific-revolution]] — The Enlightenment set out to extend the methods of the Scientific Revolution to society.

@@ -60,9 +60,9 @@ Software runs banks, power grids, hospitals, cars and governments, and the ventu
 
 ## Threads
 
-- [[chomsky]] — Programming-language syntax is specified using formal grammars from the Chomsky hierarchy.
-- [[logicmath]] — Programs are formal logical objects, and type systems correspond to systems of logic.
+- [[universal-grammar]] — Programming-language syntax is specified using formal grammars from the Chomsky hierarchy.
+- [[symbolic-logic]] — Programs are formal logical objects, and type systems correspond to systems of logic.
 - [[language]] — Programming languages have grammars, idioms and dialects, raising the question of how far they are languages at all.
 - [[internet]] — The internet runs on open protocols and open-source software written by collaborating programmers.
-- [[weber]] — Large software projects face the classic problems of bureaucracy and the division of labour that Weber analysed.
-- [[llm]] — Language models now write a large share of new code, turning plain English into a kind of programming language.
+- [[protestant-ethic]] — Large software projects face the classic problems of bureaucracy and the division of labour that Weber analysed.
+- [[large-language-models]] — Language models now write a large share of new code, turning plain English into a kind of programming language.

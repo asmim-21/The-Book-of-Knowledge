@@ -25,5 +25,5 @@ The last naturally occurring case of the deadly *variola major* was a Bangladesh
 
 ## Threads
 
-- [[med-publichealth]] — Ring vaccination combined epidemiological surveillance with vaccines, a model for later outbreak responses such as Ebola.
-- [[chaos]] — Epidemic models show threshold behaviour, where small changes in vaccination rates can tip a population between outbreak and control.
+- [[public-health]] — Ring vaccination combined epidemiological surveillance with vaccines, a model for later outbreak responses such as Ebola.
+- [[chaos-theory]] — Epidemic models show threshold behaviour, where small changes in vaccination rates can tip a population between outbreak and control.

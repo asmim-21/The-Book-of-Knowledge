@@ -31,6 +31,6 @@ Two questions remain open. First, was this "calculus"? The Kerala school had ser
 ## Threads
 
 - [[heliocentrism]] — Nilakantha's model put five planets in orbit around the Sun, a century before Tycho proposed something similar.
-- [[calculus-priority-dispute]] — The Kerala results complicate the Newton–Leibniz quarrel: several "European" series were found first in India.
-- [[infinity]] — Kerala mathematicians reasoned confidently about sums with infinitely many terms long before Cantor.
-- [[newton]] — Newton rediscovered in the 1660s the sine, cosine and arctangent series that Mādhava's school had already found.
+- [[newton-leibniz-priority-dispute]] — The Kerala results complicate the Newton–Leibniz quarrel: several "European" series were found first in India.
+- [[set-theory]] — Kerala mathematicians reasoned confidently about sums with infinitely many terms long before Cantor.
+- [[newtonian-mechanics]] — Newton rediscovered in the 1660s the sine, cosine and arctangent series that Mādhava's school had already found.

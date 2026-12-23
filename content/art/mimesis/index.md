@@ -22,14 +22,14 @@ Mimesis treats a work of art as standing in a **relation of resemblance** to som
 
 ## How the theory developed
 
-- **Rome and the Renaissance.** Pliny the Elder's *Natural History* (77 CE) preserved the stories of Greek painters who fooled birds and each other — the founding myths of **illusionism**. In Renaissance Italy, **Leon Battista Alberti** (*De pictura*, 1435) told painters to treat the picture as a window, and **Leonardo da Vinci** advised them to take the mirror as their master. Linear perspective (see [[perspective]]) was mimesis made mathematical.
+- **Rome and the Renaissance.** Pliny the Elder's *Natural History* (77 CE) preserved the stories of Greek painters who fooled birds and each other — the founding myths of **illusionism**. In Renaissance Italy, **Leon Battista Alberti** (*De pictura*, 1435) told painters to treat the picture as a window, and **Leonardo da Vinci** advised them to take the mirror as their master. Linear perspective (see [[linear-perspective]]) was mimesis made mathematical.
 - **Imitating models.** Alongside imitating nature ran a second tradition, *imitatio*: imitating great authors and artists. Quintilian taught it in rhetoric; **Johann Joachim Winckelmann** (*Thoughts on the Imitation of Greek Works*, 1755) said the only way for moderns to become great was to imitate the ancients.
 - **The "imitative arts" system.** In 1746 **Charles Batteux**, in *Les Beaux-Arts réduits à un même principe*, grouped painting, sculpture, music, poetry and dance as the **fine arts** because all imitate "beautiful nature" — one of the founding moments of the modern idea of "Art" with a capital A.
 - **Realism and photography.** In the nineteenth century **Gustave Courbet** demanded that painting show only real, visible, contemporary things (see [[artistic-realism]]), just as photography arrived to do mechanically what painters had trained for centuries to do by hand (see [[photography]]).
 
 ## A non-Western contrast
 
-Other traditions valued likeness differently. In China, **Xie He**'s *Six Principles of Painting* (6th century CE) put **spirit resonance** (*qiyun shengdong*) first and "corresponding to the object in depicting its form" only third. The poet-painter **Su Shi** (1037–1101) said that judging a painting by its likeness is the view of a child, and the **literati** tradition that followed prized brushwork that revealed the painter's character over accurate description. In Indian aesthetics, [[rasa]] theory shifted attention from the likeness on stage to the emotion savoured by the audience. Islamic art, for largely religious reasons, often avoided depicting living figures in sacred settings and developed geometry and calligraphy instead (see [[islamic-geometric-pattern]]). These traditions show that "art copies the world" is one answer among several, not a universal definition.
+Other traditions valued likeness differently. In China, **Xie He**'s *Six Principles of Painting* (6th century CE) put **spirit resonance** (*qiyun shengdong*) first and "corresponding to the object in depicting its form" only third. The poet-painter **Su Shi** (1037–1101) said that judging a painting by its likeness is the view of a child, and the **literati** tradition that followed prized brushwork that revealed the painter's character over accurate description. In Indian aesthetics, [[rasa-theory]] theory shifted attention from the likeness on stage to the emotion savoured by the audience. Islamic art, for largely religious reasons, often avoided depicting living figures in sacred settings and developed geometry and calligraphy instead (see [[islamic-geometric-pattern]]). These traditions show that "art copies the world" is one answer among several, not a universal definition.
 
 ## Key examples
 
@@ -68,9 +68,9 @@ Today the questions mimesis raised have become urgent again. Photorealistic CGI,
 ## Threads
 
 - [[renaissance]] — Renaissance painters revived classical mimesis as the goal of art, inventing new tools to imitate nature exactly.
-- [[perspective]] — Linear perspective was the most powerful technique ever devised for mimetic illusion.
-- [[saussure]] — Saussure's arbitrary sign is the opposite of mimetic resemblance: words, unlike pictures, need not look like what they mean.
+- [[linear-perspective]] — Linear perspective was the most powerful technique ever devised for mimetic illusion.
+- [[structural-linguistics]] — Saussure's arbitrary sign is the opposite of mimetic resemblance: words, unlike pictures, need not look like what they mean.
 - [[deconstruction]] — Derrida and Baudrillard attacked the hierarchy of original over copy that mimesis takes for granted.
 - [[emergence-of-art]] — The first figurative cave paintings, such as those at Chauvet and Lascaux, are the earliest surviving acts of mimesis.
 - [[abstraction]] — Abstraction was the twentieth century's deliberate rejection of art as imitation.
-- [[ai]] — AI image generators create flawless likenesses of things that never existed, reviving Plato's worry about convincing copies.
+- [[artificial-intelligence]] — AI image generators create flawless likenesses of things that never existed, reviving Plato's worry about convincing copies.

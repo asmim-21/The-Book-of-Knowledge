@@ -26,4 +26,4 @@ The transfer of numerals is a clear case of knowledge moving across languages an
 
 - [[algorithms]] — The word "algorithm" comes from al-Khwarizmi's name on the Latin translation of his arithmetic.
 - [[economics]] — Fibonacci's arithmetic of interest, exchange and profit served the expanding commercial economy of medieval Italy.
-- [[goldenratio]] — Ratios of successive Fibonacci numbers approach the golden ratio.
+- [[golden-ratio]] — Ratios of successive Fibonacci numbers approach the golden ratio.

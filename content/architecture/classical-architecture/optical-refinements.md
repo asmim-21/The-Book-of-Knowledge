@@ -31,6 +31,6 @@ Entasis was copied by Renaissance and Neoclassical builders, and similar subtle 
 
 ## Threads
 
-- [[cognitive]] — The refinements anticipate later findings that perception is constructive and can be shaped by designers.
-- [[perspective]] — Both are techniques for controlling how a three-dimensional form appears to a viewer's eye.
-- [[goldenratio]] — The Parthenon's refinements show its designers worked with subtle measured adjustments, which complicates claims of a single governing ratio.
+- [[cognitive-psychology]] — The refinements anticipate later findings that perception is constructive and can be shaped by designers.
+- [[linear-perspective]] — Both are techniques for controlling how a three-dimensional form appears to a viewer's eye.
+- [[golden-ratio]] — The Parthenon's refinements show its designers worked with subtle measured adjustments, which complicates claims of a single governing ratio.

@@ -27,5 +27,5 @@ Enslaved people resisted constantly: through shipboard revolts, flight to **maro
 ## Threads
 
 - [[museums]] — Debates about reparations for slavery parallel calls to return colonial-era objects.
-- [[humanrights]] — The abolition movement was one of the first international human-rights campaigns.
+- [[human-rights]] — The abolition movement was one of the first international human-rights campaigns.
 - [[great-divergence]] — Eric Williams's thesis links plantation slavery to the profits behind British industrialisation.

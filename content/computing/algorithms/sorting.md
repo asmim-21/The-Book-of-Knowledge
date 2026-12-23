@@ -26,5 +26,5 @@ The same strategy powers the **fast Fourier transform**, which makes digital aud
 ## Threads
 
 - [[graphs]] — Graph algorithms such as Dijkstra's rely on efficient sorting structures like priority queues.
-- [[industrial]] — Hollerith's punched-card tabulators, ancestors of radix sort, were products of industrial-age data processing and founded IBM.
-- [[em]] — The fast Fourier transform, a divide-and-conquer algorithm, is how electronics analyse electromagnetic signals.
+- [[industrial-revolution]] — Hollerith's punched-card tabulators, ancestors of radix sort, were products of industrial-age data processing and founded IBM.
+- [[electromagnetism]] — The fast Fourier transform, a divide-and-conquer algorithm, is how electronics analyse electromagnetic signals.

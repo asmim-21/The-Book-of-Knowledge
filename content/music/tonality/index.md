@@ -66,7 +66,7 @@ Tonal music remains the default musical language of the modern world. Hollywood 
 - [[enlightenment]] — The Classical style's clarity, balance and public concert life grew with Enlightenment ideals and its public sphere.
 - [[sublime]] — Romantic composers from Beethoven to Wagner sought the overwhelming, boundless experience the aesthetics of the sublime described.
 - [[dialectic]] — Sonata form's statement, conflict and resolution has often been compared with the Hegelian dialectic.
-- [[perspective]] — Tonality's single tonic orders a piece much as linear perspective orders a picture round one vanishing point.
+- [[linear-perspective]] — Tonality's single tonic orders a piece much as linear perspective orders a picture round one vanishing point.
 - [[counterpoint-and-fugue]] — Tonal harmony grew out of polyphony as composers began to hear the chords formed by independent lines.
 - [[harmonic-series]] — Rameau and later theorists grounded the major triad in the overtone series.
-- [[feminism]] — Feminist musicology recovered women composers and read the gender politics of tonal forms.
+- [[feminist-theory]] — Feminist musicology recovered women composers and read the gender politics of tonal forms.

@@ -71,7 +71,7 @@ Critics asked how we can even say things in themselves exist if they are unknowa
 ## Threads
 
 - [[relativity]] — Kant called space and time forms of the mind; Einstein, who read Kant as a teen, showed they bend and depend on the observer.
-- [[cognitive]] — Kant's mind that actively structures experience foreshadows cognitive psychology's schemas and mental models.
-- [[humanrights]] — Kant's principle of inherent human dignity is a philosophical root of modern human rights.
+- [[cognitive-psychology]] — Kant's mind that actively structures experience foreshadows cognitive psychology's schemas and mental models.
+- [[human-rights]] — Kant's principle of inherent human dignity is a philosophical root of modern human rights.
 - [[sublime]] — Kant's Critique of Judgment gave the classic theory of beauty and the sublime.
 - [[enlightenment]] — Kant's essay 'What is Enlightenment?' defined the age: 'Dare to know!'

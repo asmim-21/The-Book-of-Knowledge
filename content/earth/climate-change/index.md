@@ -64,12 +64,12 @@ Climate change touches every chapter of this book: agriculture, health, migratio
 
 ## Threads
 
-- [[thermo]] — The greenhouse effect is radiative heat transfer and energy balance applied to a planet.
-- [[commons]] — The atmosphere is a global commons, and climate change its largest tragedy.
-- [[industrial]] — Coal-powered industrialisation began the rise in atmospheric CO₂.
+- [[thermodynamics]] — The greenhouse effect is radiative heat transfer and energy balance applied to a planet.
+- [[tragedy-of-the-commons]] — The atmosphere is a global commons, and climate change its largest tragedy.
+- [[industrial-revolution]] — Coal-powered industrialisation began the rise in atmospheric CO₂.
 - [[economics]] — Economists call climate change a vast externality, and debate carbon taxes and discount rates.
-- [[behavioralecon]] — Distant, diffuse risks are hard for human minds to weigh, which slows action.
-- [[humanrights]] — Climate justice frames warming as a question of rights for poorer nations and future generations.
+- [[behavioural-economics]] — Distant, diffuse risks are hard for human minds to weigh, which slows action.
+- [[human-rights]] — Climate justice frames warming as a question of rights for poorer nations and future generations.
 - [[biogeochemical-cycles]] — Today's warming is a disturbance of the carbon cycle.
 - [[planetary-boundaries]] — Climate change is one of the nine planetary boundaries.
 - [[environmental-justice]] — Those least responsible for emissions often suffer the worst climate harms.

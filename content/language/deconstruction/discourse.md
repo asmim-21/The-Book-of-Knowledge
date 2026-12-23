@@ -21,5 +21,5 @@ Critics such as Habermas and Nancy Fraser asked how Foucault could criticise pow
 ## Threads
 
 - [[humours]] — Foucault's *Birth of the Clinic* traced how modern medicine replaced older systems of seeing the body.
-- [[weber]] — Foucault's disciplinary society extends Weber's account of bureaucratic rationalisation.
+- [[protestant-ethic]] — Foucault's disciplinary society extends Weber's account of bureaucratic rationalisation.
 - [[said-orientalism]] — Said's *Orientalism* applied Foucault's discourse to Western knowledge of the East.

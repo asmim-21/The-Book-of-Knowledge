@@ -13,13 +13,13 @@ Engineering differs from science in its relationship to uncertainty. A scientist
 
 Modern engineering is usually divided into a handful of great families, each with many specialities:
 
-- **Civil and structural engineering** — buildings, bridges, dams, roads, tunnels, water supply and sewerage. See [[structures]].
-- **Mechanical engineering** — machines, engines, heat, motion, manufacturing and robotics. See [[steam]] and [[massprod]].
-- **Electrical and electronic engineering** — power generation and distribution, circuits, telecommunications, semiconductors and signal processing. See [[electrical]].
+- **Civil and structural engineering** — buildings, bridges, dams, roads, tunnels, water supply and sewerage. See [[structural-engineering]].
+- **Mechanical engineering** — machines, engines, heat, motion, manufacturing and robotics. See [[heat-engine]] and [[mass-production]].
+- **Electrical and electronic engineering** — power generation and distribution, circuits, telecommunications, semiconductors and signal processing. See [[electrical-engineering]].
 - **Chemical and process engineering** — scaling up chemistry into continuous industrial processes: refining, fertilisers, plastics, pharmaceuticals, food.
-- **Materials engineering** — understanding and designing metals, ceramics, polymers and composites. See [[materials]].
+- **Materials engineering** — understanding and designing metals, ceramics, polymers and composites. See [[materials-engineering]].
 - **Aerospace engineering** — aircraft, rockets and spacecraft, from the Wright brothers' 1903 *Flyer* to orbital launch vehicles.
-- **Control and systems engineering** — making complex systems behave, through feedback and through disciplined management of requirements and interfaces. See [[control]] and [[design]].
+- **Control and systems engineering** — making complex systems behave, through feedback and through disciplined management of requirements and interfaces. See [[control-and-feedback]] and [[design-engineering]].
 - Newer fields such as **biomedical**, **environmental**, **software** and **computer engineering**, which blend the classical branches with biology, ecology and computing.
 
 ## Key concepts
@@ -32,7 +32,7 @@ A few ideas recur across every branch:
 - **Models** — mathematical, physical (scale models, wind tunnels) and now computational (finite-element analysis, computational fluid dynamics) representations used to predict behaviour before building.
 - **Feedback** — measuring a system's output and using it to correct its input, the principle behind thermostats, autopilots and the governor on Watt's steam engine.
 - **Standards and tolerances** — agreed dimensions, materials and test methods that allow parts made by different people in different places to fit and work together.
-- **Failure modes** — the specific ways a design can fail (fracture, fatigue, buckling, corrosion, resonance, human error), which engineers try to anticipate. See [[failure]].
+- **Failure modes** — the specific ways a design can fail (fracture, fatigue, buckling, corrosion, resonance, human error), which engineers try to anticipate. See [[engineering-failure]].
 
 ## A short history across cultures
 
@@ -42,7 +42,7 @@ The Greeks combined geometry with mechanics: **Archimedes** (c. 287–212 BCE) a
 
 Renaissance engineers such as **Filippo Brunelleschi** (the dome of Florence Cathedral, 1420–1436) and **Leonardo da Vinci** joined art, mathematics and mechanics. **Galileo**'s *Two New Sciences* (1638) began the science of the strength of materials. The **Industrial Revolution** in eighteenth-century Britain — the steam engines of **Newcomen** and **Watt**, the iron of **Abraham Darby**, the bridges and railways of **Thomas Telford**, **George Stephenson** and **Isambard Kingdom Brunel** — made engineering the engine of economic change. Professional bodies followed: the Institution of Civil Engineers in London (1818), and technical schools such as the **École Polytechnique** in Paris (1794), which made engineering mathematical.
 
-The nineteenth and twentieth centuries brought electricity (**Faraday**, **Edison**, **Tesla**, **Westinghouse**), steel (**Bessemer**), the internal combustion engine (**Otto**, **Benz**, **Diesel**), mass production (**Ford**), flight, radio, the transistor (Bell Labs, 1947), spaceflight and the computer. In the twenty-first century, the field's great challenges are decarbonising energy, adapting infrastructure to a changing climate, and engineering at the scale of atoms and genes. See [[sustainable]].
+The nineteenth and twentieth centuries brought electricity (**Faraday**, **Edison**, **Tesla**, **Westinghouse**), steel (**Bessemer**), the internal combustion engine (**Otto**, **Benz**, **Diesel**), mass production (**Ford**), flight, radio, the transistor (Bell Labs, 1947), spaceflight and the computer. In the twenty-first century, the field's great challenges are decarbonising energy, adapting infrastructure to a changing climate, and engineering at the scale of atoms and genes. See [[sustainable-engineering]].
 
 ## Methods
 
@@ -59,14 +59,14 @@ Engineering knowledge is built from several complementary methods:
 
 Engineering shapes almost every moment of modern life: the water from the tap, the electricity in the wall, the phone in the pocket, the vaccine in the fridge. It is also where knowledge meets responsibility. Engineers decide how safe is safe enough, who bears the risk, and what the environmental cost will be, which is why professional codes of ethics place public welfare first. In the National Academy of Engineering's list of the twentieth century's greatest engineering achievements, electrification came first, ahead of the automobile, the aeroplane and clean water supply.
 
-Engineering is deeply connected to the rest of this book. It applies [[physics]], [[chemistry]] and [[mathematics]]; it gave birth to [[thermo|thermodynamics]] and to [[cybernetics]]; it drove the [[industrial|Industrial Revolution]] and the economic dynamism Schumpeter called [[creativedestruction|creative destruction]]; it overlaps with [[computing]] in everything from chips to software; and it raises the ethical questions explored in [[aiethics]] and [[utilitarian|utilitarianism]]. To understand how the modern world was built — and how it might be rebuilt — one has to understand how engineers think.
+Engineering is deeply connected to the rest of this book. It applies [[physics]], [[chemistry]] and [[mathematics]]; it gave birth to [[thermodynamics|thermodynamics]] and to [[cybernetics]]; it drove the [[industrial-revolution|Industrial Revolution]] and the economic dynamism Schumpeter called [[creative-destruction|creative destruction]]; it overlaps with [[computing]] in everything from chips to software; and it raises the ethical questions explored in [[ai-ethics]] and [[utilitarianism|utilitarianism]]. To understand how the modern world was built — and how it might be rebuilt — one has to understand how engineers think.
 
 ## Threads
 
 - [[physics]] — Engineering applies physics to build things, and in turn poses problems (heat engines, electrical machines) that have driven physics forward.
 - [[mathematics]] — Calculus, geometry, statistics and differential equations are the engineer's everyday language for predicting how designs behave.
-- [[industrial]] — The Industrial Revolution was an engineering revolution: steam, iron, machine tools and railways transformed society.
+- [[industrial-revolution]] — The Industrial Revolution was an engineering revolution: steam, iron, machine tools and railways transformed society.
 - [[computing]] — Computer and software engineering grew out of electrical engineering, and computation now underlies nearly all engineering design.
 - [[economics]] — Engineering choices are always economic choices about cost, efficiency and productivity, and new technologies reshape whole economies.
-- [[scirev]] — The Scientific Revolution's mathematical mechanics, from Galileo onwards, gave engineering its theoretical foundations.
+- [[scientific-revolution]] — The Scientific Revolution's mathematical mechanics, from Galileo onwards, gave engineering its theoretical foundations.
 - [[neolithic-revolution]] — The first farmers were also the first engineers of irrigation, storage and monumental building.

@@ -70,7 +70,7 @@ The rhythmic grammar of Africa — syncopation, groove, interlocking parts, the 
 
 - [[transatlantic-slave-trade]] — The transatlantic slave trade forcibly carried African musical practices to the Americas, where they became the root of new musics.
 - [[orality]] — Griot epics and drum language show how oral cultures store history and law in performance rather than writing.
-- [[postcolonial]] — Agawu's critique of "African rhythm" is part of the postcolonial challenge to how Europe represented Africa.
+- [[postcolonial-anthropology]] — Agawu's critique of "African rhythm" is part of the postcolonial challenge to how Europe represented Africa.
 - [[fieldwork]] — Jones, Nketia, Arom and others built their understanding of African music through long participant fieldwork.
 - [[ritual]] — Much African music exists to accompany rituals, from initiations to ancestor ceremonies, rather than as concert entertainment.
 - [[musical-modernism]] — Western modernists from Ligeti to Reich studied African polyrhythm to escape the regular bar line.

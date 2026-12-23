@@ -60,7 +60,7 @@ Correlative cosmology shaped Chinese medicine, which still diagnoses through yin
 
 - [[taoism]] — The Yijing's vision of change through yin and yang is shared with the Daodejing and became central to Daoist thought.
 - [[leibniz-monads]] — Leibniz saw his binary arithmetic mirrored in Shao Yong's arrangement of the 64 hexagrams.
-- [[quantum]] — Bohr's adoption of the yin–yang symbol for complementarity drew on Chinese correlative cosmology.
+- [[quantum-mechanics]] — Bohr's adoption of the yin–yang symbol for complementarity drew on Chinese correlative cosmology.
 - [[jung]] — Jung's foreword to the Wilhelm–Baynes I Ching used it to illustrate synchronicity.
 - [[binary-oppositions]] — Yin–yang classification is a classic example of thinking in paired oppositions.
 - [[jyotish]] — Both Chinese and Indian astral sciences organise time into cycles that shape fate and the timing of rituals.

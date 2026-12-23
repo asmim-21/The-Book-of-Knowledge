@@ -20,7 +20,7 @@ In 1993 **Frances Rauscher**, Gordon Shaw and Katherine Ky reported in *Nature* 
 
 ## Threads
 
-- [[arttherapy]] — Music therapy and art therapy grew up together as creative arts therapies.
+- [[art-therapy]] — Music therapy and art therapy grew up together as creative arts therapies.
 - [[placebo]] — Some benefits of therapeutic music may work through expectation and meaning, like placebo responses.
 - [[neuroplasticity]] — Music-based rehabilitation exploits the brain's capacity to rewire after injury.
 - [[randomised-controlled-trial]] — Music therapy has had to prove itself through randomised controlled trials.

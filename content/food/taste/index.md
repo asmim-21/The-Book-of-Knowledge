@@ -83,4 +83,4 @@ The science of taste matters for **health** (salt and sugar reduction, nutrition
 - [[empiricism]] — Flavour shows that perception is built from sensations, as the empiricists argued, but also shaped by expectation.
 - [[evolution]] — Basic tastes likely evolved as sensors for energy, protein, salt and poison.
 - [[genetics]] — Variation in taste receptor genes means people literally taste the world differently.
-- [[rasa]] — Indian aesthetics took its word for aesthetic "flavour" from the culinary sense of rasa as taste.
+- [[rasa-theory]] — Indian aesthetics took its word for aesthetic "flavour" from the culinary sense of rasa as taste.

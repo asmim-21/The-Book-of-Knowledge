@@ -25,5 +25,5 @@ The Zohar shaped the Safed kabbalists, Hasidism and Sephardi and Mizraḥi litur
 ## Threads
 
 - [[lurianic-kabbalah]] — Luria built his new system as a commentary on the Zohar, especially the Idrot.
-- [[myth]] — Scholem read the Zohar as a revival of mythic thinking within rabbinic Judaism.
+- [[heros-journey]] — Scholem read the Zohar as a revival of mythic thinking within rabbinic Judaism.
 - [[religion]] — The Zohar became a canonical, devotional text in its own right, read aloud as a sacred act.

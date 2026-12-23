@@ -59,5 +59,5 @@ Tuning theory is the first place humans discovered that a sensory experience obe
 - [[seven-liberal-arts]] — Harmonics was one of the four mathematical arts of the quadrivium for over a thousand years.
 - [[kepler-laws]] — Kepler searched for musical ratios in planetary motion, finding his third law along the way.
 - [[resonance]] — Vibrating strings and resonating bridges obey the same physics of natural frequencies.
-- [[goldenratio]] — Both stories show the ancient conviction that beauty is built from proportion.
+- [[golden-ratio]] — Both stories show the ancient conviction that beauty is built from proportion.
 - [[chinese-cosmology]] — Chinese pitch-pipes were tied to calendars, measures and the cosmic order of the state.

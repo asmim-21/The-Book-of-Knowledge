@@ -23,5 +23,5 @@ Alan Guth, inflation's originator, came to accept that most models are eternal. 
 ## Threads
 
 - [[cosmic-inflation]] — Eternal inflation is the most dramatic consequence of the inflation theory that solves the horizon and flatness problems.
-- [[infinity]] — An endlessly expanding sea of bubbles produces infinitely many universes, with all the paradoxes of actual infinities.
+- [[set-theory]] — An endlessly expanding sea of bubbles produces infinitely many universes, with all the paradoxes of actual infinities.
 - [[probability]] — Comparing infinite numbers of bubbles is the root of the measure problem.

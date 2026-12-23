@@ -64,9 +64,9 @@ Pragmatics underpins much of modern linguistics, philosophy, law and communicati
 
 ## Threads
 
-- [[symbolic]] — Goffman's study of interaction as performance shaped theories of face and politeness.
-- [[gametheory]] — David Lewis used game theory to explain how conventions of meaning arise as solutions to coordination problems.
+- [[symbolic-interactionism]] — Goffman's study of interaction as performance shaped theories of face and politeness.
+- [[game-theory]] — David Lewis used game theory to explain how conventions of meaning arise as solutions to coordination problems.
 - [[ritual]] — Rituals rely on performative utterances that change social status by being said.
-- [[logicmath]] — Pragmatics grew in reaction to Frege and Russell's logical analysis of meaning as truth and reference.
-- [[llm]] — Whether language models grasp implicature and indirect requests is a test of machine understanding.
-- [[feminism]] — Butler's theory of gender as performative drew on Austin's speech acts.
+- [[symbolic-logic]] — Pragmatics grew in reaction to Frege and Russell's logical analysis of meaning as truth and reference.
+- [[large-language-models]] — Whether language models grasp implicature and indirect requests is a test of machine understanding.
+- [[feminist-theory]] — Butler's theory of gender as performative drew on Austin's speech acts.

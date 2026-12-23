@@ -26,4 +26,4 @@ Critics ask why mathematics should be physically real, and how one could ever co
 - [[mathematics]] — The mathematical universe hypothesis treats mathematical existence and physical existence as the same thing.
 - [[plato]] — Tegmark's Level IV is a radical modern form of Platonism about mathematical objects.
 - [[leibniz-monads]] — Lewis's possible worlds descend from Leibniz's idea that God surveyed every possible world before creating one.
-- [[godel]] — Incompleteness led Tegmark to limit Level IV to computable structures.
+- [[godel-incompleteness]] — Incompleteness led Tegmark to limit Level IV to computable structures.

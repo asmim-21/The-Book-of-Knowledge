@@ -81,8 +81,8 @@ Epigenetics has also reshaped an old argument. The question of nature *or* nurtu
 
 ## Threads
 
-- [[attachment]] — Animal studies show early maternal care can change gene expression for life.
+- [[attachment-theory]] — Animal studies show early maternal care can change gene expression for life.
 - [[ionic-and-metallic-bonding]] — DNA clings to histones because opposite charges attract, and adding acetyl groups loosens the grip.
 - [[cultural-capital]] — Biological and social inheritance raise parallel questions about how advantage and hardship pass between generations.
 - [[compilers]] — The same source code gives different programs depending on how it is built and configured, much as one genome gives many cell types.
-- [[biol-development]] — Epigenetic marks are how developing cells remember what they have become.
+- [[developmental-biology]] — Epigenetic marks are how developing cells remember what they have become.

@@ -29,6 +29,6 @@ In vertebrates many axons are wrapped in **myelin**, a fatty insulation with reg
 
 ## Threads
 
-- [[electrical]] — Galvani's twitching frog legs led Volta to the battery, so the study of nerves helped begin electrical engineering.
+- [[electrical-engineering]] — Galvani's twitching frog legs led Volta to the battery, so the study of nerves helped begin electrical engineering.
 - [[neural-networks]] — The all-or-nothing pulse suggested the on-off artificial neuron of McCulloch and Pitts.
 - [[electrochemistry]] — The voltage of a resting nerve is set by the same laws that govern a battery.

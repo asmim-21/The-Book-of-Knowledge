@@ -8,7 +8,7 @@ order: 4
 
 ## Who and when
 
-Many cultures hold that life arose from earth, water or breath ([[creation]]). For a long time people also thought that simple life arises all the time. **[[aristotle|Aristotle]]** taught that some animals form from mud or decay, and this belief in **spontaneous generation** lasted for two thousand years.
+Many cultures hold that life arose from earth, water or breath ([[creation-stories]]). For a long time people also thought that simple life arises all the time. **[[aristotle|Aristotle]]** taught that some animals form from mud or decay, and this belief in **spontaneous generation** lasted for two thousand years.
 
 It fell slowly. In 1668 **Francesco Redi** showed that maggots appear on meat only if flies can reach it. Microbes seemed harder to rule out until **Louis Pasteur's** experiments around 1860. He boiled broth in flasks with long curved necks, which admitted air but trapped dust. The broth stayed clear until the neck was broken.
 
@@ -85,8 +85,8 @@ The question also guides the search for life beyond Earth. Missions to Mars, to 
 
 ## Threads
 
-- [[bonding]] — The Miller–Urey experiment made amino acids from simple chemicals and sparks.
-- [[creation]] — Creation stories and origin-of-life science address the same moment, asking of it different kinds of question.
+- [[chemical-bonding]] — The Miller–Urey experiment made amino acids from simple chemicals and sparks.
+- [[creation-stories]] — Creation stories and origin-of-life science address the same moment, asking of it different kinds of question.
 - [[anthropic-principle]] — We could only find ourselves on a world where life began, which limits what our one example can tell us.
 - [[aristotle]] — Aristotle's belief that some animals arise from mud or decay held sway until Redi and Pasteur.
-- [[celltheory]] — If every cell comes from a cell, the first cell is the exception that has to be explained.
+- [[cell-theory]] — If every cell comes from a cell, the first cell is the exception that has to be explained.

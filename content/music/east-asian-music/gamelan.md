@@ -23,6 +23,6 @@ At the **Paris Exposition Universelle of 1889**, a Javanese ensemble with dancer
 ## Threads
 
 - [[equal-temperament]] — Pelog and slendro show that equal temperament is one choice among many workable tunings.
-- [[sacred]] — Gamelan sets are treated as sacred objects with names, offerings and rules of conduct.
+- [[ritual-and-the-sacred]] — Gamelan sets are treated as sacred objects with names, offerings and rules of conduct.
 - [[japonisme]] — Debussy's gamelan moment belongs to the same fin-de-siècle Parisian turn to Asian art as Japonisme.
 - [[yayue-gagaku-and-aak]] — Gamelan and gagaku both layer a slow core melody beneath ornamented, punctuated strata.

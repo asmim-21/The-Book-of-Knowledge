@@ -65,9 +65,9 @@ The Renaissance gave the modern West its ideal of a broad **liberal-arts** educa
 
 ## Threads
 
-- [[perspective]] — Linear perspective is the Renaissance's signature invention.
-- [[islamicgolden]] — Texts preserved and advanced in the Islamic world helped spark Europe's rebirth.
-- [[goldenratio]] — Pacioli's *De divina proportione* (1509), illustrated by Leonardo, made proportion a Renaissance obsession.
+- [[linear-perspective]] — Linear perspective is the Renaissance's signature invention.
+- [[islamic-golden-age]] — Texts preserved and advanced in the Islamic world helped spark Europe's rebirth.
+- [[golden-ratio]] — Pacioli's *De divina proportione* (1509), illustrated by Leonardo, made proportion a Renaissance obsession.
 - [[mimesis]] — Renaissance art theory revived the classical ideal of art as the imitation of nature.
 - [[alchemy]] — Ficino's translation of the Hermetic texts inspired Renaissance magic, alchemy and astrology.
-- [[scirev]] — Humanist recovery of ancient texts, and Vesalius's anatomy, opened the way for the Scientific Revolution.
+- [[scientific-revolution]] — Humanist recovery of ancient texts, and Vesalius's anatomy, opened the way for the Scientific Revolution.

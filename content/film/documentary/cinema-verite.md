@@ -22,5 +22,5 @@ The historian **Erik Barnouw** called the direct-cinema filmmaker an **observer*
 
 - [[grierson]] — Direct cinema rejected the Griersonian voice-over that told viewers what to think.
 - [[vertov]] — Rouch and Morin named cinéma vérité after Vertov's *Kino-Pravda*.
-- [[symbolic]] — Subjects' self-presentation before the camera is Goffman's everyday performance made visible.
+- [[symbolic-interactionism]] — Subjects' self-presentation before the camera is Goffman's everyday performance made visible.
 - [[emic-and-etic]] — Showing subjects the footage was an early attempt to include insiders' own views in the film.

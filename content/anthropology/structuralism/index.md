@@ -75,7 +75,7 @@ The book influenced the **ontological turn**: Philippe Descola's *Beyond Nature 
 
 ## Threads
 
-- [[saussure]] — Lévi-Strauss modelled structural anthropology on Saussure's linguistics of differences.
+- [[structural-linguistics]] — Lévi-Strauss modelled structural anthropology on Saussure's linguistics of differences.
 - [[deconstruction]] — Post-structuralists like Derrida built their critiques directly on Lévi-Strauss.
 - [[psychoanalysis]] — Lacan's "the unconscious is structured like a language" adapted Lévi-Strauss's structuralism.
 - [[jung]] — Both Lévi-Strauss and Jung sought universal structures of the mind beneath myths.

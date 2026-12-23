@@ -25,6 +25,6 @@ Its originality lay in treating equation-solving as a **general science** indepe
 
 ## Threads
 
-- [[islamicgolden]] — The House of Wisdom, where al-Khwārizmī worked, was the centre of the Abbasid translation movement and scientific revival.
+- [[islamic-golden-age]] — The House of Wisdom, where al-Khwārizmī worked, was the centre of the Abbasid translation movement and scientific revival.
 - [[algorithms]] — His six forms, each with a fixed recipe, are a model of the algorithm: a step-by-step procedure that works for every case of a given type.
 - [[solving-the-cubic]] — Later Islamic algebraists such as Omar Khayyām pushed al-Khwārizmī's methods from quadratics to cubics.

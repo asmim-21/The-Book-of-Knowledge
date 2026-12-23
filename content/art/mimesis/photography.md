@@ -28,6 +28,6 @@ Digital editing, and now AI generation, have broken the photograph's indexical b
 
 ## Threads
 
-- [[em]] — A photograph is literally made by electromagnetic radiation striking a light-sensitive surface.
+- [[electromagnetism]] — A photograph is literally made by electromagnetic radiation striking a light-sensitive surface.
 - [[plein-air]] — Freed from the duty to record, Impressionists chased fleeting light the early camera could not catch.
-- [[llm]] — Generative models complete the break between realistic-looking images and the world that photography's indexicality promised.
+- [[large-language-models]] — Generative models complete the break between realistic-looking images and the world that photography's indexicality promised.

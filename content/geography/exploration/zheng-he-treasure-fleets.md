@@ -24,4 +24,4 @@ After Yongle's death the voyages were costly and politically controversial; the 
 
 - [[ibn-battuta]] — Both men moved through the same Indian Ocean world of Muslim ports, a few decades apart.
 - [[history]] — The "road not taken" of Ming seapower is a favourite counterfactual in debates about why Europe, not China, built ocean empires.
-- [[islamicgolden]] — Zheng He's Muslim background and Arabic-speaking interpreters connected the fleets to the Islamic trading world.
+- [[islamic-golden-age]] — Zheng He's Muslim background and Arabic-speaking interpreters connected the fleets to the Islamic trading world.

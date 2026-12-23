@@ -83,9 +83,9 @@ Fermentation is one of humanity's oldest **biotechnologies**, and modern biotech
 
 ## Threads
 
-- [[germtheory]] — Pasteur's work on fermentation and spoilage helped found the germ theory of disease.
+- [[germ-theory]] — Pasteur's work on fermentation and spoilage helped found the germ theory of disease.
 - [[chemistry]] — Buchner's cell-free fermentation launched biochemistry and the study of enzymes.
 - [[ecology]] — A ferment is a miniature ecosystem in which microbial species compete, cooperate and succeed one another.
 - [[neolithic-revolution]] — Brewing and baking grew up alongside the first farming villages, and some argue beer helped drive cereal cultivation.
-- [[industrial]] — Canning, refrigeration and the cold chain were products of industrialisation that fed its growing cities.
-- [[systems]] — Preservation and the cold chain determine how much food is lost between farm and plate.
+- [[industrial-revolution]] — Canning, refrigeration and the cold chain were products of industrialisation that fed its growing cities.
+- [[food-systems]] — Preservation and the cold chain determine how much food is lost between farm and plate.

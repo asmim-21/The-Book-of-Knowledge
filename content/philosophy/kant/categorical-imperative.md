@@ -17,7 +17,7 @@ Objections are classic: the **murderer at the door** (Kant insists lying is alwa
 
 ## Threads
 
-- [[humanrights]] — The Formula of Humanity — never treat people merely as means — underlies the concept of human dignity in human rights law.
-- [[ebm]] — Informed consent in medical research rests on Kant's principle of respecting people as ends.
-- [[aiethics]] — Kantian ethics shapes arguments that AI systems must respect autonomy and never manipulate users.
-- [[utilitarian]] — Deontology and utilitarianism are the two great rival theories of right action: duty versus consequences.
+- [[human-rights]] — The Formula of Humanity — never treat people merely as means — underlies the concept of human dignity in human rights law.
+- [[evidence-based-medicine]] — Informed consent in medical research rests on Kant's principle of respecting people as ends.
+- [[ai-ethics]] — Kantian ethics shapes arguments that AI systems must respect autonomy and never manipulate users.
+- [[utilitarianism]] — Deontology and utilitarianism are the two great rival theories of right action: duty versus consequences.

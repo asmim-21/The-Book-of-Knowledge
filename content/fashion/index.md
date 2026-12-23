@@ -15,14 +15,14 @@ Fashion studies is deliberately interdisciplinary. It borrows from **history** (
 
 - **Textile history and technology** — fibres (wool, linen, silk, cotton, synthetics), spinning, weaving, knitting, felting, dyeing and printing; see [[textiles]].
 - **Dress history** — the chronology of silhouettes and garments, from the Roman *toga* and the Chinese *shenyi* to the crinoline and the hoodie.
-- **Fashion theory** — why styles change and what they mean: Simmel, Veblen, Barthes, Bourdieu; see [[dress]].
-- **Global and traditional dress** — the sari, kimono, kente, qipao, kaftan and countless regional forms; see [[global]].
-- **Design and making** — tailoring, dressmaking, pattern-cutting, draping, couture technique; see [[tailoring]] and [[couture]].
-- **Body and gender studies** — how dress shapes and disciplines bodies and performs gender; see [[body]].
-- **Fashion business and industry** — manufacturing, retail, branding, labour and supply chains; see [[industry]].
-- **Subculture and street style** — dress as resistance and belonging; see [[subculture]].
-- **Fashion as art and curation** — the avant-garde designer and the museum; see [[avantgarde]].
-- **Sustainability** — materials, waste, labour ethics and circular design; see [[sustain]].
+- **Fashion theory** — why styles change and what they mean: Simmel, Veblen, Barthes, Bourdieu; see [[dress-as-language]].
+- **Global and traditional dress** — the sari, kimono, kente, qipao, kaftan and countless regional forms; see [[world-dress]].
+- **Design and making** — tailoring, dressmaking, pattern-cutting, draping, couture technique; see [[tailoring]] and [[haute-couture]].
+- **Body and gender studies** — how dress shapes and disciplines bodies and performs gender; see [[body-and-silhouette]].
+- **Fashion business and industry** — manufacturing, retail, branding, labour and supply chains; see [[mass-fashion]].
+- **Subculture and street style** — dress as resistance and belonging; see [[street-style]].
+- **Fashion as art and curation** — the avant-garde designer and the museum; see [[fashion-as-art]].
+- **Sustainability** — materials, waste, labour ethics and circular design; see [[sustainable-fashion]].
 
 ## Key concepts
 
@@ -60,8 +60,8 @@ Within this book, fashion threads into [[history]] (the Industrial Revolution wa
 
 ## Threads
 
-- [[industrial]] — The Industrial Revolution began as a mechanisation of cotton spinning and weaving.
+- [[industrial-revolution]] — The Industrial Revolution began as a mechanisation of cotton spinning and weaving.
 - [[anthropology]] — Dress and cloth are central to anthropological studies of ritual, exchange and identity.
 - [[art]] — Fashion shares with art the languages of colour, form and image, and increasingly its museums.
 - [[economics]] — Clothing is one of the world's largest consumer industries and a classic case of status consumption.
-- [[symbolic]] — Goffman's presentation of self in everyday life is staged largely through dress.
+- [[symbolic-interactionism]] — Goffman's presentation of self in everyday life is staged largely through dress.

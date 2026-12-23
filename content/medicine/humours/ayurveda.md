@@ -30,7 +30,7 @@ Ayurveda is practised by hundreds of thousands of registered practitioners in In
 
 ## Threads
 
-- [[vedanta]] — Ayurveda shares the Upanishadic worldview in which the person is a microcosm of the cosmos.
-- [[med-anatomy]] — Sushruta's surgery and rhinoplasty are among the earliest detailed surgical records anywhere.
+- [[advaita-vedanta]] — Ayurveda shares the Upanishadic worldview in which the person is a microcosm of the cosmos.
+- [[anatomy]] — Sushruta's surgery and rhinoplasty are among the earliest detailed surgical records anywhere.
 - [[precision-medicine]] — Ayurveda's idea of individual constitution invites comparison with modern personalised medicine.
 - [[buddhism]] — Buddhist monasteries carried Ayurvedic medicine to Sri Lanka, Tibet and East Asia, where it shaped Tibetan medicine.

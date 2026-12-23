@@ -22,6 +22,6 @@ The critic **John Ruskin** had earlier praised the **innocence of the eye** — 
 
 ## Threads
 
-- [[industrial]] — Factory-made paint tubes, synthetic pigments and suburban railways carried the painters to the riverbank.
+- [[industrial-revolution]] — Factory-made paint tubes, synthetic pigments and suburban railways carried the painters to the riverbank.
 - [[tabula-rasa]] — Ruskin's "innocent eye" echoes the empiricist dream of receiving sensations before the mind imposes ideas on them.
 - [[japonisme]] — Monet's later Giverny garden, with its Japanese bridge, became itself a plein-air motif shaped by Japanese prints.

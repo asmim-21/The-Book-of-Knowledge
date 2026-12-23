@@ -28,4 +28,4 @@ Budj Bim counters the old colonial picture of Aboriginal Australians as people w
 
 - [[decolonising-methodologies]] — Budj Bim's listing is a landmark in recognising Indigenous knowledge and land rights on Indigenous terms.
 - [[dating-the-past]] — Radiocarbon dating of channel sediments established the system's age of thousands of years.
-- [[sacred]] — For the Gunditjmara the landscape is Country shaped by an Ancestral Being, so the engineering is inseparable from sacred law.
+- [[ritual-and-the-sacred]] — For the Gunditjmara the landscape is Country shaped by an Ancestral Being, so the engineering is inseparable from sacred law.

@@ -13,5 +13,5 @@ Other new areas include **transnational kinship** (migrant families maintained a
 
 ## Threads
 
-- [[feminism]] — Kath Weston's chosen families and new kinship studies emerged with queer and feminist theory.
-- [[aiethics]] — Reproductive technologies like IVF and surrogacy raise ethical questions about who counts as a parent.
+- [[feminist-theory]] — Kath Weston's chosen families and new kinship studies emerged with queer and feminist theory.
+- [[ai-ethics]] — Reproductive technologies like IVF and surrogacy raise ethical questions about who counts as a parent.

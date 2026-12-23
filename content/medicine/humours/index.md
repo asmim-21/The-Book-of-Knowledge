@@ -74,10 +74,10 @@ Humoral theory lives on in language: we call people **sanguine**, **phlegmatic**
 
 ## Threads
 
-- [[germtheory]] — Germ theory replaced balance-of-humours explanations of disease in Western medicine.
-- [[islamicgolden]] — Ibn Sina's Canon of Medicine systematised Galen's humours and was taught in Europe for centuries.
-- [[dharma]] — Ayurveda's doshas grow from the same Vedic worldview as dharma.
-- [[med-tcm]] — Chinese medicine's yin–yang and five phases are another great "balance" system, developed independently of Greek humours.
+- [[germ-theory]] — Germ theory replaced balance-of-humours explanations of disease in Western medicine.
+- [[islamic-golden-age]] — Ibn Sina's Canon of Medicine systematised Galen's humours and was taught in Europe for centuries.
+- [[dharma-and-karma]] — Ayurveda's doshas grow from the same Vedic worldview as dharma.
+- [[chinese-medicine]] — Chinese medicine's yin–yang and five phases are another great "balance" system, developed independently of Greek humours.
 - [[aristotle]] — Galen fused humoral medicine with Aristotle's four causes, elements and qualities.
 - [[psychology]] — The four temperaments were an early theory of personality, later echoed in Eysenck's dimensions.
 - [[alchemy]] — Paracelsus attacked humoral medicine and replaced it with an alchemical, chemical model of the body.

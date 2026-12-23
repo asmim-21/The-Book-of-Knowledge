@@ -23,6 +23,6 @@ Fengshui shaped the layout of imperial capitals and of villages across southern 
 
 ## Threads
 
-- [[sacred]] — Fengshui treats certain places as charged with power, a Chinese form of sacred geography.
+- [[ritual-and-the-sacred]] — Fengshui treats certain places as charged with power, a Chinese form of sacred geography.
 - [[ecology]] — Protected fengshui groves behind southern Chinese villages have preserved pockets of old forest.
 - [[i-ching]] — The luopan's rings are built from the trigrams and hexagrams of the Yijing.

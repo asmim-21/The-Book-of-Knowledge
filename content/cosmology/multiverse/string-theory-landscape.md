@@ -22,7 +22,7 @@ Critics such as Peter Woit and Lee Smolin argue that a theory compatible with al
 
 ## Threads
 
-- [[stdmodel]] — The landscape suggests the Standard Model's particular parameters may be local accidents rather than necessities.
+- [[standard-model]] — The landscape suggests the Standard Model's particular parameters may be local accidents rather than necessities.
 - [[finely-tuned-constants]] — The landscape offers one explanation for why the constants appear finely tuned for life.
-- [[darkmatter]] — Explaining the tiny value of dark energy is the landscape's chief selling point.
-- [[philsci]] — Whether a theory with 10^500 solutions remains scientific is a live question for philosophers of science.
+- [[dark-matter-and-dark-energy]] — Explaining the tiny value of dark energy is the landscape's chief selling point.
+- [[philosophy-of-science]] — Whether a theory with 10^500 solutions remains scientific is a live question for philosophers of science.

@@ -20,4 +20,4 @@ Feminist anthropologists, notably **Gayle Rubin** in "The Traffic in Women" (197
 - [[mauss]] — Lévi-Strauss built alliance theory on Mauss's gift: marriage as exchange between groups.
 - [[psychoanalysis]] — Freud's "Totem and Taboo" offered a psychoanalytic origin for the incest taboo.
 - [[evolution]] — The Westermarck effect explains incest aversion as an evolved response to childhood co-residence.
-- [[feminism]] — Gayle Rubin's "The Traffic in Women" used Lévi-Strauss to theorise how kinship produces gender hierarchy.
+- [[feminist-theory]] — Gayle Rubin's "The Traffic in Women" used Lévi-Strauss to theorise how kinship produces gender hierarchy.

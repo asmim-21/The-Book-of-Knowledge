@@ -15,4 +15,4 @@ Critics, most famously **Karl Popper** in *The Open Society and Its Enemies* (19
 ## Threads
 
 - [[democracy]] — Plato's ship-of-state argument is the most famous early case against democracy — and still shapes debates about expertise versus consent.
-- [[feminism]] — Plato's Republic allowed women to be guardians and rulers, extraordinarily radical for Athens.
+- [[feminist-theory]] — Plato's Republic allowed women to be guardians and rulers, extraordinarily radical for Athens.

@@ -21,5 +21,5 @@ To Western eyes trained on Pollock and Op Art, these canvases looked like dazzli
 ## Threads
 
 - [[decolonising-methodologies]] — The Papunya movement became a vehicle for Indigenous self-representation, land rights and economic independence.
-- [[sacred]] — Restrictions on secret-sacred designs shape what can be shown, explaining much of the movement's visual language.
+- [[ritual-and-the-sacred]] — Restrictions on secret-sacred designs shape what can be shown, explaining much of the movement's visual language.
 - [[sandpainting]] — Like Navajo sandpaintings, Western Desert ground designs were ceremonial images later translated into permanent artworks.

@@ -30,4 +30,4 @@ In his 1984 Turing Award lecture, "Reflections on Trusting Trust", **Ken Thompso
 ## Threads
 
 - [[big-o]] — Compiler optimisation is constrained by complexity theory, since perfect optimisation is undecidable and many sub-problems are NP-hard.
-- [[saussure]] — Compilers separate a program's surface form from its abstract structure, echoing the linguistic distinction between signifier and system.
+- [[structural-linguistics]] — Compilers separate a program's surface form from its abstract structure, echoing the linguistic distinction between signifier and system.

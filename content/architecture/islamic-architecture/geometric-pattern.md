@@ -22,7 +22,7 @@ Islamic geometry is taught in craft schools in Fez and Isfahan, used in contempo
 
 ## Threads
 
-- [[euclid]] — Girih patterns are applied Euclidean geometry, built step by step from circles and straight lines.
-- [[infinity]] — Patterns designed to extend endlessly were a visual meditation on the infinite.
-- [[goldenratio]] — Decagonal and pentagonal girih patterns are saturated with the golden ratio.
+- [[euclidean-geometry]] — Girih patterns are applied Euclidean geometry, built step by step from circles and straight lines.
+- [[set-theory]] — Patterns designed to extend endlessly were a visual meditation on the infinite.
+- [[golden-ratio]] — Decagonal and pentagonal girih patterns are saturated with the golden ratio.
 - [[vastu-shastra]] — Both traditions generate sacred buildings from a geometric grid laid out before construction.

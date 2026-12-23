@@ -29,5 +29,5 @@ Cage's legacy appears in ambient music, Brian Eno's generative systems, **Paulin
 - [[buddhism]] — Zen teaching on non-attachment and the acceptance of things as they are shaped Cage's renunciation of compositional taste.
 - [[i-ching]] — Cage composed by consulting the *I Ching*, turning a divination text into a method of composition.
 - [[probability]] — Chance operations bring randomness into the act of composing, as probability theory brought it into science.
-- [[phenom]] — By framing ambient sound as the work, 4′33″ makes the listener's own lived perception the subject of the music.
+- [[phenomenology]] — By framing ambient sound as the work, 4′33″ makes the listener's own lived perception the subject of the music.
 - [[ma-and-the-shakuhachi]] — Cage's valuing of silence parallels the Japanese aesthetic of *ma*, the charged interval between sounds.

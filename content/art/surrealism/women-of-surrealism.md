@@ -22,6 +22,6 @@ Breton visited Mexico in 1938 and claimed **Frida Kahlo** (1907–1954) as a nat
 
 ## Threads
 
-- [[feminism]] — Feminist art history rewrote Surrealism by recovering these artists and their critique of the muse role.
+- [[feminist-theory]] — Feminist art history rewrote Surrealism by recovering these artists and their critique of the muse role.
 - [[alchemy]] — Carrington and Varo drew heavily on alchemical imagery of transformation.
 - [[pioneers-of-art-therapy]] — Like Kahlo, many of these artists used painting to work through illness, confinement and pain.

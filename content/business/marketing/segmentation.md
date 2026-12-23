@@ -35,4 +35,4 @@ The Ehrenberg-Bass Institute argues that rival brands in a category sell to rema
 
 - [[marketing-mix]] — Once a position is chosen, the 4 Ps are the means of making it real in product, price, place and promotion.
 - [[probability]] — Segmentation relies on statistical techniques such as cluster and factor analysis.
-- [[cognitive]] — Ries and Trout's "ladder" rests on cognitive limits of attention and memory and on how the mind forms categories.
+- [[cognitive-psychology]] — Ries and Trout's "ladder" rests on cognitive limits of attention and memory and on how the mind forms categories.

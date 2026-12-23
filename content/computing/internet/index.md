@@ -65,8 +65,8 @@ The internet made information nearly free to copy and send, collapsing distance 
 ## Threads
 
 - [[democracy]] — The internet was hailed as a democratising force, but platforms, misinformation and surveillance now test democratic institutions.
-- [[industrial]] — The telegraph and undersea cables of the industrial age were the first global communication networks.
-- [[symbolic]] — Online identities, likes and follows are new arenas for the symbolic interactions through which people construct the self.
+- [[industrial-revolution]] — The telegraph and undersea cables of the industrial age were the first global communication networks.
+- [[symbolic-interactionism]] — Online identities, likes and follows are new arenas for the symbolic interactions through which people construct the self.
 - [[systems-thinking]] — The internet is a vast decentralised system whose behaviour emerges from local routing decisions, a case study for systems thinking.
 - [[physics]] — The web was invented at CERN so that physicists could share research across institutions.
 - [[open-source-software]] — Open protocols and open-source servers built the internet's core infrastructure.

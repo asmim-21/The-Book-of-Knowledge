@@ -38,5 +38,5 @@ Speech act theory informs law (contracts, threats, perjury), linguistics, artifi
 
 ## Threads
 
-- [[socialcontract]] — Promises and agreements, as speech acts, are the building blocks of contract theories of society.
+- [[social-contract]] — Promises and agreements, as speech acts, are the building blocks of contract theories of society.
 - [[rites-of-passage]] — Rites of passage turn on declarations that change a person's status.

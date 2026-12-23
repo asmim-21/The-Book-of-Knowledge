@@ -80,12 +80,12 @@ Culturally, the multiverse has become a staple of fiction and film, often far fr
 
 ## Threads
 
-- [[philsci]] — The multiverse is today's sharpest test case for Popper's falsifiability criterion and what counts as science.
+- [[philosophy-of-science]] — The multiverse is today's sharpest test case for Popper's falsifiability criterion and what counts as science.
 - [[physics]] — Multiverse proposals arise from mainstream physical theories rather than from speculation alone.
 - [[probability]] — The measure problem shows how hard it is to assign probabilities when every outcome occurs infinitely often.
-- [[infinity]] — Infinite space and eternal inflation raise Cantor-style puzzles about counting infinitely many observers.
+- [[set-theory]] — Infinite space and eternal inflation raise Cantor-style puzzles about counting infinitely many observers.
 - [[leibniz-monads]] — Leibniz's possible worlds, of which God chose the best, anticipate the philosophical multiverse of Lewis.
 - [[atomism]] — The Greek atomists inferred countless worlds from infinitely many atoms in an infinite void.
-- [[blackholes]] — Smolin's cosmological natural selection imagines black holes giving birth to new universes.
-- [[darkmatter]] — Weinberg's multiverse argument about the cosmological constant anticipated the discovery of dark energy.
+- [[black-holes]] — Smolin's cosmological natural selection imagines black holes giving birth to new universes.
+- [[dark-matter-and-dark-energy]] — Weinberg's multiverse argument about the cosmological constant anticipated the discovery of dark energy.
 - [[buridan]] — Medieval debates after 1277 on whether God could make other worlds were early multiverse arguments.

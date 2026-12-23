@@ -20,6 +20,6 @@ These categories remain common in archaeology and in popular books like Jared Di
 
 ## Threads
 
-- [[thermo]] — Leslie White measured cultural evolution by the energy each society harnesses.
+- [[thermodynamics]] — Leslie White measured cultural evolution by the energy each society harnesses.
 - [[ecology]] — Julian Steward's cultural ecology studied how societies adapt to their environments.
-- [[realism]] — The rise of states, with a monopoly on force, links anthropology's political evolution to political theory.
+- [[political-realism]] — The rise of states, with a monopoly on force, links anthropology's political evolution to political theory.

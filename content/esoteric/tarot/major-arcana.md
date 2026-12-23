@@ -33,6 +33,6 @@ The **Golden Dawn** gave each trump a Hebrew letter, a path on the Tree of Life 
 
 ## Threads
 
-- [[myth]] — The Fool's journey is often read through Campbell's monomyth of departure, initiation and return.
+- [[heros-journey]] — The Fool's journey is often read through Campbell's monomyth of departure, initiation and return.
 - [[psychology]] — Therapists and coaches use the Major Arcana as prompts for exploring life stages and inner conflicts.
 - [[rites-of-passage]] — The Fool's journey is shaped like a rite of passage, from separation through ordeal to reintegration.

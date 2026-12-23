@@ -33,5 +33,5 @@ The treatise was printed in 1554 but became influential only after **Nicolas Boi
 ## Threads
 
 - [[language]] — *On the Sublime* is a founding text of rhetoric and literary criticism, analysing how words carry emotional force.
-- [[monotheism]] — Longinus cited the Hebrew account of creation as a model of sublime speech, an early cross-cultural reading of scripture.
+- [[abrahamic-monotheism]] — Longinus cited the Hebrew account of creation as a model of sublime speech, an early cross-cultural reading of scripture.
 - [[burke-philosophical-enquiry]] — Burke took Longinus's rhetorical sublime and relocated it in nature and terror.

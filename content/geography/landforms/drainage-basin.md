@@ -25,4 +25,4 @@ Where a river meets still water it drops its load, building a **delta**. Shape d
 ## Threads
 
 - [[neolithic-revolution]] — Early farming villages and the first cities clustered on the floodplains of the Tigris, Euphrates, Nile, Indus and Yellow River.
-- [[determinism]] — Wittfogel's "hydraulic civilisation" thesis claimed that controlling great rivers produced despotic states.
+- [[environmental-determinism]] — Wittfogel's "hydraulic civilisation" thesis claimed that controlling great rivers produced despotic states.

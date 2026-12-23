@@ -30,6 +30,6 @@ Effectuation has been taught widely, including in programmes in Europe and India
 ## Threads
 
 - [[bricolage]] — The effectual entrepreneur is a bricoleur, building from whatever is at hand, as Lévi-Strauss described.
-- [[behavioralecon]] — Effectuation descends from Herbert Simon's bounded rationality and his studies of expert problem solving.
+- [[behavioural-economics]] — Effectuation descends from Herbert Simon's bounded rationality and his studies of expert problem solving.
 - [[probability]] — Its starting point is the gap between calculable probability and uncertainty that no model can price.
 - [[lean-startup]] — Both reject the business plan, but Lean Startup tests a vision while effectuation lets the goal emerge from partners.

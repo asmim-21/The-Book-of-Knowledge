@@ -28,6 +28,6 @@ Today synchrotrons and X-ray free-electron lasers produce intense beams, and **c
 ## Threads
 
 - [[ionic-and-metallic-bonding]] — The Braggs' structure of salt was the first direct proof that ionic solids are lattices, not molecules.
-- [[em]] — Laue's diffraction experiment settled that X-rays are electromagnetic waves, like light but far shorter.
-- [[feminism]] — Franklin, Hodgkin and Lonsdale are central cases in debates about women's recognition in 20th-century science.
+- [[electromagnetism]] — Laue's diffraction experiment settled that X-rays are electromagnetic waves, like light but far shorter.
+- [[feminist-theory]] — Franklin, Hodgkin and Lonsdale are central cases in debates about women's recognition in 20th-century science.
 - [[protein-folding]] — Crystallography supplied the protein structures on which modern structural biology, and later AlphaFold, were trained.

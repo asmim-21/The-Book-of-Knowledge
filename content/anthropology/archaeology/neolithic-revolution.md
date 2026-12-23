@@ -18,7 +18,7 @@ Farming also changed human biology and environments: lactase persistence spread 
 
 ## Threads
 
-- [[creation]] — Some scholars read the Genesis story of leaving Eden to work the soil as a memory of farming's origins.
-- [[germtheory]] — Living close to domesticated animals introduced diseases like measles, smallpox and influenza.
+- [[creation-stories]] — Some scholars read the Genesis story of leaving Eden to work the soil as a memory of farming's origins.
+- [[germ-theory]] — Living close to domesticated animals introduced diseases like measles, smallpox and influenza.
 - [[marxism]] — Childe's "Neolithic revolution" applied Marxist ideas of revolutionary changes in modes of production.
 - [[ecology]] — Some scientists date the start of the Anthropocene to the spread of farming.

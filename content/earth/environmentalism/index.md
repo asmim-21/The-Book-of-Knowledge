@@ -61,10 +61,10 @@ Environmental thought has transformed law, from clean air and water acts to the 
 ## Threads
 
 - [[peter-singer]] — Peter Singer's extension of moral concern to animals is one root of environmental ethics.
-- [[commons]] — Hardin's tragedy of the commons (1968) became one of environmentalism's defining arguments.
+- [[tragedy-of-the-commons]] — Hardin's tragedy of the commons (1968) became one of environmentalism's defining arguments.
 - [[sublime]] — The Romantic sublime of mountains and wild places shaped the wilderness ideal of Muir and the national parks.
-- [[feminism]] — Ecofeminism links the domination of women and the domination of nature.
-- [[humanrights]] — Environmental justice movements recast a healthy environment as a human right.
+- [[feminist-theory]] — Ecofeminism links the domination of women and the domination of nature.
+- [[human-rights]] — Environmental justice movements recast a healthy environment as a human right.
 - [[decolonising-methodologies]] — Indigenous land movements are at the heart of contemporary environmental politics.
 - [[democracy]] — Maathai's Green Belt Movement fused tree planting with the struggle for democracy in Kenya.
 - [[taoism]] — Deep ecologists drew on Daoist ideals of harmony with the natural way.

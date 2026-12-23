@@ -22,6 +22,6 @@ In 2015 Christensen, Raynor and Rory McDonald wrote "What Is Disruptive Innovati
 
 ## Threads
 
-- [[creativedestruction]] — Disruption is a micro-level account of how Schumpeter's creative destruction removes incumbents.
-- [[philsci]] — Critics charge that the theory can explain away counter-examples, raising Popper's question of whether it is falsifiable.
+- [[creative-destruction]] — Disruption is a micro-level account of how Schumpeter's creative destruction removes incumbents.
+- [[philosophy-of-science]] — Critics charge that the theory can explain away counter-examples, raising Popper's question of whether it is falsifiable.
 - [[marketing-myopia]] — Christensen's later jobs-to-be-done idea extends Levitt's warning against defining a business by its current product.

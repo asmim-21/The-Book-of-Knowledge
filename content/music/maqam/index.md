@@ -74,10 +74,10 @@ Maqam music lives on in concert halls, in film and pop — Lebanese star Fairuz,
 
 ## Threads
 
-- [[islamicgolden]] — Music theory was one of the sciences in which the Abbasid golden age extended Greek learning.
+- [[islamic-golden-age]] — Music theory was one of the sciences in which the Abbasid golden age extended Greek learning.
 - [[al-andalus]] — Ziryab's Córdoba made al-Andalus a crossroads where maqam reached Europe.
 - [[islamic-esotericism]] — Sufi and esoteric thinkers treated musical modes as links between the soul and the cosmos.
-- [[silkroads]] — The oud and modal music travelled the Silk Roads, linking Persia, Central Asia and China.
+- [[silk-roads]] — The oud and modal music travelled the Silk Roads, linking Persia, Central Asia and China.
 - [[said-orientalism]] — European portrayals of "oriental" music as exotic and unchanging illustrate Said's critique.
 - [[raga-and-tala]] — Maqam and raga are sister modal systems, and they met in the Indo-Persian courts of Delhi.
 - [[harmony-and-number]] — Arab, Persian and Turkish theorists developed their own divisions of the octave, from 17 to 53 steps.

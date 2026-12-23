@@ -24,6 +24,6 @@ Humanist education — Latin and Greek, history, rhetoric — dominated European
 
 ## Threads
 
-- [[humanistic]] — Humanistic psychology inherited the Renaissance faith in human dignity and self-shaping.
+- [[humanistic-psychology]] — Humanistic psychology inherited the Renaissance faith in human dignity and self-shaping.
 - [[deconstruction]] — Valla's exposure of a forgery through its language anticipates the critical close reading of texts.
 - [[aristotle]] — Humanists challenged the scholastic Aristotle of the universities while re-translating him from Greek.

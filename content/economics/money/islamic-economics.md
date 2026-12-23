@@ -35,6 +35,6 @@ Critics such as the economist **Timur Kuran** (*Islam and Mammon*, 2004) argue t
 
 - [[money]] — Islamic finance offers a rival answer to what money should earn and how banks should work.
 - [[just-price]] — Scholastic bans on usury and Islamic rules on riba grew from shared Aristotelian and Abrahamic roots.
-- [[islamicgolden]] — Classical Islamic jurists developed partnership contracts and credit instruments used in medieval trade.
+- [[islamic-golden-age]] — Classical Islamic jurists developed partnership contracts and credit instruments used in medieval trade.
 - [[religion]] — Islamic finance shows religious law shaping modern economic institutions.
 - [[aristotle]] — Aristotle's claim that money is barren underlies both Christian and Islamic suspicion of interest.

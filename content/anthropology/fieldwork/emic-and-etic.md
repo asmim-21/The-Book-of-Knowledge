@@ -16,5 +16,5 @@ Good ethnography usually combines both: understanding people on their own terms,
 
 ## Threads
 
-- [[saussure]] — Pike's emic/etic came from the linguistic contrast between phonemic and phonetic sound systems.
-- [[dharma]] — Marvin Harris's analysis of India's sacred cattle contrasts religious (emic) and ecological (etic) explanations.
+- [[structural-linguistics]] — Pike's emic/etic came from the linguistic contrast between phonemic and phonetic sound systems.
+- [[dharma-and-karma]] — Marvin Harris's analysis of India's sacred cattle contrasts religious (emic) and ecological (etic) explanations.

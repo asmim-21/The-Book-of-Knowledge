@@ -27,6 +27,6 @@ The tradition declined in Kashmir but was preserved by a few lineages; **Swami L
 
 ## Threads
 
-- [[rasa]] — Abhinavagupta's theory of rasa made aesthetic rapture a foretaste of the bliss of recognising Śiva.
-- [[phenom]] — Pratyabhijñā's analysis of self-reflexive awareness invites comparison with phenomenology's study of consciousness.
-- [[vedanta]] — Kashmir Śaivism shares Advaita's non-dualism but treats the world as real self-expression rather than illusion.
+- [[rasa-theory]] — Abhinavagupta's theory of rasa made aesthetic rapture a foretaste of the bliss of recognising Śiva.
+- [[phenomenology]] — Pratyabhijñā's analysis of self-reflexive awareness invites comparison with phenomenology's study of consciousness.
+- [[advaita-vedanta]] — Kashmir Śaivism shares Advaita's non-dualism but treats the world as real self-expression rather than illusion.

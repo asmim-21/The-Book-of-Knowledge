@@ -25,6 +25,6 @@ The concept is **contested**. Critics argue that NOVA's categories are loose, so
 
 ## Threads
 
-- [[industrial]] — UPF is the endpoint of industrialised food manufacture that began with canning and roller-milled flour.
-- [[behavioralecon]] — Products engineered for craving exploit the gap between what people intend to eat and what they do.
+- [[industrial-revolution]] — UPF is the endpoint of industrialised food manufacture that began with canning and roller-milled flour.
+- [[behavioural-economics]] — Products engineered for craving exploit the gap between what people intend to eat and what they do.
 - [[emulsions]] — Emulsifiers that make home sauces work are also the signature additives of ultra-processed foods.

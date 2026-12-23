@@ -24,6 +24,6 @@ When wheat flour is mixed with water, two proteins, **glutenin** and **gliadin**
 
 ## Threads
 
-- [[bonding]] — Disulfide bonds and hydrogen bonds are what break and re-form as proteins cook.
+- [[chemical-bonding]] — Disulfide bonds and hydrogen bonds are what break and re-form as proteins cook.
 - [[biology]] — The same protein folding that matters in cells determines texture on the plate.
 - [[yeast]] — Gluten networks hold the gas that yeast produces in rising bread.

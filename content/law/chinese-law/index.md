@@ -68,8 +68,8 @@ Chinese legal history is essential to understanding modern East Asia: the emphas
 ## Threads
 
 - [[taoism]] — Han Fei borrowed the Daoist ideal of the ruler who acts through non-action (*wuwei*), turning it into a technique of control.
-- [[axial]] — Legalism and Confucianism arose in China's Axial Age alongside the Hundred Schools of Thought.
-- [[realism]] — Han Fei's view of rulers, ministers and self-interest anticipates Machiavelli and Hobbes.
-- [[behaviorism]] — Legalism's reliance on fixed rewards and punishments to shape conduct parallels behaviourist conditioning.
+- [[axial-age]] — Legalism and Confucianism arose in China's Axial Age alongside the Hundred Schools of Thought.
+- [[political-realism]] — Han Fei's view of rulers, ministers and self-interest anticipates Machiavelli and Hobbes.
+- [[behaviourism]] — Legalism's reliance on fixed rewards and punishments to shape conduct parallels behaviourist conditioning.
 - [[eudaimonia]] — Confucian government by virtue and ritual can be compared with Aristotle's view that law should habituate citizens to virtue.
-- [[roman]] — The Tang Code and Justinian's compilation each founded a regional legal family that lasted over a thousand years.
+- [[roman-law]] — The Tang Code and Justinian's compilation each founded a regional legal family that lasted over a thousand years.

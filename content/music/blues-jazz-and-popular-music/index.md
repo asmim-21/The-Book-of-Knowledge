@@ -82,4 +82,4 @@ The blues-derived tradition is arguably the most influential body of music in hi
 - [[culture-industry]] — Adorno's culture-industry critique was aimed squarely at commercial popular music.
 - [[zoot-suit]] — The zoot suit was the uniform of swing-era jazz and dance culture.
 - [[cold-war]] — The US State Department sent jazz musicians abroad as Cold War cultural ambassadors.
-- [[symbolic]] — Musical styles act as symbols through which youth subcultures and communities define themselves.
+- [[symbolic-interactionism]] — Musical styles act as symbols through which youth subcultures and communities define themselves.

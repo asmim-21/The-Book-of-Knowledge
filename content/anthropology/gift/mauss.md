@@ -13,6 +13,6 @@ Philosopher Jacques Derrida later argued that a pure gift is impossible: as soon
 
 ## Threads
 
-- [[sacred]] — Mauss saw gifts as carrying spiritual force — the Māori hau — linking exchange to the sacred.
-- [[keynes]] — Mauss's closing argument defended social insurance and welfare as a modern form of the gift.
-- [[gametheory]] — The obligation to reciprocate is studied in game theory as reciprocal altruism and tit-for-tat.
+- [[ritual-and-the-sacred]] — Mauss saw gifts as carrying spiritual force — the Māori hau — linking exchange to the sacred.
+- [[keynesian-economics]] — Mauss's closing argument defended social insurance and welfare as a modern form of the gift.
+- [[game-theory]] — The obligation to reciprocate is studied in game theory as reciprocal altruism and tit-for-tat.

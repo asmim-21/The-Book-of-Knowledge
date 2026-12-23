@@ -26,4 +26,4 @@ Hundreds of pamphlets appeared, from people asking to join or attacking the orde
 
 - [[enlightenment]] — The manifestos' call for a reform of knowledge anticipates, in esoteric dress, the learned societies of the coming century.
 - [[hermetic-order-golden-dawn]] — The Golden Dawn's inner order was explicitly Rosicrucian, with a vault modelled on Rosenkreutz's tomb.
-- [[islamicgolden]] — The legend locates the source of Rosicrucian wisdom in the sciences of the Arab world.
+- [[islamic-golden-age]] — The legend locates the source of Rosicrucian wisdom in the sciences of the Arab world.

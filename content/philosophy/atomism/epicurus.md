@@ -12,5 +12,5 @@ Critics, from Cicero onward, mocked the swerve as an ad hoc, causeless event, an
 
 ## Threads
 
-- [[quantum]] — The debate over whether quantum randomness rescues free will repeats the ancient objection to Epicurus's swerve.
-- [[mindbody]] — Epicurus's swerve opened the free will debate: can a mind made of matter choose freely?
+- [[quantum-mechanics]] — The debate over whether quantum randomness rescues free will repeats the ancient objection to Epicurus's swerve.
+- [[mind-body-problem]] — Epicurus's swerve opened the free will debate: can a mind made of matter choose freely?

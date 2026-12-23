@@ -20,8 +20,8 @@ Critics from the 1970s attacked Bazin as naïve about ideology and technology; o
 
 ## Threads
 
-- [[perspective]] — Bazin saw Renaissance perspective as the start of painting's obsession with illusion, which photography finally satisfied.
-- [[phenom]] — Bazin's attention to how the world appears in lived time drew on the phenomenology of his French contemporaries.
+- [[linear-perspective]] — Bazin saw Renaissance perspective as the start of painting's obsession with illusion, which photography finally satisfied.
+- [[phenomenology]] — Bazin's attention to how the world appears in lived time drew on the phenomenology of his French contemporaries.
 - [[religion]] — His "mummy complex" roots image-making in religious practices of preserving the dead.
 - [[eisenstein]] — Bazin's realism was framed as the alternative to Eisenstein's meaning-making montage.
 - [[continuity-editing]] — Bazin preferred deep-focus staging that left the scene whole to the analytical cutting of classical continuity.

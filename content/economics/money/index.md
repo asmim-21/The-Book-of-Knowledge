@@ -62,9 +62,9 @@ When governments print money to cover spending they cannot tax or borrow, the re
 
 ## Threads
 
-- [[keynes]] — The Hayek–Keynes and Friedman–Keynesian debates set money and credit against demand as the cause of slumps.
+- [[keynesian-economics]] — The Hayek–Keynes and Friedman–Keynesian debates set money and credit against demand as the cause of slumps.
 - [[mercantilism]] — Mercantilists equated wealth with bullion, the confusion of money and riches that later monetary theory untangled.
-- [[supplydemand]] — Menger's founding of the Austrian school was part of the marginal revolution in value theory.
+- [[supply-and-demand]] — Menger's founding of the Austrian school was part of the marginal revolution in value theory.
 - [[commodity-fetishism]] — Marx saw money as the most mystified commodity, hiding social relations behind a thing.
 - [[gift]] — Anthropology's gift and credit economies challenge the economist's story that money grew out of barter.
 - [[democracy]] — Handing monetary power to unelected central bankers raises hard questions of democratic accountability.

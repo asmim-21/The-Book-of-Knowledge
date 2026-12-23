@@ -20,6 +20,6 @@ The simple "calories in, calories out" model of weight is true as accounting —
 
 ## Threads
 
-- [[thermo]] — Food energy obeys the first law of thermodynamics: energy is converted, not created or destroyed.
+- [[thermodynamics]] — Food energy obeys the first law of thermodynamics: energy is converted, not created or destroyed.
 - [[chemistry]] — Calorimetry turned eating into measurable chemical combustion.
-- [[industrial]] — Atwater's work served industrial-era questions about how cheaply workers could be fed.
+- [[industrial-revolution]] — Atwater's work served industrial-era questions about how cheaply workers could be fed.

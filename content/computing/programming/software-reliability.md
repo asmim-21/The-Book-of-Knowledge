@@ -29,5 +29,5 @@ Dijkstra observed in 1970 that testing can show the presence of bugs but never t
 
 ## Threads
 
-- [[ebm]] — Like evidence-based medicine, safety-critical software relies on systematic testing and investigation of failures rather than confidence.
-- [[philsci]] — Dijkstra's point that tests reveal bugs but cannot prove their absence echoes Popper's asymmetry between falsification and verification.
+- [[evidence-based-medicine]] — Like evidence-based medicine, safety-critical software relies on systematic testing and investigation of failures rather than confidence.
+- [[philosophy-of-science]] — Dijkstra's point that tests reveal bugs but cannot prove their absence echoes Popper's asymmetry between falsification and verification.

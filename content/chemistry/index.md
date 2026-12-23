@@ -22,10 +22,10 @@ At its core chemistry deals with a few big questions:
 Chemistry is traditionally divided into five branches, though modern research blurs them constantly.
 
 - **Inorganic chemistry** studies the elements and their compounds other than most carbon compounds: metals, minerals, salts, catalysts and the colourful chemistry of the **transition metals**.
-- **Organic chemistry** studies carbon compounds — many millions are known — including fuels, plastics, dyes, drugs and the molecules of life. See [[organic]].
+- **Organic chemistry** studies carbon compounds — many millions are known — including fuels, plastics, dyes, drugs and the molecules of life. See [[organic-chemistry]].
 - **Physical chemistry** applies physics to chemical systems: thermodynamics, kinetics, quantum chemistry and spectroscopy.
 - **Analytical chemistry** develops methods for identifying and measuring substances, from titration to mass spectrometry. See [[spectroscopy]].
-- **Biochemistry** studies the chemistry of living things: enzymes, proteins, nucleic acids and metabolism. See [[biochem]].
+- **Biochemistry** studies the chemistry of living things: enzymes, proteins, nucleic acids and metabolism. See [[biochemistry]].
 
 Newer fields include **materials chemistry**, **polymer chemistry**, **environmental and atmospheric chemistry**, **medicinal chemistry**, **nuclear chemistry**, **computational chemistry** and **green chemistry**, which aims to design processes that avoid hazardous substances and waste.
 
@@ -56,11 +56,11 @@ In 1661 **Robert Boyle**'s *The Sceptical Chymist* attacked the four elements an
 
 ### Atoms, the table and structure
 
-In 1808 **John Dalton** gave each element its own kind of atom with a characteristic weight ([[atomictheory]]). **Amedeo Avogadro**, **Jöns Jacob Berzelius** (who introduced modern chemical symbols) and **Stanislao Cannizzaro** sorted out atomic and molecular weights, and in 1869 **Dmitri Mendeleev** arranged the elements into the [[periodic]] table. **Friedrich Wöhler**'s synthesis of urea in 1828, followed by **August Kekulé**'s structural theory, launched organic chemistry; **Louis Pasteur**, **Jacobus van 't Hoff** and **Joseph Le Bel** showed that molecules are three-dimensional.
+In 1808 **John Dalton** gave each element its own kind of atom with a characteristic weight ([[atomic-theory]]). **Amedeo Avogadro**, **Jöns Jacob Berzelius** (who introduced modern chemical symbols) and **Stanislao Cannizzaro** sorted out atomic and molecular weights, and in 1869 **Dmitri Mendeleev** arranged the elements into the [[periodic-table]] table. **Friedrich Wöhler**'s synthesis of urea in 1828, followed by **August Kekulé**'s structural theory, launched organic chemistry; **Louis Pasteur**, **Jacobus van 't Hoff** and **Joseph Le Bel** showed that molecules are three-dimensional.
 
 ### The quantum century
 
-The discovery of the electron (1897), the nucleus (1911) and quantum mechanics (1920s) explained *why* atoms bond. **Gilbert N. Lewis** described the shared electron pair, and **Linus Pauling**'s *The Nature of the Chemical Bond* (1939) brought quantum theory into everyday chemistry ([[bonding]]). The 20th century brought the **Haber–Bosch** process for ammonia, synthetic polymers, antibiotics, the structure of DNA, X-ray crystallography, NMR, and chemists of every background: **Marie Curie** (twice a Nobel laureate), **Dorothy Hodgkin**, India's **Prafulla Chandra Ray** and **C. N. R. Rao**, Japan's **Kenichi Fukui** and Egypt-born **Ahmed Zewail**.
+The discovery of the electron (1897), the nucleus (1911) and quantum mechanics (1920s) explained *why* atoms bond. **Gilbert N. Lewis** described the shared electron pair, and **Linus Pauling**'s *The Nature of the Chemical Bond* (1939) brought quantum theory into everyday chemistry ([[chemical-bonding]]). The 20th century brought the **Haber–Bosch** process for ammonia, synthetic polymers, antibiotics, the structure of DNA, X-ray crystallography, NMR, and chemists of every background: **Marie Curie** (twice a Nobel laureate), **Dorothy Hodgkin**, India's **Prafulla Chandra Ray** and **C. N. R. Rao**, Japan's **Kenichi Fukui** and Egypt-born **Ahmed Zewail**.
 
 ## Methods
 
@@ -76,7 +76,7 @@ Chemistry is an experimental science built on **measurement**. Its core practice
 
 Chemistry feeds and clothes the world: synthetic fertiliser from the Haber–Bosch process supports a large share of humanity's food supply, and dyes, fibres and plastics fill daily life. It makes medicine possible, from aspirin and penicillin to vaccines and cancer drugs. It powers technology through semiconductors, batteries and solar cells. It also carries real costs — chemical weapons, pollution, ozone depletion, microplastics and fossil-fuel emissions — and chemistry is how those problems are measured and solved, as the Montreal Protocol showed.
 
-Intellectually, chemistry is where the abstract physics of electrons becomes the concrete variety of the world. Its ideas run through the rest of this book: atoms in [[philosophy]], electron shells in [[quantum]], DNA in [[genetics]], drugs in [[medicine]], and the origins of life in [[abiogenesis]]. Alchemy's dream of transformation even reappears in [[jung|Jung's psychology]].
+Intellectually, chemistry is where the abstract physics of electrons becomes the concrete variety of the world. Its ideas run through the rest of this book: atoms in [[philosophy]], electron shells in [[quantum-mechanics]], DNA in [[genetics]], drugs in [[medicine]], and the origins of life in [[abiogenesis]]. Alchemy's dream of transformation even reappears in [[jung|Jung's psychology]].
 
 ## Threads
 
@@ -84,5 +84,5 @@ Intellectually, chemistry is where the abstract physics of electrons becomes the
 - [[biology]] — Living things are chemical systems; biochemistry is the bridge between the two sciences.
 - [[medicine]] — Pharmacology, anaesthesia and antibiotics all depend on making and understanding molecules.
 - [[philosophy]] — Ancient debates about elements and atoms became chemistry's founding questions.
-- [[industrial]] — Dyes, soda, fertiliser and explosives made chemistry an engine of the Industrial Revolution.
-- [[scirev]] — Boyle's and Lavoisier's work extended the Scientific Revolution's experimental method to matter.
+- [[industrial-revolution]] — Dyes, soda, fertiliser and explosives made chemistry an engine of the Industrial Revolution.
+- [[scientific-revolution]] — Boyle's and Lavoisier's work extended the Scientific Revolution's experimental method to matter.

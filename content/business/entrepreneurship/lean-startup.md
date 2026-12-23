@@ -28,7 +28,7 @@ Critics argue that the method suits software, where experiments are cheap, far b
 
 ## Threads
 
-- [[philsci]] — Lean Startup recasts business ideas as falsifiable hypotheses tested by experiment, in the spirit of Popper.
+- [[philosophy-of-science]] — Lean Startup recasts business ideas as falsifiable hypotheses tested by experiment, in the spirit of Popper.
 - [[cybernetics]] — The build–measure–learn cycle is a feedback loop that steers a venture by its observed results.
 - [[toyota-production-system]] — Ries borrowed the word "lean" and the hatred of waste from the Toyota Production System.
 - [[christensen-disruption]] — Both see that listening only to existing mainstream customers can mislead a new venture.

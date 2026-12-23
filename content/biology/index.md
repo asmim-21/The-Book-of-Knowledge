@@ -13,10 +13,10 @@ What counts as life is harder to pin down than it looks. Most biologists work wi
 
 Four principles hold the subject together.
 
-- **Everything alive is made of cells**, and every cell comes from an earlier cell ([[celltheory]]). There is an unbroken chain of dividing cells between you and the first microbes.
+- **Everything alive is made of cells**, and every cell comes from an earlier cell ([[cell-theory]]). There is an unbroken chain of dividing cells between you and the first microbes.
 - **Heredity is written in genes** ([[genetics]]), and which genes are read, and when, is itself regulated ([[epigenetics]]).
 - **Life evolves.** All known organisms descend from common ancestors, shaped by natural selection and chance ([[evolution]]).
-- **Organisms are open systems.** They hold themselves together by drawing in energy, regulating themselves ([[biol-physiology]]) and exchanging matter with each other and the world around them ([[ecology]]).
+- **Organisms are open systems.** They hold themselves together by drawing in energy, regulating themselves ([[physiology]]) and exchanging matter with each other and the world around them ([[ecology]]).
 
 The geneticist **Theodosius Dobzhansky** gave biologists their best-known motto in the title of a 1973 essay: "Nothing in biology makes sense except in the light of evolution." Physiology asks how a wing works; evolution asks why there is a wing at all. In 1961 **Ernst Mayr** called these **proximate** and **ultimate** causes, and a full explanation needs both.
 
@@ -24,13 +24,13 @@ The geneticist **Theodosius Dobzhansky** gave biologists their best-known motto 
 
 Biologists divide their field by scale and by the kind of creature studied.
 
-- **Molecular biology and biochemistry** — the machinery of DNA, RNA and proteins (see [[biochem]] in chemistry).
+- **Molecular biology and biochemistry** — the machinery of DNA, RNA and proteins (see [[biochemistry]] in chemistry).
 - **Cell biology** — how cells are built, divide, signal and die.
 - **Genetics and genomics** — inheritance, variation and whole genomes.
-- **Developmental biology** — how one fertilised egg becomes a body ([[biol-development]]).
+- **Developmental biology** — how one fertilised egg becomes a body ([[developmental-biology]]).
 - **Physiology** — how organs and bodies work.
 - **Neuroscience** — nervous systems and behaviour ([[neuroscience]]).
-- **Evolutionary biology and systematics** — the history of life and how to classify it ([[biol-taxonomy]]).
+- **Evolutionary biology and systematics** — the history of life and how to classify it ([[taxonomy]]).
 - **Ecology** — organisms in their environments.
 - **Botany, zoology, mycology and microbiology** — plants, animals, fungi and microbes.
 - **Origin-of-life research and astrobiology** — how life began, and whether it did so elsewhere ([[abiogenesis]]).
@@ -49,7 +49,7 @@ In the seventeenth century **William Harvey** showed that blood circulates, **Ro
 
 ### The century of theories
 
-The nineteenth century supplied the great frameworks. **Matthias Schleiden** and **Theodor Schwann** proposed cell theory in 1838–39. **Charles Darwin** and **Alfred Russel Wallace** announced natural selection in 1858. **Gregor Mendel** published his laws of inheritance in 1866, to almost no response. **Louis Pasteur** and **Robert Koch** tied microbes to fermentation and disease ([[germtheory]]), and **Claude Bernard** made physiology an experimental science.
+The nineteenth century supplied the great frameworks. **Matthias Schleiden** and **Theodor Schwann** proposed cell theory in 1838–39. **Charles Darwin** and **Alfred Russel Wallace** announced natural selection in 1858. **Gregor Mendel** published his laws of inheritance in 1866, to almost no response. **Louis Pasteur** and **Robert Koch** tied microbes to fermentation and disease ([[germ-theory]]), and **Claude Bernard** made physiology an experimental science.
 
 ### Molecules and genomes
 

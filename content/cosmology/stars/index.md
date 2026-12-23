@@ -62,14 +62,14 @@ Scientific debates continue too. The progenitors of Type Ia supernovae (a white 
 
 Stellar physics underpins nearly all of astronomy. Distances across the universe are measured with stellar "standard candles" such as Cepheid variables and Type Ia supernovae; the ages of clusters constrain the age of the universe; and the chemical evolution of galaxies is the cumulative record of generations of stars. The European Space Agency's **Gaia** mission has measured the positions, distances and motions of over a billion stars, producing the most detailed HR diagrams ever made. The search for planets around other stars depends on understanding the stars themselves.
 
-The deepest legacy is personal. Apart from hydrogen and some helium and lithium from the [[bigbang|Big Bang]], the atoms of the human body were forged inside stars and scattered by their deaths. Carl Sagan's line in *Cosmos* (1980) that we are made of "star stuff" turned this result into one of the most widely shared ideas in modern science.
+The deepest legacy is personal. Apart from hydrogen and some helium and lithium from the [[big-bang|Big Bang]], the atoms of the human body were forged inside stars and scattered by their deaths. Carl Sagan's line in *Cosmos* (1980) that we are made of "star stuff" turned this result into one of the most widely shared ideas in modern science.
 
 ## Threads
 
 - [[chemistry]] — Stars are where nearly all chemical elements beyond hydrogen and helium were made.
-- [[periodic]] — Every element in the periodic table can be traced to a cosmic origin, from the Big Bang to dying stars and neutron star mergers.
-- [[stdmodel]] — Stellar fusion and solar neutrinos depend on the weak and strong nuclear forces described by the Standard Model.
-- [[thermo]] — A star is a self-gravitating heat engine, and its evolution is governed by how energy flows outward through it.
-- [[feminism]] — The Harvard computers, Cecilia Payne and Jocelyn Bell Burnell are key cases in the history of women's work and recognition in science.
+- [[periodic-table]] — Every element in the periodic table can be traced to a cosmic origin, from the Big Bang to dying stars and neutron star mergers.
+- [[standard-model]] — Stellar fusion and solar neutrinos depend on the weak and strong nuclear forces described by the Standard Model.
+- [[thermodynamics]] — A star is a self-gravitating heat engine, and its evolution is governed by how energy flows outward through it.
+- [[feminist-theory]] — The Harvard computers, Cecilia Payne and Jocelyn Bell Burnell are key cases in the history of women's work and recognition in science.
 - [[alchemy]] — Stars achieve the transmutation of elements that alchemists sought, though by nuclear fusion rather than chemistry.
 - [[galaxies]] — Galaxies are vast assemblies of stars, and their chemistry records generations of stellar birth and death.

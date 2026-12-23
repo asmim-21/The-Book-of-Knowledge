@@ -25,4 +25,4 @@ Ottoman scholars studied the *Muqaddimah* from the seventeenth century, and Fren
 ## Threads
 
 - [[functionalism]] — Ibn Khaldun's 'asabiyya anticipates Durkheim's interest in the bonds of solidarity that hold societies together.
-- [[supplydemand]] — His analysis of prices, labour and taxation foreshadows classical economics.
+- [[supply-and-demand]] — His analysis of prices, labour and taxation foreshadows classical economics.

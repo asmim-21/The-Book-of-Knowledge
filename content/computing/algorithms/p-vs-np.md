@@ -27,6 +27,6 @@ Proofs of both P = NP and P ≠ NP are regularly announced and regularly found f
 
 ## Threads
 
-- [[godel]] — Like Gödel's incompleteness, P versus NP is a question about the limits of what mechanical reasoning can achieve.
+- [[godel-incompleteness]] — Like Gödel's incompleteness, P versus NP is a question about the limits of what mechanical reasoning can achieve.
 - [[cryptography]] — Public-key cryptography depends on problems believed to be hard, which only makes sense if P ≠ NP.
-- [[gametheory]] — Computing equilibria in games is a major topic in complexity theory, and finding Nash equilibria is believed to be intractable in general.
+- [[game-theory]] — Computing equilibria in games is a major topic in complexity theory, and finding Nash equilibria is believed to be intractable in general.

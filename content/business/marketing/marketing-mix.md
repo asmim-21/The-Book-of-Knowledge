@@ -26,6 +26,6 @@ Robert Lauterborn (1990) proposed the **4 Cs** — customer needs, cost to the c
 
 ## Threads
 
-- [[gametheory]] — Pricing in the mix is often a strategic game in which each firm's best price depends on what rivals charge.
-- [[behavioralecon]] — Charm prices ending in 9, decoy options and bundling are pricing tactics grounded in behavioural findings.
+- [[game-theory]] — Pricing in the mix is often a strategic game in which each firm's best price depends on what rivals charge.
+- [[behavioural-economics]] — Charm prices ending in 9, decoy options and bundling are pricing tactics grounded in behavioural findings.
 - [[generic-strategies]] — A cost-leadership or differentiation strategy determines what product and price the mix should carry.

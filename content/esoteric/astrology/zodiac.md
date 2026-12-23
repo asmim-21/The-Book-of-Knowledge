@@ -31,4 +31,4 @@ Because of the **precession of the equinoxes** — a slow wobble of the earth's 
 
 - [[naksatras]] — Indian astrology overlays the sidereal signs with 27 lunar mansions.
 - [[humours]] — The four elements of the zodiac share their roots with the four humours of Greek medicine.
-- [[newton]] — Newton gave the first physical explanation of the precession that has pulled the tropical and sidereal zodiacs apart.
+- [[newtonian-mechanics]] — Newton gave the first physical explanation of the precession that has pulled the tropical and sidereal zodiacs apart.

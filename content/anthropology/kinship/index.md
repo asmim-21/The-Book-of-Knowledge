@@ -76,5 +76,5 @@ As societies grew into states, kinship did not disappear — it was reshaped. Ch
 ## Threads
 
 - [[genetics]] — Consumer DNA testing and reproductive technologies are reshaping how people define relatives.
-- [[feminism]] — Kinship systems are central to how gender roles and inequality are produced.
-- [[attachment]] — Attachment theory studies the bonds of care that anthropologists show can create kin beyond biology.
+- [[feminist-theory]] — Kinship systems are central to how gender roles and inequality are produced.
+- [[attachment-theory]] — Attachment theory studies the bonds of care that anthropologists show can create kin beyond biology.

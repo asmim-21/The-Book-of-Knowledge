@@ -81,11 +81,11 @@ Marketing thinking now runs through organisations that would not call themselves
 
 ## Threads
 
-- [[behavioralecon]] — Behavioural economics supplies marketers with tested insights about defaults, anchoring and framing, and supplies regulators with the case against exploiting them.
-- [[biases]] — Social proof, scarcity and the mere-exposure effect are cognitive biases that much advertising deliberately triggers.
+- [[behavioural-economics]] — Behavioural economics supplies marketers with tested insights about defaults, anchoring and framing, and supplies regulators with the case against exploiting them.
+- [[cognitive-biases]] — Social proof, scarcity and the mere-exposure effect are cognitive biases that much advertising deliberately triggers.
 - [[psychoanalysis]] — Bernays and Dichter imported Freud's ideas of unconscious desire into public relations and motivation research.
 - [[fieldwork]] — Corporate ethnography borrows participant observation to see how people really use products, beyond what they say in surveys.
 - [[marxism]] — Marx's idea of commodity fetishism underpins many critiques of branding and consumer culture.
-- [[supplydemand]] — Pricing decisions in the marketing mix rest on demand curves and price elasticity.
+- [[supply-and-demand]] — Pricing decisions in the marketing mix rest on demand curves and price elasticity.
 - [[drucker]] — Drucker's claim that the purpose of a business is to create a customer is the founding statement of the marketing concept.
-- [[strategy]] — Porter's differentiation strategy and marketing's positioning are two vocabularies for the same question of how to stand apart from rivals.
+- [[competitive-strategy]] — Porter's differentiation strategy and marketing's positioning are two vocabularies for the same question of how to stand apart from rivals.

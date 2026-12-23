@@ -57,9 +57,9 @@ The Scientific Revolution overturned his physics — heavy objects do not fall f
 
 ## Threads
 
-- [[logicmath]] — Aristotle's syllogisms were the logic for about 2,000 years until Boole and Frege made logic symbolic.
-- [[naturaltheology]] — Aquinas fused Aristotle with Christianity; his 'unmoved mover' became a proof for God.
-- [[islamicgolden]] — Ibn Sina and Ibn Rushd preserved and extended Aristotle; their work reached medieval Europe in translation.
-- [[myth]] — The Poetics' idea of plot — beginning, middle, end, reversal and catharsis — underlies story structure to this day.
-- [[rasa]] — Aristotle's catharsis and Bharata's rasa both explain why we enjoy feeling sorrow or fear in art.
+- [[symbolic-logic]] — Aristotle's syllogisms were the logic for about 2,000 years until Boole and Frege made logic symbolic.
+- [[natural-theology]] — Aquinas fused Aristotle with Christianity; his 'unmoved mover' became a proof for God.
+- [[islamic-golden-age]] — Ibn Sina and Ibn Rushd preserved and extended Aristotle; their work reached medieval Europe in translation.
+- [[heros-journey]] — The Poetics' idea of plot — beginning, middle, end, reversal and catharsis — underlies story structure to this day.
+- [[rasa-theory]] — Aristotle's catharsis and Bharata's rasa both explain why we enjoy feeling sorrow or fear in art.
 - [[mimesis]] — Aristotle defended mimesis: imitation is how humans learn, and why we enjoy art.

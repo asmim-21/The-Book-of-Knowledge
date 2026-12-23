@@ -14,6 +14,6 @@ The blank slate shaped education (Locke's own *Some Thoughts Concerning Educatio
 
 ## Threads
 
-- [[behaviorism]] — The blank slate became behaviourism's premise that the environment writes behaviour onto the organism.
-- [[piaget]] — Piaget rejected both the blank slate and full innateness: children actively construct knowledge.
+- [[behaviourism]] — The blank slate became behaviourism's premise that the environment writes behaviour onto the organism.
+- [[developmental-stages]] — Piaget rejected both the blank slate and full innateness: children actively construct knowledge.
 - [[recollection]] — Locke's blank slate is the direct opposite of Plato's recollection — nothing is known before experience.

@@ -15,4 +15,4 @@ Gilbert Ryle mocked dualism in 1949 as "the dogma of the **ghost in the machine*
 ## Threads
 
 - [[neuroscience]] — Neuroscience abandoned Descartes's pineal gland but still faces the question of how brain activity relates to experience.
-- [[mindbody]] — Cartesian dualism created the interaction problem at the heart of the mind–body debate.
+- [[mind-body-problem]] — Cartesian dualism created the interaction problem at the heart of the mind–body debate.

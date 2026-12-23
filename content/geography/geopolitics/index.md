@@ -71,10 +71,10 @@ The 2020s have brought geography back to the centre of world affairs: Russia's i
 
 ## Threads
 
-- [[realism]] — Classical geopolitics is realism with a map: states compete for power and survival, constrained by geography.
-- [[determinism]] — Ratzel's organic state and the belief that geography is destiny tie geopolitics to environmental determinism.
+- [[political-realism]] — Classical geopolitics is realism with a map: states compete for power and survival, constrained by geography.
+- [[environmental-determinism]] — Ratzel's organic state and the belief that geography is destiny tie geopolitics to environmental determinism.
 - [[cartography]] — Geopoliticians relied on persuasive world maps; Haushofer's school pioneered maps as propaganda.
 - [[exploration]] — Mackinder's "closed system" argument began from the end of the age of exploration.
 - [[said-orientalism]] — Said's "imaginative geographies" inspired critical geopolitics' study of how the West maps its others.
-- [[conflict]] — Geopolitics treats international life as a struggle between groups over territory and resources.
-- [[gametheory]] — Cold War nuclear strategy combined geopolitical maps with game-theoretic models of deterrence.
+- [[conflict-theory]] — Geopolitics treats international life as a struggle between groups over territory and resources.
+- [[game-theory]] — Cold War nuclear strategy combined geopolitical maps with game-theoretic models of deterrence.

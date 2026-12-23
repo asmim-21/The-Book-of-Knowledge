@@ -74,10 +74,10 @@ Islamic architecture transmitted the pointed arch, ribbed vaults and new geometr
 
 ## Threads
 
-- [[islamicgolden]] — The mathematical, astronomical and craft knowledge of the Islamic Golden Age fed directly into architectural geometry.
-- [[monotheism]] — The mosque's empty, oriented space and aniconic ornament express a strict monotheism of one unseen God.
+- [[islamic-golden-age]] — The mathematical, astronomical and craft knowledge of the Islamic Golden Age fed directly into architectural geometry.
+- [[abrahamic-monotheism]] — The mosque's empty, oriented space and aniconic ornament express a strict monotheism of one unseen God.
 - [[arches-and-vaults]] — Islamic builders inherited Roman and Byzantine domes and vaults and transformed them with squinches, muqarnas and double shells.
-- [[temple]] — Mughal builders absorbed Indian temple craft, from carved stone brackets to chhatri kiosks.
-- [[eastasia]] — The courtyard mosques of Xi'an and Beijing show Islamic religious needs expressed in Chinese timber architecture.
+- [[temple-architecture]] — Mughal builders absorbed Indian temple craft, from carved stone brackets to chhatri kiosks.
+- [[east-asian-architecture]] — The courtyard mosques of Xi'an and Beijing show Islamic religious needs expressed in Chinese timber architecture.
 - [[mysticism]] — Sufi lodges and shrines, and the play of light and infinity in ornament, connect Islamic architecture to Sufi spirituality.
 - [[art]] — Calligraphy, arabesque and geometric pattern made Islamic architecture a central art form of its civilisations.

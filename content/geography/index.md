@@ -61,4 +61,4 @@ The ideas in this chapter follow the arc of the field: from **measuring the worl
 - [[biology]] — Biogeography and ecology study how life is distributed across the Earth's climates and landscapes.
 - [[mathematics]] — Map projections, coordinate grids and spatial statistics are applied geometry and probability.
 - [[kant]] — Kant lectured on physical geography for decades and saw space as a basic form of all human experience.
-- [[islamicgolden]] — Scholars of the Islamic Golden Age, from al-Khwarizmi to al-Idrisi, carried geography forward between Ptolemy and the Renaissance.
+- [[islamic-golden-age]] — Scholars of the Islamic Golden Age, from al-Khwarizmi to al-Idrisi, carried geography forward between Ptolemy and the Renaissance.

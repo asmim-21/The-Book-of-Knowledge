@@ -24,6 +24,6 @@ Thirteen vitamins are now recognised: the fat-soluble A, D, E and K, and the wat
 
 ## Threads
 
-- [[germtheory]] — Pellagra and beriberi were long blamed on germs; vitamins showed a disease could come from absence rather than invasion.
-- [[scirev]] — Lind's comparative trial is often cited as an early step toward the controlled experiment.
+- [[germ-theory]] — Pellagra and beriberi were long blamed on germs; vitamins showed a disease could come from absence rather than invasion.
+- [[scientific-revolution]] — Lind's comparative trial is often cited as an early step toward the controlled experiment.
 - [[maize]] — Pellagra struck maize-eaters who lacked nixtamalisation, the Mesoamerican alkali treatment that releases niacin.

@@ -22,7 +22,7 @@ The main difficulty is probability. If every outcome happens, why do experiments
 
 ## Threads
 
-- [[quantum]] — Many-worlds is a proposed answer to the measurement problem at the heart of quantum theory.
+- [[quantum-mechanics]] — Many-worlds is a proposed answer to the measurement problem at the heart of quantum theory.
 - [[probability]] — Making sense of quantum probabilities when every outcome happens is the interpretation's central puzzle.
-- [[mindbody]] — Branching observers sharpen old questions about the self and what it is like to be one conscious subject.
+- [[mind-body-problem]] — Branching observers sharpen old questions about the self and what it is like to be one conscious subject.
 - [[tegmark-four-levels]] — Tegmark counts the Everettian branches as his Level III multiverse.

@@ -20,6 +20,6 @@ In the early 1970s **Raymond Damadian** reported that tumours and healthy tissue
 
 ## Threads
 
-- [[quantum]] — NMR is a direct, practical use of quantum spin, one of quantum mechanics' strangest properties.
+- [[quantum-mechanics]] — NMR is a direct, practical use of quantum spin, one of quantum mechanics' strangest properties.
 - [[neuroscience]] — Functional MRI made it possible to watch the living human brain at work.
 - [[organic-synthesis]] — NMR made checking the products of complex syntheses fast enough for modern organic chemistry.

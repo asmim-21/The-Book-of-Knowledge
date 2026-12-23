@@ -30,5 +30,5 @@ Laplace imagined that knowing the present state exactly would fix the entire fut
 
 - [[ecology]] — The Lotka–Volterra predator–prey equations were a founding model of mathematical ecology.
 - [[vaccination]] — The SIR model's herd-immunity threshold explains why vaccinating most, not all, of a population can stop an epidemic.
-- [[thermo]] — Fourier's heat equation describes how temperature differences even out, the everyday face of the second law.
-- [[chaos]] — Non-linear differential equations, such as Lorenz's weather model, are where chaos was discovered.
+- [[thermodynamics]] — Fourier's heat equation describes how temperature differences even out, the everyday face of the second law.
+- [[chaos-theory]] — Non-linear differential equations, such as Lorenz's weather model, are where chaos was discovered.

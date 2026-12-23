@@ -30,6 +30,6 @@ Fusion produces **neutrinos** that escape the core almost unhindered. From the l
 ## Threads
 
 - [[relativity]] — Fusion energy is the mass difference between hydrogen and helium, converted by mass–energy equivalence.
-- [[quantum]] — Quantum tunnelling lets nuclei fuse at temperatures that classical physics says are too low.
+- [[quantum-mechanics]] — Quantum tunnelling lets nuclei fuse at temperatures that classical physics says are too low.
 - [[evolution]] — Fusion resolved the clash between Kelvin's short age of the Sun and the long timescales evolution required.
-- [[stdmodel]] — Solar neutrino oscillations showed that neutrinos have mass, a crack in the original Standard Model.
+- [[standard-model]] — Solar neutrino oscillations showed that neutrinos have mass, a crack in the original Standard Model.

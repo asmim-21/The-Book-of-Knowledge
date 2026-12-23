@@ -23,5 +23,5 @@ Researchers such as **Ray Norris** and **Duane Hamacher** have documented these 
 ## Threads
 
 - [[decolonising-methodologies]] — Recognising Indigenous astronomy is part of wider efforts to respect and return control of Indigenous knowledge.
-- [[myth]] — Sky stories show how sacred narrative can carry law, ecology and timekeeping all at once.
+- [[heros-journey]] — Sky stories show how sacred narrative can carry law, ecology and timekeeping all at once.
 - [[archaeology]] — Rock engravings and stone arrangements are studied for possible astronomical meaning.

@@ -13,5 +13,5 @@ Later anthropologists, including **Marcel Mauss** in *The Gift* (1925), Annette 
 
 ## Threads
 
-- [[invisiblehand]] — The Kula showed people are not just "economic men" maximising profit, challenging classical economics.
+- [[classical-economics]] — The Kula showed people are not just "economic men" maximising profit, challenging classical economics.
 - [[mauss]] — Mauss built "The Gift" partly on Malinowski's account of the Kula.

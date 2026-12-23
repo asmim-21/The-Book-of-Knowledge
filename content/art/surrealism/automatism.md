@@ -24,6 +24,6 @@ These methods turned the artist from a designer into an interpreter of accidents
 
 ## Threads
 
-- [[cognitive]] — Cognitive psychology's work on priming and pattern-finding helps explain why we "see" figures in random textures.
+- [[cognitive-psychology]] — Cognitive psychology's work on priming and pattern-finding helps explain why we "see" figures in random textures.
 - [[mysticism]] — Automatic writing descends from mediumistic trance and spiritualist practice.
 - [[art-therapy-today]] — Free, unplanned mark-making remains a basic exercise in art therapy sessions.

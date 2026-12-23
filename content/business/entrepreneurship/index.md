@@ -26,7 +26,7 @@ The decisive figure is the Austrian economist **Joseph Schumpeter**. In *The The
 - a new source of raw materials or parts;
 - a new organisation of an industry, such as creating or breaking a monopoly.
 
-The entrepreneur is not the inventor, nor the capitalist who supplies funds, but the person who pushes the combination through against resistance. In *Capitalism, Socialism and Democracy* (1942) he called the resulting process [[creativedestruction|creative destruction]], and suggested that innovation was shifting from heroic individuals to the research laboratories of big corporations. Scholars now call these two pictures **Schumpeter Mark I** (the lone entrepreneur upsetting incumbents) and **Schumpeter Mark II** (large firms innovating routinely).
+The entrepreneur is not the inventor, nor the capitalist who supplies funds, but the person who pushes the combination through against resistance. In *Capitalism, Socialism and Democracy* (1942) he called the resulting process [[creative-destruction|creative destruction]], and suggested that innovation was shifting from heroic individuals to the research laboratories of big corporations. Scholars now call these two pictures **Schumpeter Mark I** (the lone entrepreneur upsetting incumbents) and **Schumpeter Mark II** (large firms innovating routinely).
 
 ### Kirzner, Drucker and the academic field
 
@@ -89,11 +89,11 @@ Entrepreneurship policy is now a standard part of government: start-up visas, in
 
 ## Threads
 
-- [[creativedestruction]] — Schumpeter's creative destruction is the macroeconomic face of the entrepreneur's new combinations.
-- [[keynes]] — Keynes's "animal spirits" made spontaneous optimism, rather than calculation, the driver of investment, echoing Knight's uncertainty.
-- [[weber]] — Weber's Protestant ethic inspired McClelland's search for the cultural roots of the drive to found enterprises.
-- [[biases]] — Overconfidence and survivorship bias shape both founders' decisions and the stories told about successful ones.
+- [[creative-destruction]] — Schumpeter's creative destruction is the macroeconomic face of the entrepreneur's new combinations.
+- [[keynesian-economics]] — Keynes's "animal spirits" made spontaneous optimism, rather than calculation, the driver of investment, echoing Knight's uncertainty.
+- [[protestant-ethic]] — Weber's Protestant ethic inspired McClelland's search for the cultural roots of the drive to found enterprises.
+- [[cognitive-biases]] — Overconfidence and survivorship bias shape both founders' decisions and the stories told about successful ones.
 - [[evolution]] — Nelson and Winter modelled the economy as an evolutionary process of variation and selection among firms' routines.
-- [[industrial]] — The Industrial Revolution's partnerships, like Boulton and Watt, are the classic case of invention turned into innovation.
-- [[strategy]] — New entrants succeed by finding positions and resources that incumbents' strategies neglect.
+- [[industrial-revolution]] — The Industrial Revolution's partnerships, like Boulton and Watt, are the classic case of invention turned into innovation.
+- [[competitive-strategy]] — New entrants succeed by finding positions and resources that incumbents' strategies neglect.
 - [[limited-liability]] — Limited liability caps an investor's loss, making it possible to fund risky new ventures at scale.

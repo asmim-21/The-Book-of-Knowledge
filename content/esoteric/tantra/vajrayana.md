@@ -24,4 +24,4 @@ Vajrayāna has spread worldwide with the Tibetan diaspora since 1959, and Mount 
 
 - [[buddhism]] — Vajrayāna builds on the Mahāyāna teaching of emptiness and adds tantric methods to realise it quickly.
 - [[mantra]] — Shingon's very name means "true word", its translation of mantra.
-- [[cognitive]] — Researchers have studied Tibetan visualisation and tummo practices for their effects on attention and body temperature.
+- [[cognitive-psychology]] — Researchers have studied Tibetan visualisation and tummo practices for their effects on attention and body temperature.

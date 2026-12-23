@@ -72,10 +72,10 @@ Early geography laid down the coordinates, place names and mental frameworks of 
 
 ## Threads
 
-- [[islamicgolden]] — Islamic geographers translated Ptolemy, measured the Earth and wrote the great place dictionaries of the Golden Age.
+- [[islamic-golden-age]] — Islamic geographers translated Ptolemy, measured the Earth and wrote the great place dictionaries of the Golden Age.
 - [[renaissance]] — The Latin translation of Ptolemy's *Geographia* around 1406–10 helped launch Renaissance mapping and the voyages that followed.
 - [[aristotle]] — Aristotle's arguments for a spherical Earth framed the Greek geography that Eratosthenes measured.
 - [[kant]] — Kant taught physical geography for decades and defined it as the science of things side by side in space.
 - [[enlightenment]] — Humboldt's measuring expeditions embodied the Enlightenment ambition to know nature as a connected whole.
-- [[postcolonial]] — The "Age of Discovery" is now reread as the start of colonial encounter, conquest and dispossession.
+- [[postcolonial-anthropology]] — The "Age of Discovery" is now reread as the start of colonial encounter, conquest and dispossession.
 - [[history]] — Voyaging and exploration repeatedly redrew the boundaries of the known world and the course of world history.

@@ -16,5 +16,5 @@ Hindi, for example, is far more specific than English: *chacha* (father's younge
 
 ## Threads
 
-- [[sapirwhorf]] — Kinship terms are a classic case for how language categories shape social relationships.
-- [[chomsky]] — Kinship terminologies reveal a small set of universal patterns underlying linguistic diversity.
+- [[linguistic-relativity]] — Kinship terms are a classic case for how language categories shape social relationships.
+- [[universal-grammar]] — Kinship terminologies reveal a small set of universal patterns underlying linguistic diversity.

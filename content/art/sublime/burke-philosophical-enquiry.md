@@ -34,6 +34,6 @@ Horror films and thrillers run on Burkean principles: obscurity, sudden sound an
 
 ## Threads
 
-- [[feminism]] — Wollstonecraft's attack on Burke exposed the gender politics hidden in the pairing of sublime and beautiful.
+- [[feminist-theory]] — Wollstonecraft's attack on Burke exposed the gender politics hidden in the pairing of sublime and beautiful.
 - [[empiricism]] — Burke explained aesthetic feeling through sensation and the passions, in the empiricist tradition of Locke.
 - [[kantian-sublime]] — Kant built on Burke but argued the sublime lies in reason, not in physiology.

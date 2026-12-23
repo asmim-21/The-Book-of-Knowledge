@@ -21,5 +21,5 @@ At the **Bauhaus** (1922–33) Kandinsky taught a more systematic, geometric lan
 ## Threads
 
 - [[neuroscience]] — Modern research on synaesthesia, in which one sense triggers another, gives scientific shape to Kandinsky's claim that colours can sound.
-- [[sacred]] — Kandinsky saw abstract painting as a way to restore a sense of the sacred to a materialist age.
+- [[ritual-and-the-sacred]] — Kandinsky saw abstract painting as a way to restore a sense of the sacred to a materialist age.
 - [[hilma-af-klint]] — Af Klint and Kandinsky drew on the same Theosophical currents, but she began painting abstractly years before his book.

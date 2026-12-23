@@ -29,5 +29,5 @@ Psychological astrology underpins most contemporary practice, from consultations
 ## Threads
 
 - [[jung]] — Jung's archetypes and synchronicity became the theoretical backbone of psychological astrology.
-- [[humanistic]] — Rudhyar's "humanistic astrology" borrowed its aims of growth and self-actualisation from humanistic psychology.
+- [[humanistic-psychology]] — Rudhyar's "humanistic astrology" borrowed its aims of growth and self-actualisation from humanistic psychology.
 - [[theosophy]] — Alan Leo's modern astrology was built on Theosophical ideas of karma and soul evolution.

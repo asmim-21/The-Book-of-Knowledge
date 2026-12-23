@@ -25,5 +25,5 @@ The Great Acceleration is why the Anthropocene Working Group preferred a mid-cen
 ## Threads
 
 - [[polanyi]] — The term deliberately echoes Polanyi's account of how market society transformed the world.
-- [[creativedestruction]] — The post-war boom was capitalism's engine of innovation running at full speed, with planetary side effects.
-- [[industrial]] — The Great Acceleration was the Industrial Revolution's second, oil-fuelled and global phase.
+- [[creative-destruction]] — The post-war boom was capitalism's engine of innovation running at full speed, with planetary side effects.
+- [[industrial-revolution]] — The Great Acceleration was the Industrial Revolution's second, oil-fuelled and global phase.

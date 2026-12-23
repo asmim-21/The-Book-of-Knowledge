@@ -66,9 +66,9 @@ Impressionism is the hinge between the old art of representing a stable world an
 
 ## Threads
 
-- [[colortheory]] — Chevreul's laws of colour contrast influenced the Impressionists.
-- [[industrial]] — Railways, iron-and-glass stations, factory chimneys and mass-produced paint tubes made Impressionism a painting of industrial modernity.
+- [[colour-theory]] — Chevreul's laws of colour contrast influenced the Impressionists.
+- [[industrial-revolution]] — Railways, iron-and-glass stations, factory chimneys and mass-produced paint tubes made Impressionism a painting of industrial modernity.
 - [[empiricism]] — Like Hume's "impressions", the Impressionists treated raw sense experience as the starting point, painting sensations rather than known objects.
-- [[feminism]] — Morisot and Cassatt were core members, and feminist art history has asked why their subjects were confined to domestic spaces.
+- [[feminist-theory]] — Morisot and Cassatt were core members, and feminist art history has asked why their subjects were confined to domestic spaces.
 - [[neuroscience]] — Margaret Livingstone's *Vision and Art* (2002) explains why Monet's sun in *Impression, Sunrise* seems to shimmer: it matches the sky in brightness, so the brain's luminance system barely sees it.
 - [[abstraction]] — Monet's late *Water Lilies*, all-over fields of colour without horizon, were reclaimed as forerunners of abstract painting.

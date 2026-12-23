@@ -27,4 +27,4 @@ Contingency thinking survives in every coaching model that asks "what does this 
 - [[trait-theories]] — Contingency theory grew from Stogdill's finding that traits only matter relative to the situation.
 - [[theories-of-work-motivation]] — Path–goal theory applies Vroom's expectancy theory directly to what leaders should do.
 - [[cybernetics]] — Contingency theory shares systems thinking's premise that a controller must match the variety of its environment.
-- [[piaget]] — Situational leadership treats followers as moving through developmental stages, each needing a different kind of guidance.
+- [[developmental-stages]] — Situational leadership treats followers as moving through developmental stages, each needing a different kind of guidance.

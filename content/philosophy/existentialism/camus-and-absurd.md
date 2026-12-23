@@ -26,6 +26,6 @@ Absurdism shaped the **theatre of the absurd** (Beckett, Ionesco), and it echoes
 
 ## Threads
 
-- [[myth]] — Camus reads the Greek myth of Sisyphus as a hero's journey with no destination, where the meaning is in the struggle itself.
-- [[thermo]] — Entropy and the eventual heat death of the universe are often cited as the scientific face of Camus's indifferent cosmos.
+- [[heros-journey]] — Camus reads the Greek myth of Sisyphus as a hero's journey with no destination, where the meaning is in the struggle itself.
+- [[thermodynamics]] — Entropy and the eventual heat death of the universe are often cited as the scientific face of Camus's indifferent cosmos.
 - [[taoism]] — Zhuangzi's playful acceptance of a world without fixed meaning is an ancient Chinese cousin of absurdist serenity.

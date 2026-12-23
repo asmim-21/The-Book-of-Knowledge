@@ -23,4 +23,4 @@ mRNA vaccines can be redesigned quickly as viruses change, but early versions ne
 ## Threads
 
 - [[genetics]] — mRNA vaccines use the central dogma of molecular biology — DNA to RNA to protein — as a delivery system.
-- [[creativedestruction]] — The rapid rise of mRNA platforms illustrates how a radical innovation, long overlooked, can suddenly reshape an industry.
+- [[creative-destruction]] — The rapid rise of mRNA platforms illustrates how a radical innovation, long overlooked, can suddenly reshape an industry.

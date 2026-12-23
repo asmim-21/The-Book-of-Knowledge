@@ -25,5 +25,5 @@ Kierkegaard attacked the comfortable Danish state church of his day. Critics wor
 ## Threads
 
 - [[mysticism]] — Kierkegaard's faith beyond reason shares with mystics a sense that God is met in passionate inwardness, not proofs.
-- [[naturaltheology]] — Kierkegaard rejected attempts to prove God's existence, holding that proof would destroy the risk that makes faith faith.
+- [[natural-theology]] — Kierkegaard rejected attempts to prove God's existence, holding that proof would destroy the risk that makes faith faith.
 - [[dialectic]] — Kierkegaard's sharp "either/or" was a deliberate rejection of Hegel's "both/and" synthesis.

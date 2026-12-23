@@ -23,6 +23,6 @@ Supporters praise the grid's clarity, flexibility and democracy: every block is 
 
 ## Threads
 
-- [[euclid]] — The grid applies Euclidean geometry to land, turning space into equal rectangles.
-- [[supplydemand]] — Uniform plots made land into an easily traded commodity, especially in Manhattan.
+- [[euclidean-geometry]] — The grid applies Euclidean geometry to land, turning space into equal rectangles.
+- [[supply-and-demand]] — Uniform plots made land into an easily traded commodity, especially in Manhattan.
 - [[classical-architecture]] — Greek and Roman cities spread the grid alongside the classical orders.

@@ -25,6 +25,6 @@ Liberal arts colleges, general-education requirements and "classical" schools th
 
 ## Threads
 
-- [[euclid]] — Euclid's *Elements* was the core text of the quadrivium's geometry for centuries.
+- [[euclidean-geometry]] — Euclid's *Elements* was the core text of the quadrivium's geometry for centuries.
 - [[syllogism]] — Aristotle's syllogistic logic was the substance of the trivium's dialectic.
 - [[mathematics]] — The quadrivium framed mathematics as the study of number, space, harmony and motion.

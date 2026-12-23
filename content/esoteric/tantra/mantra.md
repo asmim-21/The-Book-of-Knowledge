@@ -28,6 +28,6 @@ The **Śrī Yantra** or *Śrī Cakra* of the **Śrīvidyā** tradition is the mo
 
 ## Threads
 
-- [[saussure]] — Tantric theory treats the sound of a word as identical with its divine referent, the opposite of Saussure's arbitrary sign.
-- [[goldenratio]] — The Śrī Yantra's precise construction has attracted mathematicians interested in sacred geometry.
-- [[vedanta]] — The syllable oṃ, analysed in the Māṇḍūkya Upaniṣad as the whole of reality, is central to both Vedānta and tantric mantra.
+- [[structural-linguistics]] — Tantric theory treats the sound of a word as identical with its divine referent, the opposite of Saussure's arbitrary sign.
+- [[golden-ratio]] — The Śrī Yantra's precise construction has attracted mathematicians interested in sacred geometry.
+- [[advaita-vedanta]] — The syllable oṃ, analysed in the Māṇḍūkya Upaniṣad as the whole of reality, is central to both Vedānta and tantric mantra.

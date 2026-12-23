@@ -15,4 +15,4 @@ The idea has been widely adopted and widely misused. Marx applied it to class st
 ## Threads
 
 - [[marxism]] — Marx kept Hegel's dialectic but made material economic forces, not ideas, its engine.
-- [[philsci]] — Development through contradiction and resolution resembles Kuhn's crises and scientific revolutions.
+- [[philosophy-of-science]] — Development through contradiction and resolution resembles Kuhn's crises and scientific revolutions.

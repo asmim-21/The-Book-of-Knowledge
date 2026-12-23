@@ -24,6 +24,6 @@ The historian **Evelyn Fox Keller** made McClintock's closeness to her plants fa
 
 ## Threads
 
-- [[feminism]] — Keller's account of McClintock became a key text in feminist thinking about science.
+- [[feminist-theory]] — Keller's account of McClintock became a key text in feminist thinking about science.
 - [[maize]] — The crop domesticated in Mexico became the organism in which mobile DNA was found.
 - [[kuhn-paradigms]] — A sound result ignored until the field was ready for it is a case study in how paradigms filter evidence.

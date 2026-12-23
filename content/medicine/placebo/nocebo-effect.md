@@ -24,5 +24,5 @@ Nocebo effects create a genuine conflict in medicine. **Informed consent** requi
 
 ## Threads
 
-- [[biases]] — Nocebo effects work partly through confirmation bias and misattribution of ordinary bodily sensations.
+- [[cognitive-biases]] — Nocebo effects work partly through confirmation bias and misattribution of ordinary bodily sensations.
 - [[categorical-imperative]] — The duty to inform patients honestly, even when information can harm, reflects respect for persons as autonomous agents.

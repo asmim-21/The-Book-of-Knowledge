@@ -26,5 +26,5 @@ Ordinary language philosophy, speech-act theory, Lyotard's postmodern language g
 
 ## Threads
 
-- [[cognitive]] — Family resemblance anticipated prototype theories of categories in cognitive psychology.
-- [[mindbody]] — The private language argument challenges the picture of the mind as an inner theatre known only to its owner.
+- [[cognitive-psychology]] — Family resemblance anticipated prototype theories of categories in cognitive psychology.
+- [[mind-body-problem]] — The private language argument challenges the picture of the mind as an inner theatre known only to its owner.

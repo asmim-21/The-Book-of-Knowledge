@@ -24,7 +24,7 @@ The HR diagram is used to read the ages of star clusters from their main-sequenc
 
 ## Threads
 
-- [[feminism]] — The Harvard computers and Cecilia Payne are central cases in the history of women's under-recognised work in science.
+- [[feminist-theory]] — The Harvard computers and Cecilia Payne are central cases in the history of women's under-recognised work in science.
 - [[chemistry]] — Reading spectral lines as chemical fingerprints turned stars into objects of chemical analysis.
-- [[quantum]] — Saha's ionisation theory, which Payne used, applied the new atomic physics to stellar atmospheres.
+- [[quantum-mechanics]] — Saha's ionisation theory, which Payne used, applied the new atomic physics to stellar atmospheres.
 - [[great-debate]] — Henrietta Leavitt, another Harvard computer, discovered the Cepheid period–luminosity law that later measured galaxy distances.

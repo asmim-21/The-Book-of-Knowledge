@@ -30,5 +30,5 @@ The dome showed that a modern architect, using new technique and drawing on care
 
 - [[arches-and-vaults]] — Brunelleschi studied Roman vaults and matched the Pantheon's span with a new double-shell technique.
 - [[rib-vault]] — The dome's eight great ribs and pointed profile show how much the "anti-Gothic" Renaissance still owed to Gothic structure.
-- [[perspective]] — The same Brunelleschi who built the dome performed the first recorded experiment in linear perspective.
+- [[linear-perspective]] — The same Brunelleschi who built the dome performed the first recorded experiment in linear perspective.
 - [[renaissance]] — The dome became the emblem of Florentine Renaissance confidence that moderns could equal and surpass antiquity.

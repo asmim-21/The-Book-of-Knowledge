@@ -33,6 +33,6 @@ The idea is echoed in the **Serenity Prayer** associated with Reinhold Niebuhr a
 
 ## Threads
 
-- [[behavioralecon]] — The illusion of control is a well-studied bias; Stoicism trains people to draw the line accurately.
-- [[dharma]] — The Gita's teaching to act without attachment to the fruits of action closely parallels Epictetus's focus on choice over outcome.
-- [[attachment]] — Stoic detachment from outcomes is different from attachment theory's bonds, raising questions about how far to "let go" of loved ones.
+- [[behavioural-economics]] — The illusion of control is a well-studied bias; Stoicism trains people to draw the line accurately.
+- [[dharma-and-karma]] — The Gita's teaching to act without attachment to the fruits of action closely parallels Epictetus's focus on choice over outcome.
+- [[attachment-theory]] — Stoic detachment from outcomes is different from attachment theory's bonds, raising questions about how far to "let go" of loved ones.

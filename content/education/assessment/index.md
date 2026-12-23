@@ -78,6 +78,6 @@ Assessment is where educational ideals meet hard institutional reality. It decid
 - [[bloom-taxonomy]] — Bloom's mastery learning built formative tests into every unit, the bridge between his taxonomy and later "assessment for learning".
 - [[cultural-capital]] — Bourdieu argued that exams convert inherited cultural advantage into apparently earned merit.
 - [[probability]] — The bell curve, correlation and standard deviation are the statistical machinery on which norm-referenced testing rests.
-- [[weber]] — Weber saw the rise of examinations and credentials as part of the bureaucratic rationalisation of modern life.
-- [[rawls]] — Rawls held that natural talents are "morally arbitrary", a direct challenge to the idea that test-measured merit deserves its rewards.
-- [[biases]] — Research on expectation and stereotype effects asks how far test scores reflect the testing situation rather than ability.
+- [[protestant-ethic]] — Weber saw the rise of examinations and credentials as part of the bureaucratic rationalisation of modern life.
+- [[justice-as-fairness]] — Rawls held that natural talents are "morally arbitrary", a direct challenge to the idea that test-measured merit deserves its rewards.
+- [[cognitive-biases]] — Research on expectation and stereotype effects asks how far test scores reflect the testing situation rather than ability.

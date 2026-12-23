@@ -77,10 +77,10 @@ Spectroscopy changed what counts as knowable. It turned astronomy into astrophys
 
 ## Threads
 
-- [[quantum]] — The sharp lines of spectra were the puzzle that quantum theory was invented to solve, and they remain its most precise test.
-- [[bigbang]] — The redshift of spectral lines in distant galaxies is the primary evidence that the universe is expanding.
+- [[quantum-mechanics]] — The sharp lines of spectra were the puzzle that quantum theory was invented to solve, and they remain its most precise test.
+- [[big-bang]] — The redshift of spectral lines in distant galaxies is the primary evidence that the universe is expanding.
 - [[bohr-atom]] — Line spectra, especially hydrogen's, guided Bohr's model of electrons in fixed energy levels.
 - [[medicine]] — MRI, pulse oximetry and laboratory diagnostics all rest on spectroscopic and analytical methods.
-- [[philsci]] — Comte's confident claim that the composition of the stars could never be known is a classic warning about declaring limits to science.
+- [[philosophy-of-science]] — Comte's confident claim that the composition of the stars could never be known is a classic warning about declaring limits to science.
 - [[chemistry-of-dna]] — X-ray diffraction images supplied key evidence for the double helix.
 - [[archaeology]] — Isotope analysis, radiocarbon dating and pigment spectroscopy have become core tools of archaeological science.

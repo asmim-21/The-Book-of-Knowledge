@@ -20,7 +20,7 @@ Agency theory inspired the shift, from the 1980s, towards paying executives in *
 
 ## Threads
 
-- [[gametheory]] — Principal–agent models are games of incentives under asymmetric information, studied in contract theory.
+- [[game-theory]] — Principal–agent models are games of incentives under asymmetric information, studied in contract theory.
 - [[democracy]] — Shareholder voting, proxy contests and dual-class shares raise the question of corporate democracy.
 - [[theories-of-work-motivation]] — Agency theory's self-interested agent resembles McGregor's Theory X, which motivation research questions.
 - [[modigliani-miller]] — Jensen and Meckling used agency costs to explain why capital structure matters after all.

@@ -21,5 +21,5 @@ Critics note that Mackinder was defending the British Empire, that air power and
 ## Threads
 
 - [[exploration]] — Mackinder's "end of the Columbian epoch" marks the close of the great age of exploration.
-- [[industrial]] — The railway, a product of the Industrial Revolution, was the technology Mackinder thought would empower land powers.
-- [[realism]] — The Heartland thesis is a realist balance-of-power argument grounded in physical geography.
+- [[industrial-revolution]] — The railway, a product of the Industrial Revolution, was the technology Mackinder thought would empower land powers.
+- [[political-realism]] — The Heartland thesis is a realist balance-of-power argument grounded in physical geography.

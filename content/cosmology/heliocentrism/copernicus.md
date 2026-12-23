@@ -27,4 +27,4 @@ Many astronomers used his calculations, notably in Erasmus Reinhold's *Prutenic 
 ## Threads
 
 - [[renaissance]] — Copernicus studied in Renaissance Italy and drew on humanist recoveries of ancient Greek sources.
-- [[philsci]] — Osiander's preface is a classic statement of instrumentalism: theories as tools, not truths.
+- [[philosophy-of-science]] — Osiander's preface is a classic statement of instrumentalism: theories as tools, not truths.

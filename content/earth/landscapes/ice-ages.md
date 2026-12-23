@@ -25,6 +25,6 @@ At the **Last Glacial Maximum**, about 20,000 years ago, sea level was roughly 1
 
 ## Threads
 
-- [[scirev]] — The Ice Age theory was a textbook case of evidence overturning a scriptural explanation in 19th-century science.
-- [[creation]] — Glacial drift was long read as proof of Noah's Flood before it was reinterpreted as the work of ice.
+- [[scientific-revolution]] — The Ice Age theory was a textbook case of evidence overturning a scriptural explanation in 19th-century science.
+- [[creation-stories]] — Glacial drift was long read as proof of Noah's Flood before it was reinterpreted as the work of ice.
 - [[out-of-africa]] — Low glacial sea levels opened land bridges that shaped how modern humans spread out of Africa.

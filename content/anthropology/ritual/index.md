@@ -75,5 +75,5 @@ Many rituals work directly on the **body**: fasting, feasting, dancing, chanting
 
 ## Threads
 
-- [[sacred]] — Ritual theory explains how communities mark the sacred through formal, transformative action.
+- [[ritual-and-the-sacred]] — Ritual theory explains how communities mark the sacred through formal, transformative action.
 - [[functionalism]] — Durkheim's idea that ritual creates "collective effervescence" underlies both functionalist and symbolic theories.

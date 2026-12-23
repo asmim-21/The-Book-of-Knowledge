@@ -61,7 +61,7 @@ The sublime also reshaped how people travelled. From the 1770s tourists toured t
 
 - **Whose sublime?** Mary Wollstonecraft attacked Burke's gendering of the sublime as masculine and the beautiful as feminine. Later feminist critics showed how this split cast women as decorative and men as powerful.
 - **Colonial landscapes.** The sublime was often used to present lands such as the American West or Australia as empty wilderness awaiting the settler's gaze, erasing Indigenous peoples who lived there.
-- **Is it universal?** Comparisons are often made with Chinese mountain-and-water painting (*shanshui*), where tiny figures meet vast landscapes, and with the rasa of wonder, *adbhuta*, in Indian aesthetics (see [[rasa]]). Scholars debate whether these share an experience or merely look alike.
+- **Is it universal?** Comparisons are often made with Chinese mountain-and-water painting (*shanshui*), where tiny figures meet vast landscapes, and with the rasa of wonder, *adbhuta*, in Indian aesthetics (see [[rasa-theory]]). Scholars debate whether these share an experience or merely look alike.
 - **Commercialisation.** Critics note how "awe" became a product — in tourism, advertising and blockbuster film.
 
 ## Legacy and why it matters now
@@ -71,8 +71,8 @@ The sublime never went away. Robert Rosenblum's essay "The Abstract Sublime" (19
 ## Threads
 
 - [[enlightenment]] — Romanticism rose as a reaction against the Enlightenment's cold reason.
-- [[infinity]] — The mathematical sublime is the mind's encounter with magnitudes it cannot take in, with infinity as the limit.
-- [[sacred]] — Rudolf Otto's numinous — the awe-filled, trembling encounter with the holy — is the religious twin of the sublime.
+- [[set-theory]] — The mathematical sublime is the mind's encounter with magnitudes it cannot take in, with infinity as the limit.
+- [[ritual-and-the-sacred]] — Rudolf Otto's numinous — the awe-filled, trembling encounter with the holy — is the religious twin of the sublime.
 - [[cosmology]] — The vastness of the universe revealed by modern astronomy is today's most widely shared experience of the sublime.
 - [[abstraction]] — Newman and Rothko claimed the sublime for abstract painting after the Second World War.
 - [[impressionism]] — Turner's dissolving of form into light and atmosphere anticipated the Impressionists, who saw his work in London.

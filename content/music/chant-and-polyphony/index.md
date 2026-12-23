@@ -54,9 +54,9 @@ The polyphonic tradition gave the West its notation, its idea of the composer as
 
 ## Threads
 
-- [[gothic]] — Notre-Dame polyphony rose in the same Paris cathedral and the same century as Gothic architecture.
+- [[gothic-architecture]] — Notre-Dame polyphony rose in the same Paris cathedral and the same century as Gothic architecture.
 - [[guilds]] — Music was a mathematical art of the medieval quadrivium taught alongside polyphony's growth.
-- [[monotheism]] — Western polyphony grew from the liturgy of Christian worship of one God.
+- [[abrahamic-monotheism]] — Western polyphony grew from the liturgy of Christian worship of one God.
 - [[printing-press]] — Ottaviano Petrucci's printed part-books from 1501 spread Renaissance polyphony across Europe.
 - [[monochord-and-ratios]] — Medieval rules of consonance in polyphony came straight from Pythagorean interval ratios.
 - [[first-incompleteness-theorem]] — Hofstadter's *Gödel, Escher, Bach* used Bach's self-referential canons to explain Gödel's incompleteness.

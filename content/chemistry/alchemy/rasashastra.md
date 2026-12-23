@@ -22,6 +22,6 @@ Rasashastra became part of Ayurvedic pharmacy and is taught in Indian Ayurvedic 
 
 ## Threads
 
-- [[vedanta]] — Rasashastra's union of Śiva and Śakti in mercury and sulfur draws on the same Hindu metaphysics of a single divine essence.
-- [[rasa]] — The same Sanskrit word, *rasa*, names mercury in alchemy and the aesthetic "flavour" of art in Indian poetics.
+- [[advaita-vedanta]] — Rasashastra's union of Śiva and Śakti in mercury and sulfur draws on the same Hindu metaphysics of a single divine essence.
+- [[rasa-theory]] — The same Sanskrit word, *rasa*, names mercury in alchemy and the aesthetic "flavour" of art in Indian poetics.
 - [[chinese-alchemy]] — Indian and Chinese alchemy both prized mercury and both sought a perfected, immortal body.

@@ -30,6 +30,6 @@ Navagraha shrines, with the nine images arranged so that no two face each other,
 
 ## Threads
 
-- [[creation]] — The churning of the ocean is one of the great Hindu cosmogonic myths, and it explains the nodes.
+- [[creation-stories]] — The churning of the ocean is one of the great Hindu cosmogonic myths, and it explains the nodes.
 - [[mantra]] — Each graha has its own seed mantra and yantra for propitiation.
 - [[cosmology]] — Rāhu and Ketu show mythic and mathematical accounts of eclipses coexisting in Indian astronomy.

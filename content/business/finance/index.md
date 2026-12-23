@@ -85,7 +85,7 @@ Accounting is expanding beyond money. The International Sustainability Standards
 - [[zero]] — Hindu–Arabic numerals and zero, carried to Europe by Fibonacci, made columnar bookkeeping practical.
 - [[renaissance]] — Double-entry accounting and the Medici bank were part of the commercial world that financed Renaissance art and learning.
 - [[probability]] — Portfolio theory and option pricing treat investment as a problem of probability distributions and variance.
-- [[keynes]] — Keynes's "animal spirits" and beauty-contest view of the stock market challenge the idea of rational, efficient prices.
-- [[behavioralecon]] — Behavioural finance applies cognitive biases to explain bubbles, crashes and market anomalies.
+- [[keynesian-economics]] — Keynes's "animal spirits" and beauty-contest view of the stock market challenge the idea of rational, efficient prices.
+- [[behavioural-economics]] — Behavioural finance applies cognitive biases to explain bubbles, crashes and market anomalies.
 - [[graeber-debt]] — Graeber's history of credit and debt is the deep background to every ledger of what is owed.
-- [[management]] — Classical management relied on cost and return-on-investment accounts, such as DuPont's formula, to control large organisations.
+- [[classical-management]] — Classical management relied on cost and return-on-investment accounts, such as DuPont's formula, to control large organisations.

@@ -26,7 +26,7 @@ Rameau's claim that harmony is natural was challenged in his lifetime by Roussea
 
 ## Threads
 
-- [[em]] — Sound waves and electromagnetic waves are both analysed as sums of simple vibrations.
+- [[electromagnetism]] — Sound waves and electromagnetic waves are both analysed as sums of simple vibrations.
 - [[compression]] — MP3-style audio compression works by discarding partials the ear cannot hear.
 - [[newton-colour-wheel]] — Newton and others tried to map the colour spectrum onto the steps of the musical scale.
 - [[monochord-and-ratios]] — The harmonic series explains physically why the monochord's ratios sound consonant.

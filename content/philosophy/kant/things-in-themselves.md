@@ -14,6 +14,6 @@ The distinction has a long afterlife. **Schopenhauer** identified the thing in i
 
 ## Threads
 
-- [[vedanta]] — Schopenhauer compared Kant's world of appearances to māyā, the veil of illusion in Vedānta.
+- [[advaita-vedanta]] — Schopenhauer compared Kant's world of appearances to māyā, the veil of illusion in Vedānta.
 - [[neuroscience]] — Predictive-processing neuroscience describes perception as the brain's constructed model — a Kantian idea in modern form.
 - [[buddhism]] — Schopenhauer, who drew on both Kant and Buddhism, saw parallels between phenomena and the Buddhist view of conventional reality.

@@ -24,5 +24,5 @@ Around 1800 **Franz Joseph Gall** proposed that the mind consists of separate fa
 ## Threads
 
 - [[merleau-ponty]] — Penfield's distorted body map gives a neural side to the felt body that phenomenologists describe.
-- [[determinism]] — Phrenology, like environmental determinism, dressed up prejudice as a law of nature.
-- [[chomsky]] — Language loss after damage to particular areas is often cited in debates over a specialised language faculty.
+- [[environmental-determinism]] — Phrenology, like environmental determinism, dressed up prejudice as a law of nature.
+- [[universal-grammar]] — Language loss after damage to particular areas is often cited in debates over a specialised language faculty.

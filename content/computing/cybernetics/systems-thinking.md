@@ -31,6 +31,6 @@ Donella Meadows's essay on **leverage points** (1999) and her book *Thinking in 
 
 ## Threads
 
-- [[thermo]] — Bertalanffy's open systems maintain order by exchanging energy with their environment, unlike closed thermodynamic systems.
-- [[commons]] — Systems models show how individually rational choices create feedback loops that exhaust shared resources.
+- [[thermodynamics]] — Bertalanffy's open systems maintain order by exchanging energy with their environment, unlike closed thermodynamic systems.
+- [[tragedy-of-the-commons]] — Systems models show how individually rational choices create feedback loops that exhaust shared resources.
 - [[ecology]] — Ecologists such as the Odum brothers modelled ecosystems as stocks and flows of energy, a systems view of nature.

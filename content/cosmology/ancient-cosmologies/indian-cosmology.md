@@ -22,7 +22,7 @@ The ***Sūrya Siddhānta*** is a key text of the *siddhānta* tradition. An earl
 
 ## Threads
 
-- [[vedanta]] — Vedāntic philosophy develops the Vedic questions about the origin and ground of being.
-- [[dharma]] — The four yugas are described as stages in the decline of dharma.
+- [[advaita-vedanta]] — Vedāntic philosophy develops the Vedic questions about the origin and ground of being.
+- [[dharma-and-karma]] — The four yugas are described as stages in the decline of dharma.
 - [[zero]] — Indian place-value numerals with zero underpinned the calculations of the *siddhānta* astronomers.
 - [[observatories]] — Indian astronomical tables were translated into Arabic and shaped early Islamic astronomy.

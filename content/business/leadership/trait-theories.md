@@ -26,4 +26,4 @@ Psychometric tests in executive selection, assessment centres, and the endless l
 
 - [[geist]] — Hegel's "world-historical individuals" are a philosophical cousin of Carlyle's heroes, though Hegel saw them as tools of Spirit rather than its authors.
 - [[genetics]] — Galton's claim that eminence is inherited began the long and contested question of how far leadership traits are heritable.
-- [[myth]] — Carlyle's hero-worship draws on the same archetype as the hero's journey, the lone figure who returns to transform his people.
+- [[heros-journey]] — Carlyle's hero-worship draws on the same archetype as the hero's journey, the lone figure who returns to transform his people.

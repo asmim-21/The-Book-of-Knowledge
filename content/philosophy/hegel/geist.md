@@ -13,4 +13,4 @@ This is a **philosophy of history** with a direction, or **teleology**, and it h
 ## Threads
 
 - [[enlightenment]] — Hegel saw history as reason and freedom unfolding — the Enlightenment's faith in progress, made historical.
-- [[axial]] — Hegel's sweeping story of world civilisations is an ancestor of grand histories like Jaspers's Axial Age.
+- [[axial-age]] — Hegel's sweeping story of world civilisations is an ancestor of grand histories like Jaspers's Axial Age.

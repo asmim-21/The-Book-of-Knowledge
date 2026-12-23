@@ -21,5 +21,5 @@ Piaget, influenced by Kant, studied how children develop concepts of object perm
 
 ## Threads
 
-- [[piaget]] — Piaget, influenced by Kant, studied how children develop the categories of object, space, time and causality.
-- [[cognitive]] — Cognitive science's innate "core knowledge" of objects and causes is often described as naturalised Kant.
+- [[developmental-stages]] — Piaget, influenced by Kant, studied how children develop the categories of object, space, time and causality.
+- [[cognitive-psychology]] — Cognitive science's innate "core knowledge" of objects and causes is often described as naturalised Kant.

@@ -20,7 +20,7 @@ Social scientists question the name itself. Because the wealthy industrial natio
 
 ## Threads
 
-- [[industrial]] — The Industrial Revolution's coal-fired machines began the rise in greenhouse gases that defines the Anthropocene.
+- [[industrial-revolution]] — The Industrial Revolution's coal-fired machines began the rise in greenhouse gases that defines the Anthropocene.
 - [[chemistry]] — Crutzen's atmospheric chemistry, and the chemistry of carbon dioxide, lie at the heart of the idea.
 - [[neolithic-revolution]] — Some argue the human age began with Neolithic farming and forest clearance, not with industry.
 - [[marxism]] — The "Capitalocene" critique blames capitalist accumulation rather than humanity as a whole.

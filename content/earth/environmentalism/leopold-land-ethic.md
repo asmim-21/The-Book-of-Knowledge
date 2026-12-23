@@ -21,5 +21,5 @@ Leopold's ethic is **ecocentric**: it values wholes — species, ecosystems — 
 ## Threads
 
 - [[ecology]] — The land ethic is ecology turned into a moral principle.
-- [[utilitarian]] — Its concern for whole systems rather than individual welfare sets it against utilitarian animal ethics.
+- [[utilitarianism]] — Its concern for whole systems rather than individual welfare sets it against utilitarian animal ethics.
 - [[eudaimonia]] — Leopold framed land care as a matter of character and citizenship as much as rules.

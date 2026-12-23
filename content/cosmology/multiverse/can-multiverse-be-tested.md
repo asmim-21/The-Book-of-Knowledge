@@ -28,7 +28,7 @@ There is no agreement. Some regard the multiverse as a legitimate but immature h
 
 ## Threads
 
-- [[philsci]] — This is the central case in current arguments about demarcating science from non-science.
+- [[philosophy-of-science]] — This is the central case in current arguments about demarcating science from non-science.
 - [[hume-problem-of-induction]] — Popper's falsificationism grew from his attempt to escape Hume's problem of induction.
 - [[cosmic-microwave-background]] — The microwave background is where searches for bubble collisions have been carried out.
 - [[eternal-inflation]] — Eternal inflation is the version of the multiverse that makes these collision predictions.

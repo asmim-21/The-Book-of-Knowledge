@@ -22,5 +22,5 @@ Dyeing remains one of fashion's most polluting stages, and there is renewed inte
 ## Threads
 
 - [[chemistry]] — Perkin's mauveine launched the synthetic organic chemical industry.
-- [[colortheory]] — Chevreul's colour contrast laws came from his work as director of dyeing at the Gobelins tapestry works.
+- [[colour-theory]] — Chevreul's colour contrast laws came from his work as director of dyeing at the Gobelins tapestry works.
 - [[cotton]] — Indian calicoes owed their fame to mastery of mordant dyeing with madder and indigo.

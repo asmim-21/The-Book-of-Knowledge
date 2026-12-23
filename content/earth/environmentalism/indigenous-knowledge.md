@@ -21,5 +21,5 @@ For tens of thousands of years, Aboriginal people across the continent used fire
 ## Threads
 
 - [[decolonising-methodologies]] — Caring for Country is central to Indigenous land rights and self-determination.
-- [[sacred]] — Country is a sacred, living landscape held by ancestral Law.
+- [[ritual-and-the-sacred]] — Country is a sacred, living landscape held by ancestral Law.
 - [[emic-and-etic]] — TEK asks scientists to understand environments in the terms of those who know them from inside.

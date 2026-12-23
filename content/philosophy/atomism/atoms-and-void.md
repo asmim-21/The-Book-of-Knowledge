@@ -12,5 +12,5 @@ The theory has a strikingly modern logical shape: explain the **macroscopic** by
 
 ## Threads
 
-- [[atomictheory]] — Democritus's few kinds of shape-varied atoms combining into all things is the template for Dalton's elements and modern chemistry.
-- [[infotheory]] — Explaining endless variety by combinations of a few simple units is the logic of DNA's four bases and the computer's 0s and 1s.
+- [[atomic-theory]] — Democritus's few kinds of shape-varied atoms combining into all things is the template for Dalton's elements and modern chemistry.
+- [[information-theory]] — Explaining endless variety by combinations of a few simple units is the logic of DNA's four bases and the computer's 0s and 1s.

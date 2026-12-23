@@ -24,6 +24,6 @@ Environmental justice research uses mapping, epidemiology and community science 
 
 ## Threads
 
-- [[humanrights]] — Environmental justice treats clean air, water and land as human rights.
-- [[conflict]] — It sees environmental harm as a product of social power and inequality.
-- [[rawls]] — Its demands for fair distribution of burdens and benefits draw on theories of distributive justice.
+- [[human-rights]] — Environmental justice treats clean air, water and land as human rights.
+- [[conflict-theory]] — It sees environmental harm as a product of social power and inequality.
+- [[justice-as-fairness]] — Its demands for fair distribution of burdens and benefits draw on theories of distributive justice.

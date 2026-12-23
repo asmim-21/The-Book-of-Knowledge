@@ -15,6 +15,6 @@ Some historians and economists criticised details of Graeber's account, but his 
 
 ## Threads
 
-- [[invisiblehand]] — Graeber challenged Adam Smith's story that money arose from barter.
-- [[monotheism]] — Debt jubilees and the language of sin and redemption tie debt to religious morality.
-- [[creativedestruction]] — Graeber traced cycles between credit-money and coin economies across history.
+- [[classical-economics]] — Graeber challenged Adam Smith's story that money arose from barter.
+- [[abrahamic-monotheism]] — Debt jubilees and the language of sin and redemption tie debt to religious morality.
+- [[creative-destruction]] — Graeber traced cycles between credit-money and coin economies across history.

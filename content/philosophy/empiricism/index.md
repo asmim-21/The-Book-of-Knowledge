@@ -61,6 +61,6 @@ Empiricism became the default philosophy of modern science: claims are tested ag
 
 ## Threads
 
-- [[scirev]] — Francis Bacon's call to learn from observation and experiment became the method of the Scientific Revolution.
-- [[behaviorism]] — The 'blank slate' idea led to behaviourism's view that environment shapes behaviour.
+- [[scientific-revolution]] — Francis Bacon's call to learn from observation and experiment became the method of the Scientific Revolution.
+- [[behaviourism]] — The 'blank slate' idea led to behaviourism's view that environment shapes behaviour.
 - [[liberalism]] — John Locke was both a founding empiricist and the father of liberal rights.

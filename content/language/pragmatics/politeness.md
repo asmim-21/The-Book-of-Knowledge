@@ -30,5 +30,5 @@ Politeness theory is used in intercultural training, medical communication, cust
 
 ## Threads
 
-- [[symbolic]] — Goffman's face-work is a central idea of symbolic interactionism's dramaturgical view of social life.
-- [[culturalrel]] — Cross-cultural politeness research shows the same act can be courteous in one culture and rude in another.
+- [[symbolic-interactionism]] — Goffman's face-work is a central idea of symbolic interactionism's dramaturgical view of social life.
+- [[cultural-relativism]] — Cross-cultural politeness research shows the same act can be courteous in one culture and rude in another.

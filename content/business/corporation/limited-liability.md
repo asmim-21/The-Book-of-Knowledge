@@ -21,5 +21,5 @@ Courts occasionally **pierce the corporate veil** where a company is used as a s
 ## Threads
 
 - [[liberalism]] — Victorian liberals argued over whether limited liability expanded freedom of contract or undermined personal responsibility.
-- [[mindbody]] — The question of a company's "directing mind" echoes philosophical debates about what it is to have a mind and intentions.
+- [[mind-body-problem]] — The question of a company's "directing mind" echoes philosophical debates about what it is to have a mind and intentions.
 - [[joint-stock-companies]] — Limited liability extended to every registered firm a privilege once reserved for chartered joint-stock companies.

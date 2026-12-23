@@ -28,5 +28,5 @@ The Hippocratic ideal of the observant, ethical physician who treats the whole p
 
 ## Threads
 
-- [[med-publichealth]] — *Airs, Waters, Places* anticipated the idea that environment and way of life shape a population's health.
-- [[naturallaw]] — The Hippocratic search for natural causes paralleled Greek philosophy's turn to nature as the source of order and norms.
+- [[public-health]] — *Airs, Waters, Places* anticipated the idea that environment and way of life shape a population's health.
+- [[natural-law]] — The Hippocratic search for natural causes paralleled Greek philosophy's turn to nature as the source of order and norms.

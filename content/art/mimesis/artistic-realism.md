@@ -24,5 +24,5 @@ The movement opened the door to Manet and the Impressionists, who kept modern su
 ## Threads
 
 - [[marxism]] — Realism's dignified labourers and Socialist Realism both turned depiction of workers into a political act.
-- [[industrial]] — Realist painters and novelists recorded the new working lives created by industrialisation.
+- [[industrial-revolution]] — Realist painters and novelists recorded the new working lives created by industrialisation.
 - [[salon]] — Courbet's self-staged pavilion of 1855 anticipated the Impressionists' break with the official Salon.

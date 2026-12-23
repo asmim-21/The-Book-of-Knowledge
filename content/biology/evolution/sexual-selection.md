@@ -31,6 +31,6 @@ The ornithologist **Richard Prum** has revived Darwin's view that some beauty ev
 
 ## Threads
 
-- [[feminism]] — Hrdy and other scientists showed how assumptions about gender had shaped what biologists saw in animals.
+- [[feminist-theory]] — Hrdy and other scientists showed how assumptions about gender had shaped what biologists saw in animals.
 - [[trickle-down]] — Costly display as a signal of status is familiar from theories of fashion as well as from peacocks.
 - [[nash-equilibrium]] — Signalling models ask when an honest display is an equilibrium that cheats can't profitably break.

@@ -22,6 +22,6 @@ Dalí's images are hallucinatory and erotic, built from his private obsessions; 
 
 ## Threads
 
-- [[saussure]] — Magritte's pipe dramatises Saussure's point that signs are arbitrary and not the things they name.
+- [[structural-linguistics]] — Magritte's pipe dramatises Saussure's point that signs are arbitrary and not the things they name.
 - [[deconstruction]] — Foucault's reading of Magritte belongs to the same critique of representation as deconstruction.
 - [[neuroscience]] — Dalí's double images exploit the brain's switching between rival interpretations, as in ambiguous figures.

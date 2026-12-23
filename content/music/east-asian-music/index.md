@@ -66,4 +66,4 @@ East and Southeast Asian music reshaped Western modernism. **Claude Debussy** he
 - [[harmony-and-number]] — Chinese theorists generated their twelve pitch-pipes by the same cycle of fifths as the Pythagoreans.
 - [[other-ways-of-showing-space]] — Chinese painting and qin music share the literati ideal of suggestion, emptiness and the moving viewpoint.
 - [[said-orientalism]] — European fascination with "timeless" Asian music is a case study in Orientalist projection.
-- [[eastasia]] — East Asian architecture and music both encode cosmological order in proportion, orientation and ritual use.
+- [[east-asian-architecture]] — East Asian architecture and music both encode cosmological order in proportion, orientation and ritual use.

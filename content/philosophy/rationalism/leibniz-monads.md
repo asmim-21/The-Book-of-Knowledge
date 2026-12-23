@@ -14,7 +14,7 @@ Leibniz's legacy in logic and computation is equally striking. He developed **bi
 
 ## Threads
 
-- [[logicmath]] — Leibniz's dream of reasoning by calculation anticipated Boole and Frege's symbolic logic.
+- [[symbolic-logic]] — Leibniz's dream of reasoning by calculation anticipated Boole and Frege's symbolic logic.
 - [[taoism]] — Leibniz saw his binary arithmetic mirrored in the hexagrams of the I Ching, sent to him by a Jesuit in China.
-- [[turing]] — Binary arithmetic and Leibniz's calculating machine point directly toward the computer.
+- [[computability]] — Binary arithmetic and Leibniz's calculating machine point directly toward the computer.
 - [[psychoanalysis]] — Leibniz's unconscious "petites perceptions" were an early theory of the unconscious mind.

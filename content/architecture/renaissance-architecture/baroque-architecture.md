@@ -34,5 +34,5 @@ The name probably comes from the Portuguese *barroco*, a misshapen pearl, and lo
 ## Threads
 
 - [[sublime]] — Baroque architecture seeks to overwhelm the senses, anticipating later theories of the sublime.
-- [[sacred]] — Baroque churches stage the sacred as drama, using light and space to draw worshippers into a vision.
+- [[ritual-and-the-sacred]] — Baroque churches stage the sacred as drama, using light and space to draw worshippers into a vision.
 - [[suger]] — Like Gothic glaziers, Baroque architects used controlled light as a spiritual medium, but through hidden sources rather than coloured windows.

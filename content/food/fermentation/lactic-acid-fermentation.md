@@ -26,6 +26,6 @@ LAB starter cultures are a global industry for dairy and meat; the bacteria's ab
 
 ## Threads
 
-- [[germtheory]] — Pasteur's proof that a living microbe soured milk was a step toward germ theory.
+- [[germ-theory]] — Pasteur's proof that a living microbe soured milk was a step toward germ theory.
 - [[evolution]] — Fermenting vegetables shows ecological succession and natural selection at work in a jar.
 - [[discovery-of-vitamins]] — James Cook carried barrels of sauerkraut on his Pacific voyages as a defence against scurvy.

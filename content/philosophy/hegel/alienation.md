@@ -15,5 +15,5 @@ Through Marx, existentialism and 20th-century sociology, alienation became a gen
 ## Threads
 
 - [[marxism]] — Marx turned Hegel's alienation into the alienation of workers from their labour under capitalism.
-- [[monotheism]] — Feuerbach, a Young Hegelian, argued God is humanity's own qualities projected and worshipped as alien.
+- [[abrahamic-monotheism]] — Feuerbach, a Young Hegelian, argued God is humanity's own qualities projected and worshipped as alien.
 - [[existentialism]] — Alienation and estrangement became core themes of existentialist thought.

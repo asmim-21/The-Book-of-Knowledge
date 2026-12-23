@@ -33,6 +33,6 @@ A common rule of thumb is that about 10 per cent of the energy at one level reac
 
 ## Threads
 
-- [[thermo]] — Each transfer of energy up a food chain pays the tax demanded by the second law.
+- [[thermodynamics]] — Each transfer of energy up a food chain pays the tax demanded by the second law.
 - [[rachel-carson]] — The build-up of DDT along food chains was central to Carson's argument in *Silent Spring*.
 - [[ahimsa]] — The energy arithmetic of eating plants gives an ecological companion to the ethical case for vegetarianism.

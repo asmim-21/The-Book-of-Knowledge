@@ -77,7 +77,7 @@ Abstraction changed what art could be. After Abstract Expressionism it kept bran
 ## Threads
 
 - [[plato]] — Mondrian and Malevich sought pure, universal forms behind changing appearances, a modern echo of Plato's realm of Forms.
-- [[islamicgolden]] — Islamic geometric ornament, flourishing in this era, was a sophisticated non-figurative art centuries before European abstraction.
+- [[islamic-golden-age]] — Islamic geometric ornament, flourishing in this era, was a sophisticated non-figurative art centuries before European abstraction.
 - [[jung]] — Pollock underwent Jungian analysis from 1939 and used drawings in therapy, and Jung's archetypes shaped the New York painters' search for universal symbols.
-- [[myth]] — In their 1943 letter to *The New York Times*, Rothko and Adolph Gottlieb said only tragic and timeless subject matter was valid, which meant drawing on myth.
+- [[heros-journey]] — In their 1943 letter to *The New York Times*, Rothko and Adolph Gottlieb said only tragic and timeless subject matter was valid, which meant drawing on myth.
 - [[surrealism]] — Surrealist émigrés in wartime New York taught the young Abstract Expressionists automatic drawing.

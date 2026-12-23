@@ -24,6 +24,6 @@ Company accounts, enterprise software and bank ledgers are all double-entry at t
 
 ## Threads
 
-- [[weber]] — Weber saw rational bookkeeping as part of the spirit and machinery of modern capitalism.
+- [[protestant-ethic]] — Weber saw rational bookkeeping as part of the spirit and machinery of modern capitalism.
 - [[neolithic-revolution]] — Neolithic clay tokens for counting goods are the remote ancestors of the ledger.
 - [[fayol-principles]] — Fayol made accounting one of the six core functions of every organisation.

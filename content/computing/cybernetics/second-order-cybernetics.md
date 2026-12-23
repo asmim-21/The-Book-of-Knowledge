@@ -28,4 +28,4 @@ The German sociologist **Niklas Luhmann** adapted autopoiesis to describe societ
 
 - [[abiogenesis]] — Origin-of-life researchers ask how the first self-producing chemical networks — autopoietic systems — arose.
 - [[buddhism]] — Varela's enactive cognitive science drew on Buddhist meditation and the idea that self and world arise together.
-- [[phenom]] — The enactive approach builds on phenomenology's account of lived, embodied experience.
+- [[phenomenology]] — The enactive approach builds on phenomenology's account of lived, embodied experience.

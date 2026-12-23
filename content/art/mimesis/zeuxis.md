@@ -28,5 +28,5 @@ Jacques Lacan used the tale to argue that the deepest lure is not the image itse
 ## Threads
 
 - [[foreshortening]] — Anamorphosis and trompe-l'œil both exploit the viewer's position to play tricks of illusion.
-- [[cognitive]] — Trompe-l'œil works by exploiting the depth cues the visual system uses to build a 3D world from a flat image.
+- [[cognitive-psychology]] — Trompe-l'œil works by exploiting the depth cues the visual system uses to build a 3D world from a flat image.
 - [[neuroscience]] — Birds pecking at painted grapes is a tale about how perception can be fooled before judgement catches up.

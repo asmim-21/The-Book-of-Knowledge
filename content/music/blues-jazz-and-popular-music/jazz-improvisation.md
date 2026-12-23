@@ -27,6 +27,6 @@ Improvisation spread into rock guitar solos, the jam bands, Indian–jazz fusion
 - [[blues]] — Most jazz musicians learn to improvise first over the twelve-bar blues.
 - [[raga-and-tala]] — Indian classical music shares jazz's devotion to disciplined improvisation within a mode.
 - [[counterpoint-and-fugue]] — Early New Orleans collective improvisation produced a spontaneous counterpoint of lines.
-- [[cognitive]] — Improvisation draws on memory, rapid planning and pattern recognition studied by cognitive psychology.
+- [[cognitive-psychology]] — Improvisation draws on memory, rapid planning and pattern recognition studied by cognitive psychology.
 - [[learning-organisation]] — Management writers used the jazz ensemble as a model of organisational learning and adaptation.
 - [[neuroscience]] — Brain-imaging studies of improvising jazz pianists (Limb and Braun, 2008) found reduced activity in self-monitoring regions of the prefrontal cortex.

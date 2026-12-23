@@ -20,6 +20,6 @@ Two ancient civilisations, with no contact between them, independently produced 
 
 ## Threads
 
-- [[realism]] — Thucydides's Melian Dialogue is a founding text of realist international relations.
+- [[political-realism]] — Thucydides's Melian Dialogue is a founding text of realist international relations.
 - [[emic-and-etic]] — Herodotus's descriptions of other peoples' customs anticipate the ethnographer's effort to see through local eyes.
 - [[ibn-khaldun]] — Ibn Khaldun criticised earlier historians, in the tradition of Thucydides, for repeating implausible reports.

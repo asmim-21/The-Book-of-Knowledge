@@ -22,9 +22,9 @@ Critics argue that "universals" depend on how "music" is defined and coded, and 
 
 ## Threads
 
-- [[culturalrel]] — Cultural relativists stress that each musical system must be understood on its own terms.
+- [[cultural-relativism]] — Cultural relativists stress that each musical system must be understood on its own terms.
 - [[emic-and-etic]] — The insider's category of "music" may not match the outsider's, a classic emic–etic problem.
-- [[sapirwhorf]] — Whether culture shapes musical perception parallels the debate over language shaping thought.
+- [[linguistic-relativity]] — Whether culture shapes musical perception parallels the debate over language shaping thought.
 - [[poverty-of-the-stimulus]] — Arguments for innate musical grammar borrow from Chomsky's case for innate language.
 - [[gamelan]] — Gamelan tunings far from Western scales test which features of music are truly universal.
 - [[music-and-emotion]] — Whether emotional cues like the minor mode travel across cultures is central to the universals debate.

@@ -30,6 +30,6 @@ Some ecologists argue that processes like land use and biodiversity loss act reg
 
 ## Threads
 
-- [[commons]] — The boundaries are an attempt to put numbers on the limits of the planet's shared commons.
-- [[keynes]] — Doughnut economics challenges the growth-centred macroeconomics that followed Keynes.
+- [[tragedy-of-the-commons]] — The boundaries are an attempt to put numbers on the limits of the planet's shared commons.
+- [[keynesian-economics]] — Doughnut economics challenges the growth-centred macroeconomics that followed Keynes.
 - [[environmental-justice]] — The "safe and just" boundaries try to fold environmental justice into Earth-system limits.

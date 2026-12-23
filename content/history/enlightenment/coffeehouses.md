@@ -23,5 +23,5 @@ Feminist critics such as **Nancy Fraser** (1990) pointed out that Habermas's pub
 ## Threads
 
 - [[democracy]] — Deliberative democracy builds on Habermas's ideal of public reasoning among equals.
-- [[symbolic]] — Public opinion is formed through everyday interaction and shared symbols, as symbolic interactionists stress.
+- [[symbolic-interactionism]] — Public opinion is formed through everyday interaction and shared symbols, as symbolic interactionists stress.
 - [[printing-press]] — The public sphere depended on the cheap print culture that the press had created.

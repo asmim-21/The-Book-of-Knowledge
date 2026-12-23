@@ -28,7 +28,7 @@ Purists once denied that electronic sounds were music at all; others feared the 
 
 ## Threads
 
-- [[em]] — Every electronic instrument turns oscillating electrical current into vibrating air, applying the physics of electromagnetism.
+- [[electromagnetism]] — Every electronic instrument turns oscillating electrical current into vibrating air, applying the physics of electromagnetism.
 - [[microchips]] — Transistors made affordable, portable synthesisers and drum machines possible.
 - [[mcluhan]] — McLuhan's claim that the medium shapes the message fits music whose sound is defined by tape, circuit and loudspeaker.
 - [[neural-networks]] — Neural networks now generate and separate musical sounds, the newest chapter in machine-made music.

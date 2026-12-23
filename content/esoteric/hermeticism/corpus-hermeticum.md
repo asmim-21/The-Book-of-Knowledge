@@ -28,4 +28,4 @@ The *Corpus* is the founding document of Hermetic spirituality and a key source 
 
 - [[emerald-tablet]] — The philosophical treatises and the alchemical Emerald Tablet were both attributed to Hermes and later read together.
 - [[stoicism]] — The Corpus borrows Stoic ideas of a living, rational cosmos pervaded by divine breath.
-- [[monotheism]] — The Hermetic God is a single, transcendent Mind, showing pagan philosophy moving towards a monotheistic theology.
+- [[abrahamic-monotheism]] — The Hermetic God is a single, transcendent Mind, showing pagan philosophy moving towards a monotheistic theology.

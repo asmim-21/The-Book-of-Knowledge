@@ -26,5 +26,5 @@ Ideas resembling différance turn up in hypertext theory, where meaning branches
 
 ## Threads
 
-- [[saussure]] — Différance radicalises Saussure's principle that a language contains only differences.
+- [[structural-linguistics]] — Différance radicalises Saussure's principle that a language contains only differences.
 - [[buddhism]] — Some scholars compare différance with the Buddhist teaching that nothing has a fixed, independent essence.

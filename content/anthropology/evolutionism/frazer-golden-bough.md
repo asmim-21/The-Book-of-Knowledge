@@ -19,5 +19,5 @@ Anthropologists later rejected the three-stage scheme: magic, religion and scien
 - [[alchemy]] — Frazer's laws of similarity and contact describe the logic of magic and alchemy alike.
 - [[psychoanalysis]] — Freud's "Totem and Taboo" drew heavily on Frazer's anthropology.
 - [[jung]] — Jung used Frazer's comparative myths as evidence for a collective unconscious.
-- [[myth]] — The Golden Bough's dying-and-reviving gods shaped comparative mythology and the hero's journey.
-- [[biases]] — Psychologists find Frazer's "sympathetic magic" intuitions in modern adults — people refuse juice a sterilised cockroach touched.
+- [[heros-journey]] — The Golden Bough's dying-and-reviving gods shaped comparative mythology and the hero's journey.
+- [[cognitive-biases]] — Psychologists find Frazer's "sympathetic magic" intuitions in modern adults — people refuse juice a sterilised cockroach touched.

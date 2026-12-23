@@ -23,6 +23,6 @@ After 1945, the American painters **Barnett Newman** and **Mark Rothko** sought 
 ## Threads
 
 - [[ecology]] — Sublime painting of wilderness fed the movement to preserve it in national parks.
-- [[industrial]] — Turner's steamboats and trains made the machine age itself a source of awe — the technological sublime.
+- [[industrial-revolution]] — Turner's steamboats and trains made the machine age itself a source of awe — the technological sublime.
 - [[abstract-expressionism]] — Rothko and Newman carried the Romantic sublime into Abstract Expressionism.
 - [[plein-air]] — Turner's atmospheric oil sketches and study of weather anticipated plein-air Impressionism.

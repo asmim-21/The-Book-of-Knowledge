@@ -16,7 +16,7 @@ Calculus did not appear from nowhere. Its roots run back more than two thousand 
 - **India.** The **Kerala school** of astronomer-mathematicians, beginning with **Madhava of Sangamagrama** (c. 1340–1425), found infinite series for π, sine and cosine some 250 years before Europe (see [[kerala-school]]).
 - **Early modern Europe.** **Bonaventura Cavalieri** treated areas as sums of "indivisibles" (1635); **Pierre de Fermat** found tangents and maxima with his method of *adequality*; **John Wallis** published *Arithmetica Infinitorum* (1656); and **Isaac Barrow**, Newton's teacher at Cambridge, gave a geometric form of the link between tangents and areas.
 
-The decisive step came in two places at once. Newton worked out his **method of fluxions** in 1665–66, the "miracle years" when Cambridge was closed by plague, but published little of it for decades. Leibniz developed his version in Paris around 1675 and published it first, in the journal *Acta Eruditorum* in 1684 (differentiation) and 1686 (integration). The result was one of the bitterest priority disputes in history ([[calculus-priority-dispute]]).
+The decisive step came in two places at once. Newton worked out his **method of fluxions** in 1665–66, the "miracle years" when Cambridge was closed by plague, but published little of it for decades. Leibniz developed his version in Paris around 1675 and published it first, in the journal *Acta Eruditorum* in 1684 (differentiation) and 1686 (integration). The result was one of the bitterest priority disputes in history ([[newton-leibniz-priority-dispute]]).
 
 ## The core idea
 
@@ -75,14 +75,14 @@ Most historians now accept that Newton and Leibniz discovered calculus independe
 
 Calculus is the working language of the physical sciences. Every orbit computed for a spacecraft, every weather forecast, every bridge load calculation and every circuit design rests on it. Economists borrowed it for **marginal analysis**: the extra cost of one more unit is a derivative. Biologists use it to model epidemics and predator–prey cycles; financiers price options with the Black–Scholes equation (1973), a differential equation from physics recast for markets; and machine learning trains neural networks by **gradient descent**, nudging millions of parameters downhill along derivatives.
 
-It also reshaped philosophy. The success of calculus fed the Enlightenment picture of a clockwork universe whose future follows from its present state — an image that **Pierre-Simon Laplace** made famous and that [[chaos]] theory would later complicate. And the long struggle to make sense of the infinitely small fed straight into Cantor's mathematics of the infinitely large ([[infinity]]).
+It also reshaped philosophy. The success of calculus fed the Enlightenment picture of a clockwork universe whose future follows from its present state — an image that **Pierre-Simon Laplace** made famous and that [[chaos-theory]] theory would later complicate. And the long struggle to make sense of the infinitely small fed straight into Cantor's mathematics of the infinitely large ([[set-theory]]).
 
 ## Threads
 
-- [[newton]] — Newton invented calculus partly to describe motion and gravity.
-- [[supplydemand]] — Marginal economics is calculus: the value of one more unit is a derivative.
-- [[em]] — Maxwell's laws of electromagnetism are a set of differential equations, and calculus predicted that light is an electromagnetic wave.
+- [[newtonian-mechanics]] — Newton invented calculus partly to describe motion and gravity.
+- [[supply-and-demand]] — Marginal economics is calculus: the value of one more unit is a derivative.
+- [[electromagnetism]] — Maxwell's laws of electromagnetism are a set of differential equations, and calculus predicted that light is an electromagnetic wave.
 - [[heliocentrism]] — Calculus let Newton derive Kepler's elliptical orbits around the Sun from a single law of gravity.
-- [[islamicgolden]] — Ibn al-Haytham's summation of powers to find the volume of a paraboloid anticipated integration.
-- [[ai]] — Neural networks learn by gradient descent, following derivatives computed by the chain rule.
-- [[infinity]] — Making the infinitely small rigorous led directly to Cantor's study of the infinitely large.
+- [[islamic-golden-age]] — Ibn al-Haytham's summation of powers to find the volume of a paraboloid anticipated integration.
+- [[artificial-intelligence]] — Neural networks learn by gradient descent, following derivatives computed by the chain rule.
+- [[set-theory]] — Making the infinitely small rigorous led directly to Cantor's study of the infinitely large.

@@ -25,5 +25,5 @@ Sinan trained many architects; his pupil **Sedefkâr Mehmed Ağa** built the Sul
 ## Threads
 
 - [[arches-and-vaults]] — Sinan's domes descend from the Roman and Byzantine tradition of dome-building that began with the Pantheon.
-- [[islamicgolden]] — Ottoman architecture inherited geometry and engineering knowledge refined in earlier Islamic centres.
+- [[islamic-golden-age]] — Ottoman architecture inherited geometry and engineering knowledge refined in earlier Islamic centres.
 - [[history]] — Sinan's mosques were instruments of Ottoman imperial power at its height under Süleyman.

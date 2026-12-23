@@ -13,5 +13,5 @@ The same method dissolved the **self**. Looking inward, Hume wrote, "I always st
 ## Threads
 
 - [[buddhism]] — Hume's bundle theory of the self closely mirrors the Buddhist doctrine of non-self and the five aggregates.
-- [[ebm]] — Randomised controlled trials exist because correlation is not causation — Hume's warning made into method.
+- [[evidence-based-medicine]] — Randomised controlled trials exist because correlation is not causation — Hume's warning made into method.
 - [[kant]] — Kant said Hume's analysis of causation woke him from his "dogmatic slumber".

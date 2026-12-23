@@ -69,10 +69,10 @@ Indian classical music flourishes in concert halls, temples, film soundtracks an
 
 ## Threads
 
-- [[rasa]] — Raga aesthetics inherit the Natyashastra's theory that art exists to evoke distilled emotional flavours.
+- [[rasa-theory]] — Raga aesthetics inherit the Natyashastra's theory that art exists to evoke distilled emotional flavours.
 - [[gurukula]] — The guru–shishya music lineage is a living form of the ancient residential gurukula education.
 - [[bollywood]] — Hindi film songs have long been built on ragas and sung by classically trained voices.
-- [[vedanta]] — The idea of *nada brahman*, sound as the ultimate reality, links musical practice to Hindu metaphysics.
+- [[advaita-vedanta]] — The idea of *nada brahman*, sound as the ultimate reality, links musical practice to Hindu metaphysics.
 - [[mantra]] — Mantra and raga share the belief that ordered sound acts upon body, mind and cosmos.
 - [[panini-astadhyayi]] — Indian music theory, like Panini's grammar, generates a vast living practice from compact formal rules.
 - [[harmony-and-number]] — The twenty-two shrutis are South Asia's own answer to the problem of dividing the octave.

@@ -25,6 +25,6 @@ Historians now call this period's undivided practice **chymistry** — a reminde
 ## Threads
 
 - [[humours]] — Paracelsus attacked Galen's humoral medicine and replaced it with chemical diseases and chemical cures.
-- [[scirev]] — Boyle's corpuscular chymistry was part of the mechanical philosophy of the Scientific Revolution.
+- [[scientific-revolution]] — Boyle's corpuscular chymistry was part of the mechanical philosophy of the Scientific Revolution.
 - [[lavoisier]] — Lavoisier finished the work Boyle began, replacing principles with measurable elements.
-- [[keynes]] — The economist Keynes bought Newton's alchemical papers and called him 'the last of the magicians'.
+- [[keynesian-economics]] — The economist Keynes bought Newton's alchemical papers and called him 'the last of the magicians'.

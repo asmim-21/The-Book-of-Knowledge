@@ -26,6 +26,6 @@ Plate tectonics explains the distribution of earthquakes, volcanoes, minerals an
 
 ## Threads
 
-- [[philsci]] — Continental drift's rejection and later triumph is a textbook case of a scientific revolution.
+- [[philosophy-of-science]] — Continental drift's rejection and later triumph is a textbook case of a scientific revolution.
 - [[evolution]] — Drifting continents explain puzzling fossil and species distributions, such as Australia's marsupials.
 - [[cartography]] — Ocean-floor mapping, from Tharp's physiographic maps onward, supplied the decisive evidence for plates.

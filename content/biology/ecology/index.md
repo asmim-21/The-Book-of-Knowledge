@@ -91,7 +91,7 @@ Ecology offers practical tools as well as warnings: setting fishing limits, desi
 ## Threads
 
 - [[cybernetics]] — Ecosystems regulate themselves through feedback loops — a cybernetic idea.
-- [[commons]] — Overfishing and climate change are tragedies of the commons.
-- [[dharma]] — Indian traditions of duty and non-harm have grounded the protection of trees and animals, as with the Bishnoi.
+- [[tragedy-of-the-commons]] — Overfishing and climate change are tragedies of the commons.
+- [[dharma-and-karma]] — Indian traditions of duty and non-harm have grounded the protection of trees and animals, as with the Bishnoi.
 - [[feedbacks]] — Thawing permafrost and drying forests can turn ecosystems from carbon stores into sources.
 - [[evolution]] — Ecology is the theatre in which natural selection takes place, and evolution supplies the actors.

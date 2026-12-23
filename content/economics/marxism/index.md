@@ -25,7 +25,7 @@ From these Marx drew a political conclusion: capitalism produces its own gravedi
 
 ## How it works: the circuit of capital
 
-Marx contrasted two circuits. In simple commodity exchange, **C–M–C**, a weaver sells cloth (C) for money (M) to buy bread (C): the goal is use. In the capitalist circuit, **M–C–M′**, money buys commodities (machines, materials, labour power) to produce goods sold for *more* money, M′ = M + ΔM. Here money is the beginning and the end, and the process is endless, because there is no natural limit to "more". Marx noted that Aristotle had already distinguished household management from money-making for its own sake (see [[early]]). The puzzle of *Capital* is how ΔM arises when, on average, commodities exchange at their values. The answer is that one commodity — **labour power** — creates more value than it is worth.
+Marx contrasted two circuits. In simple commodity exchange, **C–M–C**, a weaver sells cloth (C) for money (M) to buy bread (C): the goal is use. In the capitalist circuit, **M–C–M′**, money buys commodities (machines, materials, labour power) to produce goods sold for *more* money, M′ = M + ΔM. Here money is the beginning and the end, and the process is endless, because there is no natural limit to "more". Marx noted that Aristotle had already distinguished household management from money-making for its own sake (see [[early-economic-thought]]). The puzzle of *Capital* is how ΔM arises when, on average, commodities exchange at their values. The answer is that one commodity — **labour power** — creates more value than it is worth.
 
 ## Later Marxists
 
@@ -55,7 +55,7 @@ China's path diverged. After the catastrophic famine of the **Great Leap Forward
 
 **The transformation problem.** In volume 1 Marx assumes goods sell at their labour values. But competition equalises *profit rates* across industries, and industries differ in their ratio of machinery to labour, so actual **prices of production** must deviate from values. In volume 3 Marx proposed a transformation in which total value equals total price and total surplus value equals total profit. **Eugen von Böhm-Bawerk**, in *Karl Marx and the Close of His System* (1896), argued this contradicted volume 1. Ladislaus von Bortkiewicz (1907) showed Marx had transformed outputs but not inputs; a corrected solution cannot keep both of Marx's equalities at once. Paul Samuelson (1971) and, after Piero Sraffa's work, Ian Steedman (*Marx after Sraffa*, 1977) argued labour values are a redundant detour for explaining prices. Some defenders reply that the critics misread Marx.
 
-**Marginalism.** The marginal revolution of the 1870s replaced cost-of-production theories of value with subjective utility, undercutting the labour theory on which surplus value rests (see [[supplydemand]]).
+**Marginalism.** The marginal revolution of the 1870s replaced cost-of-production theories of value with subjective utility, undercutting the labour theory on which surplus value rests (see [[supply-and-demand]]).
 
 **Falsifiability.** In *The Open Society and Its Enemies* (1945) and *The Poverty of Historicism*, **Karl Popper** argued that Marxism began as a testable science — predicting revolution in the most advanced capitalist countries — but that when the predictions failed, followers reinterpreted the theory to fit any outcome.
 
@@ -67,10 +67,10 @@ Even economists who reject Marx's value theory use ideas he sharpened: that tech
 
 ## Threads
 
-- [[industrial]] — Marx wrote about the factory conditions of the Industrial Revolution.
-- [[invisiblehand]] — Marx took Smith's and Ricardo's labour theory of value and turned it into a theory of exploitation.
-- [[early]] — Marx's M–C–M′ circuit revived Aristotle's distinction between household provisioning and money-making for its own sake.
-- [[philsci]] — Popper used Marxism as his main example of a theory that escapes falsification by reinterpreting failed predictions.
-- [[weber]] — Weber's *Protestant Ethic* offered a cultural account of capitalism's origins as a counterpoint to Marx's materialism.
+- [[industrial-revolution]] — Marx wrote about the factory conditions of the Industrial Revolution.
+- [[classical-economics]] — Marx took Smith's and Ricardo's labour theory of value and turned it into a theory of exploitation.
+- [[early-economic-thought]] — Marx's M–C–M′ circuit revived Aristotle's distinction between household provisioning and money-making for its own sake.
+- [[philosophy-of-science]] — Popper used Marxism as his main example of a theory that escapes falsification by reinterpreting failed predictions.
+- [[protestant-ethic]] — Weber's *Protestant Ethic* offered a cultural account of capitalism's origins as a counterpoint to Marx's materialism.
 - [[democracy]] — Twentieth-century socialists split over whether socialism must come through elections or through a revolutionary party.
-- [[feminism]] — Socialist feminists extended Marx to unpaid domestic work and the social reproduction of labour power.
+- [[feminist-theory]] — Socialist feminists extended Marx to unpaid domestic work and the social reproduction of labour power.

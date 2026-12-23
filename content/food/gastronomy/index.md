@@ -56,7 +56,7 @@ A third idea, arriving with the restaurant, is the **public meal as a commercial
 ## Criticisms and debates
 
 - **Who invented the restaurant?** The popular story that a soup-seller called Boulanger opened the first restaurant in 1765, or that the Revolution created restaurants by putting aristocrats' cooks out of work, has been heavily revised by the historian **Rebecca Spang** in *The Invention of the Restaurant* (2000), who traces the institution to Roze de Chantoiseau and pre-revolutionary health culture.
-- **Eurocentrism.** For much of the twentieth century "fine dining" meant French technique, and other cuisines were treated as folk or "ethnic" food. Critics point out that Chinese, Japanese, Indian, Ottoman and Mexican cuisines have their own long traditions of refinement, cookbooks and connoisseurship (see [[asia]]).
+- **Eurocentrism.** For much of the twentieth century "fine dining" meant French technique, and other cuisines were treated as folk or "ethnic" food. Critics point out that Chinese, Japanese, Indian, Ottoman and Mexican cuisines have their own long traditions of refinement, cookbooks and connoisseurship (see [[asian-culinary-philosophies]]).
 - **Labour and hierarchy.** The brigade borrowed military discipline; professional kitchens have long been criticised for long hours, low pay, abuse and the exclusion of women, even though most home cooking was done by women.
 - **Rating systems.** Michelin stars and the *World's 50 Best Restaurants* list (from 2002) shape careers and tourism, but are accused of opacity, favouring Europe and pushing chefs towards expensive formality. Some chefs have handed back their stars.
 - **Is cooking art?** Philosophers have debated whether a dish, which is consumed and disappears, can be an artwork in the same sense as a painting; Adrià's invitation to the art exhibition *documenta 12* in 2007 sharpened the question.
@@ -70,8 +70,8 @@ Since the 1990s the centre of gravity has spread: Spain's experimental cooking, 
 ## Threads
 
 - [[enlightenment]] — Gastronomic writing and the restaurant arose in the same Parisian culture of public reason, salons and print that produced the Enlightenment.
-- [[industrial]] — Escoffier's brigade applied factory-style division of labour to cooking for grand hotels and railway-age travellers.
-- [[weber]] — Codified recipes, standard stations and printed guides are a textbook case of Weber's rationalisation of everyday life.
-- [[symbolic]] — Menus, table manners and courses are a shared symbolic language through which diners perform status and belonging.
+- [[industrial-revolution]] — Escoffier's brigade applied factory-style division of labour to cooking for grand hotels and railway-age travellers.
+- [[protestant-ethic]] — Codified recipes, standard stations and printed guides are a textbook case of Weber's rationalisation of everyday life.
+- [[symbolic-interactionism]] — Menus, table manners and courses are a shared symbolic language through which diners perform status and belonging.
 - [[sublime]] — Debates over whether a fleeting dish can be art echo older arguments about beauty, taste and aesthetic experience.
 - [[gastrophysics]] — Plating, menu design and dining-room theatre in fine dining are now studied experimentally by gastrophysicists.

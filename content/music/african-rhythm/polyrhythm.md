@@ -26,7 +26,7 @@ The time-line became the Cuban **clave** and Brazilian *partido alto* rhythms, u
 
 ## Threads
 
-- [[cognitive]] — Hearing a beat no one plays shows how perception actively builds structure from patterned sound.
+- [[cognitive-psychology]] — Hearing a beat no one plays shows how perception actively builds structure from patterned sound.
 - [[infinitude-of-primes]] — Time-lines such as the seven-in-twelve pattern are "maximally even" distributions that mathematicians relate to Euclid's algorithm.
 - [[tala]] — Like an Indian *tala*, the time-line is a cycle against which improvised rhythms are measured.
 - [[musical-minimalism]] — Steve Reich studied Ewe drumming in Ghana and built interlocking, phasing patterns from its principles.

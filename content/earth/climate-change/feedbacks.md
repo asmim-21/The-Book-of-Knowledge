@@ -34,6 +34,6 @@ How close these thresholds are, and whether crossing one could trigger others in
 ## Threads
 
 - [[cybernetics]] — Positive and negative feedback loops are the core vocabulary of systems control.
-- [[chaos]] — Tipping points are what mathematicians call bifurcations in nonlinear systems.
+- [[chaos-theory]] — Tipping points are what mathematicians call bifurcations in nonlinear systems.
 - [[daisyworld]] — Daisyworld is a toy model of how biological feedbacks can stabilise climate.
 - [[planetary-boundaries]] — Planetary boundaries were set partly to keep the Earth system away from tipping points.

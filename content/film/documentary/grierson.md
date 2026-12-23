@@ -27,6 +27,6 @@ Critics such as **Brian Winston** argue that Grierson's films served their spons
 ## Threads
 
 - [[democracy]] — Grierson's whole project was to educate citizens so mass democracy could function.
-- [[industrial]] — Grierson's films celebrated industrial labour, transport and communications as the new heroic subjects.
+- [[industrial-revolution]] — Grierson's films celebrated industrial labour, transport and communications as the new heroic subjects.
 - [[eisenstein]] — Grierson is reported to have worked on *Battleship Potemkin*'s US release, and cut *Drifters* in Soviet montage style.
 - [[liberalism]] — His faith in informed public opinion was a liberal project of reform rather than revolution.

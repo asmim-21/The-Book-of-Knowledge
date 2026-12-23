@@ -29,6 +29,6 @@ Airlines adjust menus for the dulled taste of pressurised cabins (where loud eng
 
 ## Threads
 
-- [[biases]] — Gastrophysics shows framing and anchoring effects working on the senses themselves.
-- [[cognitive]] — Flavour judgements reveal perception as prediction, a core idea of cognitive psychology.
+- [[cognitive-biases]] — Gastrophysics shows framing and anchoring effects working on the senses themselves.
+- [[cognitive-psychology]] — Flavour judgements reveal perception as prediction, a core idea of cognitive psychology.
 - [[molecular-gastronomy]] — Multisensory dining grew out of the experimental kitchens of molecular gastronomy.

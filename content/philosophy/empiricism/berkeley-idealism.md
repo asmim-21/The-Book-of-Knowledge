@@ -14,5 +14,5 @@ Samuel Johnson famously "refuted" Berkeley by kicking a stone, but Berkeley neve
 
 ## Threads
 
-- [[quantum]] — Popular accounts link Berkeley's "to be is to be perceived" to the observer's role in quantum measurement — a loose, contested analogy.
-- [[monotheism]] — Berkeley, an Anglican bishop, made God the perceiver who keeps the world in existence.
+- [[quantum-mechanics]] — Popular accounts link Berkeley's "to be is to be perceived" to the observer's role in quantum measurement — a loose, contested analogy.
+- [[abrahamic-monotheism]] — Berkeley, an Anglican bishop, made God the perceiver who keeps the world in existence.

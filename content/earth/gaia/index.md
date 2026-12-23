@@ -65,8 +65,8 @@ Gaia also became a cultural symbol. Environmentalists, artists and spiritual wri
 - [[ecology]] — Earth system science scales ecology's webs of energy and nutrient flow up to the whole planet.
 - [[evolution]] — Dawkins and Doolittle's objection that natural selection cannot build a planetary thermostat is the central Gaia debate.
 - [[abiogenesis]] — Once life arose it began rewriting the chemistry of the planet that produced it.
-- [[thermo]] — Lovelock's test for life is chemical disequilibrium, a state that can only be kept up by a constant flow of energy.
-- [[finetuning]] — The puzzle of why Earth stayed habitable for billions of years invites the same anthropic reasoning as cosmic fine-tuning.
-- [[sacred]] — The name of a Greek earth goddess gave a scientific hypothesis a second life as a symbol of a sacred, living Earth.
+- [[thermodynamics]] — Lovelock's test for life is chemical disequilibrium, a state that can only be kept up by a constant flow of energy.
+- [[fine-tuning]] — The puzzle of why Earth stayed habitable for billions of years invites the same anthropic reasoning as cosmic fine-tuning.
+- [[ritual-and-the-sacred]] — The name of a Greek earth goddess gave a scientific hypothesis a second life as a symbol of a sacred, living Earth.
 - [[anthropocene]] — The Earth-system framework born from Gaian thinking is what made the idea of a human-dominated epoch thinkable.
 - [[environmentalism]] — Gaia gave the environmental movement one of its most powerful images: the Earth as a single living whole.

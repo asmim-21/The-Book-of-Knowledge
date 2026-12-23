@@ -25,6 +25,6 @@ Families do hand down the effects of hardship, through money, care, stories and 
 
 ## Threads
 
-- [[worldwars]] — The Hunger Winter was an act of war whose effects on the unborn were still being measured sixty years later.
+- [[world-wars]] — The Hunger Winter was an act of war whose effects on the unborn were still being measured sixty years later.
 - [[famine]] — Famines are made by politics as well as harvests, and can leave their mark on people not yet born.
-- [[behaviorism]] — The licking rats show learning and biology working through the same everyday act of care.
+- [[behaviourism]] — The licking rats show learning and biology working through the same everyday act of care.

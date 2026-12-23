@@ -20,6 +20,6 @@ The historian **Elizabeth Eisenstein** (*The Printing Press as an Agent of Chang
 
 ## Threads
 
-- [[llm]] — Like print, large language models radically change the cost of producing and copying text, with similar fears about error and authority.
-- [[saussure]] — Print fixed spelling and helped standardise national languages out of regional dialects.
+- [[large-language-models]] — Like print, large language models radically change the cost of producing and copying text, with similar fears about error and authority.
+- [[structural-linguistics]] — Print fixed spelling and helped standardise national languages out of regional dialects.
 - [[royal-society]] — Learned journals extended print's power to share and check scientific results.

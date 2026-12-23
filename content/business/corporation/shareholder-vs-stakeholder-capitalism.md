@@ -25,6 +25,6 @@ Critics on the right say stakeholderism lets managers escape accountability, sin
 ## Threads
 
 - [[categorical-imperative]] — Evan and Freeman grounded stakeholder theory in Kant's principle of treating persons as ends.
-- [[commons]] — ESG concerns such as carbon emissions are costs firms impose on shared resources.
+- [[tragedy-of-the-commons]] — ESG concerns such as carbon emissions are costs firms impose on shared resources.
 - [[polanyi]] — Polanyi's argument that markets are embedded in society underlies the stakeholder view of the firm.
 - [[separation-of-ownership]] — Shareholder primacy grew from agency theory's view of managers as agents of owners.

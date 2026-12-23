@@ -13,5 +13,5 @@ Later research has nuanced this picture: evidence of water collection, houses an
 
 ## Threads
 
-- [[sacred]] — Göbekli Tepe suggests ritual gatherings may have come before farming: "First came the temple, then the city."
-- [[goldenratio]] — Göbekli Tepe's enclosures have sparked studies of geometric planning at the dawn of architecture.
+- [[ritual-and-the-sacred]] — Göbekli Tepe suggests ritual gatherings may have come before farming: "First came the temple, then the city."
+- [[golden-ratio]] — Göbekli Tepe's enclosures have sparked studies of geometric planning at the dawn of architecture.

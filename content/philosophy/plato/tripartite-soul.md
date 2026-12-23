@@ -17,4 +17,4 @@ The three parts mirror the three classes of Plato's ideal city — rulers, guard
 ## Threads
 
 - [[psychoanalysis]] — Plato's reason, spirit and appetite loosely anticipate Freud's superego, ego and id — inner conflict as the structure of the mind.
-- [[cbt]] — The idea that reason should govern emotion and appetite runs from Plato through the Stoics to cognitive therapy.
+- [[cognitive-behavioural-therapy]] — The idea that reason should govern emotion and appetite runs from Plato through the Stoics to cognitive therapy.

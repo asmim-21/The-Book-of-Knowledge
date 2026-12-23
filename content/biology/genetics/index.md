@@ -84,8 +84,8 @@ Genetics has become an everyday technology. Newborn screening catches treatable 
 
 ## Threads
 
-- [[infotheory]] — DNA is a code: four letters storing biological information.
-- [[ai]] — AlphaFold's AI predicted the 3D structures of proteins from their genetic sequences.
+- [[information-theory]] — DNA is a code: four letters storing biological information.
+- [[artificial-intelligence]] — AlphaFold's AI predicted the 3D structures of proteins from their genetic sequences.
 - [[epigenetics]] — Epigenetics adds a layer of control over the genes.
 - [[x-ray-crystallography]] — X-ray diffraction gave the measurements from which the double helix was worked out.
 - [[presumption-of-innocence]] — DNA testing has overturned wrongful convictions and changed what counts as proof.

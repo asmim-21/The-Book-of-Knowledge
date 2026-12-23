@@ -61,9 +61,9 @@ Textiles remain one of the world's largest manufacturing industries and employ t
 
 ## Threads
 
-- [[industrial]] — Mechanised spinning and weaving were the first industries of the Industrial Revolution.
+- [[industrial-revolution]] — Mechanised spinning and weaving were the first industries of the Industrial Revolution.
 - [[neolithic-revolution]] — Domesticated flax, sheep and cotton made woven cloth a Neolithic technology.
 - [[gift]] — Fine cloth such as Inca *qompi* and Pacific mats circulated as gifts and inalienable valuables.
 - [[economics]] — Cloth was a store of value, a currency and the leading manufactured export of many economies.
 - [[art]] — The Bauhaus weaving workshop and Andean tapestry show textiles as a major art form.
-- [[feminism]] — Feminist historians recovered textile work as a central, long-overlooked form of women's labour.
+- [[feminist-theory]] — Feminist historians recovered textile work as a central, long-overlooked form of women's labour.

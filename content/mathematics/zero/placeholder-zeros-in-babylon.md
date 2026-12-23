@@ -22,6 +22,6 @@ These systems show that a placeholder zero arises naturally once a culture uses 
 
 ## Threads
 
-- [[creation]] — The Maya Long Count measured time from a mythological creation date, with zero marking its starting point.
+- [[creation-stories]] — The Maya Long Count measured time from a mythological creation date, with zero marking its starting point.
 - [[history]] — Reading Babylonian and Maya numbers is part of how historians date events and reconstruct ancient astronomy.
 - [[brahmagupta-rules-for-zero]] — Brahmagupta took zero beyond a placeholder by giving it rules of arithmetic.

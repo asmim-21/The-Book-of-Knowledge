@@ -28,6 +28,6 @@ Massification has widened opportunity but raised questions about **credential in
 
 ## Threads
 
-- [[industrial]] — Industrial and post-industrial economies created the demand for a mass, credentialed workforce.
+- [[industrial-revolution]] — Industrial and post-industrial economies created the demand for a mass, credentialed workforce.
 - [[democracy]] — Mass higher education was justified as a democratic right of all qualified citizens.
-- [[weber]] — Weber foresaw the rise of credentials and certified expertise as gatekeepers to bureaucratic careers.
+- [[protestant-ethic]] — Weber foresaw the rise of credentials and certified expertise as gatekeepers to bureaucratic careers.

@@ -23,5 +23,5 @@ Daisyworld is now a standard teaching example in complex systems science, alongs
 ## Threads
 
 - [[cybernetics]] — Daisyworld is a textbook negative-feedback control loop with no controller.
-- [[chaos]] — Like chaos theory, it shows rich global behaviour arising from a few simple nonlinear equations.
+- [[chaos-theory]] — Like chaos theory, it shows rich global behaviour arising from a few simple nonlinear equations.
 - [[evolution]] — Its later versions with mutating "cheater" daisies were a direct reply to the natural-selection objection.

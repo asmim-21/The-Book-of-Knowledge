@@ -27,4 +27,4 @@ Ptolemy was unusual: he omitted many Hellenistic techniques, such as **lots** (c
 
 - [[aristotle]] — Ptolemy explained planetary influence with Aristotle's physics of hot, cold, wet and dry.
 - [[heliocentrism]] — Ptolemy's geocentric astronomy, the partner of the Tetrabiblos, was what Copernicus overturned.
-- [[islamicgolden]] — The Tetrabiblos reached Europe through Arabic translations and commentaries.
+- [[islamic-golden-age]] — The Tetrabiblos reached Europe through Arabic translations and commentaries.

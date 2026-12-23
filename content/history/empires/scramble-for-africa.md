@@ -31,5 +31,5 @@ Colonial borders became the borders of independent African states; the Organisat
 ## Threads
 
 - [[structural-functionalism]] — British functionalist anthropology was closely tied to indirect rule in colonial Africa.
-- [[gametheory]] — The Scramble is often modelled as a pre-emptive race in which each power grabbed land for fear rivals would.
+- [[game-theory]] — The Scramble is often modelled as a pre-emptive race in which each power grabbed land for fear rivals would.
 - [[decolonisation]] — Colonial borders drawn in the Scramble became the frontiers of independent Africa.

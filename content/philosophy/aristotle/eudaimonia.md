@@ -19,6 +19,6 @@ The mean is not arithmetic but "relative to us": the right amount, at the right 
 
 ## Threads
 
-- [[humanistic]] — Positive psychology's character strengths and Maslow's self-actualisation echo eudaimonia — flourishing as fulfilling your potential.
+- [[humanistic-psychology]] — Positive psychology's character strengths and Maslow's self-actualisation echo eudaimonia — flourishing as fulfilling your potential.
 - [[buddhism]] — Aristotle's golden mean parallels the Buddha's Middle Way between indulgence and harsh asceticism.
 - [[stoicism]] — The Stoics agreed virtue is central to the good life but argued, against Aristotle, that virtue alone is sufficient.

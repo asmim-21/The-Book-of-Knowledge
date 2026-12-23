@@ -34,5 +34,5 @@ Alberti's ideas shaped Bramante, Palladio and centuries of academies. Wittkower'
 ## Threads
 
 - [[vitruvius]] — Alberti's treatise consciously reworked and corrected Vitruvius for a modern age.
-- [[perspective]] — Alberti wrote the first theory of perspective, linking painting and architecture through geometry.
+- [[linear-perspective]] — Alberti wrote the first theory of perspective, linking painting and architecture through geometry.
 - [[plato]] — Alberti's belief in harmonious numbers underlying beauty draws on Platonic and Pythagorean ideas of cosmic order.

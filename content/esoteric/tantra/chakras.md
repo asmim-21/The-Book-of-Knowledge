@@ -41,5 +41,5 @@ Sir John Woodroffe's translation in *The Serpent Power* (1919), Theosophist C. W
 ## Threads
 
 - [[neuroscience]] — Researchers have studied yogic breathing and meditation for their effects on the nervous system, a different language for the subtle body.
-- [[mindbody]] — The subtle body offers a model in which mind, breath and body are layers of one continuum rather than separate substances.
+- [[mind-body-problem]] — The subtle body offers a model in which mind, breath and body are layers of one continuum rather than separate substances.
 - [[mantra]] — Each chakra carries seed mantras and letters on its petals.

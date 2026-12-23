@@ -29,6 +29,6 @@ The received **King Wen sequence** pairs each hexagram with its inverse or oppos
 
 ## Threads
 
-- [[infotheory]] — Each hexagram encodes six binary choices, making the Yijing an early 6-bit code of 64 states.
+- [[information-theory]] — Each hexagram encodes six binary choices, making the Yijing an early 6-bit code of 64 states.
 - [[probability]] — The yarrow and coin methods produce different probabilities for changing lines, a subject of mathematical analysis.
 - [[yin-yang]] — Later commentators correlated the trigrams with the five phases, directions and seasons.

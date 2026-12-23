@@ -68,17 +68,17 @@ Finally, there is the question of **framing**. Calling these systems "proto-scie
 
 ## Legacy and why it matters now
 
-The legacy is everywhere. Our 12 signs of the zodiac, the 360-degree circle and the 60-minute hour come from Mesopotamia. Indian numerals and zero, carried through the [[islamicgolden|Islamic world]] to Europe, made modern computation possible. Ancient Chinese records of comets and supernovae are still used by astronomers today to date and study stellar explosions. Aboriginal traditions that appear to describe the variability of red giant stars such as Betelgeuse, or the formation of meteorite craters, are now part of scientific discussion.
+The legacy is everywhere. Our 12 signs of the zodiac, the 360-degree circle and the 60-minute hour come from Mesopotamia. Indian numerals and zero, carried through the [[islamic-golden-age|Islamic world]] to Europe, made modern computation possible. Ancient Chinese records of comets and supernovae are still used by astronomers today to date and study stellar explosions. Aboriginal traditions that appear to describe the variability of red giant stars such as Betelgeuse, or the formation of meteorite craters, are now part of scientific discussion.
 
-These traditions also matter as models of how knowledge can be held in community, tied to land and season, and passed on for many generations. They remind us that the scientific cosmology of [[heliocentrism]] and the [[bigbang|Big Bang]] grew out of a long, global conversation, and that the questions of origin and order they answered are as much the concern of [[religion]] and [[philosophy]] as of astronomy.
+These traditions also matter as models of how knowledge can be held in community, tied to land and season, and passed on for many generations. They remind us that the scientific cosmology of [[heliocentrism]] and the [[big-bang|Big Bang]] grew out of a long, global conversation, and that the questions of origin and order they answered are as much the concern of [[religion]] and [[philosophy]] as of astronomy.
 
 ## Threads
 
-- [[creation]] — Ancient cosmogonies like *Enūma Eliš*, the *Nāsadīya Sūkta* and the *Popol Vuh* are central texts in the comparative study of creation stories.
-- [[myth]] — Sky stories show how myth can carry precise practical knowledge as well as meaning.
+- [[creation-stories]] — Ancient cosmogonies like *Enūma Eliš*, the *Nāsadīya Sūkta* and the *Popol Vuh* are central texts in the comparative study of creation stories.
+- [[heros-journey]] — Sky stories show how myth can carry precise practical knowledge as well as meaning.
 - [[zero]] — Both Indian and Maya astronomers needed a symbol for zero to make their calendrical and astronomical calculations work.
 - [[mathematics]] — Babylonian base-60 arithmetic and Indian sine tables were developed largely to serve astronomy.
 - [[decolonising-methodologies]] — Recognising Aboriginal and other Indigenous astronomies is part of reclaiming Indigenous knowledge systems.
-- [[axial]] — The Indian and Chinese cosmologies were reworked during the Axial Age, when new philosophies of order and time emerged across Eurasia.
-- [[medieval]] — Medieval Islamic and European astronomers inherited and reworked Babylonian, Greek and Indian methods.
+- [[axial-age]] — The Indian and Chinese cosmologies were reworked during the Axial Age, when new philosophies of order and time emerged across Eurasia.
+- [[medieval-cosmos]] — Medieval Islamic and European astronomers inherited and reworked Babylonian, Greek and Indian methods.
 - [[heliocentrism]] — Greek models built on Babylonian data eventually became the Ptolemaic system that Copernicus overturned.

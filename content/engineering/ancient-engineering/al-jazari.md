@@ -25,6 +25,6 @@ Popular accounts sometimes call al-Jazari the "father of robotics" or credit him
 
 ## Threads
 
-- [[islamicgolden]] — Al-Jazari's book is a high point of the scientific and technical culture of the Islamic world.
+- [[islamic-golden-age]] — Al-Jazari's book is a high point of the scientific and technical culture of the Islamic world.
 - [[cybernetics]] — His float valves and regulated water clocks are early examples of the self-correcting feedback that cybernetics later theorised.
 - [[algorithms]] — The pegged drum that set a sequence of actions anticipates the idea of a machine following stored instructions.

@@ -63,7 +63,7 @@ Geomorphology is now essential to **hazard management** (landslides, river flood
 ## Threads
 
 - [[cartography]] — Contour lines, relief shading and digital elevation models are the cartographer's tools for representing landforms.
-- [[determinism]] — Mountains, river valleys and deltas are the physical settings determinists claimed shape human societies.
+- [[environmental-determinism]] — Mountains, river valleys and deltas are the physical settings determinists claimed shape human societies.
 - [[enlightenment]] — Hutton's deep time was a product of the Scottish Enlightenment's confidence in reason and observation.
 - [[evolution]] — Lyell's uniformitarian geology gave Darwin the vast time spans that natural selection needed.
 - [[dating-the-past]] — Stratigraphy, the reading of layered deposits, links landscape history to the dating of human remains.

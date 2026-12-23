@@ -13,4 +13,4 @@ Each stage maps onto Plato's **Divided Line** of cognition: *eikasia* (imaginati
 ## Threads
 
 - [[deconstruction]] — Postmodern thinkers like Baudrillard updated the cave: in a world of media images ("simulacra"), the copies replace the reality altogether.
-- [[aiethics]] — The cave is often used to describe recommendation algorithms and filter bubbles that show people only the "shadows" that keep them watching.
+- [[ai-ethics]] — The cave is often used to describe recommendation algorithms and filter bubbles that show people only the "shadows" that keep them watching.

@@ -25,5 +25,5 @@ Most of the thousands of decks published since are "RWS clones" or Thoth-influen
 ## Threads
 
 - [[crowley]] — The Thoth deck is a visual statement of Crowley's Thelemic system.
-- [[colortheory]] — Frieda Harris drew on Steiner's and Goethean ideas of colour to paint the Thoth cards.
+- [[colour-theory]] — Frieda Harris drew on Steiner's and Goethean ideas of colour to paint the Thoth cards.
 - [[art]] — Pamela Colman Smith's illustrations are among the most reproduced images of twentieth-century art.

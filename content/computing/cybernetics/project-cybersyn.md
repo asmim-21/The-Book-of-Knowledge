@@ -33,5 +33,5 @@ The project ended with the military coup of **11 September 1973**, in which Alle
 ## Threads
 
 - [[marxism]] — Cybersyn was a socialist government's attempt to make planned economies responsive using real-time information.
-- [[invisiblehand]] — The debate over whether computers could replace market prices revives the socialist calculation debate with Hayek and Mises.
+- [[classical-economics]] — The debate over whether computers could replace market prices revives the socialist calculation debate with Hayek and Mises.
 - [[platforms]] — Today's platforms gather real-time data from millions of users, realising Cybersyn's vision for private rather than public ends.

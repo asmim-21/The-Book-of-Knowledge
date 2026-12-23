@@ -21,6 +21,6 @@ Critics say servant leadership is more creed than theory, hard to distinguish em
 ## Threads
 
 - [[taoism]] — Laozi's self-effacing ruler who governs by *wu wei* is the oldest model of leading by stepping back.
-- [[axial]] — Confucius's junzi and the Hebrew prophets' ideal of the humble ruler both emerged in the Axial Age's ethical turn.
+- [[axial-age]] — Confucius's junzi and the Hebrew prophets' ideal of the humble ruler both emerged in the Axial Age's ethical turn.
 - [[eudaimonia]] — Like Aristotle's virtue ethics, servant leadership locates good leadership in character rather than technique.
 - [[transformational-leadership]] — Servant leadership is often contrasted with transformational leadership: one serves followers, the other enlists them in a vision.

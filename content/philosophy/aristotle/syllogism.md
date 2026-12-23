@@ -19,5 +19,5 @@ Aristotle's insight was that validity depends only on **form**: replace the term
 
 ## Threads
 
-- [[logicmath]] — Boole and Frege replaced Aristotle's term logic with symbolic and predicate logic, but kept his insight that validity depends on form.
+- [[symbolic-logic]] — Boole and Frege replaced Aristotle's term logic with symbolic and predicate logic, but kept his insight that validity depends on form.
 - [[algorithms]] — Formal rules that work regardless of content are the first step toward mechanical computation.

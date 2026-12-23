@@ -31,6 +31,6 @@ From 2007 the online **Galaxy Zoo** project, led by Chris Lintott and Kevin Scha
 
 ## Threads
 
-- [[ai]] — Machine-learning classifiers trained on Galaxy Zoo labels now sort galaxy images by shape.
+- [[artificial-intelligence]] — Machine-learning classifiers trained on Galaxy Zoo labels now sort galaxy images by shape.
 - [[computing]] — The Toomres' merger simulations were an early triumph of computer modelling in astronomy.
 - [[milky-way]] — Our own galaxy is a barred spiral in Hubble's scheme.

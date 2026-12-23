@@ -28,4 +28,4 @@ Line spectra became the central puzzle of atomic physics; Johann Balmer found a 
 
 - [[mendeleev-predictions]] — Spectroscopy supplied several of the new elements whose properties tested Mendeleev's table.
 - [[cosmology]] — Spectral analysis showed that the stars are made of the same elements as the Earth.
-- [[colortheory]] — Flame colours and spectral lines gave colour a precise physical basis beyond the painter's wheel.
+- [[colour-theory]] — Flame colours and spectral lines gave colour a precise physical basis beyond the painter's wheel.

@@ -62,9 +62,9 @@ Deconstruction's moment as a fashionable method passed in the 1990s, but its eff
 
 ## Threads
 
-- [[philsci]] — Postmodern critics questioned science's claim to neutral truth, sparking the 1990s 'science wars'.
-- [[phenom]] — Derrida's early work was a critique of Husserl's phenomenology and its ideal of presence.
+- [[philosophy-of-science]] — Postmodern critics questioned science's claim to neutral truth, sparking the 1990s 'science wars'.
+- [[phenomenology]] — Derrida's early work was a critique of Husserl's phenomenology and its ideal of presence.
 - [[dialectic]] — Unlike Hegel's dialectic, deconstruction refuses any final synthesis that resolves contradictions.
 - [[marxism]] — Jameson read postmodernism as the culture of late capitalism; Lyotard rejected Marxism as a metanarrative.
-- [[conflict]] — Foucault's power/knowledge gave conflict theorists a way to see power in categories and expertise.
+- [[conflict-theory]] — Foucault's power/knowledge gave conflict theorists a way to see power in categories and expertise.
 - [[speech-act-theory]] — The Searle–Derrida debate was fought over Austin's theory of performatives.

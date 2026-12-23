@@ -9,10 +9,10 @@ The Earth sciences study the one planet we can walk on, drill into and sample. T
 
 ## The main branches
 
-- **Geology** covers rocks, minerals, fossils and the history they record. It includes **petrology** (rocks), **mineralogy**, **stratigraphy** (layers and their order), **palaeontology** and **structural geology** (folds and faults). See [[rocks]] and [[deeptime]].
-- **Geophysics** uses seismic waves, gravity, magnetism and heat flow to "see" inside a planet nobody can visit, and **tectonics** explains how its surface moves. See [[interior]] and [[plates]].
+- **Geology** covers rocks, minerals, fossils and the history they record. It includes **petrology** (rocks), **mineralogy**, **stratigraphy** (layers and their order), **palaeontology** and **structural geology** (folds and faults). See [[minerals-and-rocks]] and [[deep-time]].
+- **Geophysics** uses seismic waves, gravity, magnetism and heat flow to "see" inside a planet nobody can visit, and **tectonics** explains how its surface moves. See [[earths-interior]] and [[plate-tectonics]].
 - **Geomorphology, hydrology and soil science** (**pedology**) study landforms, rivers, groundwater, glaciers and the living skin of soil. See [[landscapes]].
-- **Meteorology** and **oceanography** cover the moving fluids that carry heat around the globe and make weather. See [[atmos]].
+- **Meteorology** and **oceanography** cover the moving fluids that carry heat around the globe and make weather. See [[atmosphere-and-oceans]].
 - **Climatology** and **palaeoclimatology** study climate over decades and over millions of years. See [[climate-change]].
 - **Biogeochemistry** and **Earth system science** trace the cycles of carbon, nitrogen, oxygen and water through living and non-living reservoirs. See [[gaia]].
 - **Environmental science**, **ecology** and **environmental humanities** ask how human societies depend on these systems, damage them and might live within them. See [[anthropocene]] and [[environmentalism]].
@@ -29,7 +29,7 @@ Modern geology took shape in Europe between the seventeenth and nineteenth centu
 
 ## Methods
 
-Earth scientists use an unusual mix of tools. **Fieldwork** remains central: mapping outcrops, logging cores and sampling rivers. In the laboratory, **radiometric dating**, isotope geochemistry, thin-section microscopy and X-ray diffraction read a rock's age and history. **Seismology** turns earthquakes into a CT scan of the planet. **Remote sensing** by satellites measures sea level, ice mass, gravity, land cover and atmospheric gases. **Ice cores** and ocean sediments serve as climate archives running back hundreds of thousands to millions of years. **Numerical models** of the atmosphere, oceans and mantle test theories that no laboratory could hold. Because the subject is historical, much of its reasoning is **abductive**, inferring the most likely past from present traces. This makes it close kin to archaeology and evolutionary biology, and a frequent test case for [[philsci|philosophers of science]].
+Earth scientists use an unusual mix of tools. **Fieldwork** remains central: mapping outcrops, logging cores and sampling rivers. In the laboratory, **radiometric dating**, isotope geochemistry, thin-section microscopy and X-ray diffraction read a rock's age and history. **Seismology** turns earthquakes into a CT scan of the planet. **Remote sensing** by satellites measures sea level, ice mass, gravity, land cover and atmospheric gases. **Ice cores** and ocean sediments serve as climate archives running back hundreds of thousands to millions of years. **Numerical models** of the atmosphere, oceans and mantle test theories that no laboratory could hold. Because the subject is historical, much of its reasoning is **abductive**, inferring the most likely past from present traces. This makes it close kin to archaeology and evolutionary biology, and a frequent test case for [[philosophy-of-science|philosophers of science]].
 
 ## Why it matters
 

@@ -26,6 +26,6 @@ Casinos and insurers rely on the law of large numbers: individual bets are risky
 
 ## Threads
 
-- [[thermo]] — Boltzmann's statistical mechanics explains the laws of heat as the law of large numbers acting on countless molecules.
+- [[thermodynamics]] — Boltzmann's statistical mechanics explains the laws of heat as the law of large numbers acting on countless molecules.
 - [[society]] — Quetelet's discovery of stable statistical rates in crime and marriage helped found quantitative social science.
 - [[kolmogorov-axioms]] — Kolmogorov's axioms gave the strong law of large numbers its rigorous footing.

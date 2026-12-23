@@ -13,6 +13,6 @@ Douglas extended the idea to the **body** as a symbol of society: societies anxi
 
 ## Threads
 
-- [[monotheism]] — Douglas reinterpreted the dietary laws of Leviticus as a system of holy categories.
-- [[germtheory]] — Douglas argued pollution beliefs are about classification, not hygiene — unlike modern germ theory.
-- [[biases]] — Psychologists of disgust and moral intuition build on Douglas's idea that "dirt is matter out of place".
+- [[abrahamic-monotheism]] — Douglas reinterpreted the dietary laws of Leviticus as a system of holy categories.
+- [[germ-theory]] — Douglas argued pollution beliefs are about classification, not hygiene — unlike modern germ theory.
+- [[cognitive-biases]] — Psychologists of disgust and moral intuition build on Douglas's idea that "dirt is matter out of place".

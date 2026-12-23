@@ -31,4 +31,4 @@ Reanalyses such as Kingston and Nash (2011) found average effects considerably s
 - [[cybernetics]] — Formative assessment is a feedback loop in Wiener's sense: measure the gap, adjust, measure again.
 - [[retrieval-practice]] — Low-stakes quizzing serves twice, as formative evidence for teachers and as retrieval practice that strengthens memory.
 - [[pisa]] — The two poles of assessment: close-up feedback for one learner versus distant measurement for whole systems.
-- [[cognitive]] — Diagnostic questions draw on cognitive psychology's finding that learners hold specific, predictable misconceptions.
+- [[cognitive-psychology]] — Diagnostic questions draw on cognitive psychology's finding that learners hold specific, predictable misconceptions.

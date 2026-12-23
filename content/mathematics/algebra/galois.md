@@ -18,7 +18,7 @@ Galois's papers were lost or rejected by the Paris Academy. He was imprisoned fo
 
 ## Legacy
 
-**Galois theory** links **field extensions** (number systems built by adjoining roots) to **groups**. It also settles ancient Greek problems: **Pierre Wantzel** (1837) used similar reasoning to prove that angle trisection and cube doubling by compass and straightedge are impossible (see [[euclid]]). Galois's ideas underlie modern number theory, including the proof of Fermat's Last Theorem.
+**Galois theory** links **field extensions** (number systems built by adjoining roots) to **groups**. It also settles ancient Greek problems: **Pierre Wantzel** (1837) used similar reasoning to prove that angle trisection and cube doubling by compass and straightedge are impossible (see [[euclidean-geometry]]). Galois's ideas underlie modern number theory, including the proof of Fermat's Last Theorem.
 
 ## Threads
 

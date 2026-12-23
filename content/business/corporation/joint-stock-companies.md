@@ -24,6 +24,6 @@ Tradeable shares also made speculative manias possible. In 1720 the **South Sea 
 
 ## Threads
 
-- [[naturallaw]] — Hugo Grotius wrote *Mare Liberum* (1609) in defence of the VOC's seizure of a Portuguese ship, founding the law of nations on natural law.
-- [[behavioralecon]] — The South Sea and Mississippi bubbles are classic cases of herd behaviour and speculative euphoria.
-- [[postcolonial]] — The East India companies were engines of colonial rule whose legacy postcolonial scholars examine.
+- [[natural-law]] — Hugo Grotius wrote *Mare Liberum* (1609) in defence of the VOC's seizure of a Portuguese ship, founding the law of nations on natural law.
+- [[behavioural-economics]] — The South Sea and Mississippi bubbles are classic cases of herd behaviour and speculative euphoria.
+- [[postcolonial-anthropology]] — The East India companies were engines of colonial rule whose legacy postcolonial scholars examine.

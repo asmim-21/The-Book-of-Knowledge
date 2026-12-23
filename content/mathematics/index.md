@@ -13,11 +13,11 @@ Yet mathematics is also astonishingly useful. The physicist Eugene Wigner wrote 
 
 - **Arithmetic and number theory** — the properties of whole numbers, primes and divisibility; the oldest branch, now the basis of internet cryptography.
 - **Algebra** — solving equations and, since the nineteenth century, studying abstract structures such as groups, rings and fields (see [[algebra]]).
-- **Geometry and topology** — shape, size and space; topology studies the properties that survive stretching and bending (see [[euclid]]).
+- **Geometry and topology** — shape, size and space; topology studies the properties that survive stretching and bending (see [[euclidean-geometry]]).
 - **Analysis** — calculus and its rigorous foundations: limits, continuity, infinite series and differential equations (see [[calculus]]).
 - **Probability and statistics** — the mathematics of chance and of learning from data (see [[probability]]).
-- **Logic and foundations** — what proof is, what sets are, and what can and cannot be proved (see [[logicmath]], [[infinity]], [[godel]]).
-- **Applied mathematics** — mathematical models of the world, from fluid flow to economics, including [[gametheory]] and the study of [[chaos]].
+- **Logic and foundations** — what proof is, what sets are, and what can and cannot be proved (see [[symbolic-logic]], [[set-theory]], [[godel-incompleteness]]).
+- **Applied mathematics** — mathematical models of the world, from fluid flow to economics, including [[game-theory]] and the study of [[chaos-theory]].
 - **Discrete mathematics and combinatorics** — counting, graphs and networks, the native mathematics of computing.
 
 Mathematicians often divide the field into **pure** mathematics, pursued for its internal logic and beauty, and **applied** mathematics, built to solve problems outside itself. The line is blurry: G. H. Hardy, in *A Mathematician's Apology* (1940), boasted that his beloved number theory was useless — and within decades it was securing the world's bank transactions.
@@ -55,13 +55,13 @@ Mathematics advances by **conjecture and proof**. Mathematicians experiment with
 
 ## Why it matters
 
-Mathematics is the shared grammar of the book. Physics is written in it, from [[newton]]'s laws to [[relativity]] and [[quantum]] mechanics. Economics borrows calculus and game theory; biology uses statistics and dynamical systems; computing is mathematics made into machines, from [[algorithms]] to [[ai]]. Philosophy has argued about mathematics since [[plato]]: are numbers discovered, existing in a timeless realm, or invented by human minds? Art has drawn on it for [[perspective]] and the [[goldenratio]]. And because mathematics can say precisely what can and cannot be known, it also tells us something about the limits of reason itself.
+Mathematics is the shared grammar of the book. Physics is written in it, from [[newtonian-mechanics]]'s laws to [[relativity]] and [[quantum-mechanics]] mechanics. Economics borrows calculus and game theory; biology uses statistics and dynamical systems; computing is mathematics made into machines, from [[algorithms]] to [[artificial-intelligence]]. Philosophy has argued about mathematics since [[plato]]: are numbers discovered, existing in a timeless realm, or invented by human minds? Art has drawn on it for [[linear-perspective]] and the [[golden-ratio]]. And because mathematics can say precisely what can and cannot be known, it also tells us something about the limits of reason itself.
 
 ## Threads
 
-- [[philsci]] — Mathematics is the model of certain knowledge that philosophers of science measure empirical theories against.
+- [[philosophy-of-science]] — Mathematics is the model of certain knowledge that philosophers of science measure empirical theories against.
 - [[physics]] — Physics is written in mathematics, and its needs (motion, waves, fields) drove the invention of whole branches.
 - [[computing]] — Computing grew directly out of mathematical logic and the question of what can be calculated.
-- [[islamicgolden]] — Baghdad's scholars preserved Greek mathematics, absorbed Indian numerals and created algebra.
+- [[islamic-golden-age]] — Baghdad's scholars preserved Greek mathematics, absorbed Indian numerals and created algebra.
 - [[economics]] — Modern economics is built on mathematical models: optimisation, equilibrium and statistics.
 - [[abstraction]] — Mathematics is the purest form of abstraction: stripping situations down to structure alone.

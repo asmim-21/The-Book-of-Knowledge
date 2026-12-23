@@ -30,5 +30,5 @@ Climate scientists study feedbacks such as **ice–albedo feedback** (melting ic
 ## Threads
 
 - [[medicine]] — Physiology describes hormone regulation and body temperature as negative feedback loops maintaining homeostasis.
-- [[keynes]] — The Keynesian multiplier is a reinforcing loop in which spending becomes income that becomes more spending.
-- [[chaos]] — Nonlinear feedback is the source of chaotic behaviour, where small changes in input are amplified unpredictably.
+- [[keynesian-economics]] — The Keynesian multiplier is a reinforcing loop in which spending becomes income that becomes more spending.
+- [[chaos-theory]] — Nonlinear feedback is the source of chaotic behaviour, where small changes in input are amplified unpredictably.

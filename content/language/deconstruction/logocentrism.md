@@ -20,6 +20,6 @@ Feminist philosophers such as **Hélène Cixous**, who wrote of *phallogocentris
 
 ## Threads
 
-- [[mindbody]] — The mind/body opposition is one of the hierarchies deconstruction set out to unsettle.
+- [[mind-body-problem]] — The mind/body opposition is one of the hierarchies deconstruction set out to unsettle.
 - [[orality]] — Plato's *Phaedrus* myth of writing is the key text in Derrida's critique of phonocentrism.
 - [[binary-oppositions]] — Lévi-Strauss's binary oppositions were among Derrida's first targets.

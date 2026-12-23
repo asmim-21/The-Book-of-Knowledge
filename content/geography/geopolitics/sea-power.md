@@ -21,5 +21,5 @@ Spykman's thinking is widely seen as a precursor of Cold War **containment**, wi
 ## Threads
 
 - [[map-projections]] — Mahan's ocean-centred and Mackinder's land-centred worlds were argued through different choices of world map.
-- [[industrial]] — Mahan's navies of steel and steam depended on coal, shipyards and global coaling stations.
+- [[industrial-revolution]] — Mahan's navies of steel and steam depended on coal, shipyards and global coaling stations.
 - [[history]] — Mahan read the rise of the British Empire as a lesson in naval history.

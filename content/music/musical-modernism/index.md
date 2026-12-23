@@ -73,14 +73,14 @@ The commonest charge is that modernism lost the audience. Concert programmes in 
 
 ## Legacy and why it matters now
 
-Modernism changed what counts as music. Noise, silence, found sound, electronic synthesis, loops and process are now ordinary materials, used in film, games, techno, ambient and hip hop as much as in concert halls. Cage's insight that the listener's attention makes music links to meditation apps and sound art; the tape loop leads to the sampler; minimalism's repetition sounds in Radiohead, Björk and Max Richter. The modernist movement parallels [[abstraction]] in painting and [[modernism|modernist architecture]] — each stripping away inherited ornament to ask what the art is made of — and its quarrels over elitism, accessibility and politics still shape arts funding and education today.
+Modernism changed what counts as music. Noise, silence, found sound, electronic synthesis, loops and process are now ordinary materials, used in film, games, techno, ambient and hip hop as much as in concert halls. Cage's insight that the listener's attention makes music links to meditation apps and sound art; the tape loop leads to the sampler; minimalism's repetition sounds in Radiohead, Björk and Max Richter. The modernist movement parallels [[abstraction]] in painting and [[modernism-and-the-bauhaus|modernist architecture]] — each stripping away inherited ornament to ask what the art is made of — and its quarrels over elitism, accessibility and politics still shape arts funding and education today.
 
 ## Threads
 
 - [[abstraction]] — Schoenberg, who also painted, exhibited with Kandinsky's Blue Rider group; atonality and abstract painting abandoned representation and key at the same moment.
 - [[culture-industry]] — Adorno's defence of Schoenberg and his attack on popular music came from the same critique of mass culture.
 - [[cold-war]] — The avant-garde was suppressed as "formalism" in the Soviet Union and promoted in the West as a sign of artistic freedom.
-- [[modernism]] — Modernist composers and architects shared a rejection of ornament and a search for first principles; Xenakis worked in both fields.
+- [[modernism-and-the-bauhaus]] — Modernist composers and architects shared a rejection of ornament and a search for first principles; Xenakis worked in both fields.
 - [[postmodern-architecture]] — Minimalism and post-war eclecticism mark music's own turn from modernist purity to postmodern pluralism.
 - [[musical-romanticism]] — Modernism began by pushing Wagner's late-Romantic chromaticism to the point where tonality dissolved.
 - [[gamelan]] — Debussy, Cage, Reich and others drew on Javanese and Balinese gamelan to escape European conventions.

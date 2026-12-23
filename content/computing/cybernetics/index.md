@@ -28,7 +28,7 @@ From 1946 to 1953 the **Macy Conferences** in New York gathered mathematicians, 
 Cybernetics was a meta-discipline, and its ideas travelled everywhere:
 
 - **Control engineering and robotics** — autopilots, industrial process control and every modern drone.
-- **Neuroscience and AI** — McCulloch and Pitts's neurons, and the cybernetic idea of learning by feedback, fed directly into [[ai]].
+- **Neuroscience and AI** — McCulloch and Pitts's neurons, and the cybernetic idea of learning by feedback, fed directly into [[artificial-intelligence]].
 - **Anthropology and psychiatry** — Bateson applied feedback to family dynamics and the **double bind** theory of schizophrenia (1956), founding family systems therapy, and wrote *Steps to an Ecology of Mind* (1972).
 - **Management** — **Stafford Beer**'s **viable system model** and Chile's **Project Cybersyn** (see [[project-cybersyn]]).
 - **The Soviet Union** — initially denounced in the early 1950s as a "bourgeois pseudoscience", cybernetics was rehabilitated after Stalin's death and became a prestigious field. **Viktor Glushkov** in Kyiv proposed **OGAS**, a nationwide computer network to plan the economy, which was never fully built (told in Benjamin Peters's *How Not to Network a Nation*, 2016).
@@ -67,9 +67,9 @@ The vocabulary of cybernetics is everywhere: feedback loops in climate science, 
 
 ## Threads
 
-- [[ai]] — Cybernetics was an early root of AI and robotics.
+- [[artificial-intelligence]] — Cybernetics was an early root of AI and robotics.
 - [[anthropology]] — Margaret Mead and Gregory Bateson brought anthropology into the Macy Conferences and carried cybernetic ideas back into it.
 - [[neuroscience]] — McCulloch and Pitts modelled neurons as logical switches, uniting cybernetics and brain science.
-- [[industrial]] — Watt's governor, the emblematic feedback device, regulated the steam engines of the Industrial Revolution.
+- [[industrial-revolution]] — Watt's governor, the emblematic feedback device, regulated the steam engines of the Industrial Revolution.
 - [[taoism]] — Systems thinkers often compare cybernetic balance and mutual causation to the Taoist interplay of yin and yang.
 - [[reinforcement-learning]] — Reinforcement learning is learning by feedback, adjusting behaviour according to reward signals.

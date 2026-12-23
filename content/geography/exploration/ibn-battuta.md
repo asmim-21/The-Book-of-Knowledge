@@ -22,5 +22,5 @@ Historians value the *Riḥla* as a unique source on the fourteenth century, esp
 
 ## Threads
 
-- [[islamicgolden]] — Ibn Battuta's travels map the reach of the scholarly and legal networks built in the Islamic Golden Age.
-- [[monotheism]] — The duty of *hajj* set his journey in motion and shaped the shared religious world he moved through.
+- [[islamic-golden-age]] — Ibn Battuta's travels map the reach of the scholarly and legal networks built in the Islamic Golden Age.
+- [[abrahamic-monotheism]] — The duty of *hajj* set his journey in motion and shaped the shared religious world he moved through.

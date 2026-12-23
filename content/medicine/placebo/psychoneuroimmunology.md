@@ -24,5 +24,5 @@ PNI underpins research on inflammation and depression, on the health effects of 
 
 ## Threads
 
-- [[behaviorism]] — Ader and Cohen showed that Pavlovian conditioning reaches all the way into the immune system.
+- [[behaviourism]] — Ader and Cohen showed that Pavlovian conditioning reaches all the way into the immune system.
 - [[psychology]] — PNI links stress, emotion and social life to measurable changes in immunity.

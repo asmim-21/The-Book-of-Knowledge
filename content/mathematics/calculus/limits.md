@@ -25,6 +25,6 @@ In the 1960s **Abraham Robinson** showed, using mathematical logic, that infinit
 ## Threads
 
 - [[berkeley-idealism]] — Berkeley's empiricism, which denied anything beyond perception, fuelled his scorn for unperceivable infinitesimals.
-- [[philsci]] — The rigour movement is a case study in how a successful science can rest for generations on unexplained foundations.
-- [[infinity]] — Building the real numbers rigorously led Dedekind and Cantor into the theory of infinite sets.
+- [[philosophy-of-science]] — The rigour movement is a case study in how a successful science can rest for generations on unexplained foundations.
+- [[set-theory]] — Building the real numbers rigorously led Dedekind and Cantor into the theory of infinite sets.
 - [[fundamental-theorem-of-calculus]] — Rigorous limits let the fundamental theorem be stated and proved precisely.

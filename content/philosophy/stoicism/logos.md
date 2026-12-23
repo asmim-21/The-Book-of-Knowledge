@@ -29,6 +29,6 @@ The word **logos** goes back to Heraclitus, and its Stoic meaning — the ration
 
 ## Threads
 
-- [[dharma]] — Like the Stoic logos, the Indian idea of *ṛta* and dharma names a cosmic order that should also order human life.
+- [[dharma-and-karma]] — Like the Stoic logos, the Indian idea of *ṛta* and dharma names a cosmic order that should also order human life.
 - [[cybernetics]] — The Stoic cosmos as one self-regulating organism of interlinked parts anticipates systems thinking.
 - [[ecology]] — Stoic "sympathy" of all parts of nature resonates with ecology's picture of interdependent living systems.

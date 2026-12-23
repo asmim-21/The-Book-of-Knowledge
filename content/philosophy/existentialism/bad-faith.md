@@ -29,6 +29,6 @@ Critics note that the ideal can become self-absorbed — the cult of "being true
 
 ## Threads
 
-- [[symbolic]] — Goffman's sociology of role-playing describes the same performed selves Sartre saw in the waiter, without the moral charge.
-- [[cbt]] — Therapies that challenge fatalistic self-labels ("I'm just anxious") target something close to Sartrean bad faith.
+- [[symbolic-interactionism]] — Goffman's sociology of role-playing describes the same performed selves Sartre saw in the waiter, without the moral charge.
+- [[cognitive-behavioural-therapy]] — Therapies that challenge fatalistic self-labels ("I'm just anxious") target something close to Sartrean bad faith.
 - [[psychoanalysis]] — Sartre rejected Freud's unconscious and offered bad faith as a better explanation of self-deception.

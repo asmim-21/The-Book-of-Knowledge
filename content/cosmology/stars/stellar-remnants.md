@@ -22,7 +22,7 @@ In 1967 **Jocelyn Bell**, a Cambridge graduate student working with **Antony Hew
 
 ## Threads
 
-- [[quantum]] — Both white dwarfs and neutron stars are held up by degeneracy pressure, a consequence of the Pauli exclusion principle.
-- [[feminism]] — Jocelyn Bell Burnell's omission from the 1974 Nobel Prize is a landmark case in debates about recognition of women in science.
+- [[quantum-mechanics]] — Both white dwarfs and neutron stars are held up by degeneracy pressure, a consequence of the Pauli exclusion principle.
+- [[feminist-theory]] — Jocelyn Bell Burnell's omission from the 1974 Nobel Prize is a landmark case in debates about recognition of women in science.
 - [[event-horizons]] — Above the neutron star limit, collapse leads to a black hole.
 - [[gravitational-waves]] — The Hulse–Taylor binary pulsar gave the first evidence of gravitational waves.

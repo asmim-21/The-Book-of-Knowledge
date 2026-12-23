@@ -28,7 +28,7 @@ Nutrition uses an unusually wide toolkit, which is part of why its conclusions a
 - **Metabolic and balance studies** keep a small number of people on a controlled diet and measure what goes in and comes out — the method of Atwater, and of modern inpatient trials.
 - **Animal experiments** gave the vitamin era its breakthroughs: Eijkman's chickens, McCollum's rats, guinea pigs (which, like humans, cannot make vitamin C).
 - **Epidemiology** compares the diets and diseases of whole populations (**ecological studies**) or follows large groups over years (**cohort studies**, such as the US Nurses' Health Study begun in 1976). These can reveal associations but struggle to separate diet from everything else about a person's life — the problem of **confounding**.
-- **Randomised controlled trials** are the gold standard of [[ebm|evidence-based medicine]], but long trials of whole diets are expensive, hard to blind and hard to keep people on.
+- **Randomised controlled trials** are the gold standard of [[evidence-based-medicine|evidence-based medicine]], but long trials of whole diets are expensive, hard to blind and hard to keep people on.
 - **Self-reported intake** — food diaries, recall interviews, food-frequency questionnaires — is notoriously unreliable, because people forget, misjudge portions and under-report foods they feel guilty about.
 - Newer tools include **biomarkers** (nutrient levels in blood), **doubly labelled water** for measuring energy expenditure, **Mendelian randomisation** using genetic variants as natural experiments, and studies of the **gut microbiome**.
 
@@ -61,14 +61,14 @@ There are also debates about **personalised nutrition** (whether genetics and th
 
 ## Legacy and why it matters now
 
-The vitamin discoveries are among public health's great successes: scurvy, beriberi and pellagra, once epidemic, are now rare wherever diets are varied or staples are fortified. Yet the World Health Organization still counts micronutrient deficiencies — especially of iron, iodine, vitamin A and zinc — as affecting a very large share of the world's people, while diet-related chronic diseases have become leading causes of death worldwide. Nutrition therefore sits at the crossroads of [[medicine]], [[biology|biochemistry]], [[economics]] and politics: what people eat depends as much on price, marketing, culture and the structure of the [[systems|food system]] as on knowledge. Learning to read nutrition claims critically — asking what kind of study lies behind a headline — is one of the most practical skills this book can offer.
+The vitamin discoveries are among public health's great successes: scurvy, beriberi and pellagra, once epidemic, are now rare wherever diets are varied or staples are fortified. Yet the World Health Organization still counts micronutrient deficiencies — especially of iron, iodine, vitamin A and zinc — as affecting a very large share of the world's people, while diet-related chronic diseases have become leading causes of death worldwide. Nutrition therefore sits at the crossroads of [[medicine]], [[biology|biochemistry]], [[economics]] and politics: what people eat depends as much on price, marketing, culture and the structure of the [[food-systems|food system]] as on knowledge. Learning to read nutrition claims critically — asking what kind of study lies behind a headline — is one of the most practical skills this book can offer.
 
 ## Threads
 
 - [[humours]] — Humoral medicine treated diet as balancing qualities; nutrition science replaced qualities with measurable substances.
-- [[ebm]] — Nutrition's struggle to move from observational associations to randomised evidence is evidence-based medicine's hardest case.
-- [[germtheory]] — The germ theory's success led researchers to hunt for microbes behind beriberi and pellagra, delaying recognition that they were deficiencies.
+- [[evidence-based-medicine]] — Nutrition's struggle to move from observational associations to randomised evidence is evidence-based medicine's hardest case.
+- [[germ-theory]] — The germ theory's success led researchers to hunt for microbes behind beriberi and pellagra, delaying recognition that they were deficiencies.
 - [[epigenetics]] — Studies of famine-exposed births, such as the Dutch Hunger Winter, link early nutrition to lifelong health through epigenetic marks.
-- [[behavioralecon]] — Nudges, defaults and labelling schemes try to change eating habits that information alone does not shift.
+- [[behavioural-economics]] — Nudges, defaults and labelling schemes try to change eating habits that information alone does not shift.
 - [[six-tastes-of-ayurveda]] — Ayurveda classified foods by taste and effect long before chemistry classified them by nutrient.
-- [[systems]] — What people can eat depends on how food is produced, priced and distributed, not just on nutritional knowledge.
+- [[food-systems]] — What people can eat depends on how food is produced, priced and distributed, not just on nutritional knowledge.

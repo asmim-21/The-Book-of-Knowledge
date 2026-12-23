@@ -20,6 +20,6 @@ Critics found the analysis ingenious but arbitrary. Yet the idea that stories ar
 
 ## Threads
 
-- [[myth]] — Lévi-Strauss's mythemes, Propp's functions and Campbell's monomyth all seek the hidden structure of stories.
+- [[heros-journey]] — Lévi-Strauss's mythemes, Propp's functions and Campbell's monomyth all seek the hidden structure of stories.
 - [[tragedy]] — Lévi-Strauss reinterpreted the Oedipus myth that Aristotle used as his model tragedy.
 - [[psychoanalysis]] — Lévi-Strauss counted Freud's Oedipus complex as one more version of the Oedipus myth.

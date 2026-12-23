@@ -22,6 +22,6 @@ Modigliani won the Nobel prize in 1985, Miller in 1990.
 
 ## Threads
 
-- [[newton]] — Like Newton's frictionless bodies, the MM world is an idealisation that reveals the forces that matter.
-- [[monotheism]] — Abrahamic bans on usury led Islamic finance to favour equity-like profit-sharing, a choice MM says matters only through frictions.
+- [[newtonian-mechanics]] — Like Newton's frictionless bodies, the MM world is an idealisation that reveals the forces that matter.
+- [[abrahamic-monotheism]] — Abrahamic bans on usury led Islamic finance to favour equity-like profit-sharing, a choice MM says matters only through frictions.
 - [[portfolio-theory]] — The MM arbitrage argument and portfolio theory together founded modern finance.

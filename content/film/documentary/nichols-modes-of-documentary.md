@@ -26,6 +26,6 @@ Nichols presents the modes as tools rather than boxes: most films mix several, t
 ## Threads
 
 - [[cinema-verite]] — The observational and participatory modes formalise the split between direct cinema and cinéma vérité.
-- [[saussure]] — Like a structuralist system, the modes define each kind of documentary by its differences from the others.
-- [[philsci]] — The modes ask, as philosophy of science does, how a representation can claim to know reality.
+- [[structural-linguistics]] — Like a structuralist system, the modes define each kind of documentary by its differences from the others.
+- [[philosophy-of-science]] — The modes ask, as philosophy of science does, how a representation can claim to know reality.
 - [[deconstruction]] — The reflexive mode exposes the constructedness of documentary truth claims.

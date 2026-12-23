@@ -25,5 +25,5 @@ Northern humanism and the **Protestant Reformation** were deeply entangled: Luth
 ## Threads
 
 - [[impressionism]] — Like the Impressionists later, Flemish oil painters made the study of light itself a subject.
-- [[socialcontract]] — More's Utopia imagined an ideal commonwealth, foreshadowing later blueprints for a just society.
+- [[social-contract]] — More's Utopia imagined an ideal commonwealth, foreshadowing later blueprints for a just society.
 - [[renaissance-humanism]] — Northern Christian humanism applied Italian philology to the Bible.

@@ -77,7 +77,7 @@ Ethnographic fieldwork has a typical arc, though every project differs.
 
 ## Threads
 
-- [[ebm]] — Participant observation and controlled trials represent two opposite ideals of evidence: deep context versus controlled comparison.
-- [[phenom]] — Ethnography's goal of grasping "the native's point of view" parallels phenomenology's study of lived experience.
-- [[symbolic]] — Chicago School sociologists adopted participant observation to study city life and everyday interaction.
-- [[aiethics]] — Tech companies employ ethnographers to study how people really use technology — the root of UX research.
+- [[evidence-based-medicine]] — Participant observation and controlled trials represent two opposite ideals of evidence: deep context versus controlled comparison.
+- [[phenomenology]] — Ethnography's goal of grasping "the native's point of view" parallels phenomenology's study of lived experience.
+- [[symbolic-interactionism]] — Chicago School sociologists adopted participant observation to study city life and everyday interaction.
+- [[ai-ethics]] — Tech companies employ ethnographers to study how people really use technology — the root of UX research.

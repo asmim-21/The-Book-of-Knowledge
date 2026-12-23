@@ -28,7 +28,7 @@ Philosophers ask whether music **expresses** emotions it does not cause (Peter K
 
 - [[tarab]] — Arab musical aesthetics names a heightened state of musical emotion, *tarab*.
 - [[raga-and-the-hours]] — Indian theory ties each raga to a mood and time of day.
-- [[rasa]] — The Sanskrit theory of *rasa* is an ancient account of how art evokes emotion.
+- [[rasa-theory]] — The Sanskrit theory of *rasa* is an ancient account of how art evokes emotion.
 - [[burke-philosophical-enquiry]] — Burke's pleasurable terror resembles Huron's account of enjoying surprise from safety.
 - [[action-potential]] — Musical chills ultimately ride on neural signalling and dopamine release in reward circuits.
 - [[origins-of-music]] — Theories of musical emotion bear on why music evolved at all.

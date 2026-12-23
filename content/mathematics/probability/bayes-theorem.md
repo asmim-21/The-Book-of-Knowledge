@@ -29,6 +29,6 @@ In the twentieth century **Ronald Fisher** and other **frequentists** rejected B
 ## Threads
 
 - [[neuroscience]] — Predictive-processing theories model the brain as constantly updating Bayesian predictions about its senses.
-- [[philsci]] — Bayesian confirmation theory treats scientific evidence as raising or lowering the probability of hypotheses.
-- [[turing]] — Turing's codebreaking at Bletchley Park used Bayesian weighing of evidence, measured in units he called "bans".
+- [[philosophy-of-science]] — Bayesian confirmation theory treats scientific evidence as raising or lowering the probability of hypotheses.
+- [[computability]] — Turing's codebreaking at Bletchley Park used Bayesian weighing of evidence, measured in units he called "bans".
 - [[significance-testing]] — Frequentist significance testing was developed partly as an alternative to Bayesian priors.

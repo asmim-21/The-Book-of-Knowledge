@@ -25,5 +25,5 @@ In October 1923, using the 100-inch Hooker telescope at Mount Wilson, **Edwin Hu
 ## Threads
 
 - [[kant]] — Curtis's "island universes" revived Kant's 1755 speculation about distant star systems.
-- [[philsci]] — The debate shows how a single faulty dataset can mislead an entire argument.
-- [[feminism]] — Leavitt's work, done on low pay and with little credit, is a key case in histories of women in science.
+- [[philosophy-of-science]] — The debate shows how a single faulty dataset can mislead an entire argument.
+- [[feminist-theory]] — Leavitt's work, done on low pay and with little credit, is a key case in histories of women in science.

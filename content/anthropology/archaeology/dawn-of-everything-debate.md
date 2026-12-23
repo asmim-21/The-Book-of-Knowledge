@@ -19,5 +19,5 @@ The book was a bestseller and provoked lively debate. Critics praised its challe
 ## Threads
 
 - [[democracy]] — Graeber and Wengrow argued that early cities without kings show long-standing human experiments with self-government.
-- [[socialcontract]] — They challenged Rousseau's and Hobbes's stories of the origin of inequality and the state.
+- [[social-contract]] — They challenged Rousseau's and Hobbes's stories of the origin of inequality and the state.
 - [[enlightenment]] — They argued Indigenous critics like Kandiaronk influenced Enlightenment ideas of freedom.

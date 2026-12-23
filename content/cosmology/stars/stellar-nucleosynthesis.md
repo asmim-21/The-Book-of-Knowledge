@@ -27,7 +27,7 @@ Carl Sagan's phrase in *Cosmos* (1980) that we are made of "star stuff" summed u
 
 ## Threads
 
-- [[periodic]] — Nucleosynthesis explains where each element of the periodic table comes from and why some are common and others rare.
+- [[periodic-table]] — Nucleosynthesis explains where each element of the periodic table comes from and why some are common and others rare.
 - [[alchemy]] — Stars accomplish the transmutation of elements that alchemists dreamed of, gold included.
 - [[abiogenesis]] — Life needed carbon, nitrogen, oxygen and phosphorus, all forged in earlier generations of stars.
 - [[finely-tuned-constants]] — Hoyle's carbon resonance is a classic example in fine-tuning arguments.

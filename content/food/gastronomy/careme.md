@@ -24,6 +24,6 @@ Almost every professional kitchen in the world, from hotel banquets to fast-food
 
 ## Threads
 
-- [[invisiblehand]] — Escoffier's brigade applies the division of labour that Adam Smith praised as the engine of productivity.
-- [[industrial]] — Grand hotels, railways and steamships created the mass luxury market the brigade system was built to serve.
+- [[classical-economics]] — Escoffier's brigade applies the division of labour that Adam Smith praised as the engine of productivity.
+- [[industrial-revolution]] — Grand hotels, railways and steamships created the mass luxury market the brigade system was built to serve.
 - [[mother-sauces]] — Carême's and Escoffier's classifications of sauces are the backbone of the system they created.

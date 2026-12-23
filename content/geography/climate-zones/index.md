@@ -59,7 +59,7 @@ Some climates are best understood as moving systems rather than fixed zones. The
 
 ## Criticisms and debates
 
-Classifications are tools, not laws. Köppen's boundaries were drawn to match vegetation known to European botanists, and critics note that fixed thresholds create sharp lines where nature has gradual gradients. Biome maps show **potential natural vegetation**, but most of the world's land has been reshaped by farming, fire and grazing for thousands of years — Aboriginal fire management in Australia and Amazonian "dark earths" (*terra preta*) are reminders that many "natural" landscapes are also cultural ones. The older belief that climate determines the character of peoples, influential from Hippocrates to the early 20th century, is now rejected as a form of **environmental determinism** (see [[determinism]]). Finally, a changing climate means that the "normals" behind every map are moving targets: Köppen zones are already shifting poleward and uphill.
+Classifications are tools, not laws. Köppen's boundaries were drawn to match vegetation known to European botanists, and critics note that fixed thresholds create sharp lines where nature has gradual gradients. Biome maps show **potential natural vegetation**, but most of the world's land has been reshaped by farming, fire and grazing for thousands of years — Aboriginal fire management in Australia and Amazonian "dark earths" (*terra preta*) are reminders that many "natural" landscapes are also cultural ones. The older belief that climate determines the character of peoples, influential from Hippocrates to the early 20th century, is now rejected as a form of **environmental determinism** (see [[environmental-determinism]]). Finally, a changing climate means that the "normals" behind every map are moving targets: Köppen zones are already shifting poleward and uphill.
 
 ## Legacy and why it matters now
 
@@ -69,9 +69,9 @@ Climate geography underpins agriculture, water planning, architecture, public he
 
 - [[ecology]] — Biomes are ecology mapped onto climate: the large-scale pattern behind every food web and ecosystem.
 - [[evolution]] — Similar climates on different continents produce look-alike plants and animals through convergent evolution.
-- [[thermo]] — The atmosphere is a heat engine, moving energy from the hot tropics to the cold poles.
-- [[chaos]] — Lorenz's discovery of chaos came from weather modelling, which is why forecasts fail beyond a few days while climate remains predictable.
-- [[commons]] — The atmosphere is the ultimate global commons, and climate change is its tragedy.
+- [[thermodynamics]] — The atmosphere is a heat engine, moving energy from the hot tropics to the cold poles.
+- [[chaos-theory]] — Lorenz's discovery of chaos came from weather modelling, which is why forecasts fail beyond a few days while climate remains predictable.
+- [[tragedy-of-the-commons]] — The atmosphere is the ultimate global commons, and climate change is its tragedy.
 - [[exploration]] — Humboldt's American voyage turned exploration into the science of climatic and vegetation zones.
-- [[determinism]] — The belief that climate shapes national character grew out of early ideas about climatic zones.
+- [[environmental-determinism]] — The belief that climate shapes national character grew out of early ideas about climatic zones.
 - [[landforms]] — Climate drives weathering, rivers and glaciers, so each climate zone sculpts its own kinds of landforms.

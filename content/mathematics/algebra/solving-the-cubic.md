@@ -21,5 +21,5 @@ Cardano's formula hid a puzzle. For x³ = 15x + 4, whose answer is plainly 4, th
 ## Threads
 
 - [[renaissance]] — The cubic feud shows Renaissance learning as a competitive marketplace of public challenges, patronage and priority.
-- [[quantum]] — Complex numbers, first forced on mathematicians by the cubic, are built into the wave function of quantum mechanics.
+- [[quantum-mechanics]] — Complex numbers, first forced on mathematicians by the cubic, are built into the wave function of quantum mechanics.
 - [[galois]] — After the cubic and quartic fell, the hunt for a quintic formula led to Galois's proof that none exists.

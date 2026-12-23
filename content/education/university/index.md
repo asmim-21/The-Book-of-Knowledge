@@ -29,7 +29,7 @@ Teaching rested on two exercises:
 - The **lectio** (lecture), in which a master read an authoritative text — Aristotle, Justinian's *Digest*, Galen, Peter Lombard's *Sentences* — line by line and added a commentary, or *gloss*. Books were costly, so students copied and memorised.
 - The **disputatio** (disputation), a formal debate on a set question in which arguments for and against were marshalled, objections answered and a master gave a final "determination" (see [[guilds]]).
 
-This method produced **scholasticism**, the attempt to reconcile Christian revelation with Greek philosophy by rigorous reasoning. Peter Abelard's *Sic et Non* (c. 1120) set apparently contradictory authorities side by side to train students in resolving them; Thomas Aquinas's *Summa Theologiae* (1265–74) is built entirely from disputed questions. The style owed much to translations from Arabic: works of Aristotle and the commentaries of **Ibn Sina** and **Ibn Rushd** reached Paris and Oxford via Toledo and Sicily (see [[islamicgolden]]).
+This method produced **scholasticism**, the attempt to reconcile Christian revelation with Greek philosophy by rigorous reasoning. Peter Abelard's *Sic et Non* (c. 1120) set apparently contradictory authorities side by side to train students in resolving them; Thomas Aquinas's *Summa Theologiae* (1265–74) is built entirely from disputed questions. The style owed much to translations from Arabic: works of Aristotle and the commentaries of **Ibn Sina** and **Ibn Rushd** reached Paris and Oxford via Toledo and Sicily (see [[islamic-golden-age]]).
 
 The madrasa worked differently. It was usually founded as a charitable endowment (*waqf*) by a ruler or patron, which paid professors' salaries and students' stipends, and its core was **fiqh** (Islamic jurisprudence) alongside Qur'an, hadith and Arabic grammar. Authority was personal rather than corporate: a student received an *ijāza*, a licence from an individual teacher certifying that he could transmit a text (see [[madrasa]]).
 
@@ -64,14 +64,14 @@ In 1900 only a tiny fraction of young people anywhere attended a university. In 
 
 ## Legacy and why it matters now
 
-The university gave the world the idea that knowledge can be organised into **disciplines**, that expertise is certified by peers, and that a community of scholars should govern itself. Through the Humboldtian model it became the main home of basic science, and much of the knowledge in this book — from [[scirev|the Scientific Revolution]] to modern genetics — passed through its laboratories and seminars. Its expansion has made degrees a passport to middle-class life and a source of political division between graduates and non-graduates. Online learning and AI now pose fresh questions about what a university is for (see [[lifelong]]), but its oldest answer — a free community of people arguing about truth — still holds.
+The university gave the world the idea that knowledge can be organised into **disciplines**, that expertise is certified by peers, and that a community of scholars should govern itself. Through the Humboldtian model it became the main home of basic science, and much of the knowledge in this book — from [[scientific-revolution|the Scientific Revolution]] to modern genetics — passed through its laboratories and seminars. Its expansion has made degrees a passport to middle-class life and a source of political division between graduates and non-graduates. Online learning and AI now pose fresh questions about what a university is for (see [[lifelong-learning]]), but its oldest answer — a free community of people arguing about truth — still holds.
 
 ## Threads
 
-- [[islamicgolden]] — Arabic translations and commentaries on Aristotle by Ibn Sina and Ibn Rushd fuelled the scholastic curriculum of Paris and Oxford.
+- [[islamic-golden-age]] — Arabic translations and commentaries on Aristotle by Ibn Sina and Ibn Rushd fuelled the scholastic curriculum of Paris and Oxford.
 - [[aristotle]] — Aristotle's logic and natural philosophy formed the backbone of the medieval arts faculty.
-- [[scirev]] — The Scientific Revolution unfolded partly inside and partly against the universities, which only later became science's main home.
+- [[scientific-revolution]] — The Scientific Revolution unfolded partly inside and partly against the universities, which only later became science's main home.
 - [[classical-education]] — The medieval arts faculty inherited the Greek and Roman liberal arts curriculum.
 - [[nalanda]] — Nalanda was a great residential centre of higher learning centuries before Bologna or Paris.
-- [[weber]] — Weber's account of bureaucracy and professional "vocation" describes the credentialed expert the modern university produces.
+- [[protestant-ethic]] — Weber's account of bureaucracy and professional "vocation" describes the credentialed expert the modern university produces.
 - [[kant]] — Kant's *The Conflict of the Faculties* (1798) argued for the philosophy faculty's freedom to question the state-serving faculties, anticipating Humboldt.

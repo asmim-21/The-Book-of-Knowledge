@@ -24,6 +24,6 @@ Napoleon's invasion of Spain in 1808 triggered independence wars led by **Simón
 
 ## Threads
 
-- [[naturallaw]] — The revolutionaries' "self-evident" rights were an Enlightenment form of natural law.
-- [[postcolonial]] — Haiti's revolution is now read as the founding anticolonial revolution, long silenced in Western memory.
+- [[natural-law]] — The revolutionaries' "self-evident" rights were an Enlightenment form of natural law.
+- [[postcolonial-anthropology]] — Haiti's revolution is now read as the founding anticolonial revolution, long silenced in Western memory.
 - [[transatlantic-slave-trade]] — Haiti's revolt struck at the heart of the Atlantic slave economy.

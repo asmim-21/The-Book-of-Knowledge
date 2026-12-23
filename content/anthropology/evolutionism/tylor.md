@@ -13,5 +13,5 @@ Today, Tylor's intellectualist theory of religion — that it began as a mistake
 
 ## Threads
 
-- [[sacred]] — Tylor's animism was the first anthropological theory of religion's origin.
+- [[ritual-and-the-sacred]] — Tylor's animism was the first anthropological theory of religion's origin.
 - [[mysticism]] — Modern anthropologists have reclaimed "animism" to describe relational worldviews where spirits and non-human persons share the world.

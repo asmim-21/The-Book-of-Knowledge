@@ -18,4 +18,4 @@ Dandyism also has a rich **Black diasporic history**. Monica L. Miller's *Slaves
 
 - [[origins-of-the-suit]] — Brummell's dark coat, waistcoat and trousers set the template that the suit would later standardise.
 - [[existentialism]] — Baudelaire's dandy, who fashions his own self as a deliberate creation, anticipates the existentialist idea of self-making.
-- [[symbolic]] — The dandy is the purest case of identity as performance, managed down to the knot of a cravat.
+- [[symbolic-interactionism]] — The dandy is the purest case of identity as performance, managed down to the knot of a cravat.

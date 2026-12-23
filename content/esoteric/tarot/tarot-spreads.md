@@ -30,4 +30,4 @@ The **Lenormand** is a separate 36-card system named after **Marie Anne Lenorman
 ## Threads
 
 - [[ritual]] — A reading is a small ritual: a framed space, a question, a formal procedure and a transformative interpretation.
-- [[cbt]] — Some counsellors use card spreads as prompts for reframing thoughts, much as CBT invites people to re-examine their interpretations.
+- [[cognitive-behavioural-therapy]] — Some counsellors use card spreads as prompts for reframing thoughts, much as CBT invites people to re-examine their interpretations.

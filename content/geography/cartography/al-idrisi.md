@@ -26,7 +26,7 @@ Al-Idrīsī stands at the end of a rich tradition: al-Khwārizmī's revised coor
 
 ## Threads
 
-- [[islamicgolden]] — The Tabula Rogeriana is a summit of Islamic geographical scholarship, produced for a Christian king.
+- [[islamic-golden-age]] — The Tabula Rogeriana is a summit of Islamic geographical scholarship, produced for a Christian king.
 - [[ibn-battuta]] — Both drew on the travellers and trade routes of the Islamic world, two centuries apart.
 - [[renaissance]] — Al-Idrisi's Sicily was one of the channels through which Arabic learning reached the Latin West before the Renaissance.
 - [[graticule]] — Al-Idrisi kept Ptolemy's climatic framework but corrected and expanded his picture of the world.

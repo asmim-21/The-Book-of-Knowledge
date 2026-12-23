@@ -24,6 +24,6 @@ Lurianic messianism prepared the ground for **Sabbatai Zevi** (1626–1676), who
 
 ## Threads
 
-- [[creation]] — Tzimtzum is one of the most striking creation myths: the world begins with God's withdrawal, not God's act of making.
+- [[creation-stories]] — Tzimtzum is one of the most striking creation myths: the world begins with God's withdrawal, not God's act of making.
 - [[dialectic]] — Scholars have compared the Lurianic drama of self-limitation, rupture and restoration with Hegel's dialectic of spirit.
 - [[sefirot]] — Luria's partzufim reorganise the ten sefirot into interacting divine countenances.

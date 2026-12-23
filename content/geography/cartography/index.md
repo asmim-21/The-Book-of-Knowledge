@@ -69,9 +69,9 @@ Maps guide navigation, war, planning, conservation, disaster response and everyd
 ## Threads
 
 - [[exploration]] — Exploration supplied the coastlines and coordinates that cartographers turned into world maps.
-- [[perspective]] — Renaissance linear perspective and Ptolemy's projections were both mathematical methods for flattening three dimensions onto a plane.
+- [[linear-perspective]] — Renaissance linear perspective and Ptolemy's projections were both mathematical methods for flattening three dimensions onto a plane.
 - [[deconstruction]] — J. B. Harley borrowed Derrida's deconstruction to read maps as texts with silences and hidden power.
 - [[mathematics]] — Projections are applications of differential geometry; Gauss proved no flat map of a sphere can be distortion-free.
-- [[postcolonial]] — Colonial maps drew borders and "empty" lands that justified conquest; counter-mapping now contests them.
+- [[postcolonial-anthropology]] — Colonial maps drew borders and "empty" lands that justified conquest; counter-mapping now contests them.
 - [[computing]] — Digital cartography and GIS turned the map into a database processed by computers.
 - [[renaissance]] — The Renaissance printing of Ptolemy, Mercator and Ortelius created the modern atlas.

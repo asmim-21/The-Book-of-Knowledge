@@ -21,6 +21,6 @@ Gauguin's Tahiti pictures are now read critically as **primitivism**: the fantas
 
 ## Threads
 
-- [[phenom]] — Merleau-Ponty read Cézanne's patches and shifting viewpoints as perception caught before it hardens into objects.
-- [[postcolonial]] — Gauguin's Tahiti is a textbook case of the colonial gaze projecting fantasies onto Pacific peoples.
+- [[phenomenology]] — Merleau-Ponty read Cézanne's patches and shifting viewpoints as perception caught before it hardens into objects.
+- [[postcolonial-anthropology]] — Gauguin's Tahiti is a textbook case of the colonial gaze projecting fantasies onto Pacific peoples.
 - [[suprematism]] — Cézanne's cylinders and cones led, through Cubism, to Malevich's and Mondrian's pure geometry.

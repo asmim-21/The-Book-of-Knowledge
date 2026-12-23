@@ -69,8 +69,8 @@ The Renaissance gave the West the profession of the architect, the printed treat
 ## Threads
 
 - [[renaissance]] — Architecture was one of the central arts of the wider Renaissance, embodying its humanism and revival of antiquity.
-- [[perspective]] — Brunelleschi's perspective experiments and Alberti's theory of painting tied architecture to the new science of the visual.
+- [[linear-perspective]] — Brunelleschi's perspective experiments and Alberti's theory of painting tied architecture to the new science of the visual.
 - [[vitruvius]] — Renaissance architects took Vitruvius as their authority and tried to recover and surpass him.
-- [[gothic]] — The Renaissance defined itself against Gothic, which its writers named and despised.
-- [[scirev]] — Renaissance faith in mathematical order in design anticipated the Scientific Revolution's mathematical picture of nature.
-- [[goldenratio]] — Renaissance theorists such as Luca Pacioli, author of *De divina proportione* (1509), linked ideal proportion in art and architecture to the "divine" ratio.
+- [[gothic-architecture]] — The Renaissance defined itself against Gothic, which its writers named and despised.
+- [[scientific-revolution]] — Renaissance faith in mathematical order in design anticipated the Scientific Revolution's mathematical picture of nature.
+- [[golden-ratio]] — Renaissance theorists such as Luca Pacioli, author of *De divina proportione* (1509), linked ideal proportion in art and architecture to the "divine" ratio.

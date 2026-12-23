@@ -12,7 +12,7 @@ The idea is far older than computers. Old Babylonian clay tablets (c. 1800–160
 
 The word comes from **Muhammad ibn Musa al-Khwarizmi** (c. 780–c. 850), a scholar at the **House of Wisdom** in Baghdad. His treatise on calculating with Hindu–Arabic numerals survives in Latin translations that begin *Dixit Algorizmi* ("Thus spoke al-Khwarizmi"), and medieval Europeans came to call the new decimal methods *algorism*. His other great book, on *al-jabr* (restoring) and *al-muqābala* (balancing), gave us "algebra".
 
-The modern, rigorous notion arrived in the 1930s, when **Alan Turing**, **Alonzo Church**, **Kurt Gödel** and **Emil Post** gave precise mathematical definitions of an "effective procedure" (see [[turing]]). The field of **algorithm design and analysis** as we know it took shape from the 1950s and 60s, with figures such as **Edsger Dijkstra** in the Netherlands, **Tony Hoare** in Britain, and **Donald Knuth** in the United States, whose multi-volume *The Art of Computer Programming* (from 1968) became the field's encyclopedia and who popularised the mathematical analysis of running times.
+The modern, rigorous notion arrived in the 1930s, when **Alan Turing**, **Alonzo Church**, **Kurt Gödel** and **Emil Post** gave precise mathematical definitions of an "effective procedure" (see [[computability]]). The field of **algorithm design and analysis** as we know it took shape from the 1950s and 60s, with figures such as **Edsger Dijkstra** in the Netherlands, **Tony Hoare** in Britain, and **Donald Knuth** in the United States, whose multi-volume *The Art of Computer Programming* (from 1968) became the field's encyclopedia and who popularised the mathematical analysis of running times.
 
 ## The core idea
 
@@ -69,7 +69,7 @@ The central tool of the field is **asymptotic analysis**: instead of timing a pr
 
 Within computer science, a long-running debate concerns whether worst-case analysis is the right yardstick. The simplex method is exponential in the worst case yet fast in practice, a puzzle partly resolved by **smoothed analysis** (Spielman and Teng, 2001). Others argue that theory has drifted from engineering, where constant factors, memory caches and parallel hardware often matter more than asymptotic class.
 
-Outside the field, "the algorithm" has become shorthand for opaque automated decision-making: the feed that shapes what we see, the score that decides bail or credit. Scholars such as **Cathy O'Neil** (*Weapons of Math Destruction*, 2016) and **Safiya Umoja Noble** (*Algorithms of Oppression*, 2018) argue that algorithms encode the values and blind spots of their designers and data, while appearing neutral (see [[aiethics]]). The mathematician's clean procedure and the social scientist's "algorithmic power" are related but not identical ideas, and it helps to keep them distinct.
+Outside the field, "the algorithm" has become shorthand for opaque automated decision-making: the feed that shapes what we see, the score that decides bail or credit. Scholars such as **Cathy O'Neil** (*Weapons of Math Destruction*, 2016) and **Safiya Umoja Noble** (*Algorithms of Oppression*, 2018) argue that algorithms encode the values and blind spots of their designers and data, while appearing neutral (see [[ai-ethics]]). The mathematician's clean procedure and the social scientist's "algorithmic power" are related but not identical ideas, and it helps to keep them distinct.
 
 ## Legacy and why it matters now
 
@@ -77,8 +77,8 @@ Algorithms are the reason computers became useful faster than hardware alone wou
 
 ## Threads
 
-- [[islamicgolden]] — 'Algorithm' comes from al-Khwarizmi's name; 'algebra' from his book al-jabr.
-- [[euclid]] — Euclid's Elements contains the Euclidean algorithm, still used inside modern cryptography.
+- [[islamic-golden-age]] — 'Algorithm' comes from al-Khwarizmi's name; 'algebra' from his book al-jabr.
+- [[euclidean-geometry]] — Euclid's Elements contains the Euclidean algorithm, still used inside modern cryptography.
 - [[zero]] — Efficient arithmetic algorithms depended on the Indian place-value system with zero, carried west through al-Khwarizmi.
 - [[programming]] — A program is one concrete implementation of an algorithm in a particular language.
 - [[economics]] — Linear programming and optimisation algorithms grew up alongside operations research and economic planning.

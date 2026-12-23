@@ -27,6 +27,6 @@ The **classification of finite simple groups**, the "atoms" of all finite groups
 
 ## Threads
 
-- [[stdmodel]] — The Standard Model's forces are described by the gauge symmetry group SU(3) × SU(2) × U(1).
-- [[thermo]] — Noether's theorem explains why energy, the quantity thermodynamics tracks, is conserved: the laws of physics do not change with time.
-- [[islamicgolden]] — The geometric tilings of Islamic architecture, such as at the Alhambra, display many of the 17 possible wallpaper symmetry groups, though how many appear is debated.
+- [[standard-model]] — The Standard Model's forces are described by the gauge symmetry group SU(3) × SU(2) × U(1).
+- [[thermodynamics]] — Noether's theorem explains why energy, the quantity thermodynamics tracks, is conserved: the laws of physics do not change with time.
+- [[islamic-golden-age]] — The geometric tilings of Islamic architecture, such as at the Alhambra, display many of the 17 possible wallpaper symmetry groups, though how many appear is debated.

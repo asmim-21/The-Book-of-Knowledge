@@ -27,5 +27,5 @@ Early ionisation methods blasted fragile molecules apart. The breakthrough for b
 
 - [[isotopes]] — Thomson's neon parabolas were the first sighting of isotopes in a stable element.
 - [[dating-the-past]] — Accelerator mass spectrometry made radiocarbon dating possible on tiny samples of bone, seed and cloth.
-- [[germtheory]] — MALDI-TOF identification of bacteria is a modern descendant of the microbiologist's quest to name the germ.
-- [[stdmodel]] — Mass spectrometry grew out of the same Cavendish experiments on charged particles that founded particle physics.
+- [[germ-theory]] — MALDI-TOF identification of bacteria is a modern descendant of the microbiologist's quest to name the germ.
+- [[standard-model]] — Mass spectrometry grew out of the same Cavendish experiments on charged particles that founded particle physics.

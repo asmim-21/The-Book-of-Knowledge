@@ -69,7 +69,7 @@ The Romans kept the orders but increasingly used them as **decoration applied to
 ## Criticisms and debates
 
 - **How "white" was it?** The image of gleaming white marble is a Renaissance and Neoclassical misreading. Traces of pigment show that Greek temples and their sculpture were brightly painted, and the scale of that colouring is still argued over by archaeologists.
-- **Proportion myths.** Claims that the Parthenon was designed on the **golden ratio** are popular but disputed; measurements can be made to fit many ratios, and there is no ancient text saying the Greeks used it for buildings (see [[goldenratio]]).
+- **Proportion myths.** Claims that the Parthenon was designed on the **golden ratio** are popular but disputed; measurements can be made to fit many ratios, and there is no ancient text saying the Greeks used it for buildings (see [[golden-ratio]]).
 - **Whose classicism?** The tradition was long taught as the single root of "proper" architecture, sidelining Egyptian, Persian, Indian, Chinese and Islamic traditions that were equally sophisticated — and Greek architecture itself owed a debt to Egypt's stone columned halls.
 - **Political baggage.** Classical forms have been used to project authority by empires, revolutionary republics, slave-holding plantation owners and twentieth-century dictatorships alike, which makes the style's meaning contested rather than neutral.
 
@@ -80,8 +80,8 @@ Almost every later Western architectural movement defined itself against classic
 ## Threads
 
 - [[mimesis]] — Vitruvius described the orders as imitating timber construction and the proportions of male and female bodies, an architectural version of the Greek theory of art as imitation.
-- [[goldenratio]] — The Parthenon is the most famous, and most disputed, claimed example of golden-ratio design.
-- [[euclid]] — Greek temple design and Euclid's geometry shared a culture of ratio, proportion and ideal form.
+- [[golden-ratio]] — The Parthenon is the most famous, and most disputed, claimed example of golden-ratio design.
+- [[euclidean-geometry]] — Greek temple design and Euclid's geometry shared a culture of ratio, proportion and ideal form.
 - [[plato]] — The Platonic belief in perfect, eternal forms underlies the classical pursuit of ideal proportion in building.
 - [[renaissance]] — The rediscovery of classical ruins and Vitruvius's text was central to the Renaissance itself.
-- [[sacred]] — The Greek temple was a house for the god set apart within a sacred precinct (*temenos*), a clear case of space marked off as sacred.
+- [[ritual-and-the-sacred]] — The Greek temple was a house for the god set apart within a sacred precinct (*temenos*), a clear case of space marked off as sacred.

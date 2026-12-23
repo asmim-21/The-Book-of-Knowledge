@@ -31,5 +31,5 @@ Defenders see these practices as preserving family wisdom and ritual order; crit
 ## Threads
 
 - [[incest-taboo]] — Horoscope matching is a tool through which families manage marriage alliances.
-- [[feminism]] — Indian feminists have criticised how maṅgal doṣa labels restrict women's marriage prospects.
+- [[feminist-theory]] — Indian feminists have criticised how maṅgal doṣa labels restrict women's marriage prospects.
 - [[naksatras]] — Most of the eight matching factors are calculated from the couple's birth nakṣatras.

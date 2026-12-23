@@ -30,6 +30,6 @@ From church services and protest chants to stadium concerts and DJ sets, call-an
 
 - [[speech-act-theory]] — Calls and responses are musical speech acts, each a turn that invites and obliges an answer.
 - [[functionalism]] — Communal song binds a group through shared action, the kind of solidarity Durkheim saw in collective ritual.
-- [[sacred]] — In African and diaspora worship, sung exchange between leader and congregation creates a shared sacred space.
+- [[ritual-and-the-sacred]] — In African and diaspora worship, sung exchange between leader and congregation creates a shared sacred space.
 - [[gregorian-chant]] — Christian chant also uses antiphonal alternation between choirs and between cantor and congregation.
 - [[griots-and-the-kora]] — Griot performances alternate solo declamation with sung refrains taken up by the audience.

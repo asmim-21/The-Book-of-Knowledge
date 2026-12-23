@@ -25,5 +25,5 @@ Chromatography purifies medicines, separates the isotopes and proteins of biotec
 ## Threads
 
 - [[protein-folding]] — Sanger's sequencing of insulin, the first protein sequence, depended on paper chromatography.
-- [[ebm]] — Pharmaceutical quality control by chromatography guarantees that the drug in a clinical trial is the drug that reaches patients.
+- [[evidence-based-medicine]] — Pharmaceutical quality control by chromatography guarantees that the drug in a clinical trial is the drug that reaches patients.
 - [[ecology]] — Gas chromatography detected the pesticide residues and pollutants that fuelled the environmental movement.

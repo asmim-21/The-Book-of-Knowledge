@@ -65,9 +65,9 @@ Place value with zero is arguably the most widely used technology humans have in
 
 ## Threads
 
-- [[islamicgolden]] — Al-Khwarizmi's book on Hindu numerals carried zero and place value to the Islamic world and then Europe.
+- [[islamic-golden-age]] — Al-Khwarizmi's book on Hindu numerals carried zero and place value to the Islamic world and then Europe.
 - [[computing]] — Digital computers run on binary, a place-value system with just two digits, 0 and 1.
 - [[atoms-and-void]] — Greek unease about the void, and Aristotle's denial that it could exist, parallels the West's slow acceptance of zero as "something that is nothing".
 - [[renaissance]] — Hindu–Arabic numerals powered the merchant arithmetic and abacus schools of Renaissance Italy.
 - [[calculus]] — Calculus tamed division by zero with the idea of a limit, approaching zero without reaching it.
-- [[logicmath]] — Boole's algebra of logic uses 0 and 1 for false and true.
+- [[symbolic-logic]] — Boole's algebra of logic uses 0 and 1 for false and true.

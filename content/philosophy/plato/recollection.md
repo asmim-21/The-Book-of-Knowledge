@@ -12,6 +12,6 @@ Philosophically, recollection is the first theory of **innate knowledge**: the c
 
 ## Threads
 
-- [[chomsky]] — Chomsky explicitly called his "poverty of the stimulus" argument for innate grammar a modern version of "Plato's problem".
+- [[universal-grammar]] — Chomsky explicitly called his "poverty of the stimulus" argument for innate grammar a modern version of "Plato's problem".
 - [[rationalism]] — Recollection is the ancestor of Descartes's and Leibniz's innate ideas.
-- [[euclid]] — Socrates proves recollection by having a slave boy discover a geometry theorem — the square on the diagonal.
+- [[euclidean-geometry]] — Socrates proves recollection by having a slave boy discover a geometry theorem — the square on the diagonal.

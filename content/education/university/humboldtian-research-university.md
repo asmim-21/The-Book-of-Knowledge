@@ -29,4 +29,4 @@ Historians note that much of the "Humboldtian model" was articulated later — H
 
 - [[kant]] — Kant's plea for the philosophy faculty's freedom in *The Conflict of the Faculties* helped inspire the Berlin reformers.
 - [[hegel]] — Hegel held Berlin's chair of philosophy from 1818, and his idea of Spirit's self-development echoes Bildung.
-- [[scirev]] — The research university institutionalised the experimental science born in the Scientific Revolution.
+- [[scientific-revolution]] — The research university institutionalised the experimental science born in the Scientific Revolution.

@@ -19,5 +19,5 @@ For centuries, merchants used the reliable monsoon winds to cross the Indian Oce
 ## Threads
 
 - [[zheng-he-treasure-fleets]] — Zheng He's fleets timed their voyages across the Indian Ocean to the monsoon winds.
-- [[dharma]] — The monsoon's rhythm of rains structures the festivals and agricultural calendar of South Asian religious life.
+- [[dharma-and-karma]] — The monsoon's rhythm of rains structures the festivals and agricultural calendar of South Asian religious life.
 - [[economics]] — Monsoon rainfall still moves Indian farm output, rural incomes and food prices from year to year.

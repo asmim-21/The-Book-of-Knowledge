@@ -27,6 +27,6 @@ Venus, with an atmosphere of thick carbon dioxide, has a runaway greenhouse and 
 
 ## Threads
 
-- [[thermo]] — The effect follows from radiative balance and the temperature structure of the atmosphere.
-- [[quantum]] — Gases absorb infrared only at specific wavelengths set by the quantised vibrations of their molecules.
+- [[thermodynamics]] — The effect follows from radiative balance and the temperature structure of the atmosphere.
+- [[quantum-mechanics]] — Gases absorb infrared only at specific wavelengths set by the quantised vibrations of their molecules.
 - [[cosmology]] — Comparing Venus, Earth and Mars shows how greenhouse gases shape the fate of rocky planets.

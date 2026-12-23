@@ -75,10 +75,10 @@ The corporation organises most of the world's production, research and employmen
 
 ## Threads
 
-- [[socialcontract]] — Hobbes worried in *Leviathan* that corporations were lesser commonwealths inside the state, like worms in the body politic.
-- [[invisiblehand]] — Adam Smith distrusted joint-stock companies, arguing that directors managing other people's money would be negligent and wasteful.
+- [[social-contract]] — Hobbes worried in *Leviathan* that corporations were lesser commonwealths inside the state, like worms in the body politic.
+- [[classical-economics]] — Adam Smith distrusted joint-stock companies, arguing that directors managing other people's money would be negligent and wasteful.
 - [[marxism]] — Marx saw joint-stock companies as socialising capital and separating ownership from the function of management.
-- [[industrial]] — Railways and factories demanded the vast pooled capital that free incorporation and limited liability made possible.
-- [[humanrights]] — Corporate personhood and the UN Guiding Principles on Business and Human Rights raise the question of what rights and duties firms have.
+- [[industrial-revolution]] — Railways and factories demanded the vast pooled capital that free incorporation and limited liability made possible.
+- [[human-rights]] — Corporate personhood and the UN Guiding Principles on Business and Human Rights raise the question of what rights and duties firms have.
 - [[finance]] — Audited accounts and corporate finance are the main ways shareholders monitor and value the corporation.
 - [[drucker]] — Drucker's *Concept of the Corporation* treated the large firm as a social institution as well as an economic one.

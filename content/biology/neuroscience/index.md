@@ -83,8 +83,8 @@ The subject has also entered classrooms, courts and marketing, sometimes ahead o
 
 ## Threads
 
-- [[ai]] — Artificial neural networks were inspired by brain neurons.
-- [[colortheory]] — Colour vision comes from three types of cone cells (the Young–Helmholtz theory).
-- [[cognitive]] — Cognitive neuroscience links mental processes to brain activity.
+- [[artificial-intelligence]] — Artificial neural networks were inspired by brain neurons.
+- [[colour-theory]] — Colour vision comes from three types of cone cells (the Young–Helmholtz theory).
+- [[cognitive-psychology]] — Cognitive neuroscience links mental processes to brain activity.
 - [[psychoanalysis]] — Freud began as a neurologist studying nerve cells, and tried in 1895 to found psychology on neurons.
 - [[qualia]] — A full map of the visual system may still leave out what seeing red is like.

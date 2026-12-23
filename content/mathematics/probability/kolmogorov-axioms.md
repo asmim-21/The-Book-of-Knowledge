@@ -30,6 +30,6 @@ The axioms say how probabilities behave, not what they *are*. Frequentists, Baye
 
 ## Threads
 
-- [[infinity]] — Countable additivity and measure theory depend on Cantor's distinction between countable and uncountable infinities.
+- [[set-theory]] — Countable additivity and measure theory depend on Cantor's distinction between countable and uncountable infinities.
 - [[algorithms]] — Kolmogorov complexity defines a string as random if no program much shorter than it can produce it.
-- [[philsci]] — Because the axioms leave open what probability means, philosophers still debate frequency, propensity and belief interpretations.
+- [[philosophy-of-science]] — Because the axioms leave open what probability means, philosophers still debate frequency, propensity and belief interpretations.

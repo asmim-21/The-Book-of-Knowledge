@@ -24,6 +24,6 @@ Madrasas remain central to religious education from Morocco to Indonesia; the De
 
 ## Threads
 
-- [[islamicgolden]] — The madrasa was one of the institutions that sustained scholarship in the Islamic Golden Age.
-- [[monotheism]] — Madrasas exist to transmit the law and scripture of Islam, one of the Abrahamic monotheisms.
+- [[islamic-golden-age]] — The madrasa was one of the institutions that sustained scholarship in the Islamic Golden Age.
+- [[abrahamic-monotheism]] — Madrasas exist to transmit the law and scripture of Islam, one of the Abrahamic monotheisms.
 - [[guilds]] — Makdisi argued that the madrasa's debating culture and licences prefigured the European disputation and degree.

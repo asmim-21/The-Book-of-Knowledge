@@ -28,7 +28,7 @@ Douglas Holt's *How Brands Become Icons* (2004) argued that the strongest brands
 
 ## Threads
 
-- [[saussure]] — A brand works like a Saussurean sign, a signifier whose meaning comes from difference from other brands.
+- [[structural-linguistics]] — A brand works like a Saussurean sign, a signifier whose meaning comes from difference from other brands.
 - [[ritual]] — Brands often attach themselves to rituals such as gift-giving, festivals and rites of passage, and borrow their meanings.
 - [[resource-based-view]] — A strong brand is a classic valuable, rare and hard-to-imitate resource in the resource-based view.
 - [[segmentation]] — Brand equity is built by holding a consistent position in customers' minds over many years.

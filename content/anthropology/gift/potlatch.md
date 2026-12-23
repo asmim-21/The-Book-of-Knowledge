@@ -14,4 +14,4 @@ The Canadian government, influenced by missionaries who saw the potlatch as wast
 ## Threads
 
 - [[benedict-patterns-of-culture]] — Benedict made the potlatch famous as the emblem of "Dionysian" Kwakwaka'wakw culture.
-- [[humanrights]] — Canada's 1885 potlatch ban and later repatriation of seized regalia are key cases in Indigenous rights.
+- [[human-rights]] — Canada's 1885 potlatch ban and later repatriation of seized regalia are key cases in Indigenous rights.

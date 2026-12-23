@@ -27,4 +27,4 @@ Debate continues over "Asian values" and whether East Asian preferences for medi
 ## Threads
 
 - [[ritual]] — Confucian li is a classic case of ritual as the foundation of social order.
-- [[symbolic]] — Li treats social roles as performed meanings, much as symbolic interactionism does.
+- [[symbolic-interactionism]] — Li treats social roles as performed meanings, much as symbolic interactionism does.

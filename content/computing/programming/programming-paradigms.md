@@ -23,5 +23,5 @@ Critics of OOP argue that deep inheritance hierarchies create fragile, tangled c
 
 ## Threads
 
-- [[sapirwhorf]] — Programmers often claim that the paradigm a language embodies shapes how they think about problems.
+- [[linguistic-relativity]] — Programmers often claim that the paradigm a language embodies shapes how they think about problems.
 - [[plato]] — Object-oriented classes, of which individual objects are instances, are often compared to Plato's Forms.

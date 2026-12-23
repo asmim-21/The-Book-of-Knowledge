@@ -31,6 +31,6 @@ Marginalists denied that labour alone creates value; Böhm-Bawerk argued interes
 ## Threads
 
 - [[marxism]] — Surplus value is the central concept of Marx's critique of capitalism.
-- [[invisiblehand]] — Marx built on Ricardo's labour theory of value but drew the opposite political conclusion.
-- [[industrial]] — The fight over the length of the working day was fought in the mills of industrial Britain.
+- [[classical-economics]] — Marx built on Ricardo's labour theory of value but drew the opposite political conclusion.
+- [[industrial-revolution]] — The fight over the length of the working day was fought in the mills of industrial Britain.
 - [[categorical-imperative]] — Calling exploitation wrong echoes Kant's ban on using persons merely as means to another's ends.

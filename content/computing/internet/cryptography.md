@@ -33,5 +33,5 @@ Governments have repeatedly sought **backdoors** for law enforcement; cryptograp
 
 ## Threads
 
-- [[islamicgolden]] — Al-Kindi's frequency analysis, written in ninth-century Baghdad, is the oldest known method of codebreaking.
+- [[islamic-golden-age]] — Al-Kindi's frequency analysis, written in ninth-century Baghdad, is the oldest known method of codebreaking.
 - [[mathematics]] — Number theory, once considered the purest and most useless mathematics, became the foundation of internet security.

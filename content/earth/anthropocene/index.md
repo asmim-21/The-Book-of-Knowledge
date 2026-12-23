@@ -54,8 +54,8 @@ Whether or not it is ever formalised, the Anthropocene has become a lens for sci
 
 ## Threads
 
-- [[industrial]] — Crutzen's original start date for the Anthropocene was the coal-powered Industrial Revolution.
-- [[commons]] — Climate, oceans and biodiversity are planetary commons, and their overuse is the tragedy the boundaries try to quantify.
+- [[industrial-revolution]] — Crutzen's original start date for the Anthropocene was the coal-powered Industrial Revolution.
+- [[tragedy-of-the-commons]] — Climate, oceans and biodiversity are planetary commons, and their overuse is the tragedy the boundaries try to quantify.
 - [[marxism]] — The Capitalocene critique argues the crisis is driven by capitalist accumulation, not humanity as such.
 - [[decolonising-methodologies]] — Indigenous scholars point out that colonised peoples have lived through environmental world-endings for centuries.
 - [[neolithic-revolution]] — Ruddiman's early-Anthropocene thesis dates human climate influence to the spread of farming.

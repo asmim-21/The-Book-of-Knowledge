@@ -61,15 +61,15 @@ The tension between these — mechanism versus statistics, individual patient ve
 ## The great ideas in this subject
 
 - [[humours]] — health as balance, in Greek, Islamic and Ayurvedic medicine.
-- [[med-tcm]] — qi, yin–yang, acupuncture and the Chinese pharmacopoeia.
-- [[med-anatomy]] — opening the body: dissection, circulation and how its systems keep it alive.
-- [[med-surgery]] — cutting to heal, made survivable by anaesthesia and antisepsis.
-- [[germtheory]] — microbes as the cause of infectious disease.
+- [[chinese-medicine]] — qi, yin–yang, acupuncture and the Chinese pharmacopoeia.
+- [[anatomy]] — opening the body: dissection, circulation and how its systems keep it alive.
+- [[surgery]] — cutting to heal, made survivable by anaesthesia and antisepsis.
+- [[germ-theory]] — microbes as the cause of infectious disease.
 - [[vaccination]] — training the immune system, from variolation to mRNA.
-- [[med-publichealth]] — the health of populations: sanitation, epidemiology and social determinants.
-- [[med-pharma]] — magic bullets, antibiotics and precision medicine.
+- [[public-health]] — the health of populations: sanitation, epidemiology and social determinants.
+- [[pharmacology]] — magic bullets, antibiotics and precision medicine.
 - [[placebo]] — how expectation and meaning change bodily outcomes.
-- [[ebm]] — fair tests of treatments and the ethics of experimenting on people.
+- [[evidence-based-medicine]] — fair tests of treatments and the ethics of experimenting on people.
 
 ## Why it matters
 

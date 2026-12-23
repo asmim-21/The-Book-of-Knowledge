@@ -36,4 +36,4 @@ Big O is the lingua franca of software engineering job interviews, database desi
 
 - [[calculus]] — Big O notation came from analysis and number theory, where it describes how functions behave in the limit.
 - [[transformer]] — The quadratic cost of attention in transformers is a central complexity problem in modern AI.
-- [[infinity]] — Asymptotic analysis studies behaviour as inputs grow without bound, a tamed version of the infinite.
+- [[set-theory]] — Asymptotic analysis studies behaviour as inputs grow without bound, a tamed version of the infinite.

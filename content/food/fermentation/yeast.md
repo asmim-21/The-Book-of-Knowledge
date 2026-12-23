@@ -30,4 +30,4 @@ Bread and beer were twin staples of ancient **Egypt** and **Mesopotamia**, where
 
 - [[genetics]] — Brewer's yeast is one of the most important model organisms in genetics and cell biology.
 - [[neolithic-revolution]] — The "beer before bread" debate asks whether brewing helped drive the Neolithic turn to farming.
-- [[sacred]] — Bread and wine became sacred substances in the Eucharist and Jewish ritual blessings.
+- [[ritual-and-the-sacred]] — Bread and wine became sacred substances in the Eucharist and Jewish ritual blessings.

@@ -24,6 +24,6 @@ Cycles link the parts of the Earth system. The ancient Andean and Pacific trade 
 
 ## Threads
 
-- [[bonding]] — The strength of nitrogen's triple bond is why fixation is so hard for life and industry alike.
-- [[industrial]] — Fossil fuels and the Haber–Bosch process turned the Industrial Revolution into a revolution in the Earth's chemical cycles.
+- [[chemical-bonding]] — The strength of nitrogen's triple bond is why fixation is so hard for life and industry alike.
+- [[industrial-revolution]] — Fossil fuels and the Haber–Bosch process turned the Industrial Revolution into a revolution in the Earth's chemical cycles.
 - [[ecology]] — Nutrient cycling through producers, consumers and decomposers is the ecosystem-level face of these global loops.

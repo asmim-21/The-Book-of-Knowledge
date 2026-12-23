@@ -29,5 +29,5 @@ Whether adult humans grow meaningful numbers of new neurons is disputed; careful
 ## Threads
 
 - [[retrieval-practice]] — Pulling a memory out strengthens it, the classroom counterpart of a synapse reinforced by use.
-- [[cbt]] — Changing habits of thought through practice presumes a brain that can change.
+- [[cognitive-behavioural-therapy]] — Changing habits of thought through practice presumes a brain that can change.
 - [[mental-maps]] — The taxi drivers' trained hippocampi are mental maps with a physical address.

@@ -37,5 +37,5 @@ Keynesians argued that velocity is unstable. In the 1980s deregulation made it e
 
 - [[money]] — The quantity theory is the core of monetarism and of most explanations of inflation.
 - [[liquidity-preference]] — Keynes's liquidity preference treats velocity as volatile, the key objection to the quantity theory.
-- [[philsci]] — MV = PY shows the difference between an identity true by definition and a testable empirical theory.
+- [[philosophy-of-science]] — MV = PY shows the difference between an identity true by definition and a testable empirical theory.
 - [[liberalism]] — Friedman's preference for monetary rules over discretion was rooted in his liberal distrust of state power.

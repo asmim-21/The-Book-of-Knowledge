@@ -23,6 +23,6 @@ Each method has error ranges, assumptions and limitations, so archaeologists cro
 
 ## Threads
 
-- [[atomictheory]] — Radiocarbon dating measures the decay of a radioactive carbon isotope.
-- [[quantum]] — Radioactive decay, the clock behind most absolute dating, is a quantum process.
+- [[atomic-theory]] — Radiocarbon dating measures the decay of a radioactive carbon isotope.
+- [[quantum-mechanics]] — Radioactive decay, the clock behind most absolute dating, is a quantum process.
 - [[probability]] — Dates are given as probability ranges, calibrated against tree-ring records.

@@ -30,4 +30,4 @@ When ice sheets melted, sea levels rose about 120 metres, and land freed of ice 
 ## Threads
 
 - [[out-of-africa]] — Low glacial sea levels exposed land bridges such as Sahul and Beringia, along which modern humans spread out of Africa.
-- [[newton]] — Milanković's ice-age cycles are calculated from Newtonian celestial mechanics of the Earth's orbit.
+- [[newtonian-mechanics]] — Milanković's ice-age cycles are calculated from Newtonian celestial mechanics of the Earth's orbit.

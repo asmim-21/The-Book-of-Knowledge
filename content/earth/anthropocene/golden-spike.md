@@ -22,4 +22,4 @@ The episode showed how stratigraphy — usually a quiet, technical science — c
 
 - [[dating-the-past]] — Varve counting and radionuclide markers are the same tools archaeologists use to date layers.
 - [[physics]] — The spike's signal is the fallout of nuclear fission and fusion weapons.
-- [[philsci]] — The vote is a case study in how scientific communities decide what counts as a natural category.
+- [[philosophy-of-science]] — The vote is a case study in how scientific communities decide what counts as a natural category.

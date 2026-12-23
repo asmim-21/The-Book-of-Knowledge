@@ -51,15 +51,15 @@ Historians work by **gathering and criticising sources**, **corroborating** them
 
 The ideas here are the great **turning points** — moments when ways of thinking were born, transmitted or overturned — plus the craft of history itself:
 
-- [[axial]] — the near-simultaneous birth of philosophy and ethical religion in China, India, Persia, Israel and Greece.
-- [[islamicgolden]] — Baghdad, Cairo and Córdoba as centres where Greek, Persian and Indian learning was translated and advanced.
-- [[silkroads]] — the overland and maritime networks that carried silk, faiths, technologies and plague across Eurasia.
+- [[axial-age]] — the near-simultaneous birth of philosophy and ethical religion in China, India, Persia, Israel and Greece.
+- [[islamic-golden-age]] — Baghdad, Cairo and Córdoba as centres where Greek, Persian and Indian learning was translated and advanced.
+- [[silk-roads]] — the overland and maritime networks that carried silk, faiths, technologies and plague across Eurasia.
 - [[renaissance]] — the European revival of classical learning, humanism and art.
-- [[scirev]] — the replacement of ancient authority with experiment and mathematics.
+- [[scientific-revolution]] — the replacement of ancient authority with experiment and mathematics.
 - [[empires]] — the European oceanic empires, the Columbian Exchange, the slave trade and decolonisation.
 - [[enlightenment]] — the eighteenth-century faith in reason, rights and progress.
-- [[industrial]] — the move from muscle and water power to coal, steam and factories.
-- [[worldwars]] — the age of total war, genocide and nuclear standoff from 1914 to 1991.
+- [[industrial-revolution]] — the move from muscle and water power to coal, steam and factories.
+- [[world-wars]] — the age of total war, genocide and nuclear standoff from 1914 to 1991.
 - [[historiography]] — how history has been written, from Herodotus to microhistory.
 
 ## Why history matters

@@ -22,4 +22,4 @@ Morgan's sequence is now rejected: there is no evidence for primitive promiscuit
 ## Threads
 
 - [[marxism]] — Engels built "The Origin of the Family, Private Property and the State" on Morgan's Ancient Society.
-- [[feminism]] — Engels's claim that private property caused women's subordination shaped socialist feminist theory.
+- [[feminist-theory]] — Engels's claim that private property caused women's subordination shaped socialist feminist theory.

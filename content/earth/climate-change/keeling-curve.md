@@ -23,6 +23,6 @@ The curve ended the argument over whether human emissions were accumulating in t
 
 ## Threads
 
-- [[ebm]] — Like long clinical trials, the curve shows that steady, careful measurement can settle a question that argument cannot.
-- [[industrial]] — The curve's rise traces the growth of fossil-fuel combustion since industrialisation.
+- [[evidence-based-medicine]] — Like long clinical trials, the curve shows that steady, careful measurement can settle a question that argument cannot.
+- [[industrial-revolution]] — The curve's rise traces the growth of fossil-fuel combustion since industrialisation.
 - [[great-acceleration]] — Rising CO₂ is one of the signature Great Acceleration curves.

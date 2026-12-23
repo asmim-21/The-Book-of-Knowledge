@@ -241,7 +241,8 @@ export function build({ dev = false, quiet = false } = {}) {
   if (!quiet) {
     for (const w of book.warnings) console.warn("  ! " + w);
     const n = k => book.entries.filter(e => e.kind === k).length;
-    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${book.links.length} threads${book.warnings.length ? `, ${book.warnings.length} warning${book.warnings.length > 1 ? "s" : ""}` : ""} (${Date.now() - t0} ms)`);
+    const cross = book.links.filter(l => book.byId.get(l.a).subject !== book.byId.get(l.b).subject).length;
+    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${cross} threads across fields (${book.links.length} in all)${book.warnings.length ? `, ${book.warnings.length} warning${book.warnings.length > 1 ? "s" : ""}` : ""} (${Date.now() - t0} ms)`);
   }
   return book;
 }

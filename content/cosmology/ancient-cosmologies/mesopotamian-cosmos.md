@@ -22,7 +22,7 @@ From the constellations along the Moon's path, astronomers by around the 5th cen
 
 ## Threads
 
-- [[myth]] — *Enūma Eliš* is a classic example of a combat myth in which order is carved out of a defeated chaos-monster.
-- [[creation]] — The epic is regularly compared with the Hebrew account of creation in Genesis.
+- [[heros-journey]] — *Enūma Eliš* is a classic example of a combat myth in which order is carved out of a defeated chaos-monster.
+- [[creation-stories]] — The epic is regularly compared with the Hebrew account of creation in Genesis.
 - [[mathematics]] — Babylonian sexagesimal arithmetic was refined largely for astronomical prediction.
 - [[almagest]] — Ptolemy and Hipparchus relied on Babylonian eclipse records and parameters.

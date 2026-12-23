@@ -79,4 +79,4 @@ Historiography teaches that the past is not a fixed story but a continuing argum
 - [[deconstruction]] — Postmodern and deconstructive theory inspired the "linguistic turn" and debates over historical truth.
 - [[reflexivity]] — Historians and anthropologists faced the same crisis of representation about how texts construct their subjects.
 - [[can-the-subaltern-speak]] — Subaltern Studies is both a school of history and a pillar of postcolonial theory.
-- [[chaos]] — Cliodynamics and counterfactual history grapple with the sensitivity of history to small causes.
+- [[chaos-theory]] — Cliodynamics and counterfactual history grapple with the sensitivity of history to small causes.

@@ -21,5 +21,5 @@ From the seventeenth century, printers in France and Switzerland produced woodcu
 ## Threads
 
 - [[major-arcana]] — The trump sequence fixed in the Marseille pattern is the basis of the modern Major Arcana.
-- [[islamicgolden]] — Europe's playing cards and their four suits came from the Mamluk Islamic world.
-- [[gametheory]] — Tarot games are classic trick-taking games, a family studied for their strategy of trumps and tricks.
+- [[islamic-golden-age]] — Europe's playing cards and their four suits came from the Mamluk Islamic world.
+- [[game-theory]] — Tarot games are classic trick-taking games, a family studied for their strategy of trumps and tricks.

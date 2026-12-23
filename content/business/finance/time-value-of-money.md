@@ -24,4 +24,4 @@ The choice of discount rate is never purely technical. The 2006 **Stern Review**
 
 - [[calculus]] — Continuous compounding and the number *e* link discounting to exponential functions and limits.
 - [[bentham-felicific-calculus]] — Bentham's felicific calculus included "propinquity", the nearness in time of a pleasure, as a factor in its value.
-- [[commons]] — How heavily we discount the future decides how much we spend protecting shared goods such as the climate.
+- [[tragedy-of-the-commons]] — How heavily we discount the future decides how much we spend protecting shared goods such as the climate.

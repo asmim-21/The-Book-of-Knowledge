@@ -51,7 +51,7 @@ For the Stoics these virtues are a single unified state: to have one truly is to
 - **We are upset not by things but by our judgments about them** (*Enchiridion* 5). Death is not terrible; the judgment that death is terrible is what terrifies.
 - **The archer**. Cicero reports the Stoic image of an archer who does everything in her power to shoot well; whether the arrow hits depends partly on the wind. Her goal is to shoot well, not to hit.
 - **The dog tied to a cart**. An image attributed to Zeno and Chrysippus: a dog tied to a moving cart can trot along willingly or be dragged; either way it goes where the cart goes. Wisdom is to follow fate willingly.
-- **Oikeiōsis and cosmopolitanism**. Humans naturally care for themselves, then family, then wider circles. The Stoic **Hierocles** pictured concentric circles and urged us to draw the outer circles inward, treating all humans as kin and the world as one city, a **cosmopolis**. This fed directly into the idea of a universal [[naturallaw]].
+- **Oikeiōsis and cosmopolitanism**. Humans naturally care for themselves, then family, then wider circles. The Stoic **Hierocles** pictured concentric circles and urged us to draw the outer circles inward, treating all humans as kin and the world as one city, a **cosmopolis**. This fed directly into the idea of a universal [[natural-law]].
 - **Spiritual exercises**. Practices such as imagining misfortunes in advance, reviewing one's day each evening, and the "view from above" train judgment (see [[stoic-spiritual-exercises]]).
 
 ## Key terms
@@ -76,18 +76,18 @@ For the Stoics these virtues are a single unified state: to have one truly is to
 
 ## Comparisons across cultures
 
-Stoic ideas have striking parallels. The *Bhagavad Gītā*'s ideal of acting without attachment to the fruits of action (see [[dharma]]), Buddhist analysis of suffering as rooted in craving and mistaken views ([[buddhism]]), and Daoist acceptance of the way of nature ([[taoism]]) all share family resemblances, though they rest on different metaphysics.
+Stoic ideas have striking parallels. The *Bhagavad Gītā*'s ideal of acting without attachment to the fruits of action (see [[dharma-and-karma]]), Buddhist analysis of suffering as rooted in craving and mistaken views ([[buddhism]]), and Daoist acceptance of the way of nature ([[taoism]]) all share family resemblances, though they rest on different metaphysics.
 
 ## Legacy and why it matters now
 
-Stoicism shaped early Christian ethics, Roman law and the idea of universal human dignity. The Renaissance scholar **Justus Lipsius** founded **Neostoicism** with *On Constancy* (1584), and Stoic themes run through Spinoza, Adam Smith and Kant. In the twentieth century **Albert Ellis**'s rational emotive behaviour therapy (1950s) and **Aaron Beck**'s cognitive therapy both acknowledged the Stoics, especially Epictetus ([[cbt]]). The US admiral **James Stockdale** credited Epictetus with helping him survive more than seven years as a prisoner of war in Vietnam. The historian **Pierre Hadot** recast ancient philosophy as a "way of life", and since 2012 the Modern Stoicism project's annual Stoic Week has brought Stoic practice to a wide public. Its appeal today is simple: in an age of information overload and anxiety about things we cannot control, it offers a disciplined way to focus on what we can.
+Stoicism shaped early Christian ethics, Roman law and the idea of universal human dignity. The Renaissance scholar **Justus Lipsius** founded **Neostoicism** with *On Constancy* (1584), and Stoic themes run through Spinoza, Adam Smith and Kant. In the twentieth century **Albert Ellis**'s rational emotive behaviour therapy (1950s) and **Aaron Beck**'s cognitive therapy both acknowledged the Stoics, especially Epictetus ([[cognitive-behavioural-therapy]]). The US admiral **James Stockdale** credited Epictetus with helping him survive more than seven years as a prisoner of war in Vietnam. The historian **Pierre Hadot** recast ancient philosophy as a "way of life", and since 2012 the Modern Stoicism project's annual Stoic Week has brought Stoic practice to a wide public. Its appeal today is simple: in an age of information overload and anxiety about things we cannot control, it offers a disciplined way to focus on what we can.
 
 ## Threads
 
-- [[cbt]] — CBT's founders credited the Stoics: Epictetus's idea that judgments, not events, upset us is the heart of CBT.
+- [[cognitive-behavioural-therapy]] — CBT's founders credited the Stoics: Epictetus's idea that judgments, not events, upset us is the heart of CBT.
 - [[buddhism]] — Both teach acceptance of what can't be changed and freedom from attachment to outcomes.
-- [[naturallaw]] — The Stoic idea of a universal reason binding all people grew into natural law.
+- [[natural-law]] — The Stoic idea of a universal reason binding all people grew into natural law.
 - [[atomism]] — Stoics and Epicureans were great Hellenistic rivals: providence and a living cosmos against chance and atoms in the void.
-- [[humanrights]] — The Stoic cosmopolis, in which all humans share reason and kinship, is a distant ancestor of universal human rights.
-- [[monotheism]] — Paul, early Church Fathers and Christian ascetics borrowed Stoic ethics, vocabulary and the idea of the divine Logos.
-- [[logicmath]] — Chrysippus's propositional logic anticipated the connectives of modern symbolic logic by two thousand years.
+- [[human-rights]] — The Stoic cosmopolis, in which all humans share reason and kinship, is a distant ancestor of universal human rights.
+- [[abrahamic-monotheism]] — Paul, early Church Fathers and Christian ascetics borrowed Stoic ethics, vocabulary and the idea of the divine Logos.
+- [[symbolic-logic]] — Chrysippus's propositional logic anticipated the connectives of modern symbolic logic by two thousand years.

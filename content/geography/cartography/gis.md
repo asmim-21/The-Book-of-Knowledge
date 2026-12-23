@@ -26,5 +26,5 @@ GIS underpins planning, epidemiology, conservation, logistics, policing and disa
 ## Threads
 
 - [[computing]] — GIS is one of the earliest large applications of computer databases and graphics.
-- [[ai]] — Machine learning now classifies satellite imagery and extracts buildings and roads automatically.
+- [[artificial-intelligence]] — Machine learning now classifies satellite imagery and extracts buildings and roads automatically.
 - [[algorithms]] — Route-finding, interpolation and spatial indexing algorithms run every digital map.

@@ -13,6 +13,6 @@ In anthropology, Polanyi's ideas inspired the **substantivist** school, which ar
 
 ## Threads
 
-- [[invisiblehand]] — Polanyi argued the "self-regulating market" Adam Smith's heirs championed was a historical novelty, not nature.
+- [[classical-economics]] — Polanyi argued the "self-regulating market" Adam Smith's heirs championed was a historical novelty, not nature.
 - [[marxism]] — Polanyi's "fictitious commodities" parallels Marx's critique of labour as a commodity.
-- [[commons]] — Polanyi warned treating land and nature as commodities would destroy them — a theme in commons and climate debates.
+- [[tragedy-of-the-commons]] — Polanyi warned treating land and nature as commodities would destroy them — a theme in commons and climate debates.

@@ -25,5 +25,5 @@ Law school questioning, philosophy-for-children programmes (developed by **Matth
 ## Threads
 
 - [[recollection]] — The *Meno*'s geometry lesson is Plato's demonstration that learning is recollection.
-- [[cbt]] — Cognitive therapy uses Socratic questioning to help clients test their own beliefs.
+- [[cognitive-behavioural-therapy]] — Cognitive therapy uses Socratic questioning to help clients test their own beliefs.
 - [[rhetorical-education]] — Plato set Socratic dialectic against rhetoric as the true path to knowledge.

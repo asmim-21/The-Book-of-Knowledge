@@ -22,6 +22,6 @@ Cotton remains the world's most-used natural fibre, grown in China, India, the U
 
 ## Threads
 
-- [[industrial]] — Lancashire's cotton mills were the engine of the first Industrial Revolution.
+- [[industrial-revolution]] — Lancashire's cotton mills were the engine of the first Industrial Revolution.
 - [[marxism]] — Marx and Engels wrote about Manchester's cotton workers; Engels managed a mill there.
-- [[humanrights]] — Cotton's history is bound up with slavery and, today, with forced-labour controversies.
+- [[human-rights]] — Cotton's history is bound up with slavery and, today, with forced-labour controversies.

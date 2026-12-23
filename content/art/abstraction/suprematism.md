@@ -18,6 +18,6 @@ De Stijl spread into design: **Gerrit Rietveld**'s *Red and Blue Chair* (c. 1918
 
 ## Threads
 
-- [[euclid]] — Suprematism and Neo-Plasticism built a whole art out of Euclid's elementary figures: the straight line, the right angle, the square and the circle.
+- [[euclidean-geometry]] — Suprematism and Neo-Plasticism built a whole art out of Euclid's elementary figures: the straight line, the right angle, the square and the circle.
 - [[marxism]] — The Russian Revolution briefly made abstraction an official art of the new society before Stalin's Socialist Realism crushed it.
 - [[dada]] — Dada and Constructivism shared the revolutionary moment after 1917 but took opposite paths, one toward order, one toward anarchic chance.

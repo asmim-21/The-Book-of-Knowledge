@@ -23,4 +23,4 @@ Af Klint's early dates challenge the story that Kandinsky invented abstraction. 
 ## Threads
 
 - [[mysticism]] — Af Klint's séances, spirit guides and esoteric symbols make her the clearest case of abstraction born from mystical practice.
-- [[feminism]] — Her late recognition is a key example in feminist art history of women written out of modernism's origin story.
+- [[feminist-theory]] — Her late recognition is a key example in feminist art history of women written out of modernism's origin story.

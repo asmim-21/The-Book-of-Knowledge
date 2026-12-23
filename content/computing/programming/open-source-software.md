@@ -26,5 +26,5 @@ Stallman argues that "open source" abandons the ethical point; open-source advoc
 
 ## Threads
 
-- [[commons]] — Open-source software is a digital commons, governed by shared norms like those Elinor Ostrom studied.
+- [[tragedy-of-the-commons]] — Open-source software is a digital commons, governed by shared norms like those Elinor Ostrom studied.
 - [[gift]] — Open-source communities run on a gift economy, where contributors gain reputation by giving code away.

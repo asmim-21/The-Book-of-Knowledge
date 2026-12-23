@@ -30,5 +30,5 @@ Jacobs inspired New Urbanism, Jan Gehl's people-centred design, community planni
 ## Threads
 
 - [[cybernetics]] — Jacobs described cities as systems of organised complexity, close to systems thinking.
-- [[symbolic]] — Her street-level view of everyday interactions parallels interactionist sociology.
+- [[symbolic-interactionism]] — Her street-level view of everyday interactions parallels interactionist sociology.
 - [[democracy]] — Her campaigns against Moses became a model of grassroots citizen power over planning.

@@ -66,5 +66,5 @@ Atomism disappeared for most of the Middle Ages, partly because it was associate
 
 ## Threads
 
-- [[atomictheory]] — Democritus's speculative atoms became Dalton's measurable chemical atoms some 2,200 years later.
-- [[stdmodel]] — The search for the truly indivisible continues: atoms turned out to contain quarks and electrons.
+- [[atomic-theory]] — Democritus's speculative atoms became Dalton's measurable chemical atoms some 2,200 years later.
+- [[standard-model]] — The search for the truly indivisible continues: atoms turned out to contain quarks and electrons.

@@ -30,5 +30,5 @@ Implicatures are **cancellable** ("Some, in fact all, of the students passed") a
 ## Threads
 
 - [[space-time-and-categories]] — Grice named his four maxims after Kant's categories of quantity, quality, relation and modality.
-- [[biases]] — Many apparent reasoning errors in psychology experiments arise from participants drawing natural conversational implicatures.
+- [[cognitive-biases]] — Many apparent reasoning errors in psychology experiments arise from participants drawing natural conversational implicatures.
 - [[politeness]] — Politeness often explains why speakers deliberately break Grice's maxims.

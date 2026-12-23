@@ -69,8 +69,8 @@ Hermeticism gave the West its language for the hidden: the very words *occult* (
 
 - [[renaissance]] — Ficino's translation of the Corpus Hermeticum in 1471 made Hermes a star of Renaissance humanism.
 - [[plato]] — The Hermetica are saturated with Platonic ideas of a divine Mind, a world-soul and the soul's ascent.
-- [[scirev]] — The Yates thesis argued that Hermetic magic helped inspire the Scientific Revolution — a much-debated claim.
+- [[scientific-revolution]] — The Yates thesis argued that Hermetic magic helped inspire the Scientific Revolution — a much-debated claim.
 - [[frazer-golden-bough]] — Frazer's "law of similarity" describes the same logic of sympathy that Hermetic natural magic systematised.
 - [[kabbalah]] — Pico fused Hermetic and Kabbalistic wisdom into a single Christian esoteric synthesis.
-- [[occult]] — The Golden Dawn and Theosophy revived Hermetic philosophy as the core of modern occultism.
+- [[occult-revival]] — The Golden Dawn and Theosophy revived Hermetic philosophy as the core of modern occultism.
 - [[abstraction]] — Hermetic and occult ideas of hidden correspondences fed the symbolic languages of early abstract painters.

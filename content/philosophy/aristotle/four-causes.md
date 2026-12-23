@@ -18,4 +18,4 @@ The Scientific Revolution narrowed explanation to material and efficient causes:
 ## Threads
 
 - [[evolution]] — Darwin explained apparent purpose in nature — Aristotle's final causes — through natural selection, without goals.
-- [[newton]] — The Scientific Revolution kept only material and efficient causes, setting final causes aside in physics.
+- [[newtonian-mechanics]] — The Scientific Revolution kept only material and efficient causes, setting final causes aside in physics.

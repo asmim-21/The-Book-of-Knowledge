@@ -59,5 +59,5 @@ Rationalism's legacy is everywhere: in the confidence that the universe is mathe
 
 ## Threads
 
-- [[mindbody]] — Descartes's split between thinking mind and extended body created the modern mind–body problem.
+- [[mind-body-problem]] — Descartes's split between thinking mind and extended body created the modern mind–body problem.
 - [[calculus]] — Leibniz, a leading rationalist, co-invented calculus — his notation is the one we still use.

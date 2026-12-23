@@ -27,6 +27,6 @@ Gardens were engineering: water was brought by **qanats** (underground channels)
 
 ## Threads
 
-- [[creation]] — The paradise garden echoes Eden and the four rivers of creation stories shared by the Abrahamic religions.
+- [[creation-stories]] — The paradise garden echoes Eden and the four rivers of creation stories shared by the Abrahamic religions.
 - [[ecology]] — Qanats and garden irrigation are early systems of water management in arid ecosystems.
 - [[vastu-shastra]] — The charbagh and the Vastu mandala both divide a square into an ordered cosmos around a sacred centre.

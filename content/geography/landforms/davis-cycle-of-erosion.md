@@ -31,4 +31,4 @@ The vocabulary of youthful and mature landscapes survives in school textbooks, a
 ## Threads
 
 - [[evolution]] — Davis borrowed the language of Darwinian development, treating landscapes as evolving through life stages.
-- [[philsci]] — The fall of the Davisian cycle is often cited as a paradigm shift within a science, from historical narrative to process measurement.
+- [[philosophy-of-science]] — The fall of the Davisian cycle is often cited as a paradigm shift within a science, from historical narrative to process measurement.

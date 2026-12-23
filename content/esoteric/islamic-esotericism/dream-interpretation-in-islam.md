@@ -31,4 +31,4 @@ Dream interpretation remains vigorous — in television call-in shows, websites 
 ## Threads
 
 - [[psychoanalysis]] — Freud cited Artemidorus in *The Interpretation of Dreams*; Islamic and psychoanalytic dream reading both treat images as coded meanings.
-- [[sacred]] — In Islam the true dream is a channel of the sacred, a small share of prophecy available to ordinary believers.
+- [[ritual-and-the-sacred]] — In Islam the true dream is a channel of the sacred, a small share of prophecy available to ordinary believers.

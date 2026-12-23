@@ -24,7 +24,7 @@ The European Space Agency's **Gaia** spacecraft, launched in December 2013 and r
 
 ## Threads
 
-- [[myth]] — Across cultures the Milky Way has been a river, a road of souls or spilled milk in myth.
+- [[heros-journey]] — Across cultures the Milky Way has been a river, a road of souls or spilled milk in myth.
 - [[hume-problem-of-induction]] — Herschel and Kapteyn show how reasonable inferences fail when the sample is biased, here by dust.
 - [[aboriginal-astronomy]] — Aboriginal astronomers see the Emu in the Sky in the Milky Way's dust lanes.
 - [[supermassive-black-holes]] — The galaxy's centre holds the supermassive black hole Sagittarius A*.

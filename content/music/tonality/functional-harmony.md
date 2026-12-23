@@ -32,6 +32,6 @@ Every music-theory course, jazz chord chart (ii–V–I) and pop songwriting man
 ## Threads
 
 - [[cartesian-doubt]] — Rameau, an admirer of Descartes, sought to deduce harmony from a few self-evident principles.
-- [[newton]] — Rameau hoped to be the Newton of harmony, reducing it to one natural law.
+- [[newtonian-mechanics]] — Rameau hoped to be the Newton of harmony, reducing it to one natural law.
 - [[encyclopedie]] — Rameau quarrelled with the Encyclopédistes Rousseau and d'Alembert over harmony's principles.
 - [[harmonic-series]] — Rameau grounded the major triad in the natural harmonics of a vibrating string.

@@ -23,5 +23,5 @@ Art served **devotion**, **memory** (tomb monuments), **politics** (Donatello's 
 
 ## Threads
 
-- [[creativedestruction]] — Medici banking profits, reinvested in culture, show how commercial capital financed cultural innovation.
+- [[creative-destruction]] — Medici banking profits, reinvested in culture, show how commercial capital financed cultural innovation.
 - [[art]] — Patronage explains why Renaissance art looks the way it does: it was made to order.

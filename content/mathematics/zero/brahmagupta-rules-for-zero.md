@@ -33,5 +33,5 @@ Around the 770s, under the Abbasid caliph al-Mansur, an Indian astronomical text
 ## Threads
 
 - [[al-khwarizmi]] — Al-Khwarizmi built Baghdad's algebra and arithmetic on knowledge that included Indian works descended from Brahmagupta.
-- [[islamicgolden]] — The Arabic *Sindhind* brought Brahmagupta's astronomy into the Abbasid translation movement.
+- [[islamic-golden-age]] — The Arabic *Sindhind* brought Brahmagupta's astronomy into the Abbasid translation movement.
 - [[economics]] — Brahmagupta's language of fortunes and debts shows negative numbers emerging from the arithmetic of credit and debt.

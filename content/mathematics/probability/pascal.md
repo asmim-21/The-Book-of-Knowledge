@@ -29,7 +29,7 @@ Expected value is now the foundation of insurance premiums, financial pricing an
 
 ## Threads
 
-- [[monotheism]] — Pascal's wager applied the new mathematics of expectation to belief in the Christian God.
+- [[abrahamic-monotheism]] — Pascal's wager applied the new mathematics of expectation to belief in the Christian God.
 - [[economics]] — Expected value underlies the pricing of insurance, annuities and financial risk.
-- [[gametheory]] — Game theory extends Pascal's expected value to situations where outcomes depend on other players' choices.
+- [[game-theory]] — Game theory extends Pascal's expected value to situations where outcomes depend on other players' choices.
 - [[law-of-large-numbers]] — Expected value is meaningful because, over many repetitions, average outcomes converge on it.

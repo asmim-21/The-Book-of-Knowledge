@@ -62,7 +62,7 @@ Art historians use **formal analysis** (looking closely at line, colour, composi
 
 Art is how cultures record what they value and fear, and it is often the first place new ideas become visible. It is threaded through the rest of this book. Perspective is applied **geometry**; colour theory sits on the **physics** of light and the **biology** of vision; the sublime and taste belong to **philosophy**; Surrealism grew from **psychoanalysis**; abstraction drew on **mysticism** and religion; rasa connects to Indian performance and **religion**; and questions of who owns sacred and Indigenous art meet **anthropology** and politics. Learning to look closely at a picture trains the same attention that every other field depends on.
 
-The ten ideas in this section run roughly from the ancient to the modern: [[mimesis]], [[rasa]], [[perspective]], [[goldenratio|the golden ratio]], [[colortheory|colour theory]], [[sublime|the sublime]], [[impressionism]], [[abstraction]], [[surrealism]] and [[arttherapy|art as healing]].
+The ten ideas in this section run roughly from the ancient to the modern: [[mimesis]], [[rasa-theory]], [[linear-perspective]], [[golden-ratio|the golden ratio]], [[colour-theory|colour theory]], [[sublime|the sublime]], [[impressionism]], [[abstraction]], [[surrealism]] and [[art-therapy|art as healing]].
 
 ## Threads
 

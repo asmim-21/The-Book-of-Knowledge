@@ -74,11 +74,11 @@ Beyond the lab, alchemy's images live on in art, literature and psychology, from
 
 ## Threads
 
-- [[islamicgolden]] — Jabir ibn Hayyan's alchemy gave chemistry distillation and words like 'alkali' and 'alembic'.
+- [[islamic-golden-age]] — Jabir ibn Hayyan's alchemy gave chemistry distillation and words like 'alkali' and 'alembic'.
 - [[jung]] — Jung read alchemy as a symbolic map of psychological transformation.
 - [[aristotle]] — Aristotle's four elements and theory of change made transmutation look reasonable to alchemists.
 - [[mysticism]] — For many adepts the Great Work was a mystical path in which purifying matter and purifying the soul were one process.
 - [[taoism]] — Chinese alchemy, inner and outer, grew within Daoist pursuit of immortality.
-- [[atomictheory]] — Lavoisier and Dalton's elements replaced alchemy's principles, closing the door on transmutation — until Rutherford reopened it.
-- [[scirev]] — Boyle and Newton practised alchemy alongside the new mechanical philosophy, blurring the line between magic and science.
+- [[atomic-theory]] — Lavoisier and Dalton's elements replaced alchemy's principles, closing the door on transmutation — until Rutherford reopened it.
+- [[scientific-revolution]] — Boyle and Newton practised alchemy alongside the new mechanical philosophy, blurring the line between magic and science.
 - [[surrealism]] — Surrealists such as Max Ernst and Leonora Carrington borrowed alchemical imagery of transformation.

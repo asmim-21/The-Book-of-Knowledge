@@ -30,6 +30,6 @@ TikTok's "For You" feed learns from every second a user lingers on a video, need
 
 ## Threads
 
-- [[supplydemand]] — Platforms set prices algorithmically, as in surge pricing, adjusting to supply and demand in real time.
+- [[supply-and-demand]] — Platforms set prices algorithmically, as in surge pricing, adjusting to supply and demand in real time.
 - [[marxism]] — Critics describe user activity on platforms as unpaid labour producing value captured by the platform's owners.
-- [[biases]] — Engagement-maximising designs exploit cognitive biases such as variable rewards and negativity bias.
+- [[cognitive-biases]] — Engagement-maximising designs exploit cognitive biases such as variable rewards and negativity bias.

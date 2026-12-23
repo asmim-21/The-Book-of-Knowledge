@@ -24,5 +24,5 @@ Shang Yang punished the crown prince's tutors when the prince broke the law. Aft
 
 ## Threads
 
-- [[realism]] — Shang Yang's single-minded pursuit of state power is a classic case of political realism.
-- [[commons]] — Collective responsibility units show how mutual monitoring can enforce rules in a community.
+- [[political-realism]] — Shang Yang's single-minded pursuit of state power is a classic case of political realism.
+- [[tragedy-of-the-commons]] — Collective responsibility units show how mutual monitoring can enforce rules in a community.

@@ -64,7 +64,7 @@ Waves erode **headlands**, build **spits** and **barrier islands**, and move san
 
 ## Criticisms and debates
 
-Davis's cycle of erosion dominated teaching for half a century, but it was criticised as a neat narrative that was hard to test. **Walther Penck** in Germany argued in the 1920s that landforms reflect the *rate* of uplift, not a fixed life cycle, and later process geomorphologists largely set Davis aside in favour of Gilbert's equilibrium thinking. A newer debate concerns **tectonics versus climate**: do mountains rise because of plate collision, or are they partly pulled up because erosion removes weight and the crust rebounds (see [[isostasy]])? Researchers also argue over how much of today's landscape is the work of ordinary everyday processes and how much the work of rare extreme events — the old uniformitarianism–catastrophism question (see [[deeptime]]) in a modern form.
+Davis's cycle of erosion dominated teaching for half a century, but it was criticised as a neat narrative that was hard to test. **Walther Penck** in Germany argued in the 1920s that landforms reflect the *rate* of uplift, not a fixed life cycle, and later process geomorphologists largely set Davis aside in favour of Gilbert's equilibrium thinking. A newer debate concerns **tectonics versus climate**: do mountains rise because of plate collision, or are they partly pulled up because erosion removes weight and the crust rebounds (see [[isostasy]])? Researchers also argue over how much of today's landscape is the work of ordinary everyday processes and how much the work of rare extreme events — the old uniformitarianism–catastrophism question (see [[deep-time]]) in a modern form.
 
 ## Legacy and why it matters now
 
@@ -73,10 +73,10 @@ Landscape science underlies flood mapping, dam design, landslide warning, coasta
 ## Threads
 
 - [[neolithic-revolution]] — The first farming villages grew on floodplains and loess soils, tying the agricultural revolution to landscape processes.
-- [[chaos]] — River networks, coastlines and drainage patterns show the fractal, scale-free geometry studied by chaos and complexity theory.
+- [[chaos-theory]] — River networks, coastlines and drainage patterns show the fractal, scale-free geometry studied by chaos and complexity theory.
 - [[ecology]] — Vegetation and landforms shape each other: roots hold slopes and beavers rebuild whole river systems.
-- [[commons]] — Rivers and groundwater are classic shared resources, prone to overuse where many draw on them without coordination.
+- [[tragedy-of-the-commons]] — Rivers and groundwater are classic shared resources, prone to overuse where many draw on them without coordination.
 - [[taoism]] — Laozi's image of soft water overcoming hard rock is, literally, how rivers carve canyons.
 - [[history]] — Hydraulic civilisations from the Nile to the Yellow River rose and fell with floods, silt and salt.
-- [[atmos]] — Rain and evaporation are the hinge between the atmosphere and the land's water.
+- [[atmosphere-and-oceans]] — Rain and evaporation are the hinge between the atmosphere and the land's water.
 - [[great-acceleration]] — Human sediment movement and damming are among the clearest signals of the Great Acceleration.

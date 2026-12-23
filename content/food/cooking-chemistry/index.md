@@ -81,8 +81,8 @@ Food chemistry underpins the food industry — from bread improvers and emulsifi
 ## Threads
 
 - [[chemistry]] — Cooking applies organic and physical chemistry to everyday materials.
-- [[bonding]] — Hydrogen bonds, disulfide bridges and hydrophobic interactions decide how proteins and starches set.
-- [[thermo]] — Heat transfer and phase change govern every cooking method from boiling to sous vide.
+- [[chemical-bonding]] — Hydrogen bonds, disulfide bridges and hydrophobic interactions decide how proteins and starches set.
+- [[thermodynamics]] — Heat transfer and phase change govern every cooking method from boiling to sous vide.
 - [[alchemy]] — Early chemists learned distillation, fermentation and extraction in kitchens and stillrooms.
 - [[gastronomy]] — Molecular gastronomy turned food chemistry into a culinary movement.
 - [[fermentation]] — Fermentation is chemistry carried out by microbes rather than heat.

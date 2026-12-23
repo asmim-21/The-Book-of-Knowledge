@@ -15,5 +15,5 @@ Anthropologists stress that descent systems are flexible in practice: people man
 
 ## Threads
 
-- [[dharma]] — North Indian gotra rules and matrilineal Khasi and Nair systems show India's diversity of descent.
+- [[dharma-and-karma]] — North Indian gotra rules and matrilineal Khasi and Nair systems show India's diversity of descent.
 - [[marxism]] — Engels linked patrilineal inheritance to the rise of private property.

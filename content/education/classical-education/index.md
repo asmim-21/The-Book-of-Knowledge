@@ -69,7 +69,7 @@ Aristotle's *Nicomachean Ethics* and *Politics* argue that virtues are acquired 
 - **Elitism and exclusion.** Classical education presupposed slavery and leisure; it trained a small class of free men. Aristotle explicitly thought manual labour degrading to a citizen.
 - **Rote and violence.** The memorisation and the cane of the ancient classroom were satirised even in antiquity; Augustine's *Confessions* recalls the misery of his school beatings.
 - **Form over substance.** Critics from Tacitus onward complained that declamation had become empty display, detached from real politics once the Roman Republic fell.
-- **Western canon wars.** In the twentieth century, defenders of "great books" curricula invoked classical paideia, while critics argued that the canon presented one culture's tradition as universal. Historians also stress that the Greeks themselves borrowed from Egypt and Mesopotamia, and that Greek learning reached medieval Europe largely through Arabic translation ([[islamicgolden]]).
+- **Western canon wars.** In the twentieth century, defenders of "great books" curricula invoked classical paideia, while critics argued that the canon presented one culture's tradition as universal. Historians also stress that the Greeks themselves borrowed from Egypt and Mesopotamia, and that Greek learning reached medieval Europe largely through Arabic translation ([[islamic-golden-age]]).
 
 ## Legacy and why it matters now
 
@@ -84,5 +84,5 @@ Today the old questions are live again. Should schools prioritise knowledge or s
 - [[stoicism]] — Stoic schools in Athens and Rome treated philosophy as an education in how to live.
 - [[renaissance]] — Humanists rebuilt schooling around Cicero and Quintilian, reviving classical rhetoric and letters.
 - [[democracy]] — Athenian democracy created the demand for teachers of argument, the Sophists.
-- [[islamicgolden]] — Greek learning passed into medieval Europe largely through Arabic translation and commentary.
+- [[islamic-golden-age]] — Greek learning passed into medieval Europe largely through Arabic translation and commentary.
 - [[language]] — Grammar, the first of the liberal arts, began as the classical study of correct speech and the poets.

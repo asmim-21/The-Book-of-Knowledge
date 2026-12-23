@@ -14,5 +14,5 @@ Thomas Aquinas adapted hylomorphism to Christian doctrine (with the twist that t
 
 ## Threads
 
-- [[mindbody]] — Aristotle's "soul is the form of the body" is a third option between dualism and materialism, revived in modern philosophy of mind.
+- [[mind-body-problem]] — Aristotle's "soul is the form of the body" is a third option between dualism and materialism, revived in modern philosophy of mind.
 - [[four-causes]] — Matter and form are two of the four causes, seen as the structure of every object.

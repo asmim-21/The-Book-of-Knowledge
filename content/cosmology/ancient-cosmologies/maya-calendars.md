@@ -25,6 +25,6 @@ Venus mattered ritually. Some scholars argue that Maya rulers timed wars by its 
 ## Threads
 
 - [[zero]] — The Maya independently invented a zero sign for their Long Count.
-- [[sacred]] — Maya calendars structured a sacred time in which days and cycles had ritual character.
+- [[ritual-and-the-sacred]] — Maya calendars structured a sacred time in which days and cycles had ritual character.
 - [[dating-the-past]] — Correlating Long Count dates with the Western calendar is a key problem in dating Maya archaeology.
 - [[mesopotamian-cosmos]] — Like Babylonian astronomers, Maya scribes predicted Venus and eclipses arithmetically from long records.

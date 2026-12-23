@@ -29,7 +29,7 @@ Robert House's 1977 theory of charismatic leadership and Jay Conger and Rabindra
 
 ## Threads
 
-- [[weber]] — Weber's study of the Protestant ethic and his typology of authority come from the same project of explaining how belief drives social action.
-- [[humanistic]] — Burns built transforming leadership on Maslow's idea that people can be moved up a hierarchy of needs towards self-actualisation.
-- [[monotheism]] — Weber modelled charisma on the Hebrew prophets and early Christianity, where authority rested on a gift of grace.
+- [[protestant-ethic]] — Weber's study of the Protestant ethic and his typology of authority come from the same project of explaining how belief drives social action.
+- [[humanistic-psychology]] — Burns built transforming leadership on Maslow's idea that people can be moved up a hierarchy of needs towards self-actualisation.
+- [[abrahamic-monotheism]] — Weber modelled charisma on the Hebrew prophets and early Christianity, where authority rested on a gift of grace.
 - [[situational-leadership]] — Transformational theory displaced contingency models by claiming that some leadership works across almost all situations.

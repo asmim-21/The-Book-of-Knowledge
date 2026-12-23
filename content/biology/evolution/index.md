@@ -44,7 +44,7 @@ In 1968 the Japanese geneticist **Motoo Kimura** proposed the **neutral theory**
 ## The evidence
 
 - **Fossils.** Transitional forms are found in rocks of the predicted age. *Tiktaalik*, a fish with a neck and wrist-like fin bones, was discovered in Arctic Canada in 2004 by a team that went looking in rocks about 375 million years old.
-- **Biogeography.** Island species resemble those of the nearest mainland. Marsupials dominate Australia because of the history of the continents ([[plates]]).
+- **Biogeography.** Island species resemble those of the nearest mainland. Marsupials dominate Australia because of the history of the continents ([[plate-tectonics]]).
 - **Homology.** The human arm, the bat's wing and the whale's flipper share the same bones.
 - **Molecules.** All known life uses DNA and nearly the same genetic code, and family trees built from different genes broadly agree.
 - **Direct observation.** Evolution can be watched in finches, guppies, mosquitoes and microbes. **Richard Lenski's** experiment, begun in 1988, has followed twelve populations of *E. coli* for tens of thousands of generations; one of them evolved the ability to feed on citrate in the presence of oxygen.
@@ -83,7 +83,7 @@ It has also changed how we see ourselves. Humans are one twig on a very large tr
 ## Threads
 
 - [[genetics]] — The 'modern synthesis' joined Darwin's selection with Mendel's genetics.
-- [[invisiblehand]] — Darwin was spurred by Malthus's economics of population and competition.
-- [[attachment]] — Bowlby drew on evolution and animal studies: attachment keeps infants close to protectors.
+- [[classical-economics]] — Darwin was spurred by Malthus's economics of population and competition.
+- [[attachment-theory]] — Bowlby drew on evolution and animal studies: attachment keeps infants close to protectors.
 - [[siccar-point]] — Hutton's evidence of immense time at Siccar Point opened the span that slow evolution needs.
-- [[biol-taxonomy]] — Common descent turned classification from a filing system into a family tree.
+- [[taxonomy]] — Common descent turned classification from a filing system into a family tree.

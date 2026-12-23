@@ -64,8 +64,8 @@ Alfred North Whitehead famously said the European philosophical tradition "consi
 
 ## Threads
 
-- [[euclid]] — Plato saw perfect geometric shapes as the clearest example of Forms; mathematical Platonism still asks whether numbers exist independently of us.
-- [[monotheism]] — Neoplatonism shaped Christian theology through Augustine and fed into Islamic and Jewish philosophy.
+- [[euclidean-geometry]] — Plato saw perfect geometric shapes as the clearest example of Forms; mathematical Platonism still asks whether numbers exist independently of us.
+- [[abrahamic-monotheism]] — Neoplatonism shaped Christian theology through Augustine and fed into Islamic and Jewish philosophy.
 - [[mimesis]] — Plato distrusted painting and poetry as copies of copies of the Forms — the start of 2,400 years of debate on what art is for.
 - [[renaissance]] — Ficino's Platonic Academy in Florence revived Plato and inspired Renaissance art's search for ideal beauty.
-- [[axial]] — Socrates and Plato belong to the Axial Age burst of thought in Greece.
+- [[axial-age]] — Socrates and Plato belong to the Axial Age burst of thought in Greece.

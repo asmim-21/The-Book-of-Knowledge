@@ -14,6 +14,6 @@ This passage became one of the most influential in modern thought, especially th
 
 ## Threads
 
-- [[feminism]] — De Beauvoir used Hegel's master–slave dialectic to explain how woman was made man's "Other".
-- [[conflict]] — The struggle for recognition became a model for analysing domination between classes, races and genders.
-- [[symbolic]] — The idea that the self is formed through others' recognition prefigures Mead's social self.
+- [[feminist-theory]] — De Beauvoir used Hegel's master–slave dialectic to explain how woman was made man's "Other".
+- [[conflict-theory]] — The struggle for recognition became a model for analysing domination between classes, races and genders.
+- [[symbolic-interactionism]] — The idea that the self is formed through others' recognition prefigures Mead's social self.

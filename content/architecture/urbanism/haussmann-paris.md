@@ -31,6 +31,6 @@ The works were enormously costly, financed by complex borrowing that helped brin
 
 ## Threads
 
-- [[germtheory]] — Haussmann's sewers and water supply were part of the sanitary revolution against cholera.
+- [[germ-theory]] — Haussmann's sewers and water supply were part of the sanitary revolution against cholera.
 - [[marxism]] — Marxist critics read Haussmann's Paris as capital reshaping the city and pushing the working class out.
 - [[baroque-architecture]] — Haussmann's axial vistas inherit the Baroque urbanism of Sixtus V's Rome and Versailles.

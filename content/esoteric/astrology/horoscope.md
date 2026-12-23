@@ -35,6 +35,6 @@ An astrologer synthesises planet (what), sign (how), house (where in life) and a
 
 ## Threads
 
-- [[euclid]] — Constructing houses and aspects required spherical geometry and trigonometry, which astrologers helped develop.
+- [[euclidean-geometry]] — Constructing houses and aspects required spherical geometry and trigonometry, which astrologers helped develop.
 - [[cosmology]] — The chart encodes a geocentric picture of the sphere of heaven turning around the earth.
 - [[vimsottari-dasa]] — Indian astrology builds its predictive time-periods on the same rising-sign chart.

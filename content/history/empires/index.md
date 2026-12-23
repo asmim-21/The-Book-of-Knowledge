@@ -74,6 +74,6 @@ The age of empire drew most of today's borders, spread European languages (Engli
 - [[said-orientalism]] — Said's *Orientalism* exposed how imperial knowledge constructed the colonised "East".
 - [[race-as-social-construct]] — Scientific racism was developed and used to justify colonial rule and slavery.
 - [[marxism]] — Lenin and later Marxists explained imperialism as a stage of capitalism.
-- [[humanrights]] — From Las Casas to anticolonial movements, the struggle against empire shaped human-rights thinking.
-- [[realism]] — The scramble for colonies was driven by great-power rivalry, a core case for realist theory.
-- [[culturalrel]] — Cultural relativism developed partly as a reaction against the colonial ranking of peoples.
+- [[human-rights]] — From Las Casas to anticolonial movements, the struggle against empire shaped human-rights thinking.
+- [[political-realism]] — The scramble for colonies was driven by great-power rivalry, a core case for realist theory.
+- [[cultural-relativism]] — Cultural relativism developed partly as a reaction against the colonial ranking of peoples.

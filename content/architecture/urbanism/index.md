@@ -26,7 +26,7 @@ Planners balance a few recurring tensions:
 1. **Order versus organic growth.** A grid is easy to survey, sell and navigate; a medieval street pattern responds to topography and accumulates character. Most cities are layered mixtures of both.
 2. **Movement.** Street widths and networks are shaped by the dominant mode of transport — feet and carts, trams, railways, cars. Twentieth-century cities were largely redesigned for the private car; many are now trying to reverse that.
 3. **Public versus private.** Planning decides what belongs to everyone — streets, squares, parks, waterfronts — and how private land can be used, through **zoning**, building codes and height limits.
-4. **Health.** Many planning reforms began as public health measures: clean water, sewers, light and air. The nineteenth-century acceptance of [[germtheory]] and the mapping of cholera outbreaks changed how cities were built.
+4. **Health.** Many planning reforms began as public health measures: clean water, sewers, light and air. The nineteenth-century acceptance of [[germ-theory]] and the mapping of cholera outbreaks changed how cities were built.
 5. **Power and justice.** Who decides, who benefits and who is moved out are always political questions.
 
 ## How it works: tools of the planner
@@ -62,9 +62,9 @@ Cities concentrate both humanity's problems and its solutions. Dense, walkable, 
 ## Threads
 
 - [[dawn-of-everything-debate]] — Archaeology of early cities, such as those of the Indus and Mesopotamia, challenges the idea that urban life always required kings and hierarchy.
-- [[industrial]] — The industrial revolution created the overcrowded cities that modern planning was invented to reform.
-- [[commons]] — Streets, parks and public squares are urban commons, vulnerable to enclosure and neglect.
-- [[conflict]] — Conflict theorists read the city as a battleground of classes over space, rent and displacement.
+- [[industrial-revolution]] — The industrial revolution created the overcrowded cities that modern planning was invented to reform.
+- [[tragedy-of-the-commons]] — Streets, parks and public squares are urban commons, vulnerable to enclosure and neglect.
+- [[conflict-theory]] — Conflict theorists read the city as a battleground of classes over space, rent and displacement.
 - [[democracy]] — Public squares and assemblies, from the agora to modern plazas, give democracy a physical setting.
-- [[vernacular]] — Unplanned, organically grown towns are the vernacular counterpart to the planned city.
+- [[vernacular-architecture]] — Unplanned, organically grown towns are the vernacular counterpart to the planned city.
 - [[renaissance-architecture]] — Renaissance ideal cities and Baroque axial streets invented the planning language later used by Haussmann and Canberra.

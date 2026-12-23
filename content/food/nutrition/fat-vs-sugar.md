@@ -24,6 +24,6 @@ The history is **genuinely debated**. Some writers present Keys as a villain who
 
 ## Threads
 
-- [[biases]] — Confirmation bias and the authority of a dominant scientist both coloured how the evidence was read.
-- [[philsci]] — The episode is a case study in how funding, personality and paradigms shape what counts as scientific consensus.
+- [[cognitive-biases]] — Confirmation bias and the authority of a dominant scientist both coloured how the evidence was read.
+- [[philosophy-of-science]] — The episode is a case study in how funding, personality and paradigms shape what counts as scientific consensus.
 - [[sugar-and-slavery]] — Yudkin's target was the same commodity whose rise Sidney Mintz traced through slavery and empire.

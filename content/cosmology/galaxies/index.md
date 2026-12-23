@@ -19,7 +19,7 @@ A century ago, many astronomers believed the Milky Way was the whole universe. T
 - **1980s**: redshift surveys at the Harvard–Smithsonian Center for Astrophysics (CfA) reveal walls and voids.
 - **2005**: **baryon acoustic oscillations** are detected in galaxy surveys.
 - **2013–2025**: the Gaia spacecraft maps nearly two billion stars in the Milky Way.
-- **2022 onwards**: the James Webb Space Telescope (JWST) finds galaxies from the first few hundred million years after the [[bigbang|Big Bang]].
+- **2022 onwards**: the James Webb Space Telescope (JWST) finds galaxies from the first few hundred million years after the [[big-bang|Big Bang]].
 
 ## The core idea
 
@@ -75,14 +75,14 @@ How many galaxies are there? A 2016 estimate suggested around two trillion in th
 
 ## Legacy and why it matters now
 
-The discovery that the Milky Way is one galaxy among many was as dramatic a shift in humanity's place as [[heliocentrism]]. It also made cosmology possible: once galaxies were known to be distant, their redshifts revealed the expansion of the universe. Maps of the cosmic web are now one of the main tools for testing the nature of [[darkmatter|dark matter and dark energy]]. Surveys such as DESI, ESA's Euclid mission (launched 2023) and the Vera C. Rubin Observatory are mapping billions of galaxies to measure how the web has grown over cosmic time. The cosmic web also has a strange beauty, often compared to networks of neurons, which links it to discussions in art about the [[sublime]].
+The discovery that the Milky Way is one galaxy among many was as dramatic a shift in humanity's place as [[heliocentrism]]. It also made cosmology possible: once galaxies were known to be distant, their redshifts revealed the expansion of the universe. Maps of the cosmic web are now one of the main tools for testing the nature of [[dark-matter-and-dark-energy|dark matter and dark energy]]. Surveys such as DESI, ESA's Euclid mission (launched 2023) and the Vera C. Rubin Observatory are mapping billions of galaxies to measure how the web has grown over cosmic time. The cosmic web also has a strange beauty, often compared to networks of neurons, which links it to discussions in art about the [[sublime]].
 
 ## Threads
 
 - [[kant]] — Kant's 1755 "island universe" hypothesis anticipated the discovery that spiral nebulae are galaxies.
-- [[newton]] — Newtonian gravity still describes most of the motions within and between galaxies.
+- [[newtonian-mechanics]] — Newtonian gravity still describes most of the motions within and between galaxies.
 - [[relativity]] — General relativity supplies the expanding spacetime in which the cosmic web grows.
 - [[sublime]] — Images of deep fields and the cosmic web evoke the feeling of the sublime that philosophers described.
 - [[computing]] — Cosmological simulations of the web are among the largest calculations ever run.
-- [[chaos]] — Galaxy formation from tiny initial fluctuations shows how simple laws produce complex structure.
+- [[chaos-theory]] — Galaxy formation from tiny initial fluctuations shows how simple laws produce complex structure.
 - [[missing-mass]] — Galaxy rotation curves gave the first strong case for dark matter.

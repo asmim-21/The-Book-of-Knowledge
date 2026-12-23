@@ -78,5 +78,5 @@ The study of **collapse** — the end of the Classic Maya, the Indus cities, Bro
 ## Threads
 
 - [[evolution]] — Archaeology extends the evolutionary story of humans into the cultural changes of the last 300,000 years.
-- [[commons]] — Archaeology traces how humans moved from shared foraging lands to owned farmland.
+- [[tragedy-of-the-commons]] — Archaeology traces how humans moved from shared foraging lands to owned farmland.
 - [[neo-evolutionism]] — Archaeologists still use (and argue about) the band–tribe–chiefdom–state sequence.

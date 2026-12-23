@@ -31,6 +31,6 @@ Posidonius rejected Chrysippus's purely cognitive view and restored Plato's non-
 
 ## Threads
 
-- [[cognitive]] — Appraisal theories of emotion in cognitive psychology revive the Stoic claim that feelings follow evaluations.
+- [[cognitive-psychology]] — Appraisal theories of emotion in cognitive psychology revive the Stoic claim that feelings follow evaluations.
 - [[neuroscience]] — Fast, automatic emotional responses in the brain resemble Seneca's involuntary "first movements" before assent.
 - [[eudaimonia]] — Aristotle sought emotions felt in the right measure; the Stoics aimed to remove passions rooted in false judgments.

@@ -75,5 +75,5 @@ Ordinary life is still full of Maussian gifts. A wedding gift list, a round of d
 
 ## Threads
 
-- [[behavioralecon]] — Economic anthropology and behavioural economics both show economic life is social and moral, not purely rational.
-- [[supplydemand]] — Substantivists argued supply-and-demand models don't fit economies embedded in kinship and religion.
+- [[behavioural-economics]] — Economic anthropology and behavioural economics both show economic life is social and moral, not purely rational.
+- [[supply-and-demand]] — Substantivists argued supply-and-demand models don't fit economies embedded in kinship and religion.

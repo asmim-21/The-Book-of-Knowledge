@@ -24,5 +24,5 @@ The historian **Robert Darnton** (*The Business of Enlightenment*, 1979) showed 
 
 ## Threads
 
-- [[ai]] — The dream of organising all human knowledge into a navigable system runs from the Encyclopédie to modern AI.
+- [[artificial-intelligence]] — The dream of organising all human knowledge into a navigable system runs from the Encyclopédie to modern AI.
 - [[empiricism]] — D'Alembert's tree of knowledge grounded all learning in the senses, following Locke and Bacon.

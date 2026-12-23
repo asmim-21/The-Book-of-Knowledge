@@ -31,4 +31,4 @@ Translated into Latin in the twelfth century by **Gerard of Cremona** in Toledo,
 - [[ibn-al-nafis]] — Ibn al-Nafis discovered the pulmonary circulation while commenting on the Canon's anatomy.
 - [[four-causes]] — Ibn Sina organised the causes of disease into Aristotle's material, formal, efficient and final causes.
 - [[randomised-controlled-trial]] — The Canon's rules for testing drugs anticipated principles later formalised in clinical trials.
-- [[islamicgolden]] — The Canon was the crowning medical synthesis of the Islamic Golden Age's translation movement.
+- [[islamic-golden-age]] — The Canon was the crowning medical synthesis of the Islamic Golden Age's translation movement.

@@ -15,5 +15,5 @@ Examples abound. In many Hindu traditions, **life-cycle rites** (*saṃskāras*)
 
 ## Threads
 
-- [[dharma]] — Hindu saṃskāras like the upanayana and wedding rites follow van Gennep's three-stage pattern.
-- [[piaget]] — Rites of passage mark the life stages that developmental psychology studies.
+- [[dharma-and-karma]] — Hindu saṃskāras like the upanayana and wedding rites follow van Gennep's three-stage pattern.
+- [[developmental-stages]] — Rites of passage mark the life stages that developmental psychology studies.

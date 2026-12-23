@@ -14,5 +14,5 @@ Critics asked whether the cogito is really an inference ("therefore") or an imme
 
 ## Threads
 
-- [[ai]] — The brain in a vat and the simulation hypothesis are modern versions of Descartes's evil demon.
-- [[euclid]] — Descartes wanted to rebuild all knowledge with geometry's certainty, from self-evident starting points.
+- [[artificial-intelligence]] — The brain in a vat and the simulation hypothesis are modern versions of Descartes's evil demon.
+- [[euclidean-geometry]] — Descartes wanted to rebuild all knowledge with geometry's certainty, from self-evident starting points.

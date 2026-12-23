@@ -27,6 +27,6 @@ The exercises have been adapted in CBT (behavioural experiments, thought records
 
 ## Threads
 
-- [[arttherapy]] — Like Marcus Aurelius's private notebook, expressive writing and art-making are used as daily tools for working through feeling.
+- [[art-therapy]] — Like Marcus Aurelius's private notebook, expressive writing and art-making are used as daily tools for working through feeling.
 - [[cosmology]] — Marcus's "view from above" anticipates the "overview effect" astronauts report when seeing Earth as a small point in space.
 - [[mysticism]] — Contemplative practices in many traditions share the Stoic aim of transforming the self through disciplined attention.

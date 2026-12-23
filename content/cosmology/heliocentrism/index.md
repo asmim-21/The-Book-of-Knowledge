@@ -69,8 +69,8 @@ It also left a cultural legacy. "Copernican revolution" became a phrase for any 
 
 ## Threads
 
-- [[scirev]] — Copernicus's 1543 book is often taken as the start of the Scientific Revolution.
-- [[newton]] — Newton's law of gravitation explained why the planets obey Kepler's laws round the Sun.
+- [[scientific-revolution]] — Copernicus's 1543 book is often taken as the start of the Scientific Revolution.
+- [[newtonian-mechanics]] — Newton's law of gravitation explained why the planets obey Kepler's laws round the Sun.
 - [[aristotle]] — Aristotle's physics of natural places supplied the main reason for believing the Earth stood still.
 - [[renaissance]] — Copernicus was a product of Renaissance humanism, which revived Greek texts such as those reporting Aristarchus.
 - [[kant]] — Kant compared his reversal of how mind and objects relate to Copernicus's reversal of Earth and Sun.

@@ -35,4 +35,4 @@ Mobile phone networks, video calls and even modern telephone systems now run ove
 ## Threads
 
 - [[systems-thinking]] — Baran's distributed network was designed as a resilient system with no single point of failure.
-- [[realism]] — Cold War fears of nuclear attack shaped research into survivable communication networks.
+- [[political-realism]] — Cold War fears of nuclear attack shaped research into survivable communication networks.

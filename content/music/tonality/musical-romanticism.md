@@ -27,6 +27,6 @@ Romantic **nationalism** produced Chopin's mazurkas, Smetana's *Má vlast*, Muss
 ## Threads
 
 - [[kantian-sublime]] — Romantic music aspired to the boundless, overwhelming experience that Kant called sublime.
-- [[myth]] — The *Ring* reworks the Norse and Germanic myths of the *Eddas* and the *Nibelungenlied*.
+- [[heros-journey]] — The *Ring* reworks the Norse and Germanic myths of the *Eddas* and the *Nibelungenlied*.
 - [[studio-system]] — Studio-era composers such as Max Steiner and Erich Korngold brought the Wagnerian leitmotif into film scoring.
 - [[opera]] — Wagner's music drama was a self-conscious revolt against the number opera of arias and recitative.

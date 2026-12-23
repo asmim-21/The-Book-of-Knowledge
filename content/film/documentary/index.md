@@ -72,8 +72,8 @@ Documentary matters because it shapes what societies believe about themselves: G
 - [[empiricism]] — Documentary rests on the empiricist faith that observation can reveal how the world is.
 - [[fieldwork]] — Observational documentary and participant observation share the method of immersion in others' lives.
 - [[democracy]] — Grierson saw documentary as civic education for an informed, democratic public.
-- [[aiethics]] — Synthetic and deepfake video threaten documentary's claim that the camera records what really happened.
-- [[symbolic]] — Goffman's insight that people perform themselves for others explains how subjects act for the camera.
-- [[montage]] — Vertov's Kino-Eye and Shub's compilation films founded Soviet documentary montage.
+- [[ai-ethics]] — Synthetic and deepfake video threaten documentary's claim that the camera records what really happened.
+- [[symbolic-interactionism]] — Goffman's insight that people perform themselves for others explains how subjects act for the camera.
+- [[soviet-montage]] — Vertov's Kino-Eye and Shub's compilation films founded Soviet documentary montage.
 - [[neorealism]] — Neorealism borrowed documentary's real locations and non-actors for fiction, blurring the two.
-- [[thirdcinema]] — *The Hour of the Furnaces* and Latin American militant cinema made documentary a weapon of liberation.
+- [[third-cinema]] — *The Hour of the Furnaces* and Latin American militant cinema made documentary a weapon of liberation.

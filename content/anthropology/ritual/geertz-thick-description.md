@@ -11,6 +11,6 @@ The essay is a masterpiece of interpretive writing and became widely read in his
 
 ## Threads
 
-- [[weber]] — Geertz's "webs of significance" came directly from Max Weber's interpretive sociology.
-- [[phenom]] — Thick description draws on Ryle and phenomenology to interpret actions through their meaning.
-- [[gametheory]] — Geertz borrowed Bentham's "deep play" — bets so high they're irrational — to explain Balinese status gambling.
+- [[protestant-ethic]] — Geertz's "webs of significance" came directly from Max Weber's interpretive sociology.
+- [[phenomenology]] — Thick description draws on Ryle and phenomenology to interpret actions through their meaning.
+- [[game-theory]] — Geertz borrowed Bentham's "deep play" — bets so high they're irrational — to explain Balinese status gambling.

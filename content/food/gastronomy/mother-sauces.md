@@ -28,4 +28,4 @@ The scheme is partly a teaching convention; Escoffier himself discussed more bas
 
 - [[starch]] — Roux-thickened sauces depend on starch gelatinisation in hot liquid.
 - [[chemistry]] — Thickening, emulsifying and reducing are applied colloid chemistry.
-- [[saussure]] — Like Saussure's language, the mother-sauce system is a structure in which each sauce gains meaning through its differences from the others.
+- [[structural-linguistics]] — Like Saussure's language, the mother-sauce system is a structure in which each sauce gains meaning through its differences from the others.

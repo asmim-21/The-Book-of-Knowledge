@@ -53,7 +53,7 @@ The decision-making side was formalised by **Victor Vroom and Philip Yetton** (1
 
 ## Criticisms and debates
 
-The deepest criticism is that leadership is **over-credited**. James Meindl's work on the **romance of leadership** (1985) showed that people attribute organisational success and failure to leaders far more than the evidence warrants, especially when outcomes are extreme — a case of the fundamental attribution error (see [[biases]]). Studies of chief executive succession suggest the leader's effect on company performance is real but smaller than business magazines imply, and difficult to separate from industry and economic conditions.
+The deepest criticism is that leadership is **over-credited**. James Meindl's work on the **romance of leadership** (1985) showed that people attribute organisational success and failure to leaders far more than the evidence warrants, especially when outcomes are extreme — a case of the fundamental attribution error (see [[cognitive-biases]]). Studies of chief executive succession suggest the leader's effect on company performance is real but smaller than business magazines imply, and difficult to separate from industry and economic conditions.
 
 A second criticism is **circularity**: many models define good leadership by its outcomes and then "discover" that it produces good outcomes. A third is **bias**: most classic studies sampled white, male, American managers. Research on the **glass ceiling** and Michelle Ryan and Alex Haslam's **glass cliff** (2005) — the finding that women are disproportionately appointed to lead organisations already in crisis — shows how ideas of who "looks like" a leader shape careers. Critical leadership studies, influenced by sociology, also ask whether the language of leadership disguises ordinary power relations and makes followers passive. Finally, the field is crowded with **overlapping constructs** — transformational, authentic, ethical and servant leadership correlate so strongly in surveys that some researchers doubt they are distinct.
 
@@ -64,8 +64,8 @@ Leadership has become a vast industry of courses, coaches, 360-degree feedback t
 ## Threads
 
 - [[philosopher-kings]] — Plato's philosopher-king is the oldest argument that rule should go to those with the right character and training, the ancestor of trait theory.
-- [[realism]] — Machiavelli's *The Prince* gave leadership its hard-headed, power-focused tradition, the counterpoint to servant and transformational ideals.
-- [[biases]] — The romance of leadership and implicit leader prototypes are attribution errors and stereotypes applied to people at the top.
+- [[political-realism]] — Machiavelli's *The Prince* gave leadership its hard-headed, power-focused tradition, the counterpoint to servant and transformational ideals.
+- [[cognitive-biases]] — The romance of leadership and implicit leader prototypes are attribution errors and stereotypes applied to people at the top.
 - [[neo-evolutionism]] — Anthropology's bands, tribes and chiefdoms show leadership shifting from personal influence to institutional office as societies scale up.
 - [[democracy]] — Lewin's democratic style and modern participative leadership echo political arguments about consent and shared decision-making.
 - [[stoicism]] — Marcus Aurelius's *Meditations* remains a model of self-command and duty for leaders, and is widely read by executives today.

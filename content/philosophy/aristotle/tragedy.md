@@ -19,6 +19,6 @@ The *Poetics* also requires **unity of action** (one coherent story, every part 
 
 ## Threads
 
-- [[rasa]] — Catharsis and rasa are the West's and India's classic explanations of why we enjoy pity, fear and sorrow in art.
-- [[myth]] — Peripeteia, anagnorisis and the hero's fall are the skeleton of countless stories and screenplays.
+- [[rasa-theory]] — Catharsis and rasa are the West's and India's classic explanations of why we enjoy pity, fear and sorrow in art.
+- [[heros-journey]] — Peripeteia, anagnorisis and the hero's fall are the skeleton of countless stories and screenplays.
 - [[psychoanalysis]] — Freud and Breuer called their early talking cure the "cathartic method", borrowing Aristotle's word.

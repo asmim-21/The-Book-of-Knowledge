@@ -21,5 +21,5 @@ The independent show broke the academy's monopoly and helped create the **dealer
 ## Threads
 
 - [[renaissance]] — The Académie was modelled on Renaissance academies such as Florence's Accademia del Disegno (1563), whose ideal of learned history painting the Salon enforced.
-- [[creativedestruction]] — Dealers, critics and independent shows displaced the state Salon, a cultural case of an old institution destroyed by a new market.
+- [[creative-destruction]] — Dealers, critics and independent shows displaced the state Salon, a cultural case of an old institution destroyed by a new market.
 - [[post-impressionism]] — The final Impressionist exhibition of 1886 also launched Seurat's *La Grande Jatte*, signalling the next generation.

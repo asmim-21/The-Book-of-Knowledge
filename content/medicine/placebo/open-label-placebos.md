@@ -32,4 +32,4 @@ If placebos can work honestly, doctors might harness placebo effects without vio
 ## Threads
 
 - [[research-ethics]] — Open-label placebos are proposed as a way to use placebo effects within the ethics of honesty and consent.
-- [[humanistic]] — The finding that warmth and empathy boost outcomes echoes humanistic psychology's emphasis on the healing relationship.
+- [[humanistic-psychology]] — The finding that warmth and empathy boost outcomes echoes humanistic psychology's emphasis on the healing relationship.

@@ -30,6 +30,6 @@ Jane Jacobs dismissed the garden city as anti-urban, a recipe for dull, low-dens
 
 ## Threads
 
-- [[commons]] — Howard's plan rested on land held in common so the community kept the value it created.
+- [[tragedy-of-the-commons]] — Howard's plan rested on land held in common so the community kept the value it created.
 - [[ecology]] — Green belts and garden cities were an early attempt to balance urban growth with countryside.
-- [[vernacular]] — Unwin and Parker's cottages drew deliberately on English vernacular building.
+- [[vernacular-architecture]] — Unwin and Parker's cottages drew deliberately on English vernacular building.

@@ -18,4 +18,4 @@ Bespoke survives as a craft, an apprenticeship-based skill now taught in program
 
 - [[origins-of-the-suit]] — The bespoke tradition is where the suit's cut and construction were perfected.
 - [[mathematics]] — Pattern-drafting systems translate body measurements into geometry through proportional rules.
-- [[industrial]] — Standardised drafting systems were the bridge from the hand-tailor to the factory-made garment.
+- [[industrial-revolution]] — Standardised drafting systems were the bridge from the hand-tailor to the factory-made garment.

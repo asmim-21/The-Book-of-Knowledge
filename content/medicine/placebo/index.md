@@ -70,9 +70,9 @@ The placebo is the reason medicine needs **randomised, blinded, placebo-controll
 
 ## Threads
 
-- [[ebm]] — Trials compare treatments against placebos to see what really works.
-- [[cbt]] — CBT works on the beliefs and expectations that also drive placebo and nocebo effects.
-- [[behaviorism]] — Conditioned placebo responses, such as Ader's conditioned immunosuppression, are Pavlovian conditioning in the body.
+- [[evidence-based-medicine]] — Trials compare treatments against placebos to see what really works.
+- [[cognitive-behavioural-therapy]] — CBT works on the beliefs and expectations that also drive placebo and nocebo effects.
+- [[behaviourism]] — Conditioned placebo responses, such as Ader's conditioned immunosuppression, are Pavlovian conditioning in the body.
 - [[buddhism]] — Mindfulness-based stress reduction adapted Buddhist meditation for clinical use.
 - [[ritual]] — Placebo research confirms what anthropologists of ritual long argued: symbolic acts and healing ceremonies have real effects.
 - [[neuroscience]] — Brain imaging has traced placebo effects to endorphin, dopamine and prefrontal systems.

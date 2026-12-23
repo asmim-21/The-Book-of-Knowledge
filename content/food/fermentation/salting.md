@@ -30,6 +30,6 @@ Food scientists such as **Lothar Leistner** developed **hurdle technology**, com
 
 ## Threads
 
-- [[industrial]] — Canning and refrigeration fed industrial cities, armies and empires.
-- [[thermo]] — Refrigeration applies thermodynamics: heat pumped out of a cold space at the cost of work.
+- [[industrial-revolution]] — Canning and refrigeration fed industrial cities, armies and empires.
+- [[thermodynamics]] — Refrigeration applies thermodynamics: heat pumped out of a cold space at the cost of work.
 - [[columbian-exchange-food]] — Freeze-dried chuño let Andean societies store the potato for years.

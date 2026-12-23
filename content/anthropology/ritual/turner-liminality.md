@@ -20,5 +20,5 @@ Liminality is now a key concept in psychology, management (organisational change
 ## Threads
 
 - [[mysticism]] — Liminal states during initiation and pilgrimage often involve mystical experience.
-- [[phenom]] — Liminality is a lived, embodied experience of being between worlds.
+- [[phenomenology]] — Liminality is a lived, embodied experience of being between worlds.
 - [[tragedy]] — Turner linked ritual liminality to theatre and performance, founding performance studies.

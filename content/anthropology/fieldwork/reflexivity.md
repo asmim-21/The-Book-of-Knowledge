@@ -14,4 +14,4 @@ Feminist anthropologists responded that *Writing Culture* itself had overlooked 
 ## Threads
 
 - [[deconstruction]] — Writing Culture brought literary theory and postmodern scepticism into anthropology.
-- [[feminism]] — "Women Writing Culture" answered that the reflexive turn had itself ignored women anthropologists.
+- [[feminist-theory]] — "Women Writing Culture" answered that the reflexive turn had itself ignored women anthropologists.

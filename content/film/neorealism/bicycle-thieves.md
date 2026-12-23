@@ -24,6 +24,6 @@ It inspired **Satyajit Ray**, influenced Iranian child-centred films such as Jaf
 
 ## Threads
 
-- [[keynes]] — Antonio's plight is mass involuntary unemployment, the problem at the heart of Keynes's economics.
-- [[attachment]] — The film's emotional core is the bond between father and son, tested and restored under stress.
+- [[keynesian-economics]] — Antonio's plight is mass involuntary unemployment, the problem at the heart of Keynes's economics.
+- [[attachment-theory]] — The film's emotional core is the bond between father and son, tested and restored under stress.
 - [[bazin]] — Bazin's essay on the film is a founding text of his realist theory.

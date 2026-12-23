@@ -74,10 +74,10 @@ Existentialism shaped twentieth-century literature and theatre (Beckett's *Waiti
 ## Threads
 
 - [[buddhism]] — Both confront a world without fixed essence or permanent self — one seeks freedom in choice, the other in release from clinging.
-- [[feminism]] — De Beauvoir's 'one is not born, but rather becomes, a woman' applied existentialism to gender.
-- [[humanistic]] — Humanistic psychology drew on existentialist ideas of freedom, choice and meaning.
-- [[phenom]] — Sartre, de Beauvoir and Merleau-Ponty built existentialism out of Husserl's and Heidegger's phenomenological method.
+- [[feminist-theory]] — De Beauvoir's 'one is not born, but rather becomes, a woman' applied existentialism to gender.
+- [[humanistic-psychology]] — Humanistic psychology drew on existentialist ideas of freedom, choice and meaning.
+- [[phenomenology]] — Sartre, de Beauvoir and Merleau-Ponty built existentialism out of Husserl's and Heidegger's phenomenological method.
 - [[marxism]] — Sartre spent his later career trying to fuse existentialist freedom with Marxist history and class analysis.
 - [[structuralism]] — Lévi-Strauss's structuralism dethroned existentialism in 1960s Paris, attacking Sartre's free, history-making subject.
-- [[monotheism]] — Kierkegaard, Buber and Tillich gave Christian and Jewish faith an existentialist form: commitment, not proof.
+- [[abrahamic-monotheism]] — Kierkegaard, Buber and Tillich gave Christian and Jewish faith an existentialist form: commitment, not proof.
 - [[stoicism]] — Both ask how to live freely in a world we do not control, but Stoics trust a rational cosmos that existentialists deny.

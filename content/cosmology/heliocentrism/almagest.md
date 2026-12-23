@@ -22,6 +22,6 @@ Ptolemy seems to have treated the circles mainly as calculating devices, a stanc
 
 ## Threads
 
-- [[euclid]] — Ptolemy's astronomy is pure Greek geometry in the Euclidean tradition, applied to the sky.
-- [[islamicgolden]] — Arabic translations and critiques kept the Almagest alive and refined it for centuries.
+- [[euclidean-geometry]] — Ptolemy's astronomy is pure Greek geometry in the Euclidean tradition, applied to the sky.
+- [[islamic-golden-age]] — Arabic translations and critiques kept the Almagest alive and refined it for centuries.
 - [[kepler-laws]] — Kepler's equal-areas law explains the speed changes the equant was invented to imitate.

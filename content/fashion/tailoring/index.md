@@ -72,8 +72,8 @@ Since the 1990s, **business casual**, "dress-down Fridays", technology-industry 
 - [[sumptuary-laws]] — The suit inherits the old sumptuary principle that dress should announce rank, but replaces legal rules with codes of restraint.
 - [[trickle-down]] — Simmel's trickle-down theory explains how the gentleman's suit was imitated down the social scale until clerks and labourers wore it on Sundays.
 - [[hanfu]] — The Zhongshan suit and the qipao are twin products of China's early 20th-century encounter with Western tailoring.
-- [[symbolic]] — Goffman's "presentation of self" describes exactly what the suit does: it stages competence and trustworthiness in public life.
-- [[weber]] — The sober dark suit fits Weber's Protestant ethic of discipline, thrift and self-control.
+- [[symbolic-interactionism]] — Goffman's "presentation of self" describes exactly what the suit does: it stages competence and trustworthiness in public life.
+- [[protestant-ethic]] — The sober dark suit fits Weber's Protestant ethic of discipline, thrift and self-control.
 - [[enlightenment]] — 18th-century Anglomania admired the plain English coat as the dress of liberty and reason.
-- [[euclid]] — Early tailoring manuals such as Alcega's treated pattern-cutting as practical geometry.
-- [[industrial]] — Proportional drafting systems and standard sizing made tailoring scalable, paving the way for factory-made suits.
+- [[euclidean-geometry]] — Early tailoring manuals such as Alcega's treated pattern-cutting as practical geometry.
+- [[industrial-revolution]] — Proportional drafting systems and standard sizing made tailoring scalable, paving the way for factory-made suits.

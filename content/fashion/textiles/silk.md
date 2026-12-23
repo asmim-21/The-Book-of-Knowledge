@@ -24,4 +24,4 @@ Today China and India produce most of the world's silk, and spider-silk proteins
 
 - [[buddhism]] — Buddhism spread from India to China along the same routes that carried silk west.
 - [[history]] — The Silk Road is a classic case of long-distance exchange shaping world history.
-- [[islamicgolden]] — Abbasid Baghdad sat on the Silk Road, and Islamic lands became major silk producers and traders.
+- [[islamic-golden-age]] — Abbasid Baghdad sat on the Silk Road, and Islamic lands became major silk producers and traders.

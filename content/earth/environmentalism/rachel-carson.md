@@ -23,5 +23,5 @@ The chemical industry attacked Carson as hysterical and unscientific, and some c
 ## Threads
 
 - [[chemistry]] — Silent Spring was a scientific critique of the twentieth-century triumph of synthetic organic chemistry.
-- [[ebm]] — The DDT dispute raised the question of how much evidence of harm is needed before acting.
-- [[feminism]] — Carson was attacked partly as a woman challenging a male scientific and industrial establishment.
+- [[evidence-based-medicine]] — The DDT dispute raised the question of how much evidence of harm is needed before acting.
+- [[feminist-theory]] — Carson was attacked partly as a woman challenging a male scientific and industrial establishment.

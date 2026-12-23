@@ -26,6 +26,6 @@ The orbital changes in sunlight are small; feedbacks — ice albedo and changes 
 
 ## Threads
 
-- [[newton]] — The cycles come from gravitational tugs of the Moon and planets on Earth's orbit and spin.
+- [[newtonian-mechanics]] — The cycles come from gravitational tugs of the Moon and planets on Earth's orbit and spin.
 - [[cosmology]] — The ice ages show Earth's climate tied to its motion through the Solar System.
-- [[humanevo]] — Modern humans evolved and spread through glacial cycles paced by these orbital rhythms.
+- [[human-evolution]] — Modern humans evolved and spread through glacial cycles paced by these orbital rhythms.

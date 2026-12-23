@@ -15,4 +15,4 @@ The idea of binary oppositions spread widely. Mary Douglas's work on food rules,
 
 - [[taoism]] — The structuralist view of meaning through paired opposites parallels the yin–yang of Taoism.
 - [[evolution]] — Richard Wrangham argued cooking drove human evolution — the biology behind "the raw and the cooked".
-- [[humanevo]] — Cooking as the mark of the human is linked to the evolution of bigger brains.
+- [[human-evolution]] — Cooking as the mark of the human is linked to the evolution of bigger brains.

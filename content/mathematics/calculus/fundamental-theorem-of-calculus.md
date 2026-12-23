@@ -27,6 +27,6 @@ The theorem generalises to higher dimensions as the theorems of **Green**, **Gau
 
 ## Threads
 
-- [[em]] — Gauss's and Stokes' theorems, generalisations of the fundamental theorem, translate Maxwell's equations between their local and global forms.
-- [[newton]] — Newton learned the geometry of tangents and areas from Barrow and turned it into a universal method.
+- [[electromagnetism]] — Gauss's and Stokes' theorems, generalisations of the fundamental theorem, translate Maxwell's equations between their local and global forms.
+- [[newtonian-mechanics]] — Newton learned the geometry of tangents and areas from Barrow and turned it into a universal method.
 - [[differential-equations]] — Solving a differential equation is, at heart, repeated use of the fundamental theorem to undo derivatives.

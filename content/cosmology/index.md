@@ -44,18 +44,18 @@ Cosmology is unusual among sciences: there is only one universe, it cannot be ex
 
 ## Why it matters
 
-Cosmology answers some of the oldest human questions — where everything came from, whether the universe had a beginning, whether it is infinite, and whether we are alone — and it shows that the atoms in our bodies were forged in earlier generations of stars. It is a meeting point for the rest of this book. It depends on [[physics]], especially [[relativity]], [[quantum]] theory and the [[stdmodel|Standard Model]], and on [[mathematics]] from [[euclid|geometry]] to [[calculus]]. It tells [[chemistry]] where the elements of the [[periodic|periodic table]] came from and gives [[biology]] the stage on which [[abiogenesis|life began]]. It has shaped and been shaped by [[religion]] and [[creation|creation stories]], by [[philosophy]] from [[aristotle|Aristotle]] to [[kant|Kant]], and by debates in the [[philsci|philosophy of science]] about evidence and testability. Its turning points, from the [[scirev|Scientific Revolution]] to the [[islamicgolden|Islamic Golden Age]], are landmarks of [[history]].
+Cosmology answers some of the oldest human questions — where everything came from, whether the universe had a beginning, whether it is infinite, and whether we are alone — and it shows that the atoms in our bodies were forged in earlier generations of stars. It is a meeting point for the rest of this book. It depends on [[physics]], especially [[relativity]], [[quantum-mechanics]] theory and the [[standard-model|Standard Model]], and on [[mathematics]] from [[euclidean-geometry|geometry]] to [[calculus]]. It tells [[chemistry]] where the elements of the [[periodic-table|periodic table]] came from and gives [[biology]] the stage on which [[abiogenesis|life began]]. It has shaped and been shaped by [[religion]] and [[creation-stories|creation stories]], by [[philosophy]] from [[aristotle|Aristotle]] to [[kant|Kant]], and by debates in the [[philosophy-of-science|philosophy of science]] about evidence and testability. Its turning points, from the [[scientific-revolution|Scientific Revolution]] to the [[islamic-golden-age|Islamic Golden Age]], are landmarks of [[history]].
 
 ## Ideas in this subject
 
 - [[heliocentrism]] — how the Earth was moved from the centre of the cosmos.
-- [[bigbang]] — the expanding universe and its hot, dense beginning.
-- [[darkmatter]] — the invisible 95 per cent.
-- [[blackholes]] — where spacetime curves so far that light cannot escape.
+- [[big-bang]] — the expanding universe and its hot, dense beginning.
+- [[dark-matter-and-dark-energy]] — the invisible 95 per cent.
+- [[black-holes]] — where spacetime curves so far that light cannot escape.
 - [[multiverse]] — proposals that ours is one universe among many.
-- [[finetuning]] — why the constants seem set for life.
+- [[fine-tuning]] — why the constants seem set for life.
 - [[ancient-cosmologies]] — Mesopotamian, Indian, Chinese, Maya and First Nations skies.
-- [[medieval]] — the spheres of the medieval cosmos and the astronomers of Islam.
+- [[medieval-cosmos]] — the spheres of the medieval cosmos and the astronomers of Islam.
 - [[stars]] — how stars live, die and make the elements.
 - [[galaxies]] — galaxies and the cosmic web.
 

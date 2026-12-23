@@ -24,6 +24,6 @@ Groundwater supplies a large share of the world's irrigation, and in places such
 
 ## Threads
 
-- [[thermo]] — Evaporation and condensation move enormous amounts of latent heat, making the water cycle a heat engine.
-- [[commons]] — Shared aquifers drawn down by many pumps are a textbook tragedy of the commons.
+- [[thermodynamics]] — Evaporation and condensation move enormous amounts of latent heat, making the water cycle a heat engine.
+- [[tragedy-of-the-commons]] — Shared aquifers drawn down by many pumps are a textbook tragedy of the commons.
 - [[monsoon]] — Monsoon rains are the single largest seasonal pulse in the world's water cycle.

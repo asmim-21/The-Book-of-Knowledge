@@ -25,5 +25,5 @@ From the Tang and especially the Song period, **neidan** became dominant. It use
 ## Threads
 
 - [[taoism]] — Waidan and neidan are Daoist techniques for returning to the Dao and achieving immortality.
-- [[mindbody]] — Neidan refuses to separate body and spirit: refining breath and essence is refining the self.
+- [[mind-body-problem]] — Neidan refuses to separate body and spirit: refining breath and essence is refining the self.
 - [[hermetic-alchemy]] — East and West independently pictured the stone as red, a cycle of death and rebirth.

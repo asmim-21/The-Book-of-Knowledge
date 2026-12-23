@@ -8,11 +8,11 @@ Every known human society makes music. Hunter-gatherers and city-dwellers alike 
 
 ## Who and when
 
-Thinkers have asked about music and the mind since antiquity. The **Pythagoreans** linked musical ratios to the harmony of the soul ([[monochord-and-ratios]]); **Plato** in the *Republic* worried that some musical modes made citizens soft or unruly; **Aristotle** saw in music a means of **catharsis** ([[tragedy]]). The Islamic philosopher **al-Kindi** and later physicians wrote on music's effects on the humours, and Indian aesthetics theorised music's power to evoke *rasa* ([[rasa]]).
+Thinkers have asked about music and the mind since antiquity. The **Pythagoreans** linked musical ratios to the harmony of the soul ([[monochord-and-ratios]]); **Plato** in the *Republic* worried that some musical modes made citizens soft or unruly; **Aristotle** saw in music a means of **catharsis** ([[tragedy]]). The Islamic philosopher **al-Kindi** and later physicians wrote on music's effects on the humours, and Indian aesthetics theorised music's power to evoke *rasa* ([[rasa-theory]]).
 
 The modern science began in the nineteenth century. **Hermann von Helmholtz**'s *On the Sensations of Tone* (1863) explained consonance and timbre through the physics of the ear ([[harmonic-series]]). **Charles Darwin** in *The Descent of Man* (1871) proposed that music evolved through sexual selection. **Carl Stumpf** studied tone psychology, and early ethnomusicologists began recording music from around the world on wax cylinders.
 
-The twentieth century brought **Leonard Meyer**'s *Emotion and Meaning in Music* (1956), which linked musical emotion to expectation, and the rise of cognitive psychology in the 1970s and 1980s: **Fred Lerdahl** and **Ray Jackendoff**'s *A Generative Theory of Tonal Music* (1983) modelled musical understanding in the spirit of Chomsky's linguistics ([[chomsky]]); **Carol Krumhansl** measured listeners' sense of key; **John Sloboda**'s *The Musical Mind* (1985) helped found the field. Since the 1990s brain imaging — PET, fMRI, EEG — has allowed researchers such as **Robert Zatorre**, **Isabelle Peretz** and **Stefan Koelsch** to map music in the brain, while **David Huron**, **Patrik Juslin** and others built theories of musical emotion. **Oliver Sacks**'s *Musicophilia* (2007) brought clinical cases to a wide audience.
+The twentieth century brought **Leonard Meyer**'s *Emotion and Meaning in Music* (1956), which linked musical emotion to expectation, and the rise of cognitive psychology in the 1970s and 1980s: **Fred Lerdahl** and **Ray Jackendoff**'s *A Generative Theory of Tonal Music* (1983) modelled musical understanding in the spirit of Chomsky's linguistics ([[universal-grammar]]); **Carol Krumhansl** measured listeners' sense of key; **John Sloboda**'s *The Musical Mind* (1985) helped found the field. Since the 1990s brain imaging — PET, fMRI, EEG — has allowed researchers such as **Robert Zatorre**, **Isabelle Peretz** and **Stefan Koelsch** to map music in the brain, while **David Huron**, **Patrik Juslin** and others built theories of musical emotion. **Oliver Sacks**'s *Musicophilia* (2007) brought clinical cases to a wide audience.
 
 ## The core idea
 
@@ -62,7 +62,7 @@ Some of the most revealing evidence comes from people whose musical abilities ar
 ## Criticisms and debates
 
 - **Universals or culture?** How much of musical perception is innate and how much learned is hotly debated. Western listeners prefer consonance, but a 2016 study by Josh McDermott and colleagues found that the Tsimane' of the Bolivian Amazon, with little exposure to Western music, did not — suggesting consonance preference is partly cultural ([[musical-universals]]).
-- **WEIRD samples.** Most music-psychology experiments use Western, often university-trained participants, and Western tonal stimuli; ethnomusicologists warn against treating these as human nature ([[culturalrel]]).
+- **WEIRD samples.** Most music-psychology experiments use Western, often university-trained participants, and Western tonal stimuli; ethnomusicologists warn against treating these as human nature ([[cultural-relativism]]).
 - **Adaptation or by-product?** Pinker's cheesecake claim provoked many replies, but no origins theory is settled, and the evidence is necessarily indirect.
 - **Hype.** Claims that music makes children smarter — the "**Mozart effect**" — have largely not held up ([[music-therapy]]).
 
@@ -76,7 +76,7 @@ Music cognition informs **music therapy** and neurological rehabilitation, educa
 - [[jazz-improvisation]] — Brain-imaging studies of improvising jazz musicians probe creativity in real time.
 - [[neuroscience]] — Music engages auditory, motor and reward networks across the whole brain.
 - [[evolution]] — Evolutionary musicology asks whether music is an adaptation or a by-product.
-- [[cognitive]] — Music cognition grew out of cognitive psychology's study of perception, memory and expectation.
+- [[cognitive-psychology]] — Music cognition grew out of cognitive psychology's study of perception, memory and expectation.
 - [[emergence-of-art]] — Ancient bone flutes are part of the evidence for the rise of symbolic behaviour in modern humans.
 - [[tragedy]] — Aristotle held that music and drama purge and refine the emotions.
 - [[ritual]] — Music's bonding power is seen most clearly in collective ritual.

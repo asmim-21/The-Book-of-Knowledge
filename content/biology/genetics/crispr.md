@@ -23,5 +23,5 @@ Editing body cells affects one person. Editing eggs, sperm or embryos affects de
 ## Threads
 
 - [[lactic-acid-fermentation]] — CRISPR's role in immunity was shown in the bacteria that ferment yoghurt and cheese.
-- [[humanrights]] — Heritable editing raises the question of what is owed to people who can't yet consent.
+- [[human-rights]] — Heritable editing raises the question of what is owed to people who can't yet consent.
 - [[immune-system]] — CRISPR is an adaptive immune system, invented by microbes long before vertebrates had one.

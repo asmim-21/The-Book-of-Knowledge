@@ -26,5 +26,5 @@ Supporters reply that selection by demonstrated ability beats selection by birth
 ## Threads
 
 - [[liberalism]] — "Careers open to talents" is a classic liberal ideal; meritocracy is its most demanding modern form.
-- [[conflict]] — Conflict theorists see meritocratic ideology as a way of legitimising inequality by making it look earned.
+- [[conflict-theory]] — Conflict theorists see meritocratic ideology as a way of legitimising inequality by making it look earned.
 - [[cultural-capital]] — Bourdieu's cultural capital is the main sociological challenge to the claim that exam success measures pure merit.

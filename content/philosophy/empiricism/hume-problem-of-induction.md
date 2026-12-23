@@ -14,6 +14,6 @@ Responses include **Karl Popper**'s claim that science doesn't use induction at 
 
 ## Threads
 
-- [[philsci]] — Popper built his falsificationism as an answer to Hume's problem of induction.
+- [[philosophy-of-science]] — Popper built his falsificationism as an answer to Hume's problem of induction.
 - [[probability]] — Bayesian probability treats induction as rational updating of degrees of belief.
-- [[ai]] — Machine learning generalises from past data and fails under "distribution shift" — Hume's problem in engineering form.
+- [[artificial-intelligence]] — Machine learning generalises from past data and fails under "distribution shift" — Hume's problem in engineering form.

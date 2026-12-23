@@ -20,6 +20,6 @@ Ray launched India's **parallel cinema**, distinct from the song-and-dance comme
 
 ## Threads
 
-- [[postcolonial]] — Ray's films offered an Indian self-representation after independence, while raising debates about poverty seen through Western eyes.
-- [[rasa]] — Ray's lyrical blending of sorrow, tenderness and wonder recalls the Indian aesthetic of savoured emotional flavours.
+- [[postcolonial-anthropology]] — Ray's films offered an Indian self-representation after independence, while raising debates about poverty seen through Western eyes.
+- [[rasa-theory]] — Ray's lyrical blending of sorrow, tenderness and wonder recalls the Indian aesthetic of savoured emotional flavours.
 - [[bicycle-thieves]] — Ray decided to make *Pather Panchali* in the neorealist way after seeing *Bicycle Thieves*.

@@ -15,5 +15,5 @@ When asked in 1929 whether he believed in God, Albert Einstein replied: "I belie
 ## Threads
 
 - [[relativity]] — Einstein said he believed in "Spinoza's God" — the orderly harmony of nature's laws.
-- [[vedanta]] — Spinoza's one infinite substance is often compared to Brahman: all things as expressions of a single reality.
+- [[advaita-vedanta]] — Spinoza's one infinite substance is often compared to Brahman: all things as expressions of a single reality.
 - [[neuroscience]] — Antonio Damasio's "Looking for Spinoza" credits Spinoza with anticipating the neuroscience of emotion.

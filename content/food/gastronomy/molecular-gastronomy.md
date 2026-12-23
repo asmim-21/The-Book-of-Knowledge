@@ -28,5 +28,5 @@ Sous vide, siphons, digital thermometers and gels are now standard in ordinary r
 ## Threads
 
 - [[chemistry]] — Molecular gastronomy explicitly applies physical chemistry to everyday cooking.
-- [[thermo]] — Sous vide and low-temperature cooking are exercises in controlling heat transfer and equilibrium temperature.
+- [[thermodynamics]] — Sous vide and low-temperature cooking are exercises in controlling heat transfer and equilibrium temperature.
 - [[gluten-and-gelatin]] — Precise temperature control works because different proteins denature and set at different temperatures.

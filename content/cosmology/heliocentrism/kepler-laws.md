@@ -29,6 +29,6 @@ Newton showed that an inverse-square gravitational force produces all three laws
 
 ## Threads
 
-- [[newton]] — Newton derived Kepler's three laws from his law of universal gravitation.
+- [[newtonian-mechanics]] — Newton derived Kepler's three laws from his law of universal gravitation.
 - [[plato]] — Kepler's search for cosmic harmony drew on Platonic and Pythagorean ideas of mathematical order.
 - [[supermassive-black-holes]] — Stars orbiting Sagittarius A* obey Kepler's laws, revealing the black hole's mass.
