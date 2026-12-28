@@ -97,3 +97,5 @@ Around 1600 the **Florentine Camerata**, convinced that Greek tragedy had been s
 - [[ritual]] — Theatre began inside a festival of sacrifice, procession and libation, and its ritual origins remain debated.
 - [[opera]] — The Florentine Camerata invented opera around 1600 in an attempt to recreate sung Greek tragedy.
 - [[heros-journey]] — Greek playwrights reworked shared myths, so audiences judged the telling rather than the story.
+- [[ancient-engineering]] — Greek theatres like Epidaurus were acoustic marvels, and the stage crane (mechane) gave us deus ex machina.
+- [[greek-mythology]] — Greek tragedies retold myths — the *Oresteia*, *Oedipus*, *Medea* — on stage.

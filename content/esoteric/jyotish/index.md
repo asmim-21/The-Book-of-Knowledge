@@ -77,3 +77,5 @@ Jyotiṣa drove Indian astronomy and mathematics for more than a thousand years,
 - [[mantra]] — Remedies for afflicted grahas include planetary mantras and yantras drawn from tantric ritual.
 - [[rites-of-passage]] — Naming, marriage and other rites of passage in South Asia are timed and matched by astrology.
 - [[islamic-golden-age]] — Sanskrit astronomical tables were translated in Abbasid Baghdad and shaped Islamic astronomy.
+- [[learning-traditions]] — Jyotish is one of the six Vedangas, the auxiliary disciplines traditionally studied alongside the Vedas.
+- [[world-dress]] — Navaratna jewellery sets the nine gems of Jyotish, each tied to a planet, in rings and necklaces.

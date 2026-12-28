@@ -81,3 +81,6 @@ Silent cinema built the grammar used by every film, television series, music vid
 - [[colour-theory]] — Tinting, toning and stencil colour gave silent films an expressive, coded palette long before Technicolor.
 - [[linguistic-relativity]] — Silent-era theorists hoped film was a universal visual language beyond the divisions of spoken tongues.
 - [[cognitive-psychology]] — Apparent motion depends on how the visual system fuses rapidly presented still images.
+- [[urbanism]] — Fritz Lang's *Metropolis* (1927) pictured the modern city as a towering machine, shaping how films imagine urban futures.
+- [[organic-chemistry]] — Early films were shot on cellulose nitrate stock, an organic polymer so flammable it made film archives a fire risk.
+- [[electrical-engineering]] — Cinema was born of engineering: the Lumières' Cinématographe, then electric projection and sound-on-film.

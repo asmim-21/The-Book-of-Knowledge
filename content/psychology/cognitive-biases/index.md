@@ -71,3 +71,4 @@ The deepest lesson is humility. Knowing about biases does not make you immune �
 - [[normal-accidents]] — Overconfidence and hindsight bias shape how organisations misjudge and later misexplain technological disasters.
 - [[significance-testing]] — Small-sample overconfidence, the "law of small numbers", was first documented among statistically trained researchers.
 - [[cognitive-psychology]] — Biases research grew out of cognitive psychology's model of the mind as a limited-capacity information processor.
+- [[fine-tuning]] — The anthropic principle is partly an argument about selection bias: we can only observe a universe that allows observers.

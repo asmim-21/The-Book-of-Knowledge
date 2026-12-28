@@ -84,3 +84,4 @@ Every argument about algorithmic feeds, deepfakes, platform regulation, media ow
 - [[conflict-theory]] — The political economy of media treats communication as a field of struggle between classes and interests.
 - [[documentary]] — Propaganda and documentary film were the first test cases for theories of media power.
 - [[screen-theory]] — Cultural studies' active audience challenged the positioned spectator of screen theory.
+- [[critical-pedagogy]] — Media literacy education teaches students to read films, ads and news critically.

@@ -89,3 +89,5 @@ Marketing thinking now runs through organisations that would not call themselves
 - [[supply-and-demand]] — Pricing decisions in the marketing mix rest on demand curves and price elasticity.
 - [[drucker]] — Drucker's claim that the purpose of a business is to create a customer is the founding statement of the marketing concept.
 - [[competitive-strategy]] — Porter's differentiation strategy and marketing's positioning are two vocabularies for the same question of how to stand apart from rivals.
+- [[surrealism]] — Advertising quickly borrowed Surrealist imagery, and Dalí himself took on commercial work, including the Chupa Chups logo.
+- [[greek-mythology]] — Brands borrow mythic names and archetypes, from Nike, the Greek goddess of victory, to the hero's journey in advertising.

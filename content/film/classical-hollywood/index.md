@@ -87,3 +87,6 @@ Classical Hollywood's storytelling grammar remains the default for mainstream ci
 - [[cognitive-psychology]] — Bordwell's cognitive film theory explains classical style as cues that let viewers build stories with minimal effort.
 - [[silent-cinema]] — Classical Hollywood grew out of Griffith's silent-era narrative innovations and the move of the industry to California.
 - [[soviet-montage]] — Hollywood and Soviet montage drew opposite lessons from Griffith: editing that hides itself versus editing that collides.
+- [[corporation]] — The studio system ran film-making like vertically integrated corporations until the 1948 Paramount antitrust ruling.
+- [[haute-couture]] — Costume designers like Edith Head, and Givenchy dressing Audrey Hepburn, made Hollywood films into fashion showcases.
+- [[constitutionalism]] — The 1952 Miracle decision (*Burstyn v. Wilson*) gave films free-speech protection under the US Constitution.

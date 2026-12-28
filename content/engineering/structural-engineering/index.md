@@ -78,3 +78,4 @@ The strength of materials is one of the foundations of all engineering: the same
 - [[industrial-revolution]] — Iron and steel bridges, railway viaducts and factory frames were the structures of the Industrial Revolution.
 - [[ancient-engineering]] — Arches, vaults and domes built by rule of thumb became the test cases for the first structural theories.
 - [[roman-concrete]] — The Pantheon's unreinforced dome still challenges engineers to explain how masonry and concrete carry load in compression alone.
+- [[gothic-architecture]] — Gothic builders used pointed arches and flying buttresses to channel thrust — structural engineering learned by experience.

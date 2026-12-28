@@ -69,3 +69,4 @@ Hindu sacred narrative shapes the lives of over a billion people. Its stories go
 - [[sir-william-jones]] — Jones's study of Sanskrit opened Hindu texts to European comparative mythology and linguistics.
 - [[trifunctional-hypothesis]] — Dumézil drew on the Vedic gods Mitra–Varuṇa, Indra and the Aśvins for his three Indo-European functions.
 - [[solar-mythology]] — Max Müller built his theory of myth as a "disease of language" largely from the Rigveda.
+- [[zero]] — Hindu myth counts time in vast cycles — a kalpa lasts 4.32 billion years — encouraging Indian mathematics of very large numbers.

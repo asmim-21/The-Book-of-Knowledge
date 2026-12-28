@@ -68,3 +68,4 @@ The ideas in this chapter move from the ancient theories of number and tuning, t
 - [[anthropology]] — Ethnomusicology grew out of anthropology and shares its method of long fieldwork.
 - [[psychology]] — Music psychology studies how we perceive, remember and feel organised sound.
 - [[film]] — Film scores and soundtracks are among the most widely heard music of the modern age.
+- [[environmentalism]] — Roger Payne's 1970 album *Songs of the Humpback Whale* helped launch the Save the Whales movement.

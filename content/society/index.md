@@ -70,5 +70,4 @@ Within this book, Society & Culture connects in every direction. It shares its f
 - [[anthropology]] — Anthropology and sociology grew from the same founders, Durkheim and Mauss above all, and divide the study of human societies between them.
 - [[psychology]] — Social psychology sits between the two fields, studying how situations and groups shape individual minds.
 - [[economics]] — Economic sociology challenges economics' model of the isolated rational actor by showing markets embedded in networks and norms.
-- [[politics]] — Political sociology studies the social bases of power, parties, movements and the state.
 - [[philosophy]] — Sociology's founding questions about the social contract, alienation and the good society came from political philosophy.

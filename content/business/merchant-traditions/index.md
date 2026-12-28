@@ -78,3 +78,5 @@ These traditions are alive. **Islamic finance** is a global industry; diaspora n
 - [[joint-stock-companies]] — The VOC and the English East India Company entered, and eventually overpowered, existing Asian merchant networks.
 - [[double-entry-bookkeeping]] — Venetian bookkeeping emerged from the same Mediterranean commerce that linked Italian and Muslim merchants.
 - [[hofstede-cultural-dimensions]] — Cultural dimensions such as collectivism help explain why relationship-based trade persists in some societies.
+- [[urbanism]] — Merchant guilds and trading wealth built the market squares, guildhalls and port cities of medieval and early modern towns.
+- [[ancient-cosmologies]] — Merchants and sailors navigated by the stars, and sky-based calendars set the dates of markets and festivals.

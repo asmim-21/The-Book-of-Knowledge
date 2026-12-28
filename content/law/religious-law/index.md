@@ -70,3 +70,4 @@ Hundreds of millions of people live with religious law shaping their marriages, 
 - [[ritual-and-the-sacred]] — Religious law marks off pure and impure, permitted and forbidden, drawing the line between the sacred and the profane.
 - [[purity-and-danger]] — Dietary and purity laws in halakha and fiqh are classic material for anthropological theories of purity.
 - [[legal-pluralism]] — Religious courts within secular states are a central case of legal pluralism.
+- [[kabbalah]] — Kabbalah grew within Jewish tradition alongside halakha, giving mystical meaning to the commandments.

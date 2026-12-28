@@ -84,3 +84,4 @@ The science of taste matters for **health** (salt and sugar reduction, nutrition
 - [[evolution]] — Basic tastes likely evolved as sensors for energy, protein, salt and poison.
 - [[genetics]] — Variation in taste receptor genes means people literally taste the world differently.
 - [[rasa-theory]] — Indian aesthetics took its word for aesthetic "flavour" from the culinary sense of rasa as taste.
+- [[music-and-mind]] — "Sonic seasoning" experiments show background music can change how sweet or bitter food tastes.

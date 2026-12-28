@@ -77,3 +77,4 @@ Neorealism is arguably the most widely imitated movement in film history. In Ita
 - [[classical-hollywood]] — Neorealism defined itself against Hollywood's studio sets, stars and tidy endings, even as Hollywood dominated Italian screens.
 - [[soviet-montage]] — Bazin championed neorealist long takes as the opposite of Soviet montage's manipulation through editing.
 - [[lumieres]] — Neorealism returned to the Lumières' founding impulse of simply filming everyday life in real places.
+- [[urban-geography]] — Italian neorealism filmed on the real streets of war-damaged cities like Rome, making urban space a main character.

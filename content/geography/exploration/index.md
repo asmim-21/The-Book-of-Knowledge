@@ -79,3 +79,4 @@ Early geography laid down the coordinates, place names and mental frameworks of 
 - [[enlightenment]] — Humboldt's measuring expeditions embodied the Enlightenment ambition to know nature as a connected whole.
 - [[postcolonial-anthropology]] — The "Age of Discovery" is now reread as the start of colonial encounter, conquest and dispossession.
 - [[history]] — Voyaging and exploration repeatedly redrew the boundaries of the known world and the course of world history.
+- [[finance]] — Voyages of exploration were financed as risky ventures, helping invent shares and maritime insurance.

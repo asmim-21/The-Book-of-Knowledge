@@ -64,3 +64,5 @@ The ritual perspective transformed modern theatre: immersive and site-specific p
 - [[greek-theatre]] — Athenian drama, staged at a festival of Dionysus, is the classic case of theatre inside ritual.
 - [[said-orientalism]] — Critics of intercultural theatre accused Western directors of consuming non-Western rites through an Orientalist lens.
 - [[indigenous-knowledge]] — Many ceremonial performances are the means by which Indigenous law and knowledge are stored and transmitted.
+- [[occult-revival]] — The Hermetic Order of the Golden Dawn staged theatrical initiation rituals, and W. B. Yeats was a member.
+- [[placebo]] — Healing rituals, from shamanic ceremonies to drama therapy, draw on the same expectation effects as placebo.

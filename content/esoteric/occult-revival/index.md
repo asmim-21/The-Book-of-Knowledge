@@ -67,3 +67,4 @@ The occult revival created the vocabulary of contemporary alternative spirituali
 - [[tarot]] — The revival turned the tarot into the occultist's book of symbols.
 - [[rosicrucian-manifestos]] — Victorian occult orders claimed descent from the legendary Rosicrucian brotherhood.
 - [[industrial-revolution]] — The revival flourished amid industrial modernity, offering spirit in an age of machines and materialism.
+- [[film]] — From Méliès's magic films to Kenneth Anger's Crowley-inspired shorts, cinema has long drawn on esoteric imagery.

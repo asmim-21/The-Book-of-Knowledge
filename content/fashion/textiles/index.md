@@ -67,3 +67,6 @@ Textiles remain one of the world's largest manufacturing industries and employ t
 - [[economics]] — Cloth was a store of value, a currency and the leading manufactured export of many economies.
 - [[art]] — The Bauhaus weaving workshop and Andean tapestry show textiles as a major art form.
 - [[feminist-theory]] — Feminist historians recovered textile work as a central, long-overlooked form of women's labour.
+- [[modernism-and-the-bauhaus]] — The Bauhaus weaving workshop, led by Gunta Stölzl with Anni Albers among its stars, made textiles part of modern design.
+- [[mass-production]] — Mechanised spinning and the punched-card Jacquard loom made textiles the first great triumph of industrial engineering.
+- [[spice-and-sugar]] — Saffron, turmeric and indigo travelled the same trade routes as spices — as dyes as much as flavours.

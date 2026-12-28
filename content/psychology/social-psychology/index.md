@@ -72,3 +72,4 @@ Finally, the discipline is becoming more global. Cross-cultural researchers have
 - [[platforms]] — Social media turn conformity, social proof and group polarisation into engineered features.
 - [[cognitive-biases]] — Attribution errors and confirmation bias link social cognition to the heuristics-and-biases programme.
 - [[behaviourism]] — Bandura's social learning research bridged behaviourism and social psychology.
+- [[climate-change]] — Social psychology studies why people deny or act on climate change, from social norms to diffusion of responsibility.

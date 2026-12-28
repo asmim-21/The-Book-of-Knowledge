@@ -74,3 +74,4 @@ The ten ideas in this section run roughly from the ancient to the modern: [[mime
 - [[physics]] — Colour, light and optics link the painter's palette to the physicist's spectrum.
 - [[mathematics]] — Perspective, proportion and symmetry make geometry a working tool of artists.
 - [[language]] — Images, like words, are sign systems, and art history borrows from semiotics to read them.
+- [[international-law]] — The 1954 Hague Convention and 1970 UNESCO Convention protect cultural property and govern the return of looted art.

@@ -76,3 +76,7 @@ Wars in Ukraine and Gaza, the climate crisis, refugees, pandemics, cyber operati
 - [[tragedy-of-the-commons]] — The law of the sea and climate treaties are attempts to govern global commons.
 - [[kant]] — Kant's *Perpetual Peace* (1795) imagined a federation of free states under a cosmopolitan law.
 - [[religious-law]] — Islamic siyar was one of the earliest systematic laws of war and inter-state relations.
+- [[cosmology]] — The 1967 Outer Space Treaty declares space the province of all humankind and bans national claims to it.
+- [[climate-change]] — The Paris Agreement (2015) is an international treaty to keep warming well below 2°C.
+- [[geopolitics]] — The UN Law of the Sea (1982) defines territorial waters and exclusive economic zones, shaping geopolitics at sea.
+- [[evidence-based-medicine]] — The Nuremberg Code (1947), from the doctors' trial, made informed consent the rule in medical research.

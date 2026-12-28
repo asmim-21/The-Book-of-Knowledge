@@ -79,7 +79,6 @@ The social contract is built into constitutions, bills of rights and the languag
 - [[political-realism]] — Hobbes's Leviathan: without a strong state, life is 'nasty, brutish and short'.
 - [[justice-as-fairness]] — Rawls revived social contract theory with the veil of ignorance.
 - [[liberalism]] — Locke's contract of free, rights-bearing individuals and limited government is a founding text of liberalism.
-- [[enlightenment]] — Social contract theory was the Enlightenment's answer to the divine right of kings.
 - [[game-theory]] — Hobbes's state of nature is a many-player prisoner's dilemma that a sovereign solves by changing the payoffs.
 - [[neo-evolutionism]] — Neo-evolutionist accounts of how bands and chiefdoms became states replace contract myths with archaeological evidence.
 - [[tragedy-of-the-commons]] — The tragedy of the commons is a small state of nature, solved by enforced rules or, as Ostrom showed, negotiated agreements.

@@ -78,6 +78,5 @@ The Industrial Revolution created the modern world: mass production, urban life,
 - [[tragedy-of-the-commons]] — The enclosure of common lands helped push rural labourers into factory towns.
 - [[ecology]] — Coal-powered industry began the large-scale human transformation of Earth's ecosystems and climate.
 - [[conflict-theory]] — The new classes of industrial society are the starting point of conflict theory.
-- [[classical-economics]] — Smith's pin factory illustrated the division of labour just as mechanisation was beginning.
 - [[artificial-intelligence]] — Fears that AI will replace workers echo the Luddites' response to machines.
 - [[empires]] — Empire supplied raw cotton and markets, and industrial power fuelled new imperial expansion.

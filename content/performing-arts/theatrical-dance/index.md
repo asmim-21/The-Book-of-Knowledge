@@ -85,3 +85,6 @@ Theatrical dance has shaped how the West thinks about the body, grace and gender
 - [[greek-theatre]] — Isadora Duncan and other modern dancers looked to the dancing chorus of ancient Greece as a model for free movement.
 - [[early-modern-theatre]] — Molière and Lully's comédies-ballets joined the French classical stage and the court ballet.
 - [[indian-classical-performance]] — Ruth St Denis's "Oriental" dances and Anna Pavlova's work with Uday Shankar brought Indian dance into Western theatrical dance.
+- [[physiology]] — Dance training pushes the body's physiology, and dance science studies flexibility, motor control and injury.
+- [[programming]] — Merce Cunningham choreographed with the computer program LifeForms in the 1990s.
+- [[newtonian-mechanics]] — A pirouette conserves angular momentum: pulling the arms in makes the dancer spin faster.

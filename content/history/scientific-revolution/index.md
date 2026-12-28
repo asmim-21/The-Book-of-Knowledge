@@ -74,7 +74,6 @@ The Scientific Revolution created the basic tools of modern knowledge: the expec
 ## Threads
 
 - [[calculus]] — Newton and Leibniz's calculus was the mathematical engine of the new physics.
-- [[philosophy-of-science]] — The philosophy of science, from Bacon to Kuhn, grew out of reflection on this revolution.
 - [[rationalism]] — Descartes's rationalism offered the revolution its deductive, mathematical method.
 - [[cell-theory]] — Hooke's microscope gave biology the word and first sight of the cell.
 - [[probability]] — Pascal and Fermat's 1654 letters founded probability theory amid the new science.

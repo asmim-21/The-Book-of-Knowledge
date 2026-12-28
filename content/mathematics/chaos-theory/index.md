@@ -86,3 +86,4 @@ Chaos theory changed what scientists mean by "explaining" something. Instead of 
 - [[cybernetics]] — Both study feedback in nonlinear systems; chaos showed that feedback can produce disorder as well as control.
 - [[taoism]] — The Daoist *hundun*, primordial undifferentiated chaos, is an ancient image of order arising from formlessness that writers on chaos theory often invoke.
 - [[algebra]] — Chaos theory studies what happens when equations are nonlinear and cannot be solved in closed form — the limit algebra's search for formulas ran into.
+- [[film]] — *Jurassic Park*'s mathematician Ian Malcolm brought chaos theory and the butterfly effect to mass audiences.

@@ -78,3 +78,4 @@ Ancient engineering is not merely a museum piece. The Pont du Gard still stands,
 - [[decolonising-methodologies]] — The World Heritage listing of Budj Bim recognised Aboriginal engineering that colonial accounts had long denied.
 - [[history]] — The great works of irrigation, roads and walls are inseparable from the rise of states, empires and taxation.
 - [[tragedy-of-the-commons]] — Shared canals, qanats and weirs were governed by community rules for allocating water, classic examples of managed commons.
+- [[astrology]] — Ancient builders aligned monuments to stars and solstices, joining sky-watching to engineering.

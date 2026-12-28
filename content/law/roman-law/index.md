@@ -63,3 +63,4 @@ Every time a lawyer speaks of contract, delict, possession, servitudes, legal pe
 - [[stoicism]] — Stoic ideas of natural reason shaped Roman jurists' concepts of *ius naturale* and *ius gentium*.
 - [[enlightenment]] — Enlightenment rationalism inspired the dream of a complete, rational code of law.
 - [[common-law]] — The civil law and common law are the two great legal families of the modern world.
+- [[dress-as-language]] — Roman sumptuary laws, like the Lex Oppia (215 BCE), restricted luxury dress and who could wear certain colours.

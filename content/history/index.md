@@ -75,4 +75,3 @@ Nearly every chapter of this book leads back here. [[philosophy]] and [[religion
 - [[politics]] — Political institutions — states, democracies, empires — are the classic subject of narrative history.
 - [[economics]] — Economic history tests economic theory against the long record of growth, crisis and inequality.
 - [[religion]] — Religious traditions are carried, reshaped and spread through historical events.
-- [[art]] — Art history reads paintings, buildings and objects as primary sources of past cultures.

@@ -76,7 +76,6 @@ Words such as *algebra*, *algorithm*, *alchemy*, *alcohol*, *zenith*, *azimuth* 
 
 ## Threads
 
-- [[euclidean-geometry]] — Euclid's Elements was translated into Arabic several times and studied, criticised and extended by Islamic mathematicians.
 - [[heliocentrism]] — Maragha astronomers' non-Ptolemaic models may have informed Copernicus's mathematics.
 - [[natural-theology]] — Kalam theologians and falasifa debated how far reason could prove God from nature.
 - [[mysticism]] — Al-Ghazali's turn from philosophy to Sufism is a classic case of mystical knowledge set against reason.

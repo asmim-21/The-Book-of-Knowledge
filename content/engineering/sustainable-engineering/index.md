@@ -88,3 +88,4 @@ Sustainability is shifting from a specialism to a requirement. Engineers Austral
 - [[tragedy-of-the-commons]] — The atmosphere is a global commons, and climate change a tragedy of the commons on a planetary scale.
 - [[thermodynamics]] — Georgescu-Roegen argued that entropy sets hard physical limits on recycling and endless economic growth.
 - [[decolonising-methodologies]] — Indigenous land and water management offers long-tested sustainable practice, and Indigenous rights shape new mining and energy projects.
+- [[climate-change]] — Sustainable engineering designs low-carbon energy, buildings and materials to cut emissions.

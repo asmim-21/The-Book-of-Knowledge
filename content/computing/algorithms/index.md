@@ -83,3 +83,4 @@ Algorithms are the reason computers became useful faster than hardware alone wou
 - [[programming]] — A program is one concrete implementation of an algorithm in a particular language.
 - [[economics]] — Linear programming and optimisation algorithms grew up alongside operations research and economic planning.
 - [[symbolic-ai]] — Early AI treated intelligence as heuristic search through a tree of possibilities, an algorithmic idea.
+- [[gastronomy]] — A recipe is the classic example of an algorithm: a finite, ordered set of steps that turns inputs into an output.

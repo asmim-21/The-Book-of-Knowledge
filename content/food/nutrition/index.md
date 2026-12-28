@@ -72,3 +72,4 @@ The vitamin discoveries are among public health's great successes: scurvy, berib
 - [[behavioural-economics]] — Nudges, defaults and labelling schemes try to change eating habits that information alone does not shift.
 - [[six-tastes-of-ayurveda]] — Ayurveda classified foods by taste and effect long before chemistry classified them by nutrient.
 - [[food-systems]] — What people can eat depends on how food is produced, priced and distributed, not just on nutritional knowledge.
+- [[mass-schooling]] — School meal programmes, like India's midday meal scheme, link nutrition to attendance and learning.

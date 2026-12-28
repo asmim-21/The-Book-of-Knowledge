@@ -75,3 +75,4 @@ Climate geography underpins agriculture, water planning, architecture, public he
 - [[exploration]] — Humboldt's American voyage turned exploration into the science of climatic and vegetation zones.
 - [[environmental-determinism]] — The belief that climate shapes national character grew out of early ideas about climatic zones.
 - [[landforms]] — Climate drives weathering, rivers and glaciers, so each climate zone sculpts its own kinds of landforms.
+- [[world-dress]] — Traditional dress adapts to climate, from loose cotton in hot zones to layered wool and fur in cold ones.

@@ -79,8 +79,6 @@ Medicine connects to almost every other subject in this book. Its ideas of balan
 
 ## Threads
 
-- [[biology]] — Modern medicine is applied biology: anatomy, physiology, genetics and microbiology.
-- [[chemistry]] — Drugs, anaesthetics and diagnostics are products of chemistry.
 - [[psychology]] — Psychiatry and health psychology bridge the treatment of mind and body.
 - [[anthropology]] — Medical anthropology studies how cultures define, experience and treat illness.
 - [[philosophy]] — Medicine raises philosophical questions about causation, evidence, personhood and the good life.

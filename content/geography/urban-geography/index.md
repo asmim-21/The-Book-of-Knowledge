@@ -68,3 +68,4 @@ Cities are where most of the world's economic output is produced and most energy
 - [[neolithic-revolution]] — The farming revolution created the surplus on which the first cities depended.
 - [[marxism]] — Engels' study of Manchester began the Marxist analysis of the capitalist city.
 - [[germ-theory]] — Urban sanitation and planning were transformed by understanding how disease spreads.
+- [[urbanism]] — Urban geography studies the cities that planners and architects design.

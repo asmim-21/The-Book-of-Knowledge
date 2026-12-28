@@ -56,3 +56,4 @@ The chapter begins with the philosophical debate over [[legal-positivism|what la
 - [[religion]] — Many of the world's legal traditions began as religious law, and some still are.
 - [[economics]] — Property, contract and liability rules set the incentives that markets run on.
 - [[society]] — Sociologists from Durkheim to Weber treated law as a mirror of social solidarity and authority.
+- [[natural-philosophy]] — "Laws of nature" borrowed a legal metaphor: Descartes and Newton pictured God legislating for matter.

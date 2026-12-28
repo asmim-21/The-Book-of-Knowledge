@@ -86,3 +86,5 @@ Today the old questions are live again. Should schools prioritise knowledge or s
 - [[democracy]] — Athenian democracy created the demand for teachers of argument, the Sophists.
 - [[islamic-golden-age]] — Greek learning passed into medieval Europe largely through Arabic translation and commentary.
 - [[language]] — Grammar, the first of the liberal arts, began as the classical study of correct speech and the poets.
+- [[medieval-cosmos]] — Astronomy was one of the seven liberal arts, taught in the medieval quadrivium alongside arithmetic, geometry and music.
+- [[greek-mythology]] — Classical education taught Greek and Roman myths as the shared stories of Western culture.

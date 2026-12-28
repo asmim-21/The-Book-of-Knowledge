@@ -83,3 +83,4 @@ The blues-derived tradition is arguably the most influential body of music in hi
 - [[zoot-suit]] — The zoot suit was the uniform of swing-era jazz and dance culture.
 - [[cold-war]] — The US State Department sent jazz musicians abroad as Cold War cultural ambassadors.
 - [[symbolic-interactionism]] — Musical styles act as symbols through which youth subcultures and communities define themselves.
+- [[creative-destruction]] — Records, radio and then streaming each remade the music business — a textbook case of creative destruction.

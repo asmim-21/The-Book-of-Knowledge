@@ -67,6 +67,5 @@ The rise of **large language models** has reopened the debate. Models trained on
 - [[computability]] — The Chomsky hierarchy of grammars is used to design programming languages.
 - [[rationalism]] — Chomsky claimed Descartes as an ancestor: the mind brings innate structure to experience.
 - [[tabula-rasa]] — Universal grammar is a direct challenge to the idea that the mind starts as a blank slate.
-- [[large-language-models]] — Language models learning grammar from data alone have reopened the innateness debate.
 - [[evolution]] — How a uniquely human language faculty could have evolved remains a major open question.
 - [[structural-linguistics]] — Chomsky replaced Saussure's social inventory of signs with a generative grammar in each mind.

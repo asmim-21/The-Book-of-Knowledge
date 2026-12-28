@@ -86,3 +86,4 @@ Aviation is the great success story: commercial flying has become dramatically s
 - [[philosophy-of-science]] — Like Popper's falsified theories, engineering failures are refutations: each disaster proves an assumption false and forces a better one.
 - [[evidence-based-medicine]] — Medicine adopted aviation's safety tools, from checklists to Reason's Swiss cheese model, to reduce harm in hospitals.
 - [[protestant-ethic]] — Weber's analysis of bureaucracy helps explain how rule-bound organisations can drift into accepting danger as routine.
+- [[common-law]] — Bridge collapses and building disasters led to safety codes, regulation and the law of negligence.

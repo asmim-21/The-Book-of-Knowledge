@@ -72,7 +72,6 @@ Philosophy of science shapes how courts decide what counts as expert evidence (t
 - [[psychoanalysis]] — Popper held up psychoanalysis as a theory that explains everything, so can't be falsified — so not science.
 - [[relativity]] — Popper was inspired by Einstein making risky predictions that could have failed — and didn't.
 - [[scientific-revolution]] — The Scientific Revolution supplied the methods, from experiment to mathematical law, that philosophy of science tries to understand.
-- [[evidence-based-medicine]] — Evidence hierarchies and randomised trials are applied philosophy of science about how evidence confirms claims.
 - [[alchemy]] — Alchemy's slow transformation into chemistry is a test case for demarcating science from what came before it.
 - [[cognitive-biases]] — Confirmation bias is the psychological enemy that falsification and peer review are designed to counter.
 - [[reflexivity]] — The Writing Culture debate brought philosophy of science's worries about objectivity into anthropology.

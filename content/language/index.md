@@ -63,5 +63,4 @@ Language sits at the crossroads of the whole book. It is the medium of [[philoso
 
 - [[anthropology]] — Linguistics and anthropology grew up together in Boas's fieldwork tradition, and structuralism passed from one to the other.
 - [[psychology]] — How children acquire language and how the mind processes it are central questions for cognitive psychology.
-- [[computing]] — From formal grammars to large language models, computing has borrowed from and tested linguistic theory.
 - [[philosophy]] — The philosophy of language asks what meaning is, how words refer, and what we do when we speak.

@@ -69,3 +69,5 @@ Mass schooling produced the near-universal literacy that modern democracy, scien
 - [[conflict-theory]] — Conflict theorists read mass schooling as a device for reproducing class power and discipline.
 - [[university]] — Mass schooling's spread to secondary level created the pool of graduates whose numbers drove university massification.
 - [[imperial-examinations]] — China's imperial examinations were an earlier state-run system linking education to public office.
+- [[mass-production]] — Critics compare mass schooling to the factory: bells, batches of pupils by age and standardised output.
+- [[dress-as-language]] — School uniforms, from English public schools to Japanese sailor suits, use dress to signal belonging and discipline.

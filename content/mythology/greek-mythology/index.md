@@ -90,3 +90,5 @@ Classical myth has been the common language of Western art for millennia: Bottic
 - [[stoicism]] — The Stoics read the Olympian gods allegorically as names for the forces of a rational cosmos.
 - [[near-eastern-mythology]] — Hesiod's succession of sky gods closely parallels Hurrian, Hittite and Babylonian kingship myths.
 - [[hindu-mythology]] — Greek and Indian epic both descend from a shared Indo-European poetic tradition of heroes and undying fame.
+- [[design-engineering]] — Daedalus, maker of the Labyrinth and of wings, is the mythic archetype of the engineer-inventor.
+- [[textiles]] — Myth is full of weaving, from Arachne's contest with Athena to Penelope's shroud and the Fates spinning each life.

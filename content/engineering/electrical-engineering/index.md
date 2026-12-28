@@ -75,3 +75,4 @@ Electrification reshaped daily life more than almost any other technology — so
 - [[heat-engine]] — Steam turbines spin most of the world's generators, marrying heat engines to the grid.
 - [[mass-production]] — Unit electric motors let factories be laid out by workflow, enabling the moving assembly line.
 - [[industrial-revolution]] — Electricity powered the "second industrial revolution" of the late nineteenth century.
+- [[writing-systems]] — The telegraph turned letters into Morse code pulses — the first electrical writing system.

@@ -68,3 +68,4 @@ Geomorphology is now essential to **hazard management** (landslides, river flood
 - [[evolution]] — Lyell's uniformitarian geology gave Darwin the vast time spans that natural selection needed.
 - [[dating-the-past]] — Stratigraphy, the reading of layered deposits, links landscape history to the dating of human remains.
 - [[chemistry]] — Chemical weathering, from limestone dissolving to granite turning to clay, is surface chemistry on a planetary scale.
+- [[plate-tectonics]] — Mountains, rift valleys and volcanoes are landforms built by moving tectonic plates.

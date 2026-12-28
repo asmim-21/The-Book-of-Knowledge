@@ -85,3 +85,5 @@ The periodic table organises the whole of chemistry teaching and guides practica
 - [[evolution]] — Like Linnaeus's taxonomy before Darwin, the periodic table was a natural classification that waited decades for its causal explanation.
 - [[cosmology]] — The table is a record of cosmic history: light elements from the Big Bang, heavier ones forged in stars and stellar explosions.
 - [[isotopes]] — Isotopes share a single place in the table, which is what their name means.
+- [[science-of-learning]] — Mendeleev's table is a classic case of chunking: organising facts into patterns makes them easier to learn and predict.
+- [[harmony-and-number]] — John Newlands's 1865 "law of octaves" compared the repeating properties of elements to the musical octave.

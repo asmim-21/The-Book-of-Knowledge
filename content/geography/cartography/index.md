@@ -75,3 +75,5 @@ Maps guide navigation, war, planning, conservation, disaster response and everyd
 - [[postcolonial-anthropology]] — Colonial maps drew borders and "empty" lands that justified conquest; counter-mapping now contests them.
 - [[computing]] — Digital cartography and GIS turned the map into a database processed by computers.
 - [[renaissance]] — The Renaissance printing of Ptolemy, Mercator and Ortelius created the modern atlas.
+- [[mass-schooling]] — Classroom wall maps and atlases taught generations of pupils a national and imperial picture of the world.
+- [[ancient-engineering]] — Surveying, from the Roman groma to the Great Trigonometrical Survey of India, joined engineering and map-making.

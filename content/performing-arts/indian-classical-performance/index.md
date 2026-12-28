@@ -92,3 +92,4 @@ These arts remain intensely alive. Thousands of students learn Bharatanatyam and
 - [[said-orientalism]] — European enthusiasm for Sanskrit drama and colonial attitudes to temple dancers are classic cases for Said's critique.
 - [[bollywood]] — Hindi cinema's song-and-dance numbers drew on classical dancers, gestures and musical forms.
 - [[greek-theatre]] — Sanskrit and Greek drama are the world's two great ancient theatre traditions, one aiming at catharsis and the other at rasa.
+- [[taste]] — The *Natyashastra* named rasa, art's emotional "flavour", after the taste of food.

@@ -73,3 +73,4 @@ The field also sits at a crossroads in this book. It borrows from **art** (persp
 - [[politics]] — Film and broadcast media have been central instruments of propaganda, censorship and democratic debate.
 - [[computing]] — Digital capture, visual effects, streaming and recommendation algorithms have transformed how moving images are made and found.
 - [[industrial-revolution]] — Cinema was a product of industrial modernity: machines, mass production and urban crowds hungry for entertainment.
+- [[black-holes]] — The black hole in *Interstellar* (2014), rendered with physicist Kip Thorne, led to a scientific paper on gravitational lensing.

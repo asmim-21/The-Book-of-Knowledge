@@ -80,7 +80,6 @@ The tragedy of the commons remains the basic template for thinking about climate
 ## Threads
 
 - [[aristotle]] — Aristotle's critique of Plato's communal property is the oldest statement of the commons problem.
-- [[social-contract]] — Hardin's call for agreed-upon coercion restates the Hobbesian case for a sovereign to escape a self-destructive state of nature.
 - [[decolonising-methodologies]] — Indigenous fire, water and land management are among the strongest counterexamples to Hardin's pessimism.
 - [[peter-singer]] — Hardin's lifeboat ethics against food aid is the polar opposite of Singer's argument for a duty to help distant strangers.
 - [[politics]] — Climate treaties show the politics of governing a global commons without a world government.

@@ -98,5 +98,5 @@ Probability turned uncertainty from fate into something calculable. It underpins
 - [[artificial-intelligence]] — Machine learning is statistics at scale: models learn probabilities from data.
 - [[evidence-based-medicine]] — Randomised controlled trials rest on statistics.
 - [[genetics]] — Mendel's ratios were statistical, and Fisher's mathematics reconciled Mendelian genetics with Darwinian evolution.
-- [[information-theory]] — Shannon defined information in terms of probability: the less likely a message, the more information it carries.
 - [[game-theory]] — Game theory builds on expected value, and mixed strategies are choices made by deliberate randomisation.
+- [[fermentation]] — William Gosset developed the Student's t-test at the Guinness brewery to test barley and beer quality.

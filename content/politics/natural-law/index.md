@@ -59,6 +59,5 @@ Natural law lives on in the language of **human rights**, in constitutional idea
 - [[nuremberg]] — The rejection of the "obeying orders" defence revived natural-law arguments after the Second World War.
 - [[bentham-felicific-calculus]] — Bentham's utilitarianism was built on rejecting natural rights as "nonsense upon stilts".
 - [[usul-al-fiqh]] — Islamic jurisprudence debated how far reason, as opposed to revelation, can discover the law.
-- [[dharma-and-karma]] — Dharma offers an Indian conception of a moral order binding rulers and ruled.
 - [[li]] — Confucian ritual propriety grounds social order in a heaven-sanctioned moral pattern rather than positive law.
 - [[justice-as-fairness]] — Rawls's political liberalism tries to ground justice without relying on a comprehensive natural-law doctrine.

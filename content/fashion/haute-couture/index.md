@@ -65,3 +65,5 @@ Couture also matters as a living archive of hand skills. Techniques of draping, 
 - [[art]] — Couture made the dressmaker an artist, and its garments now hang in art museums.
 - [[creative-destruction]] — Ready-to-wear, licensing and conglomerates repeatedly destroyed and remade the couture business model.
 - [[said-orientalism]] — Poiret's harem trousers and "Persian" fêtes are classic cases of Orientalist fantasy in fashion.
+- [[marketing]] — Couture houses pioneered branding, from Charles Worth's signed labels to licensed perfumes and logos.
+- [[cosmology]] — The 1960s "Space Age" collections of Pierre Cardin, André Courrèges and Paco Rabanne turned the cosmos into couture.

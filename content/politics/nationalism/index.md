@@ -70,3 +70,5 @@ Nationalism remains the organising principle of world politics: the United Natio
 - [[colonial-schooling]] — Colonial schools created the educated elites who led most anticolonial movements.
 - [[ujamaa]] — Nyerere's African socialism was a project of nation-building as much as of economic policy.
 - [[political-realism]] — Realists treat the nation-state as the basic unit of international politics.
+- [[tonality]] — National anthems and Romantic nationalist composers like Smetana and Sibelius made music a voice of the nation.
+- [[norse-mythology]] — Romantic nationalists, and later Nazi propaganda, mined Norse and Germanic myth to build national identity.

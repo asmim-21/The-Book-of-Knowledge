@@ -81,3 +81,4 @@ Supply and demand remains the working language of economics, from rent control a
 - [[physics]] — Jevons and Walras modelled economics on classical mechanics, with equilibrium as a balance of forces.
 - [[cognitive-biases]] — Documented cognitive biases challenge the rational, utility-maximising consumer behind the demand curve.
 - [[cybernetics]] — Walras's price adjustment works like a negative feedback loop steering a system towards balance.
+- [[stars]] — W. S. Jevons, a founder of marginal economics, argued that sunspot cycles drove trade cycles through harvests.

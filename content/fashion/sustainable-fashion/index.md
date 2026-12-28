@@ -85,3 +85,4 @@ Sustainability has become the central question facing the industry, reshaping de
 - [[human-rights]] — Garment workers' safety, pay and freedom to organise are human-rights questions.
 - [[marxism]] — The hidden labour behind cheap clothes echoes Marx's critique of commodity fetishism.
 - [[behavioural-economics]] — Impulse buying, novelty-seeking and cheap prices explain why people buy more than they wear.
+- [[climate-change]] — Fashion's water use, dyes and emissions make sustainable fashion a climate issue.

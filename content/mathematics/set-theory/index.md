@@ -66,5 +66,4 @@ Set theory supplies the vocabulary of modern mathematics: functions, relations, 
 - [[fractals]] — The Cantor set, built by endlessly removing middle thirds, is one of the first fractals.
 - [[sublime]] — Romantic art treated the infinite as overwhelming awe; Cantor made it something one could calculate with.
 - [[abrahamic-monotheism]] — Cantor identified the Absolute infinite with God and corresponded with theologians about his transfinite numbers.
-- [[multiverse]] — Multiverse theories in cosmology face the problem of comparing and counting infinitely many universes.
 - [[atoms-and-void]] — The atomists posited infinite atoms in an infinite void; Aristotle's denial of actual infinity was partly a reply.

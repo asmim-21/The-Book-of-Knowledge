@@ -74,3 +74,4 @@ Much of modern technology exists only because of quantum mechanics — transisto
 - [[periodic-table]] — Electron shells from quantum mechanics explain why the periodic table repeats.
 - [[yin-yang]] — Bohr saw his principle of complementarity mirrored in the yin–yang symbol he put on his coat of arms.
 - [[condensed-matter]] — The behaviour of solids, from metals to superconductors, is quantum mechanics applied to vast numbers of electrons.
+- [[jung]] — Physicist Wolfgang Pauli worked with Jung on synchronicity, publishing a joint book in 1952.

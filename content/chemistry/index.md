@@ -86,3 +86,4 @@ Intellectually, chemistry is where the abstract physics of electrons becomes the
 - [[philosophy]] — Ancient debates about elements and atoms became chemistry's founding questions.
 - [[industrial-revolution]] — Dyes, soda, fertiliser and explosives made chemistry an engine of the Industrial Revolution.
 - [[scientific-revolution]] — Boyle's and Lavoisier's work extended the Scientific Revolution's experimental method to matter.
+- [[performing-arts]] — Limelight — quicklime heated in an oxy-hydrogen flame — lit 19th-century stages and gave us "in the limelight".

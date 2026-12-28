@@ -67,3 +67,4 @@ Steam never really went away. Coal, nuclear and solar-thermal plants, and the st
 - [[scientific-revolution]] — Experiments on vacuum and air pressure by Torricelli, Guericke and Boyle made the atmospheric engine thinkable.
 - [[ancient-engineering]] — Hero's aeolipile and Taqi al-Din's steam spit show steam power imagined long before it was useful.
 - [[materials-engineering]] — Higher pressures and temperatures were always limited by what boilers, cylinders and turbine blades could withstand.
+- [[food-systems]] — Refrigeration — a heat engine run in reverse — made frozen-meat shipping and the modern supermarket possible.

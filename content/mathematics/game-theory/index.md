@@ -69,7 +69,6 @@ Game theory has produced a remarkable run of Nobel prizes in economics: Nash, Ha
 - [[tragedy-of-the-commons]] — The tragedy of the commons is a many-player prisoner's dilemma.
 - [[justice-as-fairness]] — The veil of ignorance is a choice under uncertainty — Rawls argued people would protect the worst-off position.
 - [[classical-economics]] — Game theory shows when Adam Smith's self-interest serves the common good and when, as in the prisoner's dilemma, it fails.
-- [[behavioural-economics]] — Ultimatum and trust-game experiments show people value fairness in ways classical game theory does not predict.
 - [[democracy]] — Theorems of strategic voting (Gibbard and Satterthwaite, 1970s) show almost every voting system can reward voting insincerely.
 - [[artificial-intelligence]] — Multi-agent AI and poker programs such as Libratus compute game-theoretic equilibria.
 - [[chaos-theory]] — Learning dynamics in some simple games, such as rock–paper–scissors variants, can cycle or become chaotic rather than settle at equilibrium.

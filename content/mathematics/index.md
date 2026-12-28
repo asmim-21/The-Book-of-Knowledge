@@ -61,7 +61,6 @@ Mathematics is the shared grammar of the book. Physics is written in it, from [[
 
 - [[philosophy-of-science]] — Mathematics is the model of certain knowledge that philosophers of science measure empirical theories against.
 - [[physics]] — Physics is written in mathematics, and its needs (motion, waves, fields) drove the invention of whole branches.
-- [[computing]] — Computing grew directly out of mathematical logic and the question of what can be calculated.
 - [[islamic-golden-age]] — Baghdad's scholars preserved Greek mathematics, absorbed Indian numerals and created algebra.
 - [[economics]] — Modern economics is built on mathematical models: optimisation, equilibrium and statistics.
 - [[abstraction]] — Mathematics is the purest form of abstraction: stripping situations down to structure alone.

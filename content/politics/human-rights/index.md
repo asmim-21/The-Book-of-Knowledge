@@ -64,7 +64,6 @@ Human rights have become the common vocabulary of protest, litigation and diplom
 - [[atlantic-revolutions]] — The American, French and Haitian revolutions produced the first declarations of universal rights and tested who they included.
 - [[decolonisation]] — Anticolonial movements both invoked human rights and accused the West of preaching rights it denied its colonies.
 - [[marxism]] — Marx's "On the Jewish Question" is the classic critique of the rights of man as rights of the bourgeois individual.
-- [[feminist-theory]] — From Olympe de Gouges to CEDAW, feminists have fought to make "the rights of man" mean the rights of women too.
 - [[natural-rights]] — Modern human rights secularised the natural rights tradition while deliberately avoiding its metaphysical foundations.
 - [[liberalism]] — Liberal ideas of individual liberty and limited government supplied the first generation of civil and political rights.
 - [[self-determination]] — The right of peoples to self-determination opens both 1966 Covenants and links individual rights to collective freedom.

@@ -80,3 +80,5 @@ The spice and sugar trades shaped the modern world map: the Dutch presence in In
 - [[renaissance]] — Venetian spice wealth helped fund the Italian Renaissance, and the search for spice drove the Age of Discovery.
 - [[ecology]] — The Columbian Exchange was an ecological revolution, moving species, weeds and diseases between continents.
 - [[food-systems]] — Today's global food system grew from the trade routes and plantations of the spice and sugar era.
+- [[corporation]] — The Dutch and English East India Companies, early joint-stock corporations, were built on the spice trade.
+- [[exploration]] — The search for sea routes to the spice trade drove Portuguese and Spanish voyages of exploration.

@@ -85,3 +85,4 @@ Almost every later Western architectural movement defined itself against classic
 - [[plato]] — The Platonic belief in perfect, eternal forms underlies the classical pursuit of ideal proportion in building.
 - [[renaissance]] — The rediscovery of classical ruins and Vitruvius's text was central to the Renaissance itself.
 - [[ritual-and-the-sacred]] — The Greek temple was a house for the god set apart within a sacred precinct (*temenos*), a clear case of space marked off as sacred.
+- [[roman-law]] — Roman basilicas were built as law courts; the same plan later became the shape of Christian churches.

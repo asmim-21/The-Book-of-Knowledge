@@ -69,3 +69,4 @@ In Australia, the recognition of Budj Bim as a UNESCO World Heritage Site in 201
 - [[decolonising-methodologies]] — Recognising Indigenous architecture is part of the wider movement to restore Indigenous knowledge and sovereignty.
 - [[islamic-architecture]] — Much of the Islamic world's architecture grew from vernacular courtyard houses, bazaars and earth construction.
 - [[vitruvius]] — Vitruvius already argued that buildings must suit their climate and told a story of the primitive hut as architecture's origin.
+- [[climate-change]] — Passive cooling and local materials in vernacular buildings are now studied as low-carbon answers to a warming climate.

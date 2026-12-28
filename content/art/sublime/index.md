@@ -71,7 +71,6 @@ The sublime never went away. Robert Rosenblum's essay "The Abstract Sublime" (19
 ## Threads
 
 - [[enlightenment]] — Romanticism rose as a reaction against the Enlightenment's cold reason.
-- [[set-theory]] — The mathematical sublime is the mind's encounter with magnitudes it cannot take in, with infinity as the limit.
 - [[ritual-and-the-sacred]] — Rudolf Otto's numinous — the awe-filled, trembling encounter with the holy — is the religious twin of the sublime.
 - [[cosmology]] — The vastness of the universe revealed by modern astronomy is today's most widely shared experience of the sublime.
 - [[abstraction]] — Newman and Rothko claimed the sublime for abstract painting after the Second World War.

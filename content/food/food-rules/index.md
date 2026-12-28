@@ -79,3 +79,6 @@ Food rules shape global industries — kosher and halal certification are worth 
 - [[gift]] — Feasts, offerings and shared meals are among the most important forms of gift exchange.
 - [[symbolic-interactionism]] — Meals are rich symbolic interactions through which people perform identity, as symbolic interactionists study.
 - [[six-tastes-of-ayurveda]] — The guṇa classification of foods sits alongside Ayurveda's six tastes in Indian thinking about diet.
+- [[ancient-cosmologies]] — Fasts and feasts like Ramadan and Diwali are timed by lunar calendars inherited from ancient sky-watching.
+- [[tantra]] — Left-hand Tantric ritual deliberately uses foods orthodox rules forbid, such as meat and wine, to transcend purity rules.
+- [[religious-law]] — Kashrut and halal are food rules set out in Jewish and Islamic law.

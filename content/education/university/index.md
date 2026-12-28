@@ -75,3 +75,6 @@ The university gave the world the idea that knowledge can be organised into **di
 - [[nalanda]] — Nalanda was a great residential centre of higher learning centuries before Bologna or Paris.
 - [[protestant-ethic]] — Weber's account of bureaucracy and professional "vocation" describes the credentialed expert the modern university produces.
 - [[kant]] — Kant's *The Conflict of the Faculties* (1798) argued for the philosophy faculty's freedom to question the state-serving faculties, anticipating Humboldt.
+- [[gothic-architecture]] — Medieval universities like Oxford and Cambridge grew up around Gothic quadrangles and cloisters modelled on monasteries.
+- [[classical-management]] — Business schools, from Wharton (1881) to Harvard's first MBA (1908), turned management into a university subject.
+- [[roman-law]] — Europe's first university, at Bologna, grew up around the study of Roman law in the late 11th century.

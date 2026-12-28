@@ -71,3 +71,5 @@ The FAO's annual reports show that after decades of decline, world hunger rose a
 - [[neolithic-revolution]] — The farming revolution began the long story of surplus, storage and vulnerability to harvest failure.
 - [[industrial-revolution]] — The industrial food system grew out of mechanisation, railways, refrigeration and chemistry.
 - [[founder-crops-fertile-crescent]] — Today's dependence on a handful of staples traces back to the first domesticated crops.
+- [[urbanism]] — Cities have always been shaped by how they are fed, from market halls and grain stores to today's urban farms.
+- [[anthropocene]] — Farming covers a large share of the planet's ice-free land and drives much of humanity's environmental footprint.

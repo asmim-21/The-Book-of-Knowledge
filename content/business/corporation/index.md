@@ -82,3 +82,5 @@ The corporation organises most of the world's production, research and employmen
 - [[human-rights]] — Corporate personhood and the UN Guiding Principles on Business and Human Rights raise the question of what rights and duties firms have.
 - [[finance]] — Audited accounts and corporate finance are the main ways shareholders monitor and value the corporation.
 - [[drucker]] — Drucker's *Concept of the Corporation* treated the large firm as a social institution as well as an economic one.
+- [[climate-change]] — Corporate emissions, climate disclosure rules and net-zero pledges put companies at the centre of climate action.
+- [[common-law]] — Limited liability and corporate personhood were shaped by company law and cases like *Salomon v Salomon* (1897).

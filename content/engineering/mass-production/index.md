@@ -80,3 +80,4 @@ Every engineered product today assumes interchangeability, from LEGO bricks to a
 - [[marxism]] — Marx's analysis of machine production and alienation is the classic critique of factory work.
 - [[heat-engine]] — Steam engines and line shafts powered the first mass-production factories.
 - [[materials-engineering]] — Cheap, uniform steel was the raw material that made standardised machine parts possible.
+- [[operations-management]] — Ford's moving assembly line (1913) is the founding case for both production engineering and operations management.

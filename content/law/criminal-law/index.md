@@ -80,3 +80,4 @@ Criminal law is where the state's power over individuals is most visible and mos
 - [[neuroscience]] — Brain research challenges and refines legal ideas of intention, impulse control and responsibility.
 - [[liberalism]] — Mill's harm principle sets the classic liberal limit on what the criminal law may forbid.
 - [[conflict-theory]] — Conflict theorists argue that criminal law reflects the interests of the powerful.
+- [[spectroscopy]] — Forensic chemistry, from toxicology to spectroscopy, supplies evidence in criminal trials.

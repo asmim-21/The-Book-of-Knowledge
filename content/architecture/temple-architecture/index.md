@@ -83,3 +83,4 @@ These traditions are living. New temples are still designed by hereditary *sthap
 - [[axial-age]] — The stupa grows out of the Axial Age religious movements of the Buddha's India.
 - [[classical-architecture]] — Greek temples and Indian temples both house a god's image in a cella-like sanctum, but treat the exterior, the interior and the ritual very differently.
 - [[cosmology]] — Mount Meru and the cosmic ocean give these buildings a model of the universe to reproduce.
+- [[tantra]] — Hindu temple plans follow the Vastu Purusha Mandala, a sacred diagram shared with Tantric yantra and mandala practice.

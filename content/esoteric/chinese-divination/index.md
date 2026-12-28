@@ -64,3 +64,5 @@ Correlative cosmology shaped Chinese medicine, which still diagnoses through yin
 - [[jung]] — Jung's foreword to the Wilhelm–Baynes I Ching used it to illustrate synchronicity.
 - [[binary-oppositions]] — Yin–yang classification is a classic example of thinking in paired oppositions.
 - [[jyotish]] — Both Chinese and Indian astral sciences organise time into cycles that shape fate and the timing of rituals.
+- [[landscapes]] — Feng shui reads the shape of mountains and the flow of water to site homes, cities and graves.
+- [[money]] — Feng shui and lucky numbers like 8 shape prices, addresses and launch dates in Chinese markets — the Beijing Olympics opened on 8/8/08.

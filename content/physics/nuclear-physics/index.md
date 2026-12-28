@@ -83,3 +83,6 @@ Nuclear physics transformed geopolitics through deterrence and the Cold War, and
 - [[engineering-ethics]] — The Manhattan Project became a founding case study in the ethics of science and engineering.
 - [[superheavy-elements]] — New elements beyond uranium are made by smashing nuclei together in accelerators.
 - [[nuclear-magnetic-resonance]] — NMR, and medical MRI, use the magnetic properties of atomic nuclei.
+- [[greek-mythology]] — Oppenheimer's biography was titled *American Prometheus*, casting nuclear physics as the myth of stolen fire.
+- [[political-realism]] — Nuclear weapons made deterrence the core of Cold War realist strategy.
+- [[modernity-and-risk]] — Ulrich Beck's *Risk Society* appeared in 1986, the year of Chernobyl, which made his argument famous.

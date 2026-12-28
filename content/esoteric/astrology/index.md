@@ -67,3 +67,4 @@ Astrology shaped the history of science, medicine, literature (Chaucer and Dante
 - [[picatrix]] — Islamic astral magic built on astrology to make talismans that captured planetary powers.
 - [[cognitive-biases]] — Psychologists cite generic personality readings (the Barnum effect) in debates about why horoscopes feel accurate.
 - [[stoicism]] — The Stoics defended astrology and divination as expressions of a cosmos bound together by sympathy and fate.
+- [[climate-zones]] — Ptolemy's *Tetrabiblos* linked peoples' characters to both their climate zones and the stars.

@@ -80,3 +80,4 @@ Humanistic geography changed the discipline permanently. The "cultural turn" of 
 - [[humanistic-psychology]] — Humanistic geography and humanistic psychology share a 1960s–70s revolt against behaviourist, mechanistic pictures of the person.
 - [[ritual-and-the-sacred]] — Eliade's account of sacred space shaped how geographers understood pilgrimage sites and holy places.
 - [[decolonising-methodologies]] — Indigenous understandings of land as kin and law have deepened and challenged Western ideas of place.
+- [[ritual-and-performance]] — Processions, pilgrimages and street festivals turn places into stages — part of what humanistic geographers call sense of place.

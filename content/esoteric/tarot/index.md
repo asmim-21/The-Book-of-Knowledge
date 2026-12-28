@@ -65,3 +65,4 @@ Tarot is arguably the most popular esoteric practice in the contemporary West. T
 - [[hermetic-order-golden-dawn]] — Golden Dawn correspondences between tarot, Kabbalah and astrology are the basis of most modern decks.
 - [[probability]] — Card-game mathematics and the chance of each draw underlie both tarot games and readings.
 - [[hermeticism]] — Court de Gébelin's theory that the tarot was the Egyptian Book of Thoth tied the cards to Hermes Trismegistus.
+- [[merchant-traditions]] — Tarot began as a 15th-century Italian card game carried along trade routes, long before it became a divination tool.

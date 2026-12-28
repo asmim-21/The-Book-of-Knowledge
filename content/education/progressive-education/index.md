@@ -69,3 +69,4 @@ Much that was radical in 1900 is now ordinary: picture books and play in infant 
 - [[classical-education]] — Progressives defined themselves against the classical curriculum of grammar, rhetoric and Latin drill.
 - [[mass-schooling]] — The new education arose as a protest against the regimented mass schools that states built in the nineteenth century.
 - [[functionalism]] — Durkheim saw schooling as moral socialisation into society, a counterpoint to the progressive focus on the individual child.
+- [[environmentalism]] — Learning outdoors, from Froebel's original "children's garden" to today's forest schools, ties education to care for nature.

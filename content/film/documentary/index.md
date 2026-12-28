@@ -77,3 +77,6 @@ Documentary matters because it shapes what societies believe about themselves: G
 - [[soviet-montage]] — Vertov's Kino-Eye and Shub's compilation films founded Soviet documentary montage.
 - [[neorealism]] — Neorealism borrowed documentary's real locations and non-actors for fiction, blurring the two.
 - [[third-cinema]] — *The Hour of the Furnaces* and Latin American militant cinema made documentary a weapon of liberation.
+- [[environmentalism]] — Documentaries like *An Inconvenient Truth* (2006) and the *Planet Earth* series shaped public environmental awareness.
+- [[food-systems]] — Documentaries like *Super Size Me* (2004) and *Food, Inc.* (2008) reshaped debates about fast food and industrial farming.
+- [[public-health]] — Public health films, from wartime hygiene shorts to AIDS campaigns, used cinema to change health behaviour.

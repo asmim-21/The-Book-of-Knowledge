@@ -79,3 +79,4 @@ The avant-garde's central question — what minimum is needed for theatre to hap
 - [[musical-minimalism]] — Philip Glass's music for *Einstein on the Beach* joined minimalism to Robert Wilson's image theatre.
 - [[epic-theatre]] — Brecht and the avant-garde shared anti-illusionist techniques but disagreed about whether theatre should explain the world or disorient us within it.
 - [[noh-and-kabuki]] — Yeats modelled his dance plays on noh, and later directors such as Robert Wilson borrowed its slowness and stylisation as an alternative to realism.
+- [[probability]] — John Cage and Merce Cunningham used chance operations, like coin tosses and the *I Ching*, to compose music and dance.
