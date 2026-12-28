@@ -28,8 +28,14 @@
       const n = { id: c.id, kind: "s", sub: p.sub, parent: p.id, name: c.name, desc: c.summary, url: c.url, written: c.written, x, y, deg: 0 };
       p.kids.push(n); nodes.push(N[c.id] = n);
     });
-    const links = D.links.filter(l => N[l[0]] && N[l[1]] && l[0] != l[1] && N[l[0]].kind != "core" && N[l[1]].kind != "core");
-    links.forEach(l => { N[l[0]].deg++; N[l[1]].deg++; });
+    // books stand on an outer ring and only show in the Library view
+    const books = D.books.map(b => { const [x, y] = at(b.id); return N[b.id] = { id: b.id, kind: "b", sub: "library", shelf: b.shelf, name: b.name, desc: `by ${b.author}`, url: b.url, written: true, x, y, deg: 0 }; });
+    if (D.library) C.library = D.library;
+    const isBook = n => n.kind == "b";
+    const allLinks = D.links.filter(l => N[l[0]] && N[l[1]] && l[0] != l[1] && N[l[0]].kind != "core" && N[l[1]].kind != "core");
+    const ideaLinks = allLinks.filter(l => !isBook(N[l[0]]) && !isBook(N[l[1]]));
+    ideaLinks.forEach(l => { N[l[0]].deg++; N[l[1]].deg++; });
+    allLinks.forEach(l => { for (const id of [l[0], l[1]]) if (isBook(N[id])) N[id].deg++; });
     const hubs = nodes.filter(n => n.kind == "hub"), ts = nodes.filter(n => n.kind == "t"), ss = nodes.filter(n => n.kind == "s");
     const col = n => n.kind == "core" ? T.ink : C[n.sub].color;
 
@@ -40,31 +46,45 @@
     ss.forEach(n => bySub[n.sub].s.push([N[n.parent], n]));
     const curve = (a, b) => [(a.x + b.x) / 2 * .35, (a.y + b.y) / 2 * .35]; // threads bow towards the centre
     const xGroups = new Map(); // one group per pair of subjects, shaded from one subject's colour to the other's
-    links.forEach(l => {
+    const thread = (a, b) => {
+      const [cx, cy] = curve(a, b);
+      return { a, b, cx, cy, x0: Math.min(a.x, b.x, cx), y0: Math.min(a.y, b.y, cy), x1: Math.max(a.x, b.x, cx), y1: Math.max(a.y, b.y, cy) };
+    };
+    ideaLinks.forEach(l => {
       const a = N[l[0]], b = N[l[1]], [sa, sb] = a.sub <= b.sub ? [a.sub, b.sub] : [b.sub, a.sub], k = sa + "|" + sb;
       let gr = xGroups.get(k); if (!gr) xGroups.set(k, gr = { a: N[sa], b: N[sb], list: [] });
-      const [cx, cy] = curve(a, b);
-      gr.list.push({ a, b, cx, cy, x0: Math.min(a.x, b.x, cx), y0: Math.min(a.y, b.y, cy), x1: Math.max(a.x, b.x, cx), y1: Math.max(a.y, b.y, cy) });
+      gr.list.push(thread(a, b));
     });
-    const xs = [...xGroups.values()];
+    const xs = [...xGroups.values()], ideaX = xs.flatMap(gr => gr.list);
+    const bookX = allLinks.filter(l => isBook(N[l[0]]) || isBook(N[l[1]])).map(l => thread(N[l[0]], N[l[1]]));
 
     /* ---------- sizes ---------- */
-    const baseR = n => n.kind == "core" ? 16 : n.kind == "hub" ? 12 : n.kind == "s" ? 2.6 + Math.sqrt(n.deg) * .8 : 4.5 + Math.sqrt(n.deg) * 1.5;
-    nodes.forEach(n => n.r = baseR(n));
-    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
-    nodes.forEach(n => { x0 = Math.min(x0, n.x - n.r); y0 = Math.min(y0, n.y - n.r); x1 = Math.max(x1, n.x + n.r); y1 = Math.max(y1, n.y + n.r); });
-    const pad = 60, home = { x: (x0 + x1) / 2, y: (y0 + y1) / 2, w: x1 - x0 + pad * 2, h: y1 - y0 + pad * 2 };
+    const baseR = n => n.kind == "core" ? 16 : n.kind == "hub" ? 12 : n.kind == "b" ? 7 + Math.sqrt(n.deg) * 1.5 : n.kind == "s" ? 2.6 + Math.sqrt(n.deg) * .8 : 4.5 + Math.sqrt(n.deg) * 1.5;
+    const everything = [...nodes, ...books];
+    everything.forEach(n => n.r = baseR(n));
 
-    /* ---------- spatial index for hit-testing ---------- */
-    const CELL = 40, grid = new Map(), ck = (i, j) => i * 65536 + j;
-    nodes.forEach(n => { const k = ck(Math.floor(n.x / CELL), Math.floor(n.y / CELL)); (grid.get(k) || grid.set(k, []).get(k)).push(n); });
+    /* ---------- the two views: Knowledge (books hidden) and Library (books lit, the rest dimmed) ---------- */
+    const CELL = 40, ck = (i, j) => i * 65536 + j;
+    let lib = false, shownNodes, links, allX, home, grid; // what the current view holds; grid: spatial index for hit-testing
+    function useView(library) {
+      lib = library && books.length > 0;
+      shownNodes = lib ? everything : nodes; links = lib ? allLinks : ideaLinks; allX = lib ? [...ideaX, ...bookX] : ideaX;
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+      shownNodes.forEach(n => { x0 = Math.min(x0, n.x - n.r); y0 = Math.min(y0, n.y - n.r); x1 = Math.max(x1, n.x + n.r); y1 = Math.max(y1, n.y + n.r); });
+      home = { x: (x0 + x1) / 2, y: (y0 + y1) / 2 };
+      grid = new Map();
+      shownNodes.forEach(n => { const k = ck(Math.floor(n.x / CELL), Math.floor(n.y / CELL)); (grid.get(k) || grid.set(k, []).get(k)).push(n); });
+      document.querySelectorAll("#mode button").forEach(b => b.setAttribute("aria-pressed", String((b.dataset.mode == "library") == lib)));
+    }
+    let saved = null; try { saved = localStorage.getItem("mapMode"); } catch (e) {}
+    useView(saved == "library");
 
     /* ---------- theme ---------- */
     const probe = document.createElement("i"); probe.hidden = true; fig.append(probe);
     const cssColor = v => { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; };
     const rootStyle = getComputedStyle(html);
     const SERIF = rootStyle.getPropertyValue("--serif").trim() || "Georgia, serif", SANS = rootStyle.getPropertyValue("--sans").trim() || "system-ui, sans-serif";
-    const FONT = { core: `italic 600 23px ${SERIF}`, hub: `700 18px ${SERIF}`, t: `600 12.5px ${SANS}`, s: `400 11px ${SANS}` };
+    const FONT = { core: `italic 600 23px ${SERIF}`, hub: `700 18px ${SERIF}`, b: `600 13px ${SANS}`, t: `600 12.5px ${SANS}`, s: `400 11px ${SANS}` };
     let T = {};
     const readTheme = () => { T = { map: cssColor("--map"), ink: cssColor("--ink"), soft: cssColor("--soft"), card: cssColor("--card"), line: cssColor("--line"), shadow: cssColor("--shadow") }; dirty = true; kick(); };
     new MutationObserver(readTheme).observe(html, { attributes: true, attributeFilter: ["data-theme"] });
@@ -84,7 +104,7 @@
     const zoomAt = (k, sx, sy) => { const [wx, wy] = toWorld(sx, sy); cam.k = clampK(k); cam.x = wx - (sx - W / 2) / cam.k; cam.y = wy - (sy - H / 2) / cam.k; };
     // radius on screen: grows with zoom, but more slowly once past the overview, so stars never balloon
     const zoomOf = () => cam.k / kFit;
-    const rScreen = n => { const z = zoomOf(), s = kFit * (z <= 1 ? z : Math.pow(z, .62)); return Math.max(n.r * s, n.kind == "s" ? 1.3 : n.kind == "t" ? 2.4 : 5); };
+    const rScreen = n => { const z = zoomOf(), s = kFit * (z <= 1 ? z : Math.pow(z, .62)); return Math.max(n.r * s, n.kind == "s" ? 1.3 : n.kind == "t" ? 2.4 : n.kind == "b" ? 3.6 : 5); };
 
     /* ---------- the frame loop ---------- */
     let dirty = true, raf = 0, lastT = 0;
@@ -147,11 +167,11 @@
       const inView = n => n.x > vx0 && n.x < vx1 && n.y > vy0 && n.y < vy1;
       const segIn = (a, b) => Math.max(a.x, b.x) > vx0 && Math.min(a.x, b.x) < vx1 && Math.max(a.y, b.y) > vy0 && Math.min(a.y, b.y) < vy1;
       const lw = w => w * Math.min(1.7, .55 + .28 * z) * px; // line widths are set in screen pixels
-      const dim = focus ? .1 : 1;
+      const dim = focus ? .1 : lib ? .3 : 1;
       g.lineCap = "round"; g.lineJoin = "round";
 
       // spokes from the centre to each subject
-      g.globalAlpha = .4 * (focus ? .2 : 1); g.strokeStyle = T.soft; g.lineWidth = .8 * px; g.setLineDash([2 * px, 5 * px]);
+      g.globalAlpha = .4 * (focus ? .2 : lib ? .5 : 1); g.strokeStyle = T.soft; g.lineWidth = .8 * px; g.setLineDash([2 * px, 5 * px]);
       g.beginPath(); hubs.forEach(h => { g.moveTo(0, 0); g.lineTo(h.x, h.y); }); g.stroke(); g.setLineDash([]);
 
       // threads between ideas, one gradient per pair of subjects
@@ -167,6 +187,13 @@
         if (!any) continue;
         if (gr.a === gr.b) g.strokeStyle = C[gr.a.id].color;
         else { const lg = g.createLinearGradient(gr.a.x, gr.a.y, gr.b.x, gr.b.y); lg.addColorStop(0, C[gr.a.id].color); lg.addColorStop(1, C[gr.b.id].color); g.strokeStyle = lg; }
+        g.stroke();
+      }
+
+      // threads from books, all in the library's colour
+      if (lib) {
+        g.globalAlpha = focus ? .06 : .5; g.strokeStyle = C.library.color; g.lineWidth = Math.min(lw(1.2), 1.4 * px); g.beginPath();
+        for (const l of bookX) if (l.x1 >= vx0 && l.x0 <= vx1 && l.y1 >= vy0 && l.y0 <= vy1) { g.moveTo(l.a.x, l.a.y); g.quadraticCurveTo(l.cx, l.cy, l.b.x, l.b.y); }
         g.stroke();
       }
 
@@ -194,7 +221,7 @@
       }
 
       // stars, one fill per subject; a ring in the map colour keeps neighbours apart
-      const visible = nodes.filter(inView);
+      const visible = shownNodes.filter(inView);
       const paint = (list, alpha) => {
         const groups = {};
         for (const n of list) (groups[n.kind == "core" ? "" : n.sub] ||= []).push(n);
@@ -207,6 +234,7 @@
         }
       };
       if (focus) { paint(visible.filter(n => !focus.ids.has(n.id)), .2); paint(visible.filter(n => focus.ids.has(n.id)), 1); }
+      else if (lib) { paint(visible.filter(n => !isBook(n)), .35); paint(visible.filter(isBook), 1); }
       else paint(visible, 1);
       const ring = (n, w, c) => { g.globalAlpha = 1; g.strokeStyle = c; g.lineWidth = w * px; g.beginPath(); g.arc(n.x, n.y, rScreen(n) * px + w * px, 0, Math.PI * 2); g.stroke(); };
       if (hover && hover !== sel) ring(hover, 1.6, T.ink);
@@ -221,12 +249,12 @@
     // so the map stays legible at every zoom: subjects first, then the best-connected ideas, then concepts.
     // Names already showing keep their place, and every name fades rather than pops, so nothing jitters.
     // Hovering never moves a label: the hovered star's name is drawn as a tag on top.
-    const order = [N.core, ...hubs, ...[...ts].sort((a, b) => b.deg - a.deg), ...[...ss].sort((a, b) => b.deg - a.deg)];
-    const LH = { core: 24, hub: 20, t: 15, s: 13 };
+    const order = [N.core, ...hubs, ...[...books].sort((a, b) => b.deg - a.deg), ...[...ts].sort((a, b) => b.deg - a.deg), ...[...ss].sort((a, b) => b.deg - a.deg)];
+    const LH = { core: 24, hub: 20, b: 16, t: 15, s: 13 };
     function spotsFor(n, sx, sy, r) {
       const w = textW(n), h = LH[n.kind];
       if (n.kind == "core") return [[sx - w / 2, sy - r - 8 - h]];
-      if (n.kind == "hub") {
+      if (n.kind == "hub" || n.kind == "b") {
         const d = Math.hypot(n.x, n.y) || 1, ux = n.x / d, uy = n.y / d;
         const out = ux > 0 ? sx + r + 7 : sx - r - 7 - w, inn = ux > 0 ? sx - r - 7 - w : sx + r + 7;
         const above = [sx - w / 2, sy - r - 5 - h], below = [sx - w / 2, sy + r + 5];
@@ -264,7 +292,8 @@
         const onScreen = ([x, y]) => !(x + w < -20 || x > W + 20 || y + h < -20 || y > H + 20);
         const inside = ([x, y]) => x >= 4 && x + w <= W - 4 && y >= 4 && y + h <= H - 4;
         // subjects' names would rather move round their star than be cut off by the frame
-        const passes = n.kind == "hub" || n.kind == "core" ? [inside, onScreen] : [onScreen];
+        // and a book's long title is left out until it fits (hovering or choosing the book still shows it)
+        const passes = isBook(n) && !force ? [inside] : n.kind == "hub" || n.kind == "b" || n.kind == "core" ? [inside, onScreen] : [onScreen];
         for (const ok of passes) for (const i of tries) {
           const [x, y] = spots[i];
           if (!ok(spots[i])) continue;
@@ -275,7 +304,7 @@
       // names on screen last frame go first within each tier, so they hold their places
       const tier = (list, fn) => { for (const n of list) if (was(n)) fn(n); for (const n of list) if (!was(n)) fn(n); };
       if (sel) place(sel, true, 1);
-      tier(hubs, n => { if (vis.has(n)) place(n, false, focus && !focus.ids.has(n.id) ? .45 : 1); });
+      tier(hubs, n => { if (vis.has(n)) place(n, false, (focus ? !focus.ids.has(n.id) : lib) ? .45 : 1); });
       if (focus) tier(order, n => { if (n.kind != "hub" && n.kind != "core" && vis.has(n) && focus.ids.has(n.id)) place(n, false, 1); });
       let budget = 500;
       tier(order, n => {
@@ -284,7 +313,7 @@
         if (n.kind == "t") { a = fade(1.25); if (!a) return; }
         else if (n.kind == "s") { a = fade(2.9); if (!a) return; }
         if (focus && n.kind != "core") return;
-        if (focus) a *= .45;
+        if (focus || (lib && n.kind != "b")) a *= .45;
         place(n, n.kind == "core", a); budget--;
       });
 
@@ -359,8 +388,8 @@
       const extent = (k, withLabels) => {
         let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
         const add = (x, y, w = 0, h = 0) => { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x + w); y1 = Math.max(y1, y + h); };
-        for (const n of nodes) add((n.x - home.x) * k, (n.y - home.y) * k);
-        if (withLabels) for (const n of hubs) { const [x, y] = spotsFor(n, (n.x - home.x) * k, (n.y - home.y) * k, Math.max(n.r * k, 5))[0]; add(x, y, textW(n), LH.hub); }
+        for (const n of shownNodes) add((n.x - home.x) * k, (n.y - home.y) * k);
+        if (withLabels) for (const n of lib ? books : hubs) { const [x, y] = spotsFor(n, (n.x - home.x) * k, (n.y - home.y) * k, Math.max(n.r * k, 5))[0]; add(x, y, textW(n), LH[n.kind]); }
         return [x0, y0, x1, y1];
       };
       const solve = withLabels => {
@@ -505,14 +534,13 @@
     const dotOf = n => `<i class="dot" style="--c:${col(n)}"></i>`;
     const other = (l, id) => N[l[0] == id ? l[1] : l[0]];
     const subjName = n => C[n.sub].name;
-    const kindName = n => n.kind == "hub" ? "Subject" : n.kind == "t" ? subjName(n) : `${subjName(n)} · ${N[n.parent].name}`;
+    const kindName = n => n.kind == "hub" ? "Subject" : n.kind == "t" ? subjName(n) : isBook(n) ? `${subjName(n)} · ${n.shelf}` : `${subjName(n)} · ${N[n.parent].name}`;
     const row = (o, why) => `<button type="button" class="th" data-go="${o.id}"><b>${dotOf(o)}${esc(o.name)}</b><span>${inl(why)}</span></button>`;
     const linksOf = id => links.filter(l => l[0] == id || l[1] == id);
     const readBtn = n => `<a class="btn primary block" href="${root}${n.url}">${n.written ? "Read the full page" : "Open this page"} <span aria-hidden="true">→</span></a>`;
-    const allX = xs.flatMap(gr => gr.list);
 
     function centreOn(n) {
-      const want = n.kind == "s" ? 5 : n.kind == "t" ? 2.6 : n.kind == "hub" ? 1.6 : 1;
+      const want = n.kind == "s" ? 5 : n.kind == "t" || isBook(n) ? 2.6 : n.kind == "hub" ? 1.6 : 1;
       atFit = false; flyTo(n.x, n.y, Math.max(cam.k, kFit * want));
     }
     const expand = $("expand");
@@ -523,32 +551,44 @@
 
     function select(id, opts = {}) {
       const n = id && N[id];
+      if (n && isBook(n) && !lib) setView(true); // a book from search or a link: show it where it can be seen
       if (!n || n.kind == "core") { focus = null; sel = null; dirty = true; kick(); intro(); peek(null); setHash(null); return; }
       setHash(id);
       sel = n;
       if (n.kind == "hub") {
         const mine = ts.filter(t => t.sub == id), ids = new Set([id, ...mine.map(t => t.id)]), cnt = {};
         const x = allX.filter(l => l.a.sub == id || l.b.sub == id);
-        x.forEach(l => { ids.add(l.a.id); ids.add(l.b.id); if (l.a.sub != l.b.sub) { const o = l.a.sub == id ? l.b : l.a; cnt[o.sub] = (cnt[o.sub] || 0) + 1; } });
+        const touching = books.filter(b => x.some(l => l.a === b || l.b === b));
+        x.forEach(l => { ids.add(l.a.id); ids.add(l.b.id); if (l.a.sub != l.b.sub && !isBook(l.a) && !isBook(l.b)) { const o = l.a.sub == id ? l.b : l.a; cnt[o.sub] = (cnt[o.sub] || 0) + 1; } });
         focus = { ids, x, s: mine.map(t => [n, t]) };
         const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]);
         panel.innerHTML = `<p class="kicker">${dotOf(n)}Subject</p><h2>${esc(n.name)}</h2><p class="lead">${inl(n.desc)}</p>${readBtn(n)}
           <h3>Great ideas <small>${mine.length}</small></h3>${mine.map(t => row(t, t.desc)).join("")}
-          ${top.length ? `<h3>Most connected to</h3><div class="tags">${top.map(([s, c]) => `<button type="button" class="tag" data-go="${s}"><i class="dot" style="--c:${C[s].color}"></i>${esc(C[s].name)} <small>${c}</small></button>`).join("")}</div>` : ""}`;
+          ${top.length ? `<h3>Most connected to</h3><div class="tags">${top.map(([s, c]) => `<button type="button" class="tag" data-go="${s}"><i class="dot" style="--c:${C[s].color}"></i>${esc(C[s].name)} <small>${c}</small></button>`).join("")}</div>` : ""}
+          ${touching.length ? `<h3>Books that touch this <small>${touching.length}</small></h3>${touching.map(b => row(b, b.desc)).join("")}` : ""}`;
+      } else if (isBook(n)) {
+        const mine = linksOf(id), ids = new Set([id, ...mine.flatMap(l => [l[0], l[1]])]);
+        focus = { ids, x: allX.filter(l => l.a === n || l.b === n), s: [] };
+        const ideas = mine.filter(l => !isBook(other(l, id))), more = mine.filter(l => isBook(other(l, id)));
+        panel.innerHTML = `<p class="kicker">${dotOf(n)}${esc(kindName(n))}</p><h2>${esc(n.name)}</h2><p class="lead">${esc(n.desc)}</p>${readBtn(n)}
+          ${ideas.length ? `<h3>Threads to ideas <small>${ideas.length}</small></h3>${ideas.map(l => row(other(l, id), l[2])).join("")}` : ""}
+          ${more.length ? `<h3>Threads to other books <small>${more.length}</small></h3>${more.map(l => row(other(l, id), l[2])).join("")}` : ""}`;
       } else {
         const mine = linksOf(id), parent = n.kind == "s" ? N[n.parent] : N[n.sub], ids = new Set([id, parent.id]);
         mine.forEach(l => { ids.add(l[0]); ids.add(l[1]); });
         const s = [[parent, n]];
         if (n.kind == "t") n.kids.forEach(c => { ids.add(c.id); s.push([n, c]); });
         focus = { ids, x: allX.filter(l => l.a === n || l.b === n), s };
-        const cross = mine.filter(l => N[l[0]].sub != N[l[1]].sub), inner = mine.filter(l => N[l[0]].sub == N[l[1]].sub);
+        const touching = mine.filter(l => isBook(other(l, id)));
+        const cross = mine.filter(l => N[l[0]].sub != N[l[1]].sub && !isBook(other(l, id))), inner = mine.filter(l => N[l[0]].sub == N[l[1]].sub);
         const crumb = n.kind == "s"
           ? `<button type="button" class="kicker" data-go="${n.parent}">${dotOf(n)}${esc(subjName(n))} · ${esc(N[n.parent].name)}</button>`
           : `<button type="button" class="kicker" data-go="${n.sub}">${dotOf(n)}${esc(subjName(n))}</button>`;
         panel.innerHTML = `${crumb}<h2>${esc(n.name)}</h2><p class="lead">${inl(n.desc)}</p>${readBtn(n)}
           ${n.kind == "t" && n.kids.length ? `<h3>Inside this idea <small>${n.kids.length}</small></h3>${n.kids.map(k => row(k, k.desc)).join("")}` : ""}
           ${cross.length ? `<h3>Threads to other subjects <small>${cross.length}</small></h3>${cross.map(l => row(other(l, id), l[2])).join("")}` : ""}
-          ${inner.length ? `<h3>Within ${esc(subjName(n))} <small>${inner.length}</small></h3>${inner.map(l => row(other(l, id), l[2])).join("")}` : ""}`;
+          ${inner.length ? `<h3>Within ${esc(subjName(n))} <small>${inner.length}</small></h3>${inner.map(l => row(other(l, id), l[2])).join("")}` : ""}
+          ${touching.length ? `<h3>Books that touch this <small>${touching.length}</small></h3>${touching.map(l => row(other(l, id), other(l, id).desc)).join("")}` : ""}`;
       }
       peek(n);
       panel.scrollTop = 0;
@@ -583,7 +623,35 @@
       sideBtn.onclick = () => small.matches ? sheet(!side.classList.contains("open")) : setSide(explore.classList.contains("no-side"));
     }
 
+    // the Knowledge / Library switch
+    function setView(library) {
+      if (library == lib) return;
+      const fit = atFit;
+      useView(library); hover = null;
+      if (W) kFit = fitScale();
+      atFit = fit; dirty = true; kick();
+    }
+    $("mode")?.addEventListener("click", e => {
+      const b = e.target.closest("[data-mode]"); if (!b) return;
+      const library = b.dataset.mode == "library";
+      try { localStorage.setItem("mapMode", b.dataset.mode); } catch (e) {}
+      if (library == lib) return;
+      setView(library);
+      const keep = sel && (lib || !isBook(sel)) ? sel.id : null;
+      select(keep); // redraws the panel and highlights for this view
+      if (!keep) showAll();
+    });
+
     function intro() {
+      if (lib) {
+        const top = [...books].sort((a, b) => b.deg - a.deg).slice(0, 6);
+        panel.innerHTML = `<p class="kicker"><i class="dot" style="--c:${C.library.color}"></i>${esc(C.library.name)}</p><h2>Books around the web</h2>
+          <p class="lead">Each star on the outer ring is a book, grouped by shelf. Its threads reach inward to the ideas it touches. Click a book to see them.</p>
+          <a class="btn primary block" href="${root}${C.library.url}">Browse the library <span aria-hidden="true">→</span></a>
+          <button type="button" class="btn block" id="rand2">Pull a random thread</button>
+          <h3>The most connected books</h3>${top.map(b => row(b, `${b.deg} threads · ${b.desc}`)).join("")}`;
+        return;
+      }
       const top = [...ts].sort((a, b) => b.deg - a.deg).slice(0, 6);
       panel.innerHTML = `<p class="kicker">How to read the map</p><h2>All knowledge is one web</h2>
         <p class="lead">Each coloured cluster is a subject. Each star is a great idea, and the tiny stars around it are the concepts inside it. Zoom in and their names appear; click any star to see its threads, and open its page to read it in full.</p>
@@ -593,7 +661,7 @@
     }
 
     function randomThread() {
-      const pool = allX.filter(l => l.a.sub != l.b.sub); if (!pool.length) return;
+      const pool = lib ? bookX : ideaX.filter(l => l.a.sub != l.b.sub); if (!pool.length) return;
       const l = pool[Math.floor(Math.random() * pool.length)], a = l.a, b = l.b;
       const why = links.find(k => (k[0] == a.id && k[1] == b.id) || (k[0] == b.id && k[1] == a.id))?.[2] || "";
       sel = null; focus = { ids: new Set([a.id, b.id]), x: [l], s: [] };

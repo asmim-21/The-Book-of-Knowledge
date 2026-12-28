@@ -2,6 +2,7 @@
 //   npm run check     (run after npm run build)
 import fs from "node:fs";
 import path from "node:path";
+import matter from "gray-matter";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DIST = path.join(ROOT, "dist");
@@ -10,7 +11,7 @@ const BASE = new URL(config.url.replace(/\/?$/, "/")).pathname; // e.g. /The-Boo
 const problems = [];
 const MAPS = new Set(["index.html", path.join("map", "index.html")]); // pages where #name picks a star on the map
 const data = JSON.parse(fs.readFileSync(path.join(DIST, "data.json"), "utf8"));
-const stars = new Set([...data.subjects, ...data.ideas, ...data.concepts].map(x => x.id));
+const stars = new Set([...data.subjects, ...data.ideas, ...data.concepts, ...data.books].map(x => x.id));
 
 if (!fs.existsSync(path.join(DIST, "index.html"))) {
   console.error("✗ dist/index.html is missing — run npm run build first.");
@@ -69,7 +70,7 @@ for (const page of pages) {
 }
 
 // the data behind the map and search
-const all = [...data.subjects, ...data.ideas, ...data.concepts];
+const all = [...data.subjects, ...data.ideas, ...data.concepts, ...(data.library ? [{ id: "library", ...data.library }] : []), ...data.books];
 const known = new Set(all.map(x => x.id));
 if (known.size !== all.length) problems.push("data.json: two entries share an id");
 for (const x of all) {
@@ -78,6 +79,16 @@ for (const x of all) {
 }
 for (const i of data.ideas) if (!data.subjects.some(s => s.id === i.subject)) problems.push(`data.json: idea "${i.id}" has unknown subject "${i.subject}"`);
 for (const c of data.concepts) if (!data.ideas.some(i => i.id === c.parent)) problems.push(`data.json: concept "${c.id}" has unknown parent "${c.parent}"`);
+
+// every book says what it is, who wrote it and where it stands
+const LIBRARY = path.join(ROOT, "content", "library");
+if (fs.existsSync(LIBRARY)) for (const name of fs.readdirSync(LIBRARY)) {
+  if (!name.endsWith(".md") || name === "index.md" || /^[._]/.test(name)) continue;
+  const head = matter(fs.readFileSync(path.join(LIBRARY, name), "utf8")).data;
+  for (const k of ["title", "author", "summary", "shelf"]) if (!String(head[k] ?? "").trim()) problems.push(`content/library/${name}: missing "${k}" in the --- header`);
+  if (!data.books.some(b => b.id === name.slice(0, -3))) problems.push(`data.json: book "${name.slice(0, -3)}" is missing — run npm run build again`);
+}
+
 const pairs = new Set();
 for (const [a, b] of data.links) {
   if (!known.has(a) || !known.has(b)) problems.push(`data.json: thread ${a} — ${b} points to a missing page`);

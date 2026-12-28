@@ -131,12 +131,17 @@ button.kicker:hover { color: var(--ink); }
 .fig canvas:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); border-radius: inherit; }
 .fig.dragging canvas { cursor: grabbing; }
 /* floating controls */
-.tools { position: absolute; left: 12px; top: 12px; display: flex; gap: 8px; z-index: 2; }
+.tools { position: absolute; left: 12px; top: 12px; display: flex; flex-wrap: wrap; gap: 8px; z-index: 2; max-width: calc(100% - 120px); }
 .tools.right { left: auto; right: 12px; }
 .pill, .round, .zoom button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 2px 10px var(--shadow); color: var(--ink); transition: border-color .15s, transform .15s; }
 .pill:hover, .round:hover, .zoom button:hover { border-color: var(--soft); }
 .pill:active, .round:active, .zoom button:active { transform: scale(.96); }
 .pill { height: 38px; padding: 0 15px; border-radius: 19px; font-size: 14px; font-weight: 600; }
+.seg { display: flex; gap: 2px; padding: 3px; }
+.seg:active { transform: none; }
+.seg button { border: 0; background: none; border-radius: 16px; padding: 0 12px; font-weight: 600; color: var(--soft); }
+.seg button:hover { color: var(--ink); }
+.seg button[aria-pressed=true] { background: var(--ink); color: var(--card); }
 .round { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; text-decoration: none; }
 .round svg, .zoom svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .zoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; z-index: 2; transition: bottom .2s; }
@@ -211,6 +216,7 @@ html[data-page=map] .site-foot { display: none; }
 .entry-head::before { content: ""; position: absolute; left: 0; top: clamp(14px, 3vw, 30px); width: 56px; height: 4px; border-radius: 2px; background: var(--c); }
 .entry-head h1 { font-size: clamp(42px, 6.4vw, 76px); margin: 12px 0 14px; }
 .entry-head .lead { font: italic 500 clamp(20px, 2.2vw, 24px)/1.4 var(--serif); color: var(--soft); margin: 0 0 22px; max-width: 70ch; }
+html[data-page=library] .entry-head .lead { max-width: none; }
 .entry-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; }
 .entry-grid.has-toc { grid-template-columns: minmax(0, 1fr) 220px; gap: 56px; }
 .toc { position: sticky; top: 92px; align-self: start; font-size: 14px; border-left: 2px solid var(--line); padding-left: 16px; }
@@ -250,6 +256,8 @@ html[data-page=map] .site-foot { display: none; }
 .card { display: block; text-decoration: none; border: 1px solid var(--line); background: var(--card); border-radius: 14px; padding: 14px 16px; transition: border-color .15s, transform .15s, box-shadow .15s; }
 .card:hover { border-color: var(--c); transform: translateY(-1px); box-shadow: 0 8px 24px var(--shadow); }
 .card b { display: flex; gap: 8px; align-items: center; font-size: 16px; }
+.card small { display: block; padding-left: 18px; font-size: 13.5px; font-weight: 600; }
+.shelf > p { margin: -6px 0 14px; color: var(--soft); }
 .card span { display: block; font-size: 14.5px; color: var(--soft); margin-top: 5px; line-height: 1.5; }
 
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); }

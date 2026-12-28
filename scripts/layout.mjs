@@ -1,10 +1,11 @@
 // Lays out the star map once, at build time, so the browser only has to draw it.
 // Subjects sit on a ring; ideas orbit their subject; concepts orbit their idea; threads pull gently together.
+// Books stand on an outer ring around everything, shelf by shelf.
 // Repulsion uses a spatial grid, so the cost grows with the number of stars rather than its square.
 
 const CUT = 200, CUT2 = CUT * CUT;
 
-export function layout({ subjects, ideas, concepts, links }) {
+export function layout({ subjects, ideas, concepts, links, books = [] }) {
   const N = {}, nodes = [];
   nodes.push(N.core = { id: "core", kind: "core", x: 0, y: 0, fx: 1 });
   const total = subjects.length + ideas.length + concepts.length;
@@ -60,5 +61,19 @@ export function layout({ subjects, ideas, concepts, links }) {
   }
   const pos = {};
   for (const n of nodes) if (n.kind != "core") pos[n.id] = [Math.round(n.x * 10) / 10, Math.round(n.y * 10) / 10];
+
+  // books go on last, so they never move the stars of the main map
+  if (books.length) {
+    const GAP = 1.5; // empty places between two shelves
+    const slots = books.length + GAP * new Set(books.map(b => b.shelf)).size;
+    const far = Math.max(...nodes.map(n => Math.hypot(n.x, n.y)));
+    const ring = Math.max(far + 150, slots * 30 / (Math.PI * 2));
+    let at = 0;
+    books.forEach((b, i) => { // books arrive sorted by shelf
+      if (i && b.shelf !== books[i - 1].shelf) at += GAP;
+      const a = at++ / slots * Math.PI * 2 - Math.PI / 2;
+      pos[b.id] = [Math.round(Math.cos(a) * ring * 10) / 10, Math.round(Math.sin(a) * ring * 10) / 10];
+    });
+  }
   return pos;
 }

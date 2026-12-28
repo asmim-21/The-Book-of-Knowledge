@@ -35,7 +35,8 @@
       ...d.subjects.map(s => ({ ...s, where: "Subject", color: s.color })),
       ...d.ideas.map(i => ({ ...i, where: subj[i.subject].name, color: subj[i.subject].color })),
       ...d.concepts.map(c => ({ ...c, where: `${subj[c.subject].name} · ${idea[c.parent]?.name ?? ""}`, color: subj[c.subject].color })),
-    ].map(x => ({ ...x, n: norm(x.name), s: norm(x.summary) }));
+      ...d.books.map(b => ({ ...b, where: b.author, color: d.library.color })),
+    ].map(x => ({ ...x, n: norm(x.name), s: norm(x.summary ?? x.author) }));
     return items;
   });
 

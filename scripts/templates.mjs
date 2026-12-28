@@ -49,6 +49,7 @@ ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
     <nav class="head-nav" aria-label="Main">
       <a href="${root}map/"${page === "map" ? ` aria-current="page"` : ""}>Map</a>
       <a href="${root}#subjects">Subjects</a>
+      ${ctx.book.library ? `<a href="${root}${ctx.book.library.url}"${page === "library" ? ` aria-current="page"` : ""}>Library</a>` : ""}
     </nav>
     <div class="search" role="search">
       <svg class="search-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
@@ -76,6 +77,15 @@ ${config.author ? `<footer class="site-foot"><div class="container">Built by ${e
 const card = (root, o, text, color) => `<a class="card" href="${root}${o.url}" style="--c:${esc(color)}">
   <b>${dot(color)}${esc(o.title)}</b><span>${inl(text)}</span></a>`;
 
+const byline = b => [b.author && `by ${b.author}`, b.published, b.shelf].filter(Boolean).join(" · ");
+
+// The books linked to a page. A subject gathers the books linked to anything inside it.
+function booksTouching(book, e) {
+  const from = e.kind === "subject" ? [e, ...e.ideas.flatMap(i => [i, ...i.concepts])] : [e];
+  const linked = new Set(from.flatMap(x => x.links.map(l => l.other)));
+  return book.books.filter(b => linked.has(b));
+}
+
 export function entryPage(ctx, e, { root, html, toc }) {
   const { book } = ctx;
   const subj = book.byId.get(e.subject);
@@ -87,7 +97,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
   if (parent) crumbs.push(`<a href="${root}${parent.url}">${esc(parent.title)}</a>`);
   crumbs.push(`<span aria-current="page">${esc(e.title)}</span>`);
 
-  const kicker = e.kind === "subject" ? "Subject" : e.kind === "idea" ? subj.title : `${subj.title} · ${parent.title}`;
+  const kicker = e.kind === "subject" ? "Subject" : e.kind !== "concept" ? subj.title : `${subj.title} · ${parent.title}`;
   const mins = Math.max(1, Math.round(words(e.body) / 230));
 
   let sections = "";
@@ -101,20 +111,26 @@ export function entryPage(ctx, e, { root, html, toc }) {
     // which subjects this one talks to most
     const count = {};
     for (const s of e.ideas.flatMap(i => [i, ...i.concepts]))
-      for (const l of s.links) if (l.other.subject !== e.id) count[l.other.subject] = (count[l.other.subject] || 0) + 1;
+      for (const l of s.links) if (l.other.subject !== e.id && l.other.subject !== "library") count[l.other.subject] = (count[l.other.subject] || 0) + 1;
     const top = Object.entries(count).sort((a, b) => b[1] - a[1]);
     if (top.length) sections += `<section class="block"><h2>Most connected to</h2><div class="tags">${top.map(([s, n]) => {
       const o = book.byId.get(s); return `<a class="tag" href="${root}${o.url}">${dot(o.color)}${esc(o.title)} <small>${n}</small></a>`;
     }).join("")}</div></section>`;
   } else {
-    const cross = e.links.filter(l => l.other.subject !== e.subject), inner = e.links.filter(l => l.other.subject === e.subject);
-    if (cross.length) sections += `<section class="block"><h2>Threads to other subjects <small>${cross.length}</small></h2>
+    // on other pages books have their own section, below
+    const threads = e.kind === "book" ? e.links : e.links.filter(l => l.other.kind !== "book");
+    const cross = threads.filter(l => l.other.subject !== e.subject), inner = threads.filter(l => l.other.subject === e.subject);
+    if (cross.length) sections += `<section class="block"><h2>${e.kind === "book" ? "Threads to ideas" : "Threads to other subjects"} <small>${cross.length}</small></h2>
       <div class="cards">${cross.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
-    if (inner.length) sections += `<section class="block"><h2>Threads within ${esc(subj.title)} <small>${inner.length}</small></h2>
+    if (inner.length) sections += `<section class="block"><h2>${e.kind === "book" ? "Threads to other books" : `Threads within ${esc(subj.title)}`} <small>${inner.length}</small></h2>
       <div class="cards">${inner.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
   }
 
-  const sib = e.kind === "subject" ? book.subjects : e.kind === "idea" ? subj.ideas : parent.concepts;
+  const touching = e.kind === "book" ? [] : booksTouching(book, e);
+  if (touching.length) sections += `<section class="block"><h2>Books that touch this <small>${touching.length}</small></h2>
+    <div class="cards">${touching.map(b => card(root, b, b.author, colour(b))).join("")}</div></section>`;
+
+  const sib = e.kind === "subject" ? book.subjects : e.kind === "book" ? book.books : e.kind === "idea" ? subj.ideas : parent.concepts;
   const i = sib.indexOf(e), pv = sib[i - 1], nx = sib[i + 1];
   const pager = `<nav class="pager" aria-label="Previous and next">
     ${pv ? `<a href="${root}${pv.url}" rel="prev"><small>Previous</small>← ${esc(pv.title)}</a>` : "<span></span>"}
@@ -125,7 +141,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
   <header class="entry-head">
     <p class="kicker">${dot(subj.color)}${esc(kicker)}${e.body ? `<span class="meta">${mins} min read</span>` : ""}</p>
     <h1>${esc(e.title)}</h1>
-    ${e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
+    ${e.kind === "book" ? `<p class="lead">${esc(byline(e))}</p>` : e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
     <a class="btn ghost" href="${root}map/#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
   </header>
   <div class="entry-grid${toc.length >= 3 ? " has-toc" : ""}">
@@ -138,11 +154,29 @@ export function entryPage(ctx, e, { root, html, toc }) {
   return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj.color });
 }
 
+export function libraryPage(ctx, e, { root, html }) {
+  const { books, library } = ctx.book;
+  const shelves = library.shelves.filter(s => s.books.length);
+  const body = `<div class="entry container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">${esc(e.title)}</span></nav>
+  <header class="entry-head">
+    <p class="kicker">${dot(e.color)}${books.length} ${books.length === 1 ? "book" : "books"}</p>
+    <h1>${esc(e.title)}</h1>
+    ${e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
+  </header>
+  <article class="prose">${html}</article>
+  ${shelves.map(s => `<section class="block shelf"><h2>${esc(s.name || "Unshelved")} <small>${s.books.length}</small></h2>
+    ${s.about ? `<p>${inl(s.about)}</p>` : ""}
+    <div class="cards">${s.books.map(b => `<a class="card" href="${root}${b.url}" style="--c:${esc(e.color)}">
+  <b>${dot(e.color)}${esc(b.title)}</b>${b.author ? `<small>${esc(b.author)}</small>` : ""}<span>${inl(b.summary)}</span></a>`).join("")}</div></section>`).join("\n  ")}
+</div>`;
+  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: e.color, page: "library" });
+}
+
 export function homePage(ctx) {
   const { book, config } = ctx;
   const ideas = book.entries.filter(e => e.kind === "idea").length;
   const concepts = book.entries.filter(e => e.kind === "concept").length;
-  const cross = book.links.filter(l => book.byId.get(l.a).subject !== book.byId.get(l.b).subject).length;
   const written = book.entries.filter(e => e.body).length;
   const stat = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
 
@@ -151,10 +185,10 @@ export function homePage(ctx) {
     <h1>The Book of <i>Knowledge</i></h1>
     <p class="lead">${esc(config.tagline)} Each coloured cluster is a subject and each star a great idea inside it. The arcs that cross the centre are the places where one field shaped, borrowed from or argued with another.</p>
   </div>
-  <div class="stats">${stat(book.subjects.length, "subjects")}${stat(ideas, "great ideas")}${stat(concepts, "inner concepts")}${stat(cross, "threads across fields")}</div>
+  <div class="stats">${stat(book.subjects.length, "subjects")}${stat(ideas, "great ideas")}${stat(concepts, "inner concepts")}${stat(book.cross, "threads across fields")}</div>
 </section>
 
-${mapBlock({ full: false })}
+${mapBlock({ full: false, library: book.library })}
 
 <section class="contents container" id="subjects">
   <div class="section-head">
@@ -177,13 +211,17 @@ const ICON = {
   side: `<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M12 4v12"/></svg>`,
   reset: `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10a6 6 0 1 0 2-4.5M4 3v3h3"/></svg>`,
 };
-function mapBlock({ full }) {
+function mapBlock({ full, library }) {
   return `<section class="explore${full ? " full" : " container"}" id="map" aria-label="Interactive map">
   <div class="fig" id="fig">
     <canvas id="mapcv" tabindex="0" role="img" aria-label="Star map of every subject, idea and concept, and the threads between them. Use the arrow keys to move and plus or minus to zoom." aria-describedby="hint"></canvas>
     <div class="loading" id="loading">Opening the book…</div>
     <noscript><div class="loading">The interactive map needs JavaScript — every page is listed ${full ? `on the <a href="../#subjects">index of subjects</a>` : "below"}.</div></noscript>
     <div class="tools">
+      ${library ? `<div class="pill seg" id="mode" role="group" aria-label="What the map shows">
+        <button type="button" data-mode="knowledge" aria-pressed="true">Knowledge</button>
+        <button type="button" data-mode="library" aria-pressed="false">Library</button>
+      </div>` : ""}
       <button type="button" class="pill" id="rand">Pull a random thread</button>
     </div>
     <div class="tools right">
@@ -209,7 +247,7 @@ function mapBlock({ full }) {
 }
 
 export function mapPage(ctx) {
-  return layout(ctx, { title: "The map", description: "Every subject, idea and concept in the book, and the threads between them, on one zoomable map.", root: "../", url: "map/", body: `<h1 class="sr-only">The map of the book</h1>\n${mapBlock({ full: true })}`, page: "map", scripts: ["map.js"] });
+  return layout(ctx, { title: "The map", description: "Every subject, idea and concept in the book, and the threads between them, on one zoomable map.", root: "../", url: "map/", body: `<h1 class="sr-only">The map of the book</h1>\n${mapBlock({ full: true, library: ctx.book.library })}`, page: "map", scripts: ["map.js"] });
 }
 
 export function notFoundPage(ctx) {

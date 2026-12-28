@@ -42,6 +42,7 @@ function load() {
       title: d.title, summary: String(d.summary ?? "").trim(), order: typeof d.order === "number" ? d.order : undefined,
       color: d.color, body, threads, ...extra,
     };
+    if (kind === "book") for (const k of ["author", "published", "shelf"]) e[k] = (d[k] instanceof Date ? d[k].toISOString().slice(0, 10) : String(d[k] ?? "")).trim();
     if (RESERVED.has(e.id)) errors.push(`${e.file}: "${e.id}" is reserved by the site — please choose another file name.`);
     if (!ID_RE.test(e.id)) errors.push(`${e.file}: "${e.id}" isn't a valid name — use lowercase letters, numbers and dashes only.`);
     if (!e.title) errors.push(`${e.file}: missing "title" in the --- header.`);
@@ -51,6 +52,22 @@ function load() {
     return e;
   };
 
+  // the library: index.md plus one flat .md file per book
+  const loadLibrary = (dir, index) => {
+    const lib = read(index, "library", { id: "library", subject: "library", url: "library/" });
+    if (lib && !/^#[0-9a-f]{6}$/i.test(lib.color || "")) errors.push(`${lib.file}: the library needs a "color" like "#7b4fd6".`);
+    if (lib) Object.assign(lib, splitShelves(lib.body));
+    for (const name of fs.readdirSync(dir).filter(visible).sort()) {
+      const full = path.join(dir, name);
+      if (isDir(full)) {
+        if (fs.readdirSync(full).some(f => f.endsWith(".md"))) errors.push(`content/library/${name}/ is a folder with pages inside — books are single files directly in content/library/.`);
+      } else if (name.endsWith(".md") && name !== "index.md") {
+        const id = name.slice(0, -3);
+        read(full, "book", { id, subject: "library", url: `library/${id}/` });
+      }
+    }
+  };
+
   const isDir = p => fs.statSync(p).isDirectory();
   const visible = n => !n.startsWith(".") && !n.startsWith("_");
 
@@ -58,7 +75,8 @@ function load() {
     const sdir = path.join(CONTENT, sname);
     if (!isDir(sdir)) continue;
     const sindex = path.join(sdir, "index.md");
-    if (!fs.existsSync(sindex)) { errors.push(`content/${sname}/ needs an index.md describing the subject.`); continue; }
+    if (!fs.existsSync(sindex)) { errors.push(`content/${sname}/ needs an index.md describing the ${sname === "library" ? "library" : "subject"}.`); continue; }
+    if (sname === "library") { loadLibrary(sdir, sindex); continue; }
     const subj = read(sindex, "subject", { id: sname, subject: sname, url: `${sname}/` });
     if (subj && !/^#[0-9a-f]{6}$/i.test(subj.color || "")) errors.push(`${subj.file}: subjects need a "color" like "#7b4fd6".`);
 
@@ -111,8 +129,35 @@ function load() {
   }
   for (const e of entries) e.links = links.filter(l => l.a === e.id || l.b === e.id).map(l => ({ other: byId.get(l.a === e.id ? l.b : l.a), why: l.why }));
 
+  // books, shelf by shelf: shelves in the order the library's index.md lists them, then any it doesn't mention
+  const library = byId.get("library")?.kind === "library" ? byId.get("library") : null;
+  const books = [];
+  if (library) {
+    const all = entries.filter(e => e.kind === "book").sort(byOrder);
+    for (const name of new Set(all.map(b => b.shelf))) if (!library.shelves.some(s => s.name === name)) library.shelves.push({ name, about: "" });
+    for (const s of library.shelves) books.push(...(s.books = all.filter(b => b.shelf === s.name)));
+  }
+  // threads from one subject to another (books aren't a subject)
+  const cross = links.map(l => [byId.get(l.a), byId.get(l.b)]).filter(([a, b]) => a.subject !== b.subject && a.subject !== "library" && b.subject !== "library").length;
+
   const byFile = new Map(entries.map(e => [e.file, e]));
-  return { entries, byId, byFile, subjects, links, errors, warnings };
+  return { entries, byId, byFile, subjects, library, books, links, cross, errors, warnings };
+}
+
+// Pulls the "## Shelves" list out of the library's index.md; the library page shows each line above its shelf.
+// Each line:  - **Shelf name** — what's on it   (or  - **Shelf name:** what's on it)
+function splitShelves(src) {
+  const lines = src.split("\n");
+  const start = lines.findIndex(l => /^##\s+shelves\s*$/i.test(l.trim()));
+  if (start < 0) return { body: src, shelves: [] };
+  let end = lines.findIndex((l, i) => i > start && /^##\s/.test(l));
+  if (end < 0) end = lines.length;
+  const shelves = [], rest = [];
+  for (const line of lines.slice(start + 1, end)) {
+    const m = line.match(/^\s*[-*]\s+\*\*(.+?)\*\*\s*(?:[—–:-]+\s*)?(.*)$/);
+    if (m) shelves.push({ name: m[1].replace(/:\s*$/, "").trim(), about: m[2].trim() }); else rest.push(line);
+  }
+  return { body: [...lines.slice(0, start), ...rest, ...lines.slice(end)].join("\n").trim(), shelves };
 }
 
 // Pulls the "## Threads" section out of a page body.
@@ -211,7 +256,7 @@ export function build({ dev = false, quiet = false } = {}) {
   for (const e of book.entries) {
     const root = "../".repeat(e.url.split("/").filter(Boolean).length);
     const { html, toc } = renderMarkdown(e, root, book);
-    write(e.url, T.entryPage(ctx, e, { root, html, toc }));
+    write(e.url, e.kind === "library" ? T.libraryPage(ctx, e, { root, html }) : T.entryPage(ctx, e, { root, html, toc }));
   }
   write("", T.homePage(ctx));
   write("map/", T.mapPage(ctx));
@@ -223,6 +268,8 @@ export function build({ dev = false, quiet = false } = {}) {
     subjects: mapSubjects.map(s => ({ id: s.id, name: s.title, color: s.color, summary: s.summary, url: s.url, written: !!s.body })),
     ideas: book.entries.filter(e => e.kind === "idea").map(e => ({ id: e.id, subject: e.subject, name: e.title, summary: e.summary, url: e.url, written: !!e.body })),
     concepts: book.entries.filter(e => e.kind === "concept").map(e => ({ id: e.id, parent: e.parent, subject: e.subject, name: e.title, summary: e.summary, url: e.url, written: !!e.body })),
+    library: book.library && { name: book.library.title, color: book.library.color, url: book.library.url },
+    books: book.books.map(b => ({ id: b.id, name: b.title, author: b.author, shelf: b.shelf, url: b.url })),
     links: book.links.map(l => [l.a, l.b, l.why]),
   };
   // keep idea order as in the book
@@ -241,8 +288,7 @@ export function build({ dev = false, quiet = false } = {}) {
   if (!quiet) {
     for (const w of book.warnings) console.warn("  ! " + w);
     const n = k => book.entries.filter(e => e.kind === k).length;
-    const cross = book.links.filter(l => book.byId.get(l.a).subject !== book.byId.get(l.b).subject).length;
-    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${cross} threads across fields (${book.links.length} in all)${book.warnings.length ? `, ${book.warnings.length} warning${book.warnings.length > 1 ? "s" : ""}` : ""} (${Date.now() - t0} ms)`);
+    console.log(`✓ Built ${book.entries.length + 1} pages — ${n("subject")} subjects, ${n("idea")} ideas, ${n("concept")} concepts, ${n("book")} books, ${book.cross} threads across fields (${book.links.length} in all)${book.warnings.length ? `, ${book.warnings.length} warning${book.warnings.length > 1 ? "s" : ""}` : ""} (${Date.now() - t0} ms)`);
   }
   return book;
 }
