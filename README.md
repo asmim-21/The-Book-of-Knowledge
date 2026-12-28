@@ -104,7 +104,7 @@ Site name, tagline, description and URL live in [`site.config.json`](site.config
 | Path | |
 | --- | --- |
 | `content/` | All the knowledge, as Markdown. **This is the only folder you normally touch.** |
-| `site/assets/` | Stylesheet, map and search scripts, favicon. |
+| `site/assets/` | Stylesheet, map, search and read-aloud (`listen.js`) scripts, favicon. |
 | `scripts/build.mjs` | Reads `content/`, checks it, writes `dist/`. |
 | `scripts/templates.mjs` | HTML for the home page, the full-screen map (`/map/`), article pages and 404. |
 | `scripts/layout.mjs` | Works out where every star sits on the map, once per build, so the browser only has to draw it. |

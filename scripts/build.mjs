@@ -208,7 +208,7 @@ function renderMarkdown(entry, root, book) {
   });
   let html = marked.parse(md);
   const toc = [];
-  const used = new Set(["main", "q", "sug", "theme", "mapcv"]); // ids already used by the page layout
+  const used = new Set(["main", "q", "sug", "theme", "mapcv", "listen"]); // ids already used by the page layout
   html = html.replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g, (all, lvl, inner) => {
     const level = Math.max(2, +lvl); // the page title is the only h1
     let id = slug(inner) || "section";

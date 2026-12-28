@@ -1,5 +1,5 @@
 // HTML templates. Every page is plain HTML that works without JavaScript;
-// scripts only add search, the theme switch and the interactive map.
+// scripts only add search, the theme switch, read-aloud and the interactive map.
 
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
@@ -77,6 +77,9 @@ ${config.author ? `<footer class="site-foot"><div class="container">Built by ${e
 const card = (root, o, text, color) => `<a class="card" href="${root}${o.url}" style="--c:${esc(color)}">
   <b>${dot(color)}${esc(o.title)}</b><span>${inl(text)}</span></a>`;
 
+// Hidden until listen.js finds that the browser can speak.
+const listenButton = `<button class="btn ghost" id="listen" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3.5v-11L6 8zM13 7.5a3.5 3.5 0 0 1 0 5M15.2 5a7 7 0 0 1 0 10"/></svg><span>Listen</span></button>`;
+
 const byline = b => [b.author && `by ${b.author}`, b.published, b.shelf].filter(Boolean).join(" · ");
 
 // The books linked to a page. A subject gathers the books linked to anything inside it.
@@ -143,6 +146,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
     <h1>${esc(e.title)}</h1>
     ${e.kind === "book" ? `<p class="lead">${esc(byline(e))}</p>` : e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
     <a class="btn ghost" href="${root}map/#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
+    ${e.body ? listenButton : ""}
   </header>
   <div class="entry-grid${toc.length >= 3 ? " has-toc" : ""}">
     <article class="prose">${e.body ? html : `<div class="soon"><b>This page is still being written.</b> The summary above and the threads below are already in place.</div>`}</article>
@@ -151,7 +155,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
   ${sections}
   ${pager}
 </div>`;
-  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj.color });
+  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj.color, scripts: e.body ? ["listen.js"] : [] });
 }
 
 export function libraryPage(ctx, e, { root, html }) {
