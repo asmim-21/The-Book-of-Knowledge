@@ -3,11 +3,10 @@
 // Everything is painted on one <canvas>, at most once per animation frame and only when something changed,
 // so panning and zooming stay smooth however many stars the book holds.
 (() => {
-  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  const { el, rich, dot } = window.bookDom; // from site.js
   const $ = id => document.getElementById(id);
   const html = document.documentElement, root = html.dataset.root || "";
-  const FULL = html.dataset.page == "map";
+  const FULL = html.dataset.page === "map";
   const cv = $("mapcv"); if (!cv) return;
 
   window.bookData().then(build, () => { $("loading").textContent = "The map couldn't load. Every page is still listed in the index of subjects."; });
@@ -18,26 +17,26 @@
     const fig = $("fig"), panel = $("panel"), side = $("side"), explore = $("map");
     const C = Object.fromEntries(D.subjects.map(s => [s.id, s]));
     const P = D.pos || {};
-    const N = {}, nodes = [];
+    const N = Object.create(null), nodes = []; // no prototype, so a #constructor in the address finds nothing
     const at = id => P[id] || [0, 0];
     nodes.push(N.core = { id: "core", kind: "core", name: "Knowledge", x: 0, y: 0, deg: 0 });
     D.subjects.forEach(s => { const [x, y] = at(s.id); nodes.push(N[s.id] = { id: s.id, kind: "hub", sub: s.id, name: s.name, desc: s.summary, url: s.url, written: s.written, x, y, deg: 0 }); });
     D.ideas.forEach(t => { if (!N[t.subject]) return; const [x, y] = at(t.id); nodes.push(N[t.id] = { id: t.id, kind: "t", sub: t.subject, name: t.name, desc: t.summary, url: t.url, written: t.written, x, y, deg: 0, kids: [] }); });
     D.concepts.forEach(c => {
-      const p = N[c.parent]; if (!p || p.kind != "t") return; const [x, y] = at(c.id);
+      const p = N[c.parent]; if (!p || p.kind !== "t") return; const [x, y] = at(c.id);
       const n = { id: c.id, kind: "s", sub: p.sub, parent: p.id, name: c.name, desc: c.summary, url: c.url, written: c.written, x, y, deg: 0 };
       p.kids.push(n); nodes.push(N[c.id] = n);
     });
     // books stand on an outer ring and only show in the Library view
     const books = D.books.map(b => { const [x, y] = at(b.id); return N[b.id] = { id: b.id, kind: "b", sub: "library", shelf: b.shelf, name: b.name, desc: `by ${b.author}`, url: b.url, written: true, x, y, deg: 0 }; });
     if (D.library) C.library = D.library;
-    const isBook = n => n.kind == "b";
-    const allLinks = D.links.filter(l => N[l[0]] && N[l[1]] && l[0] != l[1] && N[l[0]].kind != "core" && N[l[1]].kind != "core");
+    const isBook = n => n.kind === "b";
+    const allLinks = D.links.filter(l => N[l[0]] && N[l[1]] && l[0] !== l[1] && N[l[0]].kind !== "core" && N[l[1]].kind !== "core");
     const ideaLinks = allLinks.filter(l => !isBook(N[l[0]]) && !isBook(N[l[1]]));
     ideaLinks.forEach(l => { N[l[0]].deg++; N[l[1]].deg++; });
     allLinks.forEach(l => { for (const id of [l[0], l[1]]) if (isBook(N[id])) N[id].deg++; });
-    const hubs = nodes.filter(n => n.kind == "hub"), ts = nodes.filter(n => n.kind == "t"), ss = nodes.filter(n => n.kind == "s");
-    const col = n => n.kind == "core" ? T.ink : C[n.sub].color;
+    const hubs = nodes.filter(n => n.kind === "hub"), ts = nodes.filter(n => n.kind === "t"), ss = nodes.filter(n => n.kind === "s");
+    const col = n => n.kind === "core" ? T.ink : C[n.sub].color;
 
     /* ---------- edges, grouped so each group is one stroke ---------- */
     const bySub = {};
@@ -59,7 +58,7 @@
     const bookX = allLinks.filter(l => isBook(N[l[0]]) || isBook(N[l[1]])).map(l => thread(N[l[0]], N[l[1]]));
 
     /* ---------- sizes ---------- */
-    const baseR = n => n.kind == "core" ? 16 : n.kind == "hub" ? 12 : n.kind == "b" ? 7 + Math.sqrt(n.deg) * 1.5 : n.kind == "s" ? 2.6 + Math.sqrt(n.deg) * .8 : 4.5 + Math.sqrt(n.deg) * 1.5;
+    const baseR = n => n.kind === "core" ? 16 : n.kind === "hub" ? 12 : n.kind === "b" ? 7 + Math.sqrt(n.deg) * 1.5 : n.kind === "s" ? 2.6 + Math.sqrt(n.deg) * .8 : 4.5 + Math.sqrt(n.deg) * 1.5;
     const everything = [...nodes, ...books];
     everything.forEach(n => n.r = baseR(n));
 
@@ -74,10 +73,10 @@
       home = { x: (x0 + x1) / 2, y: (y0 + y1) / 2 };
       grid = new Map();
       shownNodes.forEach(n => { const k = ck(Math.floor(n.x / CELL), Math.floor(n.y / CELL)); (grid.get(k) || grid.set(k, []).get(k)).push(n); });
-      document.querySelectorAll("#mode button").forEach(b => b.setAttribute("aria-pressed", String((b.dataset.mode == "library") == lib)));
+      document.querySelectorAll("#mode button").forEach(b => b.setAttribute("aria-pressed", String((b.dataset.mode === "library") === lib)));
     }
-    let saved = null; try { saved = localStorage.getItem("mapMode"); } catch (e) {}
-    useView(saved == "library");
+    let saved = null; try { saved = localStorage.getItem("mapMode"); } catch { /* storage is blocked */ }
+    useView(saved === "library"); // anything else means Knowledge
 
     /* ---------- theme ---------- */
     const probe = document.createElement("i"); probe.hidden = true; fig.append(probe);
@@ -90,7 +89,7 @@
     new MutationObserver(readTheme).observe(html, { attributes: true, attributeFilter: ["data-theme"] });
     matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", readTheme);
     const widths = new Map();
-    const textW = n => { let w = widths.get(n); if (w == null) { g.font = FONT[n.kind]; widths.set(n, w = g.measureText(n.name).width); } return w; };
+    const textW = n => { let w = widths.get(n); if (w === undefined) { g.font = FONT[n.kind]; widths.set(n, w = g.measureText(n.name).width); } return w; };
     document.fonts?.ready.then(() => { widths.clear(); if (sized) resize(); });
 
     /* ---------- camera ---------- */
@@ -104,7 +103,7 @@
     const zoomAt = (k, sx, sy) => { const [wx, wy] = toWorld(sx, sy); cam.k = clampK(k); cam.x = wx - (sx - W / 2) / cam.k; cam.y = wy - (sy - H / 2) / cam.k; };
     // radius on screen: grows with zoom, but more slowly once past the overview, so stars never balloon
     const zoomOf = () => cam.k / kFit;
-    const rScreen = n => { const z = zoomOf(), s = kFit * (z <= 1 ? z : Math.pow(z, .62)); return Math.max(n.r * s, n.kind == "s" ? 1.3 : n.kind == "t" ? 2.4 : n.kind == "b" ? 3.6 : 5); };
+    const rScreen = n => { const z = zoomOf(), s = kFit * (z <= 1 ? z : Math.pow(z, .62)); return Math.max(n.r * s, n.kind === "s" ? 1.3 : n.kind === "t" ? 2.4 : n.kind === "b" ? 3.6 : 5); };
 
     /* ---------- the frame loop ---------- */
     let dirty = true, raf = 0, lastT = 0;
@@ -224,7 +223,7 @@
       const visible = shownNodes.filter(inView);
       const paint = (list, alpha) => {
         const groups = {};
-        for (const n of list) (groups[n.kind == "core" ? "" : n.sub] ||= []).push(n);
+        for (const n of list) (groups[n.kind === "core" ? "" : n.sub] ||= []).push(n);
         g.globalAlpha = alpha;
         for (const s in groups) {
           g.beginPath();
@@ -253,8 +252,8 @@
     const LH = { core: 24, hub: 20, b: 16, t: 15, s: 13 };
     function spotsFor(n, sx, sy, r) {
       const w = textW(n), h = LH[n.kind];
-      if (n.kind == "core") return [[sx - w / 2, sy - r - 8 - h]];
-      if (n.kind == "hub" || n.kind == "b") {
+      if (n.kind === "core") return [[sx - w / 2, sy - r - 8 - h]];
+      if (n.kind === "hub" || n.kind === "b") {
         const d = Math.hypot(n.x, n.y) || 1, ux = n.x / d, uy = n.y / d;
         const out = ux > 0 ? sx + r + 7 : sx - r - 7 - w, inn = ux > 0 ? sx - r - 7 - w : sx + r + 7;
         const above = [sx - w / 2, sy - r - 5 - h], below = [sx - w / 2, sy + r + 5];
@@ -293,7 +292,7 @@
         const inside = ([x, y]) => x >= 4 && x + w <= W - 4 && y >= 4 && y + h <= H - 4;
         // subjects' names would rather move round their star than be cut off by the frame
         // and a book's long title is left out until it fits (hovering or choosing the book still shows it)
-        const passes = isBook(n) && !force ? [inside] : n.kind == "hub" || n.kind == "b" || n.kind == "core" ? [inside, onScreen] : [onScreen];
+        const passes = isBook(n) && !force ? [inside] : n.kind === "hub" || n.kind === "b" || n.kind === "core" ? [inside, onScreen] : [onScreen];
         for (const ok of passes) for (const i of tries) {
           const [x, y] = spots[i];
           if (!ok(spots[i])) continue;
@@ -305,16 +304,16 @@
       const tier = (list, fn) => { for (const n of list) if (was(n)) fn(n); for (const n of list) if (!was(n)) fn(n); };
       if (sel) place(sel, true, 1);
       tier(hubs, n => { if (vis.has(n)) place(n, false, (focus ? !focus.ids.has(n.id) : lib) ? .45 : 1); });
-      if (focus) tier(order, n => { if (n.kind != "hub" && n.kind != "core" && vis.has(n) && focus.ids.has(n.id)) place(n, false, 1); });
+      if (focus) tier(order, n => { if (n.kind !== "hub" && n.kind !== "core" && vis.has(n) && focus.ids.has(n.id)) place(n, false, 1); });
       let budget = 500;
       tier(order, n => {
-        if (budget <= 0 || !vis.has(n) || n.kind == "hub" || (focus && focus.ids.has(n.id))) return;
+        if (budget <= 0 || !vis.has(n) || n.kind === "hub" || (focus && focus.ids.has(n.id))) return;
         let a = 1;
-        if (n.kind == "t") { a = fade(1.25); if (!a) return; }
-        else if (n.kind == "s") { a = fade(2.9); if (!a) return; }
-        if (focus && n.kind != "core") return;
-        if (focus || (lib && n.kind != "b")) a *= .45;
-        place(n, n.kind == "core", a); budget--;
+        if (n.kind === "t") { a = fade(1.25); if (!a) return; }
+        else if (n.kind === "s") { a = fade(2.9); if (!a) return; }
+        if (focus && n.kind !== "core") return;
+        if (focus || (lib && n.kind !== "b")) a *= .45;
+        place(n, n.kind === "core", a); budget--;
       });
 
       // ease every label towards its target opacity
@@ -331,7 +330,7 @@
       for (const [n, s] of shown) {
         if (n === tag?.n || s.a <= 0) continue;
         const [sx, sy] = screenOf(n);
-        g.font = FONT[n.kind]; g.globalAlpha = s.a; g.lineWidth = n.kind == "hub" || n.kind == "core" ? 5 : 4;
+        g.font = FONT[n.kind]; g.globalAlpha = s.a; g.lineWidth = n.kind === "hub" || n.kind === "core" ? 5 : 4;
         g.strokeText(n.name, sx + s.dx, sy + s.dy); g.fillText(n.name, sx + s.dx, sy + s.dy);
       }
 
@@ -371,7 +370,7 @@
       // a name on the map is as clickable as its star
       const pad = touch ? 6 : 2;
       for (const [n, s] of shown) {
-        if (n.kind == "core" || s.t <= 0 || s.a < .2) continue; // dimmed names (while something is selected) count too
+        if (n.kind === "core" || s.t <= 0 || s.a < .2) continue; // dimmed names (while something is selected) count too
         const [nx, ny] = screenOf(n), x = nx + s.dx, y = ny + s.dy, w = textW(n), h = LH[n.kind];
         if (sx >= x - pad && sx <= x + w + pad && sy >= y - h / 2 - pad && sy <= y + h / 2 + pad) return n;
       }
@@ -410,9 +409,9 @@
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       // smaller frames get slightly smaller subject names, so all of them fit at the overview
       const hubPx = W < 520 ? 14 : W < 760 ? 15.5 : 18;
-      if (LH.hub != hubPx + 2) { FONT.hub = `700 ${hubPx}px ${SERIF}`; LH.hub = hubPx + 2; for (const h of hubs) widths.delete(h); }
+      if (LH.hub !== hubPx + 2) { FONT.hub = `700 ${hubPx}px ${SERIF}`; LH.hub = hubPx + 2; for (const h of hubs) widths.delete(h); }
       const F = fig.getBoundingClientRect();
-      chrome = [...fig.querySelectorAll(".tools > *, .zoom, .hint")].map(el => { const r = el.getBoundingClientRect(); return [r.left - F.left - 4, r.top - F.top - 4, r.width + 8, r.height + 8]; });
+      chrome = [...fig.querySelectorAll(".tools > *, .zoom, .hint")].map(c => { const r = c.getBoundingClientRect(); return [r.left - F.left - 4, r.top - F.top - 4, r.width + 8, r.height + 8]; });
       kFit = fitScale();
       if (!sized || (wasFit && atFit)) { cam.x = fitC.x; cam.y = fitC.y; cam.k = kFit; }
       sized = true; if (draw()) { dirty = true; kick(); }
@@ -422,8 +421,8 @@
     /* ---------- wheel: mouse wheels zoom, trackpads scroll to move and pinch to zoom ---------- */
     let gesture = null, gestureT = 0;
     const isTrackpad = e => {
-      if (e.timeStamp - gestureT < 220 && gesture) return gesture == "pad";
-      const pad = e.deltaMode == 0 && (e.deltaX != 0 || (e.wheelDeltaY ? e.wheelDeltaY == -3 * e.deltaY : !Number.isInteger(e.deltaY)));
+      if (e.timeStamp - gestureT < 220 && gesture) return gesture === "pad";
+      const pad = e.deltaMode === 0 && (e.deltaX !== 0 || (e.wheelDeltaY ? e.wheelDeltaY === -3 * e.deltaY : !Number.isInteger(e.deltaY)));
       gesture = pad ? "pad" : "wheel"; return pad;
     };
     const nudge = $("nudge"); let nudgeT = 0;
@@ -437,7 +436,7 @@
       // on the home page the map is part of a long page, so plain scrolling keeps scrolling the page
       if (!FULL && !zoomKey) { tellNudge(); return; }
       e.preventDefault(); glide = null; fly = null;
-      const [sx, sy] = local(e), unit = e.deltaMode == 1 ? 16 : e.deltaMode == 2 ? H : 1, dx = e.deltaX * unit, dy = e.deltaY * unit;
+      const [sx, sy] = local(e), unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1, dx = e.deltaX * unit, dy = e.deltaY * unit;
       if (gs) return; // Safari is already pinching through its gesture events
       if (e.ctrlKey && pad) { wheelTo = null; zoomAt(cam.k * Math.exp(-dy * .012), sx, sy); }         // trackpad pinch
       else if (pad && !zoomKey) { wheelTo = null; cam.x += dx / cam.k; cam.y += dy / cam.k; $("hint").textContent = "Pinch to zoom · scroll or drag to move · double-click to dive in"; }
@@ -455,18 +454,18 @@
     cv.addEventListener("pointerdown", e => {
       if (e.button > 0) return;
       cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, local(e)); stopMotion();
-      if (ptrs.size == 2) {
+      if (ptrs.size === 2) {
         const [a, b] = [...ptrs.values()];
         pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] }; drag = null;
-      } else if (ptrs.size == 1) {
-        const [x, y] = local(e); drag = { x, y, lx: x, ly: y, moved: 0, trail: [[e.timeStamp, x, y]], touch: e.pointerType != "mouse" };
+      } else if (ptrs.size === 1) {
+        const [x, y] = local(e); drag = { x, y, lx: x, ly: y, moved: 0, trail: [[e.timeStamp, x, y]], touch: e.pointerType !== "mouse" };
       }
     });
     cv.addEventListener("pointermove", e => {
       const p = local(e);
-      if (!ptrs.has(e.pointerId)) { if (e.pointerType == "mouse") { hoverAt = { p }; kick(); } return; }
+      if (!ptrs.has(e.pointerId)) { if (e.pointerType === "mouse") { hoverAt = { p }; kick(); } return; }
       ptrs.set(e.pointerId, p);
-      if (pinch && ptrs.size == 2) {
+      if (pinch && ptrs.size === 2) {
         const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
         cam.x -= (mid[0] - pinch.m[0]) / cam.k; cam.y -= (mid[1] - pinch.m[1]) / cam.k;
         zoomAt(cam.k * d / pinch.d, ...mid); pinch.d = d; pinch.m = mid;
@@ -488,7 +487,7 @@
       if (pinch) { if (ptrs.size < 2) pinch = null; drag = null; return; }
       if (!drag) return;
       const d = drag; drag = null;
-      if (e.type != "pointerup") return;
+      if (e.type !== "pointerup") return;
       if (d.moved <= (d.touch ? 8 : 4)) {
         const [x, y] = local(e), now = e.timeStamp;
         if (lastTap && now - lastTap.t < 320 && Math.hypot(x - lastTap.x, y - lastTap.y) < 24) {
@@ -510,7 +509,7 @@
       }
     };
     cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
-    cv.addEventListener("pointerleave", e => { if (e.pointerType == "mouse") { hoverAt = { out: true, p: [0, 0] }; kick(); } });
+    cv.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { hoverAt = { out: true, p: [0, 0] }; kick(); } });
     cv.addEventListener("contextmenu", e => { if (ptrs.size) e.preventDefault(); });
 
     /* ---------- buttons and keys ---------- */
@@ -528,67 +527,74 @@
     };
     cv.addEventListener("keydown", onKey);
     // on the full-screen map the keys work anywhere except while typing
-    if (FULL) document.addEventListener("keydown", e => { if (e.target === cv || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return; if (e.target.closest?.("a,button") && (e.key == " " || e.key == "Enter")) return; onKey(e); });
+    if (FULL) document.addEventListener("keydown", e => { if (e.target === cv || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return; if (e.target.closest?.("a,button") && (e.key === " " || e.key === "Enter")) return; onKey(e); });
 
     /* ---------- the side panel ---------- */
-    const dotOf = n => `<i class="dot" style="--c:${col(n)}"></i>`;
-    const other = (l, id) => N[l[0] == id ? l[1] : l[0]];
+    const dotOf = n => dot(n.sub);
+    const counted = n => el("small", null, n);
+    const title = text => el("h2", null, text);
+    const lead = (...text) => el("p", { class: "lead" }, ...text);
+    const button = (cls, attrs, ...children) => el("button", { type: "button", class: cls, ...attrs }, ...children);
+    const arrow = () => el("span", { "aria-hidden": "true" }, "→");
+    const subjectTag = (id, count) => button("tag", { "data-go": id }, dot(id), C[id].name, count && [" ", counted(count)]);
+    // a heading with a count, then one row per item; nothing at all when the list is empty
+    const group = (heading, list, toRow) => list.length ? [el("h3", null, heading + " ", counted(list.length)), list.map(toRow)] : [];
+    const show = (...parts) => panel.replaceChildren(...parts.flat(Infinity).filter(Boolean));
+    const other = (l, id) => N[l[0] === id ? l[1] : l[0]];
     const subjName = n => C[n.sub].name;
-    const kindName = n => n.kind == "hub" ? "Subject" : n.kind == "t" ? subjName(n) : isBook(n) ? `${subjName(n)} · ${n.shelf}` : `${subjName(n)} · ${N[n.parent].name}`;
-    const row = (o, why) => `<button type="button" class="th" data-go="${o.id}"><b>${dotOf(o)}${esc(o.name)}</b><span>${inl(why)}</span></button>`;
-    const linksOf = id => links.filter(l => l[0] == id || l[1] == id);
-    const readBtn = n => `<a class="btn primary block" href="${root}${n.url}">${n.written ? "Read the full page" : "Open this page"} <span aria-hidden="true">→</span></a>`;
+    const kindName = n => n.kind === "hub" ? "Subject" : n.kind === "t" ? subjName(n) : isBook(n) ? `${subjName(n)} · ${n.shelf}` : `${subjName(n)} · ${N[n.parent].name}`;
+    const row = (o, why) => button("th", { "data-go": o.id }, el("b", null, dotOf(o), o.name), el("span", null, rich(why)));
+    const linksOf = id => links.filter(l => l[0] === id || l[1] === id);
+    const readBtn = n => el("a", { class: "btn primary block", href: root + n.url }, n.written ? "Read the full page " : "Open this page ", arrow());
 
     function centreOn(n) {
-      const want = n.kind == "s" ? 5 : n.kind == "t" || isBook(n) ? 2.6 : n.kind == "hub" ? 1.6 : 1;
+      const want = n.kind === "s" ? 5 : n.kind === "t" || isBook(n) ? 2.6 : n.kind === "hub" ? 1.6 : 1;
       atFit = false; flyTo(n.x, n.y, Math.max(cam.k, kFit * want));
     }
     const expand = $("expand");
     const setHash = id => {
-      try { history.replaceState(null, "", id ? "#" + id : location.pathname + location.search); } catch (e) {}
+      try { history.replaceState(null, "", id ? "#" + id : location.pathname + location.search); } catch { /* some browsers limit how often this may be called */ }
       if (expand) expand.href = (FULL ? "../" : "map/") + (id ? "#" + id : FULL ? "#map" : "");
     };
 
     function select(id, opts = {}) {
       const n = id && N[id];
       if (n && isBook(n) && !lib) setView(true); // a book from search or a link: show it where it can be seen
-      if (!n || n.kind == "core") { focus = null; sel = null; dirty = true; kick(); intro(); peek(null); setHash(null); return; }
+      if (!n || n.kind === "core") { focus = null; sel = null; dirty = true; kick(); intro(); peek(null); setHash(null); return; }
       setHash(id);
       sel = n;
-      if (n.kind == "hub") {
-        const mine = ts.filter(t => t.sub == id), ids = new Set([id, ...mine.map(t => t.id)]), cnt = {};
-        const x = allX.filter(l => l.a.sub == id || l.b.sub == id);
+      if (n.kind === "hub") {
+        const mine = ts.filter(t => t.sub === id), ids = new Set([id, ...mine.map(t => t.id)]), cnt = {};
+        const x = allX.filter(l => l.a.sub === id || l.b.sub === id);
         const touching = books.filter(b => x.some(l => l.a === b || l.b === b));
-        x.forEach(l => { ids.add(l.a.id); ids.add(l.b.id); if (l.a.sub != l.b.sub && !isBook(l.a) && !isBook(l.b)) { const o = l.a.sub == id ? l.b : l.a; cnt[o.sub] = (cnt[o.sub] || 0) + 1; } });
+        x.forEach(l => { ids.add(l.a.id); ids.add(l.b.id); if (l.a.sub !== l.b.sub && !isBook(l.a) && !isBook(l.b)) { const o = l.a.sub === id ? l.b : l.a; cnt[o.sub] = (cnt[o.sub] || 0) + 1; } });
         focus = { ids, x, s: mine.map(t => [n, t]) };
         const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]);
-        panel.innerHTML = `<p class="kicker">${dotOf(n)}Subject</p><h2>${esc(n.name)}</h2><p class="lead">${inl(n.desc)}</p>${readBtn(n)}
-          <h3>Great ideas <small>${mine.length}</small></h3>${mine.map(t => row(t, t.desc)).join("")}
-          ${top.length ? `<h3>Most connected to</h3><div class="tags">${top.map(([s, c]) => `<button type="button" class="tag" data-go="${s}"><i class="dot" style="--c:${C[s].color}"></i>${esc(C[s].name)} <small>${c}</small></button>`).join("")}</div>` : ""}
-          ${touching.length ? `<h3>Books that touch this <small>${touching.length}</small></h3>${touching.map(b => row(b, b.desc)).join("")}` : ""}`;
+        show(el("p", { class: "kicker" }, dotOf(n), "Subject"), title(n.name), lead(rich(n.desc)), readBtn(n),
+          el("h3", null, "Great ideas ", counted(mine.length)), mine.map(t => row(t, t.desc)),
+          top.length > 0 && [el("h3", null, "Most connected to"), el("div", { class: "tags" }, top.map(([s, c]) => subjectTag(s, c)))],
+          group("Books that touch this", touching, b => row(b, b.desc)));
       } else if (isBook(n)) {
         const mine = linksOf(id), ids = new Set([id, ...mine.flatMap(l => [l[0], l[1]])]);
         focus = { ids, x: allX.filter(l => l.a === n || l.b === n), s: [] };
+        const linkRow = l => row(other(l, id), l[2]);
         const ideas = mine.filter(l => !isBook(other(l, id))), more = mine.filter(l => isBook(other(l, id)));
-        panel.innerHTML = `<p class="kicker">${dotOf(n)}${esc(kindName(n))}</p><h2>${esc(n.name)}</h2><p class="lead">${esc(n.desc)}</p>${readBtn(n)}
-          ${ideas.length ? `<h3>Threads to ideas <small>${ideas.length}</small></h3>${ideas.map(l => row(other(l, id), l[2])).join("")}` : ""}
-          ${more.length ? `<h3>Threads to other books <small>${more.length}</small></h3>${more.map(l => row(other(l, id), l[2])).join("")}` : ""}`;
+        show(el("p", { class: "kicker" }, dotOf(n), kindName(n)), title(n.name), lead(n.desc), readBtn(n),
+          group("Threads to ideas", ideas, linkRow), group("Threads to other books", more, linkRow));
       } else {
-        const mine = linksOf(id), parent = n.kind == "s" ? N[n.parent] : N[n.sub], ids = new Set([id, parent.id]);
+        const mine = linksOf(id), parent = n.kind === "s" ? N[n.parent] : N[n.sub], ids = new Set([id, parent.id]);
         mine.forEach(l => { ids.add(l[0]); ids.add(l[1]); });
         const s = [[parent, n]];
-        if (n.kind == "t") n.kids.forEach(c => { ids.add(c.id); s.push([n, c]); });
+        if (n.kind === "t") n.kids.forEach(c => { ids.add(c.id); s.push([n, c]); });
         focus = { ids, x: allX.filter(l => l.a === n || l.b === n), s };
         const touching = mine.filter(l => isBook(other(l, id)));
-        const cross = mine.filter(l => N[l[0]].sub != N[l[1]].sub && !isBook(other(l, id))), inner = mine.filter(l => N[l[0]].sub == N[l[1]].sub);
-        const crumb = n.kind == "s"
-          ? `<button type="button" class="kicker" data-go="${n.parent}">${dotOf(n)}${esc(subjName(n))} · ${esc(N[n.parent].name)}</button>`
-          : `<button type="button" class="kicker" data-go="${n.sub}">${dotOf(n)}${esc(subjName(n))}</button>`;
-        panel.innerHTML = `${crumb}<h2>${esc(n.name)}</h2><p class="lead">${inl(n.desc)}</p>${readBtn(n)}
-          ${n.kind == "t" && n.kids.length ? `<h3>Inside this idea <small>${n.kids.length}</small></h3>${n.kids.map(k => row(k, k.desc)).join("")}` : ""}
-          ${cross.length ? `<h3>Threads to other subjects <small>${cross.length}</small></h3>${cross.map(l => row(other(l, id), l[2])).join("")}` : ""}
-          ${inner.length ? `<h3>Within ${esc(subjName(n))} <small>${inner.length}</small></h3>${inner.map(l => row(other(l, id), l[2])).join("")}` : ""}
-          ${touching.length ? `<h3>Books that touch this <small>${touching.length}</small></h3>${touching.map(l => row(other(l, id), other(l, id).desc)).join("")}` : ""}`;
+        const cross = mine.filter(l => N[l[0]].sub !== N[l[1]].sub && !isBook(other(l, id))), inner = mine.filter(l => N[l[0]].sub === N[l[1]].sub);
+        const linkRow = l => row(other(l, id), l[2]);
+        show(button("kicker", { "data-go": parent.id }, dotOf(n), kindName(n)), title(n.name), lead(rich(n.desc)), readBtn(n),
+          n.kind === "t" && group("Inside this idea", n.kids, k => row(k, k.desc)),
+          group("Threads to other subjects", cross, linkRow),
+          group(`Within ${subjName(n)}`, inner, linkRow),
+          group("Books that touch this", touching, l => row(other(l, id), other(l, id).desc)));
       }
       peek(n);
       panel.scrollTop = 0;
@@ -603,9 +609,11 @@
       fig.classList.toggle("has-peek", !!n);
       peekEl.hidden = !n;
       if (!n) { sheet(false); return; }
-      const count = n.kind == "hub" ? `${ts.filter(t => t.sub == n.id).length} ideas` : `${linksOf(n.id).length} threads`;
-      peekEl.innerHTML = `<button type="button" class="peek-text" data-more aria-label="Show details for ${esc(n.name)}">${dotOf(n)}<span><b>${esc(n.name)}</b><small>${esc(kindName(n))} · ${count} <span aria-hidden="true">${FULL ? "↑" : "↓"}</span></small></span></button>
-        <a class="btn primary" href="${root}${n.url}">Open</a>`;
+      const count = n.kind === "hub" ? `${ts.filter(t => t.sub === n.id).length} ideas` : `${linksOf(n.id).length} threads`;
+      peekEl.replaceChildren(
+        button("peek-text", { "data-more": "", "aria-label": `Show details for ${n.name}` }, dotOf(n),
+          el("span", null, el("b", null, n.name), el("small", null, `${kindName(n)} · ${count} `, el("span", { "aria-hidden": "true" }, FULL ? "↑" : "↓")))),
+        el("a", { class: "btn primary", href: root + n.url }, "Open"));
     }
     peekEl.addEventListener("click", e => {
       if (!e.target.closest("[data-more]")) return;
@@ -618,14 +626,14 @@
     // full screen, large screens: the details panel can be folded away
     const sideBtn = $("sidebtn");
     if (sideBtn) {
-      const setSide = on => { explore.classList.toggle("no-side", !on); sideBtn.setAttribute("aria-expanded", String(on)); try { localStorage.setItem("mapSide", on ? "1" : "0"); } catch (e) {} };
-      try { if (localStorage.getItem("mapSide") == "0" && !small.matches) setSide(false); } catch (e) {}
+      const setSide = on => { explore.classList.toggle("no-side", !on); sideBtn.setAttribute("aria-expanded", String(on)); try { localStorage.setItem("mapSide", on ? "1" : "0"); } catch { /* storage is blocked */ } };
+      try { if (localStorage.getItem("mapSide") === "0" && !small.matches) setSide(false); } catch { /* storage is blocked */ }
       sideBtn.onclick = () => small.matches ? sheet(!side.classList.contains("open")) : setSide(explore.classList.contains("no-side"));
     }
 
     // the Knowledge / Library switch
     function setView(library) {
-      if (library == lib) return;
+      if (library === lib) return;
       const fit = atFit;
       useView(library); hover = null;
       if (W) kFit = fitScale();
@@ -633,41 +641,41 @@
     }
     $("mode")?.addEventListener("click", e => {
       const b = e.target.closest("[data-mode]"); if (!b) return;
-      const library = b.dataset.mode == "library";
-      try { localStorage.setItem("mapMode", b.dataset.mode); } catch (e) {}
-      if (library == lib) return;
+      const library = b.dataset.mode === "library";
+      try { localStorage.setItem("mapMode", b.dataset.mode); } catch { /* storage is blocked */ }
+      if (library === lib) return;
       setView(library);
       const keep = sel && (lib || !isBook(sel)) ? sel.id : null;
       select(keep); // redraws the panel and highlights for this view
       if (!keep) showAll();
     });
 
+    const randomBtn = text => button("btn block", { id: "rand2" }, text);
     function intro() {
       if (lib) {
         const top = [...books].sort((a, b) => b.deg - a.deg).slice(0, 6);
-        panel.innerHTML = `<p class="kicker"><i class="dot" style="--c:${C.library.color}"></i>${esc(C.library.name)}</p><h2>Books around the web</h2>
-          <p class="lead">Each star on the outer ring is a book, grouped by shelf. Its threads reach inward to the ideas it touches. Click a book to see them.</p>
-          <a class="btn primary block" href="${root}${C.library.url}">Browse the library <span aria-hidden="true">→</span></a>
-          <button type="button" class="btn block" id="rand2">Pull a random thread</button>
-          <h3>The most connected books</h3>${top.map(b => row(b, `${b.deg} threads · ${b.desc}`)).join("")}`;
+        show(el("p", { class: "kicker" }, dot("library"), C.library.name), title("Books around the web"),
+          lead("Each star on the outer ring is a book, grouped by shelf. Its threads reach inward to the ideas it touches. Click a book to see them."),
+          el("a", { class: "btn primary block", href: root + C.library.url }, "Browse the library ", arrow()),
+          randomBtn("Pull a random thread"),
+          el("h3", null, "The most connected books"), top.map(b => row(b, `${b.deg} threads · ${b.desc}`)));
         return;
       }
       const top = [...ts].sort((a, b) => b.deg - a.deg).slice(0, 6);
-      panel.innerHTML = `<p class="kicker">How to read the map</p><h2>All knowledge is one web</h2>
-        <p class="lead">Each coloured cluster is a subject. Each star is a great idea, and the tiny stars around it are the concepts inside it. Zoom in and their names appear; click any star to see its threads, and open its page to read it in full.</p>
-        <button type="button" class="btn block" id="rand2">Pull a random thread</button>
-        <h3>The most connected ideas</h3>${top.map(t => row(t, `${t.deg} threads · ${subjName(t)}`)).join("")}
-        <h3>Start with a subject</h3><div class="tags">${D.subjects.map(s => `<button type="button" class="tag" data-go="${s.id}"><i class="dot" style="--c:${s.color}"></i>${esc(s.name)}</button>`).join("")}</div>`;
+      show(el("p", { class: "kicker" }, "How to read the map"), title("All knowledge is one web"),
+        lead("Each coloured cluster is a subject. Each star is a great idea, and the tiny stars around it are the concepts inside it. Zoom in and their names appear; click any star to see its threads, and open its page to read it in full."),
+        randomBtn("Pull a random thread"),
+        el("h3", null, "The most connected ideas"), top.map(t => row(t, `${t.deg} threads · ${subjName(t)}`)),
+        el("h3", null, "Start with a subject"), el("div", { class: "tags" }, D.subjects.map(s => subjectTag(s.id))));
     }
 
     function randomThread() {
-      const pool = lib ? bookX : ideaX.filter(l => l.a.sub != l.b.sub); if (!pool.length) return;
+      const pool = lib ? bookX : ideaX.filter(l => l.a.sub !== l.b.sub); if (!pool.length) return;
       const l = pool[Math.floor(Math.random() * pool.length)], a = l.a, b = l.b;
-      const why = links.find(k => (k[0] == a.id && k[1] == b.id) || (k[0] == b.id && k[1] == a.id))?.[2] || "";
+      const why = links.find(k => (k[0] === a.id && k[1] === b.id) || (k[0] === b.id && k[1] === a.id))?.[2] || "";
       sel = null; focus = { ids: new Set([a.id, b.id]), x: [l], s: [] };
-      panel.innerHTML = `<p class="kicker">A random thread</p><h2>${esc(a.name)} <i>&amp;</i> ${esc(b.name)}</h2>
-        <p class="lead">${inl(why)}</p>${row(a, kindName(a) + " — " + a.desc)}${row(b, kindName(b) + " — " + b.desc)}
-        <button type="button" class="btn block" id="rand2">Pull another thread</button>`;
+      show(el("p", { class: "kicker" }, "A random thread"), title([a.name + " ", el("i", null, "&"), " " + b.name]), lead(rich(why)),
+        row(a, kindName(a) + " — " + a.desc), row(b, kindName(b) + " — " + b.desc), randomBtn("Pull another thread"));
       peek(null); setHash(null); panel.scrollTop = 0;
       if (FULL && small.matches) sheet(true);
       const bx0 = Math.min(a.x, b.x, l.cx), bx1 = Math.max(a.x, b.x, l.cx), by0 = Math.min(a.y, b.y, l.cy), by1 = Math.max(a.y, b.y, l.cy);
@@ -681,9 +689,10 @@
 
     window.mapSelect = id => { select(id, { centre: true }); if (!FULL) explore.scrollIntoView({ behavior: "smooth", block: "start" }); };
 
-    const fromHash = () => { const id = decodeURIComponent(location.hash.slice(1)); if (N[id]) select(id, { centre: true }); else if (!panel.innerHTML) intro(); };
+    const hashId = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ""; } }; // a stray % can't be decoded
+    const fromHash = () => { const id = hashId(); if (N[id]) select(id, { centre: true }); else if (!panel.hasChildNodes()) intro(); };
     readTheme(); resize(); fromHash();
-    if (!FULL && N[decodeURIComponent(location.hash.slice(1))]) explore.scrollIntoView({ block: "start" });
+    if (!FULL && N[hashId()]) explore.scrollIntoView({ block: "start" });
     window.addEventListener("hashchange", fromHash);
   }
 })();

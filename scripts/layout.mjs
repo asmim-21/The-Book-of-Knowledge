@@ -24,7 +24,7 @@ export function layout({ subjects, ideas, concepts, links, books = [] }) {
     nodes.push(N[c.id] = { id: c.id, kind: "s", parent: c.parent, x: p.x + (rnd() - .5) * 30, y: p.y + (rnd() - .5) * 30, vx: 0, vy: 0 });
   }
   const L = links.map(l => [N[l[0]], N[l[1]]]).filter(([a, b]) => a && b && a !== b);
-  const ts = nodes.filter(n => n.kind == "t"), ss = nodes.filter(n => n.kind == "s"), mv = [...ts, ...ss];
+  const ts = nodes.filter(n => n.kind === "t"), ss = nodes.filter(n => n.kind === "s"), mv = [...ts, ...ss];
 
   const ITER = 420, grid = new Map(), key = (i, j) => i * 100003 + j;
   for (let it = 0; it < ITER; it++) {
@@ -41,7 +41,7 @@ export function layout({ subjects, ideas, concepts, links, books = [] }) {
         for (const b of cell) {
           if (b === a || a.fx) continue; // each node only pushes itself; pairs are visited from both sides
           let dx = b.x - a.x, dy = b.y - a.y; const d2 = dx * dx + dy * dy + .01; if (d2 > CUT2) continue;
-          const f = ((a.kind == "s" || b.kind == "s") ? 380 : 1400) / d2, d = Math.sqrt(d2);
+          const f = ((a.kind === "s" || b.kind === "s") ? 380 : 1400) / d2, d = Math.sqrt(d2);
           a.vx -= dx / d * f; a.vy -= dy / d * f;
         }
       }
@@ -60,7 +60,7 @@ export function layout({ subjects, ideas, concepts, links, books = [] }) {
     }
   }
   const pos = {};
-  for (const n of nodes) if (n.kind != "core") pos[n.id] = [Math.round(n.x * 10) / 10, Math.round(n.y * 10) / 10];
+  for (const n of nodes) if (n.kind !== "core") pos[n.id] = [Math.round(n.x * 10) / 10, Math.round(n.y * 10) / 10];
 
   // books go on last, so they never move the stars of the main map
   if (books.length) {

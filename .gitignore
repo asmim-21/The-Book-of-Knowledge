@@ -1,5 +1,17 @@
+# dependencies and build output
 node_modules/
 dist/
 .preview/
+*.log
+
+# secrets
+.env*
+!.env.example
+
+# operating systems
 .DS_Store
+._*
+Thumbs.db
+desktop.ini
+
 CLAUDE.md

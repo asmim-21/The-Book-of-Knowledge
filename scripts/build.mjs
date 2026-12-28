@@ -4,10 +4,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import matter from "gray-matter";
-import { Marked } from "marked";
 import * as T from "./templates.mjs";
+import { frontmatter } from "./frontmatter.mjs";
 import { layout } from "./layout.mjs";
+import { escapeMarkdown, isExternal, renderMarkdown } from "./markdown.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const CONTENT = path.join(ROOT, "content");
@@ -17,6 +17,8 @@ const PREVIEW = path.join(ROOT, ".preview");  // the dev server's own copy, so t
 
 const ID_RE = /^[a-z0-9][a-z0-9-]*$/;
 const RESERVED = new Set(["assets", "map", "subjects", "main", "core", "data", "sitemap", "robots", "404"]);
+const COLOR_RE = /^#[0-9a-f]{6}$/i; // colours are written into colors.css, so nothing else may get through
+const IMAGE_RE = /\.(png|jpe?g|gif|webp|avif)$/i; // the only files copied from content/ (an .svg or .html could carry scripts)
 const WIKI_RE = /\[\[([^\]|]+?)(?:\|([^\]]+))?\]\]/g;
 const rel = f => path.relative(ROOT, f).split(path.sep).join("/");
 const byOrder = (a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || a.title.localeCompare(b.title);
@@ -30,7 +32,7 @@ function load() {
   const read = (file, kind, extra) => {
     let parsed;
     try {
-      parsed = matter(fs.readFileSync(file, "utf8"));
+      parsed = frontmatter(fs.readFileSync(file, "utf8"));
     } catch (e) {
       errors.push(`${rel(file)}: the --- header block isn't valid (${e.reason || e.message}). Tip: wrap values containing ": " or "#" in "double quotes".`);
       return null;
@@ -40,7 +42,7 @@ function load() {
     const e = {
       kind, file: rel(file), dir: path.dirname(rel(file)).replace(/^content\/?/, ""),
       title: d.title, summary: String(d.summary ?? "").trim(), order: typeof d.order === "number" ? d.order : undefined,
-      color: d.color, body, threads, ...extra,
+      color: String(d.color ?? ""), body, threads, ...extra,
     };
     if (kind === "book") for (const k of ["author", "published", "shelf"]) e[k] = (d[k] instanceof Date ? d[k].toISOString().slice(0, 10) : String(d[k] ?? "")).trim();
     if (RESERVED.has(e.id)) errors.push(`${e.file}: "${e.id}" is reserved by the site — please choose another file name.`);
@@ -55,7 +57,7 @@ function load() {
   // the library: index.md plus one flat .md file per book
   const loadLibrary = (dir, index) => {
     const lib = read(index, "library", { id: "library", subject: "library", url: "library/" });
-    if (lib && !/^#[0-9a-f]{6}$/i.test(lib.color || "")) errors.push(`${lib.file}: the library needs a "color" like "#7b4fd6".`);
+    if (lib && !COLOR_RE.test(lib.color)) errors.push(`${lib.file}: the library needs a "color" like "#7b4fd6".`);
     if (lib) Object.assign(lib, splitShelves(lib.body));
     for (const name of fs.readdirSync(dir).filter(visible).sort()) {
       const full = path.join(dir, name);
@@ -78,7 +80,7 @@ function load() {
     if (!fs.existsSync(sindex)) { errors.push(`content/${sname}/ needs an index.md describing the ${sname === "library" ? "library" : "subject"}.`); continue; }
     if (sname === "library") { loadLibrary(sdir, sindex); continue; }
     const subj = read(sindex, "subject", { id: sname, subject: sname, url: `${sname}/` });
-    if (subj && !/^#[0-9a-f]{6}$/i.test(subj.color || "")) errors.push(`${subj.file}: subjects need a "color" like "#7b4fd6".`);
+    if (subj && !COLOR_RE.test(subj.color)) errors.push(`${subj.file}: subjects need a "color" like "#7b4fd6".`);
 
     for (const name of fs.readdirSync(sdir).filter(visible).sort()) {
       const full = path.join(sdir, name);
@@ -183,30 +185,25 @@ function splitThreads(src, file, warnings) {
 
 const slug = s => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-function renderMarkdown(entry, root, book) {
-  const marked = new Marked({
-    gfm: true,
-    walkTokens(tok) {
-      // images & links relative to the .md file keep working from the page's URL
-      if ((tok.type === "image" || tok.type === "link") && tok.href) {
-        if (tok.href.startsWith("wiki:")) tok.href = root + tok.href.slice(5);
-        else if (!/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(tok.href)) {
-          const [p, hash] = tok.href.split("#");
-          const local = path.posix.join(entry.dir, p);
-          // a link to another .md file goes to that file's page
-          const page = p.endsWith(".md") && (book.byFile.get(`content/${local}`) || book.byFile.get(`content/${local.slice(0, -3)}/index.md`));
-          if (p.endsWith(".md") && !page) book.warnings.push(`${entry.file}: link to "${p}" doesn't match any page.`);
-          tok.href = root + (page ? page.url : local) + (hash ? "#" + hash : "");
-        }
-      }
-    },
-  });
+function renderBody(entry, root, book) {
+  const warn = text => book.warnings.push(`${entry.file}: ${text}`);
+  // images & links relative to the .md file keep working from the page's URL
+  const resolve = href => {
+    if (href.startsWith("wiki:")) return root + href.slice(5);
+    if (isExternal(href) || /^[/#]/.test(href)) return href;
+    const [p, hash] = href.split("#");
+    const local = path.posix.join(entry.dir, p);
+    // a link to another .md file goes to that file's page
+    const page = p.endsWith(".md") && (book.byFile.get(`content/${local}`) || book.byFile.get(`content/${local.slice(0, -3)}/index.md`));
+    if (p.endsWith(".md") && !page) warn(`link to "${p}" doesn't match any page.`);
+    return root + (page ? page.url : local) + (hash ? "#" + hash : "");
+  };
   const md = entry.body.replace(WIKI_RE, (all, id, label) => {
     const target = book.byId.get(id.trim());
-    if (!target) { book.warnings.push(`${entry.file}: [[${id}]] doesn't match any page — shown as plain text.`); return label || id; }
-    return `[${(label || target.title).replace(/[[\]]/g, "")}](wiki:${target.url})`;
+    if (!target) { warn(`[[${id}]] doesn't match any page — shown as plain text.`); return label || id; }
+    return `[${label ? label.replace(/[[\]]/g, "") : escapeMarkdown(target.title)}](wiki:${target.url})`;
   });
-  let html = marked.parse(md);
+  let html = renderMarkdown(md, { resolve, warn });
   const toc = [];
   const used = new Set(["main", "q", "sug", "theme", "mapcv", "listen"]); // ids already used by the page layout
   html = html.replace(/<h([1-6])>([\s\S]*?)<\/h\1>/g, (all, lvl, inner) => {
@@ -220,13 +217,12 @@ function renderMarkdown(entry, root, book) {
   return { html, toc };
 }
 
-function copyDir(from, to, filter = () => true) {
-  if (!fs.existsSync(from)) return;
+function copyDir(from, to, keep = () => true) {
   for (const name of fs.readdirSync(from)) {
     if (name.startsWith(".")) continue;
     const a = path.join(from, name), b = path.join(to, name);
-    if (fs.statSync(a).isDirectory()) copyDir(a, b, filter);
-    else if (filter(name)) { fs.mkdirSync(to, { recursive: true }); fs.copyFileSync(a, b); }
+    if (fs.statSync(a).isDirectory()) copyDir(a, b, keep);
+    else if (keep(a)) { fs.mkdirSync(to, { recursive: true }); fs.copyFileSync(a, b); }
   }
 }
 
@@ -244,9 +240,17 @@ export function build({ dev = false, quiet = false } = {}) {
   fs.rmSync(OUT, { recursive: true, force: true, maxRetries: 5, retryDelay: 50 });
   fs.mkdirSync(OUT, { recursive: true });
   copyDir(path.join(SITE, "assets"), path.join(OUT, "assets"));
-  copyDir(CONTENT, OUT, n => !n.endsWith(".md")); // images etc. next to content
+  // each subject's colour as a class (.c-physics), because the security policy doesn't allow style="…" in the pages
+  const coloured = [...book.subjects, ...(book.library ? [book.library] : [])];
+  fs.writeFileSync(path.join(OUT, "assets", "colors.css"), coloured.map(s => `.c-${s.id} { --c: ${s.color}; }\n`).join(""));
+  // images next to the pages that use them
+  copyDir(CONTENT, OUT, file => {
+    if (IMAGE_RE.test(file)) return true;
+    if (!file.endsWith(".md")) book.warnings.push(`${rel(file)}: not published — only .png, .jpg, .gif, .webp and .avif images are copied to the site.`);
+    return false;
+  });
 
-  const ctx = { config, book, dev, built: new Date() };
+  const ctx = { config, book, dev };
   const write = (url, html) => {
     const file = path.join(OUT, url, "index.html");
     fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -255,7 +259,7 @@ export function build({ dev = false, quiet = false } = {}) {
 
   for (const e of book.entries) {
     const root = "../".repeat(e.url.split("/").filter(Boolean).length);
-    const { html, toc } = renderMarkdown(e, root, book);
+    const { html, toc } = renderBody(e, root, book);
     write(e.url, e.kind === "library" ? T.libraryPage(ctx, e, { root, html }) : T.entryPage(ctx, e, { root, html, toc }));
   }
   write("", T.homePage(ctx));
@@ -276,9 +280,9 @@ export function build({ dev = false, quiet = false } = {}) {
   data.ideas.sort((a, b) => mapSubjects.findIndex(s => s.id === a.subject) - mapSubjects.findIndex(s => s.id === b.subject) || byOrder(book.byId.get(a.id), book.byId.get(b.id)));
   data.concepts.sort((a, b) => data.ideas.findIndex(i => i.id === a.parent) - data.ideas.findIndex(i => i.id === b.parent) || byOrder(book.byId.get(a.id), book.byId.get(b.id)));
   data.pos = layout(data); // star positions, worked out here so the browser only has to draw
-  fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
+  fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data).replace(/</g, "\\u003c")); // same data, but can never be read as HTML
 
-  const base = config.url.replace(/\/$/, "");
+  const base = T.esc(config.url.replace(/\/$/, ""));
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     ["", "map/", ...book.entries.map(e => e.url)].map(u => `  <url><loc>${base}/${u}</loc></url>`).join("\n") + `\n</urlset>\n`);

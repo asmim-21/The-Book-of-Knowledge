@@ -4,20 +4,25 @@
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
 const plain = s => String(s ?? "").replace(/\*+/g, "");
-const dot = c => `<i class="dot" style="--c:${esc(c)}"></i>`;
+const colour = o => `c-${o.subject}`; // the class that sets --c to the colour of a page's subject (see colors.css)
+const dot = o => `<i class="dot ${colour(o)}"></i>`;
 const words = s => (s.match(/\S+/g) || []).length;
+
+// Everything a page loads comes from the site itself, and no script or style may sit inside the HTML.
+const CSP = "default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
 
 function layout(ctx, { title, description, root, url = "", body, accent, page = "entry", scripts = [] }) {
   const { config } = ctx;
-  const full = config.title;
   const canonical = config.url.replace(/\/$/, "") + "/" + url;
   const desc = plain(description || config.description);
   return `<!DOCTYPE html>
 <html lang="en" data-root="${root}" data-page="${page}">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>${esc(full)}</title>
+<title>${esc(config.title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(canonical)}">
 <meta property="og:site_name" content="${esc(config.title)}">
@@ -29,16 +34,15 @@ function layout(ctx, { title, description, root, url = "", body, accent, page = 
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1114" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="${root}assets/fonts.css">
 <link rel="stylesheet" href="${root}assets/style.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="${root}assets/colors.css">
+<script src="${root}assets/theme.js"></script>
 <script src="${root}assets/site.js" defer></script>
 ${scripts.map(s => `<script src="${root}assets/${s}" defer></script>`).join("\n")}
 ${ctx.dev ? `<script src="/__dev.js" defer></script>` : ""}
 </head>
-<body${accent ? ` style="--c:${esc(accent)}"` : ""}>
+<body${accent ? ` class="${colour(accent)}"` : ""}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="container head-row">
@@ -74,8 +78,8 @@ ${config.author ? `<footer class="site-foot"><div class="container">Built by ${e
 `;
 }
 
-const card = (root, o, text, color) => `<a class="card" href="${root}${o.url}" style="--c:${esc(color)}">
-  <b>${dot(color)}${esc(o.title)}</b><span>${inl(text)}</span></a>`;
+const card = (root, o, text) => `<a class="card ${colour(o)}" href="${root}${o.url}">
+  <b>${dot(o)}${esc(o.title)}</b><span>${inl(text)}</span></a>`;
 
 // Hidden until listen.js finds that the browser can speak.
 const listenButton = `<button class="btn ghost" id="listen" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3.5v-11L6 8zM13 7.5a3.5 3.5 0 0 1 0 5M15.2 5a7 7 0 0 1 0 10"/></svg><span>Listen</span></button>`;
@@ -93,7 +97,6 @@ export function entryPage(ctx, e, { root, html, toc }) {
   const { book } = ctx;
   const subj = book.byId.get(e.subject);
   const parent = e.parent && book.byId.get(e.parent);
-  const colour = o => book.byId.get(o.subject).color;
 
   const crumbs = [`<a href="${root}">Home</a>`];
   if (e.kind !== "subject") crumbs.push(`<a href="${root}${subj.url}">${esc(subj.title)}</a>`);
@@ -106,10 +109,10 @@ export function entryPage(ctx, e, { root, html, toc }) {
   let sections = "";
   if (e.kind === "subject" && e.ideas.length)
     sections += `<section class="block"><h2>The great ideas of ${esc(e.title)} <small>${e.ideas.length}</small></h2>
-    <div class="cards">${e.ideas.map(i => card(root, i, i.summary + (i.concepts.length ? ` **${i.concepts.length} inner ${i.concepts.length == 1 ? "page" : "pages"}.**` : ""), e.color)).join("")}</div></section>`;
+    <div class="cards">${e.ideas.map(i => card(root, i, i.summary + (i.concepts.length ? ` **${i.concepts.length} inner ${i.concepts.length === 1 ? "page" : "pages"}.**` : ""))).join("")}</div></section>`;
   if (e.kind === "idea" && e.concepts.length)
     sections += `<section class="block"><h2>Inside this idea <small>${e.concepts.length}</small></h2>
-    <div class="cards">${e.concepts.map(c => card(root, c, c.summary, subj.color)).join("")}</div></section>`;
+    <div class="cards">${e.concepts.map(c => card(root, c, c.summary)).join("")}</div></section>`;
   if (e.kind === "subject") {
     // which subjects this one talks to most
     const count = {};
@@ -117,21 +120,21 @@ export function entryPage(ctx, e, { root, html, toc }) {
       for (const l of s.links) if (l.other.subject !== e.id && l.other.subject !== "library") count[l.other.subject] = (count[l.other.subject] || 0) + 1;
     const top = Object.entries(count).sort((a, b) => b[1] - a[1]);
     if (top.length) sections += `<section class="block"><h2>Most connected to</h2><div class="tags">${top.map(([s, n]) => {
-      const o = book.byId.get(s); return `<a class="tag" href="${root}${o.url}">${dot(o.color)}${esc(o.title)} <small>${n}</small></a>`;
+      const o = book.byId.get(s); return `<a class="tag" href="${root}${o.url}">${dot(o)}${esc(o.title)} <small>${n}</small></a>`;
     }).join("")}</div></section>`;
   } else {
     // on other pages books have their own section, below
     const threads = e.kind === "book" ? e.links : e.links.filter(l => l.other.kind !== "book");
     const cross = threads.filter(l => l.other.subject !== e.subject), inner = threads.filter(l => l.other.subject === e.subject);
     if (cross.length) sections += `<section class="block"><h2>${e.kind === "book" ? "Threads to ideas" : "Threads to other subjects"} <small>${cross.length}</small></h2>
-      <div class="cards">${cross.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
+      <div class="cards">${cross.map(l => card(root, l.other, l.why)).join("")}</div></section>`;
     if (inner.length) sections += `<section class="block"><h2>${e.kind === "book" ? "Threads to other books" : `Threads within ${esc(subj.title)}`} <small>${inner.length}</small></h2>
-      <div class="cards">${inner.map(l => card(root, l.other, l.why, colour(l.other))).join("")}</div></section>`;
+      <div class="cards">${inner.map(l => card(root, l.other, l.why)).join("")}</div></section>`;
   }
 
   const touching = e.kind === "book" ? [] : booksTouching(book, e);
   if (touching.length) sections += `<section class="block"><h2>Books that touch this <small>${touching.length}</small></h2>
-    <div class="cards">${touching.map(b => card(root, b, b.author, colour(b))).join("")}</div></section>`;
+    <div class="cards">${touching.map(b => card(root, b, b.author)).join("")}</div></section>`;
 
   const sib = e.kind === "subject" ? book.subjects : e.kind === "book" ? book.books : e.kind === "idea" ? subj.ideas : parent.concepts;
   const i = sib.indexOf(e), pv = sib[i - 1], nx = sib[i + 1];
@@ -142,7 +145,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
   const body = `<div class="entry container">
   <nav class="crumbs" aria-label="Breadcrumb">${crumbs.join('<span class="sep" aria-hidden="true">/</span>')}</nav>
   <header class="entry-head">
-    <p class="kicker">${dot(subj.color)}${esc(kicker)}${e.body ? `<span class="meta">${mins} min read</span>` : ""}</p>
+    <p class="kicker">${dot(subj)}${esc(kicker)}${e.body ? `<span class="meta">${mins} min read</span>` : ""}</p>
     <h1>${esc(e.title)}</h1>
     ${e.kind === "book" ? `<p class="lead">${esc(byline(e))}</p>` : e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
     <a class="btn ghost" href="${root}map/#${e.id}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="7"/></svg>See it on the map</a>
@@ -155,7 +158,7 @@ export function entryPage(ctx, e, { root, html, toc }) {
   ${sections}
   ${pager}
 </div>`;
-  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj.color, scripts: e.body ? ["listen.js"] : [] });
+  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: subj, scripts: e.body ? ["listen.js"] : [] });
 }
 
 export function libraryPage(ctx, e, { root, html }) {
@@ -164,24 +167,23 @@ export function libraryPage(ctx, e, { root, html }) {
   const body = `<div class="entry container">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">${esc(e.title)}</span></nav>
   <header class="entry-head">
-    <p class="kicker">${dot(e.color)}${books.length} ${books.length === 1 ? "book" : "books"}</p>
+    <p class="kicker">${dot(e)}${books.length} ${books.length === 1 ? "book" : "books"}</p>
     <h1>${esc(e.title)}</h1>
     ${e.summary ? `<p class="lead">${inl(e.summary)}</p>` : ""}
   </header>
   <article class="prose">${html}</article>
   ${shelves.map(s => `<section class="block shelf"><h2>${esc(s.name || "Unshelved")} <small>${s.books.length}</small></h2>
     ${s.about ? `<p>${inl(s.about)}</p>` : ""}
-    <div class="cards">${s.books.map(b => `<a class="card" href="${root}${b.url}" style="--c:${esc(e.color)}">
-  <b>${dot(e.color)}${esc(b.title)}</b>${b.author ? `<small>${esc(b.author)}</small>` : ""}<span>${inl(b.summary)}</span></a>`).join("")}</div></section>`).join("\n  ")}
+    <div class="cards">${s.books.map(b => `<a class="card ${colour(b)}" href="${root}${b.url}">
+  <b>${dot(b)}${esc(b.title)}</b>${b.author ? `<small>${esc(b.author)}</small>` : ""}<span>${inl(b.summary)}</span></a>`).join("")}</div></section>`).join("\n  ")}
 </div>`;
-  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: e.color, page: "library" });
+  return layout(ctx, { title: e.title, description: e.summary, root, url: e.url, body, accent: e, page: "library" });
 }
 
 export function homePage(ctx) {
   const { book, config } = ctx;
   const ideas = book.entries.filter(e => e.kind === "idea").length;
   const concepts = book.entries.filter(e => e.kind === "concept").length;
-  const written = book.entries.filter(e => e.body).length;
   const stat = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
 
   const body = `<section class="hero container">
@@ -199,7 +201,7 @@ ${mapBlock({ full: false, library: book.library })}
     <h2>Index of subjects</h2>
     <p>Every chapter of the book and the ideas filed inside it.</p>
   </div>
-  <div class="subject-grid">${book.subjects.map(s => `<article class="subject" style="--c:${esc(s.color)}">
+  <div class="subject-grid">${book.subjects.map(s => `<article class="subject ${colour(s)}">
     <h3><a href="${s.url}">${esc(s.title)}</a></h3>
     <p>${inl(s.summary)}</p>
     <ul class="tags">${s.ideas.map(i => `<li><a class="tag${i.body ? " full" : ""}" href="${i.url}">${esc(i.title)}${i.concepts.length ? ` <small>${i.concepts.length}</small>` : ""}</a></li>`).join("")}</ul>
@@ -262,5 +264,5 @@ export function notFoundPage(ctx) {
   <p class="lead">It may have moved, or it hasn't been written. Try searching above, or start from the map.</p>
   <a class="btn" href="${root}">Back to the map</a>
 </section>`;
-  return layout({ ...ctx, dev: ctx.dev }, { title: "Page not found", root: ctx.dev ? "/" : root, body, page: "404" });
+  return layout(ctx, { title: "Page not found", root: ctx.dev ? "/" : root, body, page: "404" });
 }

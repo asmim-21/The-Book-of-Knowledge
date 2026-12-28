@@ -70,7 +70,9 @@ Compare it with [[buddhism]], or link with your own words: [[cbt|modern CBT]].
 
 If a value in the `---` header contains `: ` or starts with a quote, wrap it in double quotes.
 
-**Images:** put the image file next to the Markdown file and use `![Alt text](picture.jpg)`.
+**Images:** put the image file next to the Markdown file and use `![Alt text](picture.jpg)`. Use `.png`, `.jpg`, `.gif`, `.webp` or `.avif`; other files in `content/` aren't published, and images can't be loaded from other sites.
+
+**HTML:** pages are Markdown only. `<sub>`, `<sup>` and `<br>` work; any other HTML is shown as plain text. Links can be `http`, `https` or `mailto`.
 
 ### Scaffolding
 
@@ -89,7 +91,7 @@ When you add a concept to an idea that's a single file, it's moved into a folder
 The build checks the content:
 
 - **Errors** stop the build: a broken `---` header, two pages with the same name, a subject without `index.md` or `color`.
-- **Warnings** are reported, and the build still goes ahead: a thread or `[[link]]` to a page that doesn't exist yet, or a missing summary.
+- **Warnings** are reported, and the build still goes ahead: a thread or `[[link]]` to a page that doesn't exist yet, a missing summary, or HTML, links and files that were left out for safety.
 
 ## Publishing
 
@@ -99,15 +101,23 @@ One-time setup: on GitHub, open **Settings → Pages**. Under **Build and deploy
 
 Site name, tagline, description and URL live in [`site.config.json`](site.config.json).
 
+## Security
+
+Every page has a strict Content Security Policy: scripts, styles, fonts and images load only from the site itself, and none may be written inside the HTML. Put scripts and styles in `site/assets/`. Subject colours come from `colors.css`, which the build writes. To report a problem, see [`SECURITY.md`](SECURITY.md).
+
 ## Project layout
 
 | Path | |
 | --- | --- |
 | `content/` | All the knowledge, as Markdown. **This is the only folder you normally touch.** |
-| `site/assets/` | Stylesheet, map, search and read-aloud (`listen.js`) scripts, favicon. |
+| `site/assets/` | Stylesheet, fonts, favicon, and the map, search (`site.js`), theme and read-aloud (`listen.js`) scripts. |
 | `scripts/build.mjs` | Reads `content/`, checks it, writes `dist/`. |
 | `scripts/templates.mjs` | HTML for the home page, the full-screen map (`/map/`), article pages and 404. |
+| `scripts/markdown.mjs` | Turns Markdown into safe HTML. |
+| `scripts/frontmatter.mjs` | Reads the `---` header of a page. |
 | `scripts/layout.mjs` | Works out where every star sits on the map, once per build, so the browser only has to draw it. |
-| `scripts/check.mjs` | Tests the built site: links, images, anchors, map data. |
+| `scripts/check.mjs` | Tests the built site: links, images, anchors, map data, and that nothing breaks the security policy. |
 | `scripts/dev.mjs` | Local preview server with live reload (builds into `.preview/`, separate from `dist/`). |
+| `scripts/preview.mjs` | Serves the built site as it will go live. |
+| `scripts/serve.mjs` | The local web server behind `dev` and `preview`. |
 | `scripts/new.mjs` | Page scaffolding. |
